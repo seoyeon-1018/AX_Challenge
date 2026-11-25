@@ -1,0 +1,255 @@
+{
+ "case": "125008",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 6,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-18"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "김해시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상 계속, 공고일 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "김해시"
+   ],
+   "subject": "보호자",
+   "basis": "1년 이상 계속, 공고일 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 13,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "김해시"
+   ],
+   "subject": "본인",
+   "basis": "장학생 선정 후 장학금 수령 시까지 계속 거주",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "직전년도 이후(2025~2026년) 졸업",
+   "alt_set": "",
+   "question": "직전년도 이후(2025~2026년)에 김해시 관내 대학교를 졸업했나요?"
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "관내 중소(중견) 기업 입사",
+   "alt_set": "",
+   "question": "김해시 관내 중소(중견) 기업에 입사했나요?"
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "입사 후 1개월 경과",
+   "alt_set": "",
+   "question": "관내 기업에 입사한 지 1개월이 지났나요?"
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "본인",
+   "basis": "4.0 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "소상공인업체 재직",
+   "alt_set": "",
+   "question": "소상공인업체에 재직 중인가요?"
+  },
+  {
+   "fact_index": 20,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2024년 12월 31일 이전 대학 졸업",
+   "alt_set": "",
+   "question": "2024년 12월 31일 이전에 대학을 졸업했나요?"
+  },
+  {
+   "fact_index": 21,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "주소기간 1년 내 관외 전출 이력",
+   "alt_set": "",
+   "question": "주소기간 1년 내에 잠깐이라도 관외로 전출한 이력이 있나요?"
+  },
+  {
+   "fact_index": 22,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "예과 1학년 및 휴학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 35,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "김해시"
+   ],
+   "subject": "본인",
+   "basis": "관내 고등학교 졸업",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 35,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "의과대학"
+   ],
+   "subject": "본인",
+   "basis": "전국 의과대학 학사과정",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 35,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "학사과정 재학 중",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 36,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점, 직전 2개학기",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 36,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "본인",
+   "basis": "4.3 만점, 직전 2개학기",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 37,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "본인",
+   "basis": "한국장학재단 소득분위",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 6: 제출처와 공고일 기준일이 원문에 없어 basis는 학교 내부로만 적었고 제출처는 확인이 필요하다.",
+  "fact 12: 공고일 날짜가 입력에 없어 기준일을 적지 않았다.",
+  "fact 16: 학적 목록에 졸업이 없어 졸업 여부와 입사 여부는 기타(is_true)로 처리했다.",
+  "fact 18, 36: 괄호 안 값은 다른 척도 기준이므로 alt_set a1로 묶었다. fact 36의 '각각' 적용 여부는 원문상 명확하지 않다.",
+  "fact 22: 예과 1학년은 신입생으로 보고 학적 in [신입생, 휴학]으로 적었다.",
+  "fact 35: 전국 의과대학 재학은 학과와 학적 재학 조건으로 나누었다.",
+  "G3, G5는 list 묶음이며 입력상 별도 조건 fact가 없어 추가하지 않았다.",
+  "fact 21은 기업연계 취업 장학금과 김해시의사회 장학금 양쪽에 적용되지만 조건은 한 번만 만들었다.",
+  "fact 6, 12, 13, 16, 17, 18, 19, 20, 21, 22, 35, 36, 37 외 fact는 없다."
+ ]
+}

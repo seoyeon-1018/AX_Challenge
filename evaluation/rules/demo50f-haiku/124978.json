@@ -1,0 +1,318 @@
+{
+ "case": "124978",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 8,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-23 17:00"
+   ],
+   "subject": "해당없음",
+   "basis": "제출처 원문 미확인",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "본인",
+   "basis": "공고일 2026-09-01 기준 1년 전부터 계속 거주",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "재학 중인 학교의 (총)장 또는 단과대학장의 추천을 받았나요?"
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.3"
+   ],
+   "subject": "본인",
+   "basis": "4.3 만점 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "본인",
+   "basis": "공고일 2026-09-01 기준 1년 전부터 계속 거주",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 2026-09-01 기준 1년 전부터 계속 거주",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "재학 중인 학교의 (총)장 또는 단과대학장의 추천을 받았나요?"
+  },
+  {
+   "fact_index": 20,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 20,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.3"
+   ],
+   "subject": "본인",
+   "basis": "4.3 만점 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "정학 이상 징계 처분을 받았나요?"
+  },
+  {
+   "fact_index": 22,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "형사처벌(처분)을 받았거나 사회적 물의를 일으킨 적이 있나요?"
+  },
+  {
+   "fact_index": 23,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "장학금을 받기 위해 허위 기재를 하여 사실이 밝혀졌나요?"
+  },
+  {
+   "fact_index": 24,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "!=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "최종 발표일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "졸업유예",
+    "수료",
+    "초과학기",
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 26,
+   "kind": "제외",
+   "attr": "이수학점_직전",
+   "op": "<",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전 학기 취득 학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 27,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "교육부 비인가 학교, 원격(사이버)대학 또는 한국방송통신대학교에 재학 중인가요?"
+  },
+  {
+   "fact_index": 28,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "대전청년내일재단 2026년 상반기 인재육성(과학, 꿈돌이) 장학금을 받았나요?"
+  }
+ ],
+ "notes": [
+  "fact 8은 신청기간 마감이며 제출처가 원문에 없어 basis를 확정하지 않음",
+  "fact 16·19의 추천 요건은 학적 등 계산 조건이 아니라 기타 질문으로 변환",
+  "fact 17·20의 4.5 만점/4.3 만점 평점은 alt_set a1로 묶음",
+  "fact 18의 '본인 또는 부모'는 본인과 보호자 조건으로 나누고 alt_set a1로 묶음",
+  "fact 25의 졸업유예생·수료생·초과학기생·대학원생은 학적 목록으로 변환",
+  "fact 15·18 거주 기준일은 공고일 2026-09-01",
+  "group gBR·gDJ·gOUT 관계는 입력 group으로 대체하고 gDOC 제출 서류는 조건으로 만들지 않음"
+ ]
+}

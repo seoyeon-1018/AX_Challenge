@@ -1,0 +1,121 @@
+{
+ "case": "125026",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "2026-2학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "해당없음",
+   "basis": "2개 학기 이상 수료",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "4.0"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "4.0"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "장학금지급규정",
+   "alt_set": "",
+   "question": "장학금지급규정에 반하는 사유가 없나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 한국장학재단 학자금지원구간 복지자격",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "해당없음",
+   "basis": "2026-2학기 학적변동",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-21"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 소속학과 추천 제출",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4의 이수학기는 2개 학기 이상 수료 기준으로 반영했다.",
+  "fact 5의 만점 기준은 원문에 없어 basis를 비워 두었다.",
+  "fact 6은 장학금지급규정 내용이 확인되지 않아 예/아니오 질문으로 바꿨다.",
+  "fact 7의 기초생활수급자와 차상위계층은 특수사정 목록 안의 선택 조건으로 반영했다.",
+  "fact 8의 '등'에 해당하는 학적변동 범위는 불명확하며, 자퇴는 학적 목록에 없어 휴학만 반영했다.",
+  "fact 10은 복학생 심사 방식을 정한 안내 문장이므로 조건으로 만들지 않았다.",
+  "fact 19는 추천기한 3~4일 전이라는 상대 기한이라 날짜를 추정하지 않고 조건에서 제외했다.",
+  "groups의 G_prio, G_route, G_docs에 해당하는 fact가 입력에 없어 변환하지 않았다."
+ ]
+}

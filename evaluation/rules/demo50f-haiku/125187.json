@@ -1,0 +1,207 @@
+{
+ "case": "125187",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "보호자",
+   "basis": "1년 이상, 공고일 현재 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상, 공고일 현재 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "총장, 학장 또는 학과장의 추천을 받았나요?"
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "휴학예정"
+   ],
+   "subject": "본인",
+   "basis": "공고일 현재 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "공고일 현재 기준",
+   "alt_set": "a1",
+   "question": "정학, 퇴학 등 징계처분을 받았나요?"
+  },
+  {
+   "fact_index": 20,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-23 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관 (온라인 접수)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-23"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관 (공고기간)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-19 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "합격 후 절차 (장학회 홈페이지 제출)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 40,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2025.09.01.~공고일 현재 수상실적",
+   "alt_set": "",
+   "question": "최근 1년 이내 도 단위 이상 규모 대회에서 3위 이내 수상(입상)한 적이 있나요?"
+  },
+  {
+   "fact_index": 41,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "보호자",
+   "basis": "1년 이상, 공고일 현재 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 41,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상, 공고일 현재 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 44,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-23 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관 (특기생 접수)",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 10 지급정지 문장은 안내 문장이라 조건으로 만들지 않음",
+  "fact 21 공고기간은 시각이 없어 날짜만 기록함",
+  "fact 3과 41의 부모 또는 학생 거주지는 alt_set으로 묶음",
+  "fact 41의 자녀-대학생 표현은 대상 해석을 확인할 필요가 있음",
+  "fact 40은 특기생 전형 조건이며 수상 기간은 basis에 기록함",
+  "fact 44의 주말·공휴일 접수 불가 문장은 안내 문장이라 조건으로 만들지 않음",
+  "fact 4의 평점 만점 기준은 원문에 없어 basis를 비워 둠"
+ ]
+}

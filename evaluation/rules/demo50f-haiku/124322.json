@@ -1,0 +1,975 @@
+{
+ "case": "124322",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 22,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "정규학기 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-08"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관 (인천인재평생교육진흥원)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "전년도 진흥원 장학생 선발 제외 (인천인희망드림, 관외대학 거주비 지원, 공익인재, 재외동포 자녀지원)",
+   "alt_set": "",
+   "question": "전년도 인천인재평생교육진흥원 장학생이었나요?"
+  },
+  {
+   "fact_index": 17,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "전년도·동일연도 진흥원 해외 프로그램 장학생 선발 제외",
+   "alt_set": "",
+   "question": "전년도 또는 동일연도에 인천인재평생교육진흥원 해외 프로그램(연수, 배낭연수, 봉사) 장학생이었나요?"
+  },
+  {
+   "fact_index": 19,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "수료",
+    "초과학기"
+   ],
+   "subject": "해당없음",
+   "basis": "휴학생, 수료생, 초과학기 재학생 선발심사 제외",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 20,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "인천광역시"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 현재 주민등록 주소지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 20,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "인천광역시"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 기준 현재 주민등록 주소지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "인천인희망드림 대학생, 주소지 조건 대신 인천 관내 대학 재학자 포함",
+   "alt_set": "",
+   "question": "인천 관내 대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 23,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "고등교육법 제2조에 해당하는 학교",
+   "alt_set": "",
+   "question": "고등교육법 제2조에 해당하는 대학교에 재학 중인가요?"
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 이수학점, 4학년 제외 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "9"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 이수학점, 4학년 대상 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 30,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "해당없음",
+   "basis": "본인 등록 (중증 장애인 포함)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 30,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "보호자",
+   "basis": "부모 등록 (중증 장애인 포함)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 31,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "5"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급 (낮을수록 우수), [~2024년도 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 32,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "3"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급 (낮을수록 우수), [2025년도~ 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 33,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "해당없음",
+   "basis": "본인 등록 (중증 장애인 포함)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 33,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "보호자",
+   "basis": "부모 등록 (중증 장애인 포함)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 34,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "한국장학재단 학자금 지원구간",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 35,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.8"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 35,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.6"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3 만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 36,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.8"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 36,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.6"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3 만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 51,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "학교 기숙사 거주",
+   "alt_set": "a1",
+   "question": "학교 기숙사에 거주하나요?"
+  },
+  {
+   "fact_index": 51,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "보호자",
+   "basis": "본인 또는 부모 명의의 학교 인근 월세 거주",
+   "alt_set": "a1",
+   "question": "본인 또는 부모 명의로 학교 인근에서 월세로 거주하나요?"
+  },
+  {
+   "fact_index": 52,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "계약기간 최소 3개월 이상 필수",
+   "alt_set": "",
+   "question": "계약기간이 최소 3개월 이상인가요?"
+  },
+  {
+   "fact_index": 54,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "공공/민간 임대주택 거주자 선발심사 제외",
+   "alt_set": "a1",
+   "question": "공공 또는 민간 임대주택에 거주하나요?"
+  },
+  {
+   "fact_index": 54,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "고시텔/고시원 거주자 선발심사 제외",
+   "alt_set": "a1",
+   "question": "고시텔 또는 고시원에 거주하나요?"
+  },
+  {
+   "fact_index": 55,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "해당없음",
+   "basis": "본인 등록 (중증 장애인 포함), 관외대학 거주비 지원",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 55,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "보호자",
+   "basis": "부모 등록 (중증 장애인 포함), 관외대학 거주비 지원",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 56,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "한국장학재단 학자금 지원구간",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 57,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5점 만점 기준, 재학생 직전 학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 57,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.3"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3점 만점 기준, 재학생 직전 학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 58,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5점 만점 기준, 편입 후 첫학기 (편입 전 학교 직전 학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 58,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.3"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3점 만점 기준, 편입 후 첫학기 (편입 전 학교 직전 학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 59,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "신청 직전 정규학기 이수학점, 4학년 제외 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 59,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "9"
+   ],
+   "subject": "해당없음",
+   "basis": "신청 직전 정규학기 이수학점, 4학년 대상 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 60,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "고교 3학년 2학기 전 과목 내신 평균 등급, 직전학기가 학점은행제 등 지원 제외 대상 이수인 경우에만",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 94,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "재외동포(F-4) 사증 발급, 본인",
+   "alt_set": "a1",
+   "question": "본인이 재외동포(F-4) 사증을 발급받았나요?"
+  },
+  {
+   "fact_index": 94,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "보호자",
+   "basis": "재외동포(F-4) 사증 발급, 부모",
+   "alt_set": "a1",
+   "question": "부모가 재외동포(F-4) 사증을 발급받았나요?"
+  },
+  {
+   "fact_index": 95,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "인천광역시"
+   ],
+   "subject": "본인",
+   "basis": "국내 거주 주소지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 95,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "인천광역시"
+   ],
+   "subject": "보호자",
+   "basis": "국내 거주 주소지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 95,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 또는 대학교 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 96,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "관내 고등학교 또는 대학교 재학, 주소지 조건 대신 인정",
+   "alt_set": "",
+   "question": "인천 관내 고등학교 또는 대학교에 재학 중인가요?"
+  },
+  {
+   "fact_index": 97,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급, [~2024년도 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 98,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "3"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급, [2025년도~ 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 99,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 99,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.3"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 100,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 100,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.3"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 113,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "in",
+   "values": [
+    "신현원창동",
+    "석남1~3동",
+    "가정1동",
+    "가좌1~3동"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 현재 주민등록 주소지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 113,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "in",
+   "values": [
+    "신현원창동",
+    "석남1~3동",
+    "가정1동",
+    "가좌1~3동"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 기준 현재 주민등록 주소지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 114,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "해당없음",
+   "basis": "본인 등록 (중증 장애인 포함), SK행복 고등학생",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 114,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "보호자",
+   "basis": "부모 등록 (중증 장애인 포함), SK행복 고등학생",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 115,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급, [~2024년도 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 116,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급, [2025년도~ 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 117,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "해당없음",
+   "basis": "본인 등록 (중증 장애인 포함), SK행복 대학생",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 117,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모",
+    "장애"
+   ],
+   "subject": "보호자",
+   "basis": "부모 등록 (중증 장애인 포함), SK행복 대학생",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 118,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "신청자 본인, 2026년도 2학기 학자금 지원구간 통지서 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 119,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 119,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.3"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 120,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 120,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.3"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 138,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "인천도시공사 임대주택 거주, 본인",
+   "alt_set": "a1",
+   "question": "본인이 인천도시공사 임대주택에 거주하고 있나요?"
+  },
+  {
+   "fact_index": 138,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "보호자",
+   "basis": "인천도시공사 임대주택 거주, 부모",
+   "alt_set": "a1",
+   "question": "부모가 인천도시공사 임대주택에 거주하고 있나요?"
+  },
+  {
+   "fact_index": 139,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "공고일 기준 주민등록 주소지, 영구·국민임대 및 매입임대, 본인",
+   "alt_set": "a1",
+   "question": "본인 주민등록 주소지가 인천도시공사 영구·국민임대 또는 매입임대 주택인가요?"
+  },
+  {
+   "fact_index": 139,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "보호자",
+   "basis": "공고일 기준 주민등록 주소지, 영구·국민임대 및 매입임대, 부모",
+   "alt_set": "a1",
+   "question": "부모 주민등록 주소지가 인천도시공사 영구·국민임대 또는 매입임대 주택인가요?"
+  },
+  {
+   "fact_index": 141,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "더샵부평센트럴시티 한정, 계약서상 임대조건이 영구임대주택인 경우만 해당",
+   "alt_set": "",
+   "question": "해당 아파트 계약서상 임대조건이 영구임대주택인가요?"
+  },
+  {
+   "fact_index": 142,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "5"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급, [~2024년도 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 143,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "3"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 전 과목 내신 평균 등급, [2025년도~ 입학자]",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 144,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 144,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.8"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3만점 기준, 재학생 직전학기 성적",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 145,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 145,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.8"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3만점 기준, 편입 후 첫학기 (편입 전 학교 직전학기 성적)",
+   "alt_set": "a1",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 2는 fact 22와 같은 재학 조건이라 중복 생성하지 않음",
+  "fact 4의 연도 2026은 접수기간 시작일 기준으로 보았고, 제출처는 원문 확인이 필요함",
+  "fact 19의 재수생은 학적 attr 값에 없어 조건화하지 않음",
+  "fact 24, 59의 4학년 9학점 기준은 학년 조건과 결합해 계산해야 하므로 학년 확인이 필요함",
+  "fact 31, 32, 97, 98, 115, 116, 142, 143의 입학년도별 분기는 입학년도 attr이 없어 basis에만 적음",
+  "fact 36, 58, 100, 120, 145의 편입 후 첫학기 분기는 학적 편입 여부 확인이 필요함",
+  "fact 60의 학점은행제 대체 기준은 직전학기 성적 조건의 대안이므로 별도 확인이 필요함",
+  "fact 82 고교 봉사활동 실적 산정 제외는 선발 배점·실적 설명이라 조건에서 제외함",
+  "fact 140 계약서 명시 요건은 서류 안내라 조건에서 제외함",
+  "fact 23 고등교육법 대학 기준은 학교 종류 확인 문항으로 변환함",
+  "fact 31, 97, 142 내신 등급은 성적_직전평점 attr에 담았으며 평점이 아니라 등급임",
+  "fact 20, 21은 주소지 조건과 인천 관내 재학 예외로 나뉘어 alt_set을 서로 다르게 둠"
+ ]
+}

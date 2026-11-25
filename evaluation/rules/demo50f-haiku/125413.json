@@ -1,0 +1,107 @@
+{
+ "case": "125413",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "외국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 1,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "다자녀"
+   ],
+   "subject": "가족",
+   "basis": "자녀 3명 이상인 다자녀가구의 구성원",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2025년 현재 OECD 기준 하위중소득국(Lower Middle Income Countries) 이하 국가 국적자",
+   "alt_set": "",
+   "question": "2025년 현재 OECD 기준 하위중소득국 이하 국가의 국적을 가지고 있나요?"
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 평점평균",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "첫학기 미적용, 졸업학기 9학점 기준 별도 적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-09"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 0: 외국인 유학생을 학적 재학과 국적 외국 두 조건으로 나눔.",
+  "fact 1: 다자녀가구 구성원 여부는 가족 조건으로 보고 특수사정 다자녀로 둠.",
+  "fact 2: 국적 기준 값 목록이 입력에 없어 기타 항목으로 두고 학생에게 예/아니오로 확인함.",
+  "fact 3: 평점 기준 만점(예: 4.5 또는 4.3)이 원문에 없어 basis를 비워 둠.",
+  "fact 4: 졸업학기 9학점 예외는 별도 조건으로 만들지 않았고 basis에 적음. 첫학기 미적용도 같은 방식으로 처리함.",
+  "fact 5: LDC, LIC, LMIC 국가 목록 열은 첨부 표를 참조하는 내용이라 국가명을 추측하지 않고 조건으로 만들지 않음.",
+  "fact 9: 신청기간 마감은 시각이 없어 날짜만 적었고, 제출처가 원문에 없어 학교 내부로 두었으니 확인이 필요함.",
+  "group G1(all)과 G2(list)는 입력의 묶음 관계로 이미 표현되어 있어 별도 조건으로 만들지 않음."
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "case": "125214",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "26년 2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "1"
+   ],
+   "subject": "해당없음",
+   "basis": "26년 2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학제",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "국내 4년제 대학교",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "15"
+   ],
+   "subject": "해당없음",
+   "basis": "26년 정규 1학기 총 이수학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점, 26년 정규 1학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "사이버대학, 방송통신대학",
+   "alt_set": "",
+   "question": "사이버대학 또는 방송통신대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-30 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 온라인 접수",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4(차세대 여성 지도자 희망, 인재상 공감)는 지원 의지를 적은 서술이라 학생 정보로 계산할 수 없어 조건에서 제외함.",
+  "fact 5의 '여자 대학생'은 성별 attr이 없어 조건으로 만들지 않음.",
+  "fact 5의 '국내'는 attr 목록에 없어 학제 조건의 basis에만 기록함.",
+  "fact 14의 접수 시작일 2026.09.01은 기간 시작이라 마감 조건에 넣지 않음.",
+  "fact 6의 성적 3.5/4.5는 26년 정규 1학기 기준이므로 직전평점으로 기록함."
+ ]
+}

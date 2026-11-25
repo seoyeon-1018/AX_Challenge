@@ -279,7 +279,15 @@ def evaluate(result, structured, p, answers, today):
     if deadlines:
         year = notice_year(result)
         dated = [(num_date(c["values"][0], year), c, f) for c, f in deadlines if c["values"]]
-        dated = [d for d in dated if d[0]]
+        dated = [d for d in dated if d[0] and not re.match(r"\s*(?:신청\s*)?시작", d[1].get("basis", ""))]
+        # a period "A ~ B" sometimes comes back as two 마감 conditions of one sentence: keep the end (latest) per sentence
+        per_fact = {}
+        for d in dated:
+            key = id(d[2])
+            if key not in per_fact or d[0] > per_fact[key][0]:
+                per_fact[key] = d
+        dated = list(per_fact.values())
+        # the student deadline is the school's internal deadline when there is one, otherwise the earliest end date
         school = [d for d in dated if "학교" in d[1].get("basis", "")]
         pick = min(school or dated, key=lambda d: d[0]) if (school or dated) else None
         if pick:

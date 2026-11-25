@@ -1,0 +1,240 @@
+{
+ "case": "125232",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "1"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "잔여학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "졸업까지 남은 학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "졸업예정"
+   ],
+   "subject": "본인",
+   "basis": "현재 졸업학기생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2026-2학기 현재 재학, 2027-1학기에도 재학(계속학업) 필수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "성적_전체백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "본인",
+   "basis": "평점평균 90점 이상 (100점 기준)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "본인",
+   "basis": "전학기 평균 90점 이상 (100점 기준)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "본인",
+   "basis": "2026-2학기 기준 한국장학재단 소득분위 8분위 이내",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026-2학기 기준 교외장학금(타재단, 기업, 지자체) 수혜",
+   "alt_set": "",
+   "question": "2026-2학기에 타재단, 기업, 지자체 등 교외장학금을 받고 있나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026-2학기 기준 교내 수업료성 또는 생활비성 장학금 수혜",
+   "alt_set": "",
+   "question": "2026-2학기에 교내 수업료성 또는 생활비성 장학금을 받고 있나요?"
+  },
+  {
+   "fact_index": 16,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "인송문화재단 장학생 선발로 이미 장학금을 받고 있나요?"
+  },
+  {
+   "fact_index": 19,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "수혜기간 중 학업 중단 시 지원 결격(환수 대상), 상급학교 진학은 제외",
+   "alt_set": "",
+   "question": "장학금 수혜기간 중 졸업, 휴학, 자퇴, 학칙에 의한 징계처분 등으로 학업을 중단했나요? (상급학교 진학은 제외)"
+  },
+  {
+   "fact_index": 20,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "지급 자격요건 상실 시 지원 결격(환수 대상)",
+   "alt_set": "",
+   "question": "장학금 수혜기간 중 지급 자격요건을 상실했나요? (80점 미만 성적 미달 등)"
+  },
+  {
+   "fact_index": 21,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "지원 결격(환수 대상)",
+   "alt_set": "",
+   "question": "장학사업의 취지 및 학생의 본분에 어긋나는 행위를 했나요?"
+  },
+  {
+   "fact_index": 33,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-15"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부: 소속 학과를 통해 단과대학에서 장학복지팀 추천 (메디컬캠퍼스 학생은 학생복지팀)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 38,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "전문대학 이상의 대학 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 39,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 또는 평균성적 90점 이상 (100점 기준)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 39,
+   "kind": "자격",
+   "attr": "성적_전체백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 또는 평균성적 90점 이상 (100점 기준)",
+   "alt_set": "a1",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 40: 신입생·편입생의 자격은 합격증으로 확인하는 절차라 조건이 아니어서 조건으로 만들지 않음.",
+  "fact 45: 상급학교 진학 예외는 독립 조건이 아니라 fact 19 조건의 basis와 question에 반영함.",
+  "fact 6: '졸업학기생'을 학적 졸업예정으로 옮겼으나 원문에 학적 명칭이 없어 확인이 필요함.",
+  "fact 10과 39: 같은 내용이 중복되어 있으며 두 fact 모두 직전 백분위와 전체 백분위 조건으로 변환함. '전학기 평균'은 직전백분위로 매핑함.",
+  "fact 11: '소득분위 8분위'를 학자금 지원구간인 소득구간으로 매핑함. 두 기준이 같은지 확인이 필요함.",
+  "fact 13: '교외 및 교내 수혜자 제외'를 각각 독립된 제외 조건으로 나눔.",
+  "fact 33: 마감 기준일을 2026-10-15로 적었고 시각은 원문에 없음.",
+  "group G2, G3, G5는 해당 fact가 조건으로 쓰이지 않아 반영하지 않음. G3 가산점과 G5 제출 서류는 조건이 아니므로 제외함."
+ ]
+}
