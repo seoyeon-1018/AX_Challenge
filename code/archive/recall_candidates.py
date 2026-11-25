@@ -1,6 +1,6 @@
 """Candidate facts per draft-gold item, to speed up the direction-only recall judgment.
 
-  .venv/bin/python code/eval/recall_candidates.py F-low-pilot [--top 4] > /tmp/x.txt
+  .venv/bin/python code/archive/recall_candidates.py F-low-pilot [--top 4] > /tmp/x.txt
 
 For each gold item in evaluation/gold_draft_v0.csv prints the top-N output facts of the latest
 run under the tag, ranked by character-bigram overlap (after removing whitespace). The judge

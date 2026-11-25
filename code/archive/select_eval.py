@@ -1,6 +1,6 @@
 """Draw the evaluation notice candidates (EXPERIMENT_PLAN.md 4.2). No API calls.
 
-  .venv/bin/python code/eval/select_eval.py            # writes evaluation/test_candidates.csv, prints a summary
+  .venv/bin/python code/archive/select_eval.py            # writes evaluation/test_candidates.csv, prints a summary
 
 Population: '장학금 신청형' rows of evaluation/notice_population_2y.csv (built by feature_stats.py),
 minus the dev-6 scholarships, one notice per recurring scholarship (title with years/semesters removed).

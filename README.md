@@ -57,6 +57,7 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 | `code/extract/` | 공지 수집·원문 전처리(`collect_population.py`, `pipeline.py`), LLM 추출(`extract_v2.py`, 스키마·프롬프트 v2.2) |
 | `code/engine/` | 추출 사실 → 판정 규칙(`structure_rules.py`), 판정 엔진(`rule_engine.py`, 충족 / 불충족 / 모름) |
 | `code/eval/` | 평가·분석 도구: 가상 학생 시험, 정답·비교 시트, 조건 빈도, 규칙 기반 기준선 |
+| `code/archive/` | 끝난 일회성 스크립트 (보관용, 실행 가능). 실험 시점 코드는 `git tag`(예: `eval-B`)로 확인 |
 | `web/` | 웹 데모 |
 | `config.json` | 수집·Qwen 설정 |
 | `corpus/<공지번호>/` | 최근 2년 공지: `manifest.json`, `fulltext.txt`, 추출 결과 `outputs_v2/` |

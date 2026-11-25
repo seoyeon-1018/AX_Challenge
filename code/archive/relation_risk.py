@@ -1,6 +1,6 @@
 """Structural risk of exclusion-direction errors per run tag (no model calls, no human verdicts).
 
-Usage: .venv/bin/python code/eval/relation_risk.py
+Usage: .venv/bin/python code/archive/relation_risk.py
 
 The rule engine applies tier-1 facts (eligibility, exclusions, campus, target_term, prerequisite, selection)
 to a student. A fact whose text carries an exception or alternative ("단", "또는", "~도 가능", "한하여", ...)

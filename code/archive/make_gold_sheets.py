@@ -1,7 +1,7 @@
 """Gold-writing workbooks for 4 writers on the 30 evaluation notices (EXPERIMENT_PLAN.md 5.5). No API calls.
 (Changed 2026-11-23 from 3 writers to 4 at the user's request; 3-writer files in logs/gold_3writers_backup/.)
 
-  .venv/bin/python code/eval/make_gold_sheets.py
+  .venv/bin/python code/archive/make_gold_sheets.py
 
 Reads evaluation/test_candidates.csv (set20 + set30 rows = 30 notices) and corpus/<id>/.
 Writes:
