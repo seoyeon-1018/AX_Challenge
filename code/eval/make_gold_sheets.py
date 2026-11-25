@@ -1,7 +1,7 @@
 """Gold-writing workbooks for 4 writers on the 30 evaluation notices (EXPERIMENT_PLAN.md 5.5). No API calls.
 (Changed 2026-11-23 from 3 writers to 4 at the user's request; 3-writer files in logs/gold_3writers_backup/.)
 
-  .venv/bin/python make_gold_sheets.py
+  .venv/bin/python code/eval/make_gold_sheets.py
 
 Reads evaluation/test_candidates.csv (set20 + set30 rows = 30 notices) and corpus/<id>/.
 Writes:
@@ -27,6 +27,10 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
+import sys as _sys
+from pathlib import Path as _P
+
+_sys.path.insert(0, str(_P(__file__).resolve().parents[1] / "extract"))  # pipeline, extract_v2
 from pipeline import ROOT
 
 EVAL = ROOT / "evaluation"

@@ -1,6 +1,6 @@
 """Build a manual-check sheet for facts whose quote could not be verified automatically.
 
-Usage: .venv/bin/python make_check_sheet.py A-split
+Usage: .venv/bin/python code/eval/make_check_sheet.py A-split
 Writes evaluation/manual_check_<tag>.xlsx with three sheets:
   안내      how to judge (one question per row)
   확인표    rows a person must judge
@@ -23,6 +23,8 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "extract"))  # pipeline, extract_v2
 from extract_v2 import BULLET, CRITICAL_FIELDS, DEV_CASES, QUOTE_SPLIT, load_sources
 from pipeline import ROOT, load
 

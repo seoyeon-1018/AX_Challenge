@@ -22,11 +22,11 @@ python3.12 -m venv .venv
 
 | 하는 일 | 명령 | 비용 |
 | --- | --- | --- |
-| 규칙 엔진 단독 실행 | `.venv/bin/python rule_engine.py --profile evaluation/profiles/sample.json --rules evaluation/rules/demo50-haiku --sources evaluation/demo50_sources.csv --today 2026-09-01` | 무료 |
-| 가상 학생 시험 | `.venv/bin/python persona_test.py` | 무료 |
-| 규칙 기반 기준선 | `.venv/bin/python regex_baseline.py` | 무료 |
-| Claude 추출 | `.venv/bin/python extract_v2.py run ...` / `batch-submit ...` | **유료** |
-| 추출 결과 → 규칙 구조화 | `.venv/bin/python structure_rules.py run ...` | **유료** |
+| 규칙 엔진 단독 실행 | `.venv/bin/python code/engine/rule_engine.py --profile evaluation/profiles/sample.json --rules evaluation/rules/demo50-haiku --sources evaluation/demo50_sources.csv --today 2026-09-01` | 무료 |
+| 가상 학생 시험 | `.venv/bin/python code/eval/persona_test.py` | 무료 |
+| 규칙 기반 기준선 | `.venv/bin/python code/eval/regex_baseline.py` | 무료 |
+| Claude 추출 | `.venv/bin/python code/extract/extract_v2.py run ...` / `batch-submit ...` | **유료** |
+| 추출 결과 → 규칙 구조화 | `.venv/bin/python code/engine/structure_rules.py run ...` | **유료** |
 
 ### Claude API 키 (유료 명령을 돌릴 때만)
 
@@ -44,17 +44,21 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 
 | 없는 것 | 필요할 때 |
 | --- | --- |
-| 공지 원본 첨부 `corpus/*/raw/` (1.3GB) | 다시 추출할 때만 필요합니다. `.venv/bin/python collect_population.py fetch`로 받습니다 (학교 서버, 1초 간격, 이어받기 가능) |
+| 공지 원본 첨부 `corpus/*/raw/` (1.3GB) | 다시 추출할 때만 필요합니다. `.venv/bin/python code/extract/collect_population.py fetch`로 받습니다 (학교 서버, 1초 간격, 이어받기 가능) |
 | Qwen 모델 (3.2GB) | Qwen 구성(A)을 돌릴 때만 필요합니다. Ollama를 설치한 뒤 `ollama pull qwen3-vl:4b-instruct-q4_K_M` |
 | 실행 로그·보고서·계획서 | 노션에서 공유합니다 |
 
 ## 4. 폴더
 
+명령은 모두 저장소 최상위 폴더에서 실행합니다.
+
 | 경로 | 내용 |
 | --- | --- |
-| `extract_v2.py`, `pipeline.py` | 추출 (스키마·프롬프트 v2.2), 원문 전처리 |
-| `structure_rules.py`, `rule_engine.py` | 추출 사실 → 판정 규칙, 판정 엔진 (충족 / 불충족 / 모름) |
+| `code/extract/` | 공지 수집·원문 전처리(`collect_population.py`, `pipeline.py`), LLM 추출(`extract_v2.py`, 스키마·프롬프트 v2.2) |
+| `code/engine/` | 추출 사실 → 판정 규칙(`structure_rules.py`), 판정 엔진(`rule_engine.py`, 충족 / 불충족 / 모름) |
+| `code/eval/` | 평가·분석 도구: 가상 학생 시험, 정답·비교 시트, 조건 빈도, 규칙 기반 기준선 |
 | `web/` | 웹 데모 |
+| `config.json` | 수집·Qwen 설정 |
 | `corpus/<공지번호>/` | 최근 2년 공지: `manifest.json`, `fulltext.txt`, 추출 결과 `outputs_v2/` |
 | `cases/<이름>/` | 개발용 공지 6건 |
 | `evaluation/` | 평가 데이터, 정답(`skeleton/gold/`), 구조화 규칙(`rules/`), 가상 학생(`personas.json`) |

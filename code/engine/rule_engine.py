@@ -1,6 +1,6 @@
 """ScholarFit rule engine (design: three-valued checks, group relations, recall-first).
 
-  .venv/bin/python rule_engine.py --profile evaluation/profiles/sample.json \
+  .venv/bin/python code/engine/rule_engine.py --profile evaluation/profiles/sample.json \
       --rules evaluation/rules/demo50-haiku --sources evaluation/demo50_sources.csv --today 2026-09-01
 
 Per notice:
@@ -24,7 +24,7 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root (code/<dir>/this.py)
 T, F, U = "T", "F", "U"
 LETTER = {"A+": 4.5, "A0": 4.0, "A": 4.0, "B+": 3.5, "B0": 3.0, "B": 3.0, "C+": 2.5, "C0": 2.0, "C": 2.0, "D+": 1.5}
 NUM = re.compile(r"-?\d+(?:\.\d+)?")

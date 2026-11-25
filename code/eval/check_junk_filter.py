@@ -1,6 +1,6 @@
 """Regression check for the junk filter (extract_v2.junk_reason). Run after every filter change.
 
-Usage: .venv/bin/python check_junk_filter.py [--tags A-split,F-medium-pilot ...]
+Usage: .venv/bin/python code/eval/check_junk_filter.py [--tags A-split,F-medium-pilot ...]
 
 Re-applies the CURRENT junk_reason to every fact (kept and dropped) of the latest run of each tag in
 cases/<case>/outputs_v2/<tag>/, without calling any model. A fact the current filter would drop is
@@ -17,6 +17,8 @@ import json
 import sys
 from collections import Counter, defaultdict
 
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "extract"))  # pipeline, extract_v2
 from extract_v2 import junk_reason, load_sources, normalize, quote_in
 from pipeline import ROOT
 

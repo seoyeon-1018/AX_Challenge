@@ -1,7 +1,7 @@
 """Which eligibility attributes appear most often in recent scholarship notices? (EXPERIMENT_PLAN.md 1.3 ②, RQ6)
 
-Usage: .venv/bin/python feature_stats.py          # all tables + review sheets
-       .venv/bin/python feature_stats.py score    # tally filled-in review sheets
+Usage: .venv/bin/python code/eval/feature_stats.py          # all tables + review sheets
+       .venv/bin/python code/eval/feature_stats.py score    # tally filled-in review sheets
 Reads evaluation/corpus_index.csv and corpus/<id>/fulltext.txt (built by collect_population.py).
 Writes:
   evaluation/notice_population_2y.csv   recent notices with category (scholarship application / work-study / other)
@@ -23,6 +23,9 @@ import re
 import sys
 from collections import Counter
 
+from pathlib import Path as _P
+
+sys.path.insert(0, str(_P(__file__).resolve().parents[1] / "extract"))  # pipeline, extract_v2
 from pipeline import ROOT
 
 CORPUS = ROOT / "corpus"
@@ -214,7 +217,7 @@ def spotcheck_sheet(hits, per_core=12, per_other=3, seed=42):
         (f"{len(rows)}행. 필수 입력 후보 6개 조건(학적·학년·성적·소득·국적·거주지)은 {per_core}개씩, 나머지 {len(COMPILED) - 6}개 조건은 {per_other}개씩. "
          f"한 공지에서 하나씩, 무작위 표본(seed {seed}).", False),
         ("앞의 6개 조건이 입력 항목 결정에 쓰이므로 먼저 본다. 나머지는 조건이 맞게 잡혔는지만 대략 본다.", False),
-        ("결과는 '.venv/bin/python feature_stats.py score'로 집계한다. 조건별로 '예' 비율이 빈도표 숫자를 얼마나 믿을지 알려 준다.", False),
+        ("결과는 '.venv/bin/python code/eval/feature_stats.py score'로 집계한다. 조건별로 '예' 비율이 빈도표 숫자를 얼마나 믿을지 알려 준다.", False),
     ])
     sheet(wb, "점검표", [("번호", 7), ("조건", 16), ("질문", 30), ("문장 (【 】 = 찾은 부분)", 80), ("판정", 9),
                          ("메모", 24), ("공지 제목", 40), ("공지ID", 9), ("조건 묶음", 11), ("위치", 6), ("링크", 30)],

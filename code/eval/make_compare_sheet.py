@@ -1,6 +1,6 @@
 """Blind comparison sheet: one locked gold file vs the extraction results of several configs, for human grading.
 
-  .venv/bin/python make_compare_sheet.py --root corpus --case 127108 \
+  .venv/bin/python code/eval/make_compare_sheet.py --root corpus --case 127108 \
       --gold evaluation/trial/127108_gold_v1.csv --tags D-medium-trial E-low-trial F-medium-trial \
       --out evaluation/trial/127108_compare.xlsx
 
@@ -27,7 +27,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root (code/<dir>/this.py)
 CRITICAL = {"eligibility", "exclusions", "application_period", "internal_deadline", "preferences"}
 HEAD = PatternFill("solid", fgColor="DDEBF7")
 WRAP = Alignment(wrap_text=True, vertical="top")

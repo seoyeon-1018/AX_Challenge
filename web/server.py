@@ -20,7 +20,7 @@ from urllib.parse import urlparse
 
 WEB = Path(__file__).resolve().parent
 ROOT = WEB.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "code" / "engine"))
 import rule_engine as R  # noqa: E402
 
 # 상세 페이지 항목 순서: 어떻게 뽑나(선발 기준, 사용자 요청으로 맨 위) → 언제까지 → 무엇을 주나 → 내가 대상인가

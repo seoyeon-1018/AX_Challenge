@@ -8,7 +8,7 @@ cd /root/workspace/AX_Challenge
 .venv/bin/python web/server.py --today 2026-10-01    # 기준일을 바꿔서 보기 (시연용)
 ```
 
-설치할 것은 없다 (Python 표준 라이브러리 + 상위 폴더의 `rule_engine.py`).
+설치할 것은 없다 (Python 표준 라이브러리 + `code/engine/rule_engine.py`).
 
 ## 구성
 

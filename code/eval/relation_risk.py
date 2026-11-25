@@ -1,6 +1,6 @@
 """Structural risk of exclusion-direction errors per run tag (no model calls, no human verdicts).
 
-Usage: .venv/bin/python relation_risk.py
+Usage: .venv/bin/python code/eval/relation_risk.py
 
 The rule engine applies tier-1 facts (eligibility, exclusions, campus, target_term, prerequisite, selection)
 to a student. A fact whose text carries an exception or alternative ("단", "또는", "~도 가능", "한하여", ...)
@@ -17,6 +17,10 @@ import json
 import re
 from collections import defaultdict
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "extract"))  # pipeline, extract_v2
 from extract_v2 import normalize
 from pipeline import ROOT
 

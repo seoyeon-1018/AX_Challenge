@@ -25,7 +25,7 @@ from PIL import Image, ImageOps
 from pydantic import BaseModel, ConfigDict, Field
 from typing import Literal
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root (code/<dir>/this.py)
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 FIELDS = [
     "scholarship_name", "organization", "target_term", "campus",

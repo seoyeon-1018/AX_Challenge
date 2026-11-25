@@ -1,6 +1,6 @@
 """Draw the evaluation notice candidates (EXPERIMENT_PLAN.md 4.2). No API calls.
 
-  .venv/bin/python select_eval.py            # writes evaluation/test_candidates.csv, prints a summary
+  .venv/bin/python code/eval/select_eval.py            # writes evaluation/test_candidates.csv, prints a summary
 
 Population: '장학금 신청형' rows of evaluation/notice_population_2y.csv (built by feature_stats.py),
 minus the dev-6 scholarships, one notice per recurring scholarship (title with years/semesters removed).
@@ -20,6 +20,9 @@ import re
 import sys
 from collections import Counter, defaultdict
 
+from pathlib import Path as _P
+
+sys.path.insert(0, str(_P(__file__).resolve().parents[1] / "extract"))  # pipeline, extract_v2
 from pipeline import ROOT
 
 EVAL = ROOT / "evaluation"

@@ -684,7 +684,7 @@ def run_case(case, cfg_name, args, client):
     if cfg["mode"] == "chunk":
         prepared = load(case_dir / "units.json")
         if prepared["manifest_sha256"] != run_info["manifest_sha256"]:
-            raise SystemExit(f"{case}: manifest changed; run pipeline.py read again")
+            raise SystemExit(f"{case}: manifest changed; run code/extract/pipeline.py read again")
         titles = {s["id"]: s["title"] for s in sources}
         page_text = {}
         for u in prepared["units"]:

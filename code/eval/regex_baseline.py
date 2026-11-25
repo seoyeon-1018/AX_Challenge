@@ -1,6 +1,6 @@
 """Rule-only baseline (no AI) on the 10 judged notices — reviewer request ⑦ (2026-11-25).
 
-  .venv/bin/python regex_baseline.py        # writes evaluation/regex_baseline.csv, prints the summary
+  .venv/bin/python code/eval/regex_baseline.py        # writes evaluation/regex_baseline.csv, prints the summary
 
 Uses the attribute dictionary of feature_stats.py (the 2-year frequency analysis) on the same converted text the
 models received without images (corpus/<id>/fulltext.txt: body + HWP/HWPX/text-PDF; scanned images are not
@@ -19,7 +19,7 @@ from pathlib import Path
 
 from feature_stats import COMPILED
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root (code/<dir>/this.py)
 PAT = {name: pat for name, _, pat in COMPILED}
 SPECIAL = [pat for _, grp, pat in COMPILED if grp == "특수사정"]
 MAP = {"학적": ["학적 상태(재학·휴학·졸업)", "학년·학기"], "학년·학기": ["학년·학기"], "성적": ["성적(평점)"],

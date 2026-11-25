@@ -1,7 +1,7 @@
 """Tally the B-method verdicts (evaluation/skeleton/compare/*.xlsx) per real config. No API calls.
 
-  .venv/bin/python aggregate_skeleton.py            # progress only (no per-model numbers, keeps the grader blind)
-  .venv/bin/python aggregate_skeleton.py --reveal   # per-model results, once all notices are graded
+  .venv/bin/python code/eval/aggregate_skeleton.py            # progress only (no per-model numbers, keeps the grader blind)
+  .venv/bin/python code/eval/aggregate_skeleton.py --reveal   # per-model results, once all notices are graded
 
 Writes evaluation/skeleton/verdicts_long.csv (one row per notice x gold item / group / unmatched output x model).
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 
 from openpyxl import load_workbook
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root (code/<dir>/this.py)
 SK = ROOT / "evaluation" / "skeleton"
 
 

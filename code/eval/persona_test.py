@@ -1,6 +1,6 @@
 """Virtual-student test (EXPERIMENT_PLAN 7.9): the same engine on gold-based rules vs model-based rules.
 
-  .venv/bin/python persona_test.py            # writes evaluation/persona_test.csv and prints the summary
+  .venv/bin/python code/eval/persona_test.py            # writes evaluation/persona_test.csv and prints the summary
 
 gold  = locked human skeletons (evaluation/skeleton/gold) → structured with Haiku (evaluation/rules/gold10-haiku)
 model = Opus extraction (D-medium-eval) → structured with Haiku (evaluation/rules/s1-haiku)
@@ -12,11 +12,13 @@ import csv
 import json
 from collections import Counter
 from datetime import date
+import sys
 from pathlib import Path
 
-import rule_engine as E
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "engine"))  # rule_engine
+import rule_engine as E  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root (code/<dir>/this.py)
 TODAY = date(2000, 1, 1)
 
 

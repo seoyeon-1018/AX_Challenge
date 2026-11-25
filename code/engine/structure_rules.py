@@ -1,7 +1,7 @@
 """Turn extracted condition sentences into computable conditions for the rule engine (design step ①).
 
-  .venv/bin/python structure_rules.py run --model haiku --tag D-medium-eval --cases-file evaluation/judged10_cases.txt --out-tag s1 --budget 20 [--dry-run]
-  .venv/bin/python structure_rules.py check --out-tag s1-haiku     # compare with the locked gold rules of the judged notices
+  .venv/bin/python code/engine/structure_rules.py run --model haiku --tag D-medium-eval --cases-file evaluation/judged10_cases.txt --out-tag s1 --budget 20 [--dry-run]
+  .venv/bin/python code/engine/structure_rules.py check --out-tag s1-haiku     # compare with the locked gold rules of the judged notices
 
 Input : the latest result.json of an extraction tag (corpus/<id>/outputs_v2/<tag>/...), only the facts the engine
         needs (eligibility, exclusions, application_period, internal_deadline) plus the groups.
@@ -22,9 +22,10 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict
 
-import extract_v2 as X
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "extract"))  # pipeline, extract_v2
+import extract_v2 as X  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # repo root (code/<dir>/this.py)
 OUT = ROOT / "evaluation" / "rules"
 MODELS = {"haiku": "claude-haiku-5-5", "opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5"}
 FIELDS = ("eligibility", "exclusions", "application_period", "internal_deadline")

@@ -1,10 +1,10 @@
 """Step 1 of EXPERIMENT_PLAN.md 4.2: list every notice on the scholarship board with its date.
 
 Usage:
-  .venv/bin/python collect_population.py list            # all list pages -> evaluation/notice_population_all.csv
-  .venv/bin/python collect_population.py fetch [--since 2024.11.23]
+  .venv/bin/python code/extract/collect_population.py list            # all list pages -> evaluation/notice_population_all.csv
+  .venv/bin/python code/extract/collect_population.py fetch [--since 2024.11.23]
         # notice HTML + attachments + inline images -> corpus/<article_id>/ (same layout as cases/, restartable)
-  .venv/bin/python collect_population.py text            # convert every source to text -> corpus/<id>/fulltext.txt + corpus_index.csv
+  .venv/bin/python code/extract/collect_population.py text            # convert every source to text -> corpus/<id>/fulltext.txt + corpus_index.csv
 Requests are spaced by config web_interval_seconds (1 s) and only go to allowed gachon hosts.
 """
 import csv
