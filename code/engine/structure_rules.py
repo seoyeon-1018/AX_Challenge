@@ -107,7 +107,7 @@ def latest(case, tag):
     for root in ("corpus", "cases"):
         runs = sorted((ROOT / root / case / "outputs_v2" / tag).glob("*/result.json"))
         if runs:
-            return json.loads(runs[-1].read_text())
+            return json.loads(runs[-1].read_text(encoding="utf-8"))
     return None
 
 
@@ -127,7 +127,7 @@ def cmd_run(a):
             continue
         if src["root"]:
             runs = sorted((ROOT / src["root"] / src["dir"] / "outputs_v2" / src["tag"]).glob("*/result.json"))
-            r = json.loads(runs[-1].read_text()) if runs else None
+            r = json.loads(runs[-1].read_text(encoding="utf-8")) if runs else None
         else:
             r = latest(c, src["tag"])
         if r is None:
@@ -161,7 +161,7 @@ def cmd_run(a):
         data = json.loads(text) if msg.stop_reason == "end_turn" else {"conditions": [], "notes": [f"stop {msg.stop_reason}"]}
         (out_dir / f"{c}.json").write_text(json.dumps(
             {"case": c, "source_tag": next(x["tag"] for x in srcs if x["case"] == c), "model": model, "stop_reason": msg.stop_reason, **data},
-            ensure_ascii=False, indent=1))
+            ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"  {c}: {len(data['conditions'])} conditions, ${cost:.4f}, {time.monotonic() - t0:.0f}s", flush=True)
     print(f"ledger ${X.spent():.4f}")
 
@@ -180,7 +180,7 @@ def cmd_check(a):
     gdir = ROOT / "evaluation" / "skeleton" / "gold"
     rows, summary = [], {"auto_match": 0, "attr_only": 0, "missing": 0}
     for p in sorted((OUT / a.out_tag).glob("*.json")):
-        s = json.loads(p.read_text())
+        s = json.loads(p.read_text(encoding="utf-8"))
         gold = gdir / f"{s['case']}_gold.csv"
         if not gold.exists():
             continue

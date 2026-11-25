@@ -41,7 +41,7 @@ def bigrams(t):
 def latest(root, case, tag):
     base = ROOT / root / case / "outputs_v2" / tag
     runs = sorted(p for p in base.iterdir() if (p / "result.json").exists())
-    return json.loads((runs[-1] / "result.json").read_text())
+    return json.loads((runs[-1] / "result.json").read_text(encoding="utf-8"))
 
 
 def fact_text(i, f, groups):
@@ -85,7 +85,7 @@ def main():
     if a.lockfile:
         import hashlib
         digest = hashlib.sha256(Path(a.gold).read_bytes()).hexdigest()
-        log = Path(a.lockfile).read_text() if Path(a.lockfile).exists() else ""
+        log = Path(a.lockfile).read_text(encoding="utf-8") if Path(a.lockfile).exists() else ""
         if f"sha256={digest}" not in log:
             raise SystemExit(f"gold {a.gold} is not locked in {a.lockfile} (sha256 {digest[:12]}…): lock it first")
 
@@ -208,7 +208,7 @@ def main():
 
     out = Path(a.out)
     wb.save(out)
-    Path(str(out) + ".key.json").write_text(json.dumps(dict(zip(names, tags)), ensure_ascii=False, indent=1))
+    Path(str(out) + ".key.json").write_text(json.dumps(dict(zip(names, tags)), ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"→ {out}  (정답 {len(gold)}행, 모델 {len(names)}개, 정답에 없는 치명 출력 {row - 2}행)")
 
 

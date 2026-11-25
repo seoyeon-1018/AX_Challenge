@@ -29,7 +29,7 @@ def run(rules, sources, prof):
 
 
 def main():
-    personas = json.loads((ROOT / "evaluation/personas.json").read_text())
+    personas = json.loads((ROOT / "evaluation/personas.json").read_text(encoding="utf-8"))
     rows = []
     for p in personas:
         prof = {k: v for k, v in p.items() if k not in ("id", "설명")}

@@ -1,0 +1,3 @@
+# 모든 파일을 바이트 그대로 저장·전달한다 (Windows Git의 줄바꿈 자동 변환 끄기).
+# 원본 공지(raw)와 csv에는 CRLF가 섞여 있고, manifest의 digest가 원본 바이트 기준이라 변환하면 안 된다.
+* -text

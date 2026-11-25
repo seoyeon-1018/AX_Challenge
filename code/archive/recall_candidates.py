@@ -23,7 +23,7 @@ def bigrams(text):
 def latest(case, tag):
     base = ROOT / "cases" / case / "outputs_v2" / tag
     runs = sorted(p for p in base.iterdir() if (p / "result.json").exists()) if base.exists() else []
-    return json.loads((runs[-1] / "result.json").read_text()) if runs else None
+    return json.loads((runs[-1] / "result.json").read_text(encoding="utf-8")) if runs else None
 
 
 def main():

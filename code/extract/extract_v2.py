@@ -177,7 +177,7 @@ def request_cost(model, usage, batch=False):
 def spent():
     if not LEDGER.exists():
         return 0.0
-    return sum(json.loads(line)["cost_usd"] for line in LEDGER.read_text().splitlines() if line.strip())
+    return sum(json.loads(line)["cost_usd"] for line in LEDGER.read_text(encoding="utf-8").splitlines() if line.strip())
 
 
 def record_spend(entry):
@@ -390,7 +390,7 @@ def load_api_key():
     if not os.environ.get("ANTHROPIC_API_KEY") and KEY_FILE.exists():
         if KEY_FILE.stat().st_mode & 0o077:
             raise SystemExit(f"{KEY_FILE} must not be readable by others: chmod 600 {KEY_FILE}")
-        os.environ["ANTHROPIC_API_KEY"] = KEY_FILE.read_text().strip()
+        os.environ["ANTHROPIC_API_KEY"] = KEY_FILE.read_text(encoding="utf-8").strip()
     return bool(os.environ.get("ANTHROPIC_API_KEY"))
 
 
@@ -895,7 +895,7 @@ def cmd_batch_collect(args):
             continue
         cfg, tag, model = CONFIGS[meta["config"]], meta["tag"], meta["model"]
         seen, cost = set(), 0.0
-        logged = ({json.loads(line).get("message_id") for line in LEDGER.read_text().splitlines() if line.strip()}
+        logged = ({json.loads(line).get("message_id") for line in LEDGER.read_text(encoding="utf-8").splitlines() if line.strip()}
                   if LEDGER.exists() else set())  # re-running collect after a crash must not double-count
         for item in client.messages.batches.results(meta["batch_id"]):
             case = item.custom_id

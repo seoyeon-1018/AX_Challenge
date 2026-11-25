@@ -337,14 +337,14 @@ def load(sources_csv, rules_dir):
         rp = Path(rules_dir) / f"{s['case']}.json"
         runs = sorted((ROOT / s["root"] / s["dir"] / "outputs_v2" / s["tag"]).glob("*/result.json"))
         if rp.exists() and runs:
-            out.append((s["case"], json.loads(runs[-1].read_text()), json.loads(rp.read_text())))
+            out.append((s["case"], json.loads(runs[-1].read_text(encoding="utf-8")), json.loads(rp.read_text(encoding="utf-8"))))
     return out
 
 
 def title_of(case):
     m = ROOT / "corpus" / case / "manifest.json"
     if m.exists():
-        return re.sub(r"\s+", " ", json.loads(m.read_text()).get("title", case)).strip()
+        return re.sub(r"\s+", " ", json.loads(m.read_text(encoding="utf-8")).get("title", case)).strip()
     return case
 
 
@@ -356,7 +356,7 @@ def main():
     ap.add_argument("--today", default=datetime.now().strftime("%Y-%m-%d"))
     ap.add_argument("--out")
     a = ap.parse_args()
-    prof = json.loads(Path(a.profile).read_text())
+    prof = json.loads(Path(a.profile).read_text(encoding="utf-8"))
     answers = prof.pop("answers", {})
     today = datetime.strptime(a.today, "%Y-%m-%d").date()
     rows, qcount = [], Counter()
@@ -385,7 +385,7 @@ def main():
         Path(a.out).write_text(json.dumps([dict(case=c, title=title_of(c), status=r["status"], deadline=r["deadline"],
                                                 reasons=[f["raw"] for f, _ in r["reasons"]],
                                                 open=sorted({question_key(x) for _, x in r["open"]}))
-                                           for c, r in rows], ensure_ascii=False, indent=1))
+                                           for c, r in rows], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

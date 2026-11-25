@@ -22,7 +22,7 @@ def main():
     rows, progress = [], []
     for x in sorted((SK / "compare").glob("*.xlsx")):
         case = x.stem.split("_", 1)[1]
-        key = json.loads(Path(str(x) + ".key.json").read_text())
+        key = json.loads(Path(str(x) + ".key.json").read_text(encoding="utf-8"))
         names = list(key)
         tiers = {r["gold_id"]: r["tier"] for r in csv.DictReader(open(SK / "gold" / f"{case}_gold.csv", encoding="utf-8-sig"))}
         wb = load_workbook(x, data_only=True)

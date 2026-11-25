@@ -98,7 +98,7 @@ def main():
     rows = []
     for g in sorted(glob.glob(str(ROOT / "evaluation/skeleton/gold/*_gold.csv"))):
         case = Path(g).stem.split("_")[0]
-        text = (ROOT / "corpus" / case / "fulltext.txt").read_text(errors="ignore")
+        text = (ROOT / "corpus" / case / "fulltext.txt").read_text(encoding="utf-8", errors="ignore")
         for r in csv.DictReader(open(g, encoding="utf-8-sig")):
             if r["tier"] == "범위밖" or not (r["tier"] == "1" or (r["tier"] == "2" and r["filter_attr"] in INPUT2)):
                 continue

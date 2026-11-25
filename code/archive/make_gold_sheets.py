@@ -109,7 +109,7 @@ def copy_sources(case):
     if dest.exists():
         shutil.rmtree(dest)
     dest.mkdir(parents=True)
-    man = json.loads((CORPUS / case / "manifest.json").read_text())
+    man = json.loads((CORPUS / case / "manifest.json").read_text(encoding="utf-8"))
     listed = []
     for s in man["sources"]:
         lp = s.get("local_path")
