@@ -1,0 +1,223 @@
+{
+ "case": "106743",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-03-05 17:30"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 신청기간 마감 (제출처 원문 없음)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "가천대 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "휴학예정"
+   ],
+   "subject": "해당없음",
+   "basis": "휴학생, 휴학예정자 불가",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "C0"
+   ],
+   "subject": "해당없음",
+   "basis": "직전 학기 성적 C0 이상 (70점/100점 환산 원문 표기 있음)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "성적기준 미달이라도 소속대학 승인하 특별추천활동자 선정 시 참여 가능",
+   "alt_set": "",
+   "question": "소속대학 승인하에 특별추천활동자로 선정되었나요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "해당없음",
+   "basis": "8학기 이내 재학생 (초과학기생 불가)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "학제",
+   "op": "=",
+   "values": [
+    "5"
+   ],
+   "subject": "해당없음",
+   "basis": "5년제 한정 조건",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": "<=",
+   "values": [
+    "10"
+   ],
+   "subject": "해당없음",
+   "basis": "5년제일 경우 10학기 이내",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "해당없음",
+   "basis": "초과학기생 불가",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "대학원생"
+   ],
+   "subject": "해당없음",
+   "basis": "신청 불가 대상 (휴학생, 대학원생)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "신청 불가 대상 (조기취업자)",
+   "alt_set": "a1",
+   "question": "조기취업자인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "신청 불가 대상 (산업체 위탁생)",
+   "alt_set": "a1",
+   "question": "산업체 위탁생인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "신청 불가 대상 (시간제 등록생)",
+   "alt_set": "a1",
+   "question": "시간제 등록생인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "신청 불가 대상 (평생교육시설 등록생)",
+   "alt_set": "a1",
+   "question": "평생교육시설 등록생인가요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "지원 제외 대상 (대한민국 국적으로 외국대학에 재학 중)",
+   "alt_set": "",
+   "question": "대한민국 국적으로 외국대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "지원 제외 대상 (졸업생)",
+   "alt_set": "a2",
+   "question": "졸업생인가요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "지원 제외 대상 (자퇴생)",
+   "alt_set": "a2",
+   "question": "자퇴생인가요?"
+  }
+ ],
+ "notes": [
+  "fact 4: 신청 시작일(2025. 3. 1.)은 조건이 아니라 기간 안내라 제외했고, 마감 시각 17:30만 조건으로 사용함. 제출처는 원문에 없어 학교 내부로 표기함.",
+  "fact 7: 성적 기준이 학점(C0)과 점수(70점/100점)로 함께 표기되어 있어 학점 기준만 사용함. 환산 기준은 확인되지 않음.",
+  "fact 8: 특별추천활동자 예외는 성적 비교가 아니므로 기타 is_true 질문으로 만들었고, g_grade의 any 관계로 fact 7과 묶임.",
+  "fact 9와 10: 5년제는 10학기 이내라서 학제=5와 이수학기<=10을 같은 fact 안에서 AND로 묶었음. 4년제 등 다른 학제는 fact 9가 적용됨. 8학기 기준이 이수학기인지 재학기간인지는 원문만으로 확정하기 어려움.",
+  "fact 12와 13: 휴학생, 대학원생, 조기취업자, 산업체 위탁생, 시간제 등록생, 평생교육시설 등록생이 중복 등장하므로 fact 12의 조건만 사용하고 fact 13에서는 중복을 만들지 않음. fact 13의 졸업생과 자퇴생은 새로운 항목이라 추가함.",
+  "fact 13: 외국대학 재학은 국적만으로 판단할 수 없어 기타 질문으로 만들었음. 졸업생과 자퇴생은 학적 attr 목록에 없어 기타로 둠."
+ ]
+}

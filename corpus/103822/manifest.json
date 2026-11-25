@@ -1,0 +1,27 @@
+{
+  "case_id": "103822",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103822/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzODIyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2024학년도 동절기(혹한기) 교내근로지 근로시간 조정 알림",
+  "list_date": "2024.12.02",
+  "collected_at": "2026-11-23T06:47:37.418235+00:00",
+  "metadata": {
+    "published": "2024.12.02",
+    "modified": "2025.12.01"
+  },
+  "html_sha256": "ad24645502818c88e78a625698902f181cf8f13cf709b28b937af8e1d7b75353",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2024학년도 동절기(혹한기) 교내근로지 근로시간 조정 알림",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzODIyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9f06ee19fc26a3b49348a89830d27dd8ba550d57b48837527cffeb9b700d0178"
+    }
+  ],
+  "complete": true
+}

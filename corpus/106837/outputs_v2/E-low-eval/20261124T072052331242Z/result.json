@@ -1,0 +1,372 @@
+{
+  "case_id": "106837",
+  "config": "E",
+  "tag": "E-low-eval",
+  "model": "claude-sonnet-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01MAxqXFk6TT6Xq14RktBP5Y",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "image",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2025학년도 33기 (재)일주학술문화재단 장학생 선발",
+      "quote": "2025학년도 33기 (재)일주학술문화재단 장학생 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "일주학술문화재단",
+      "quote": "일주학술문화재단의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] 2025학년도 33기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "‘25년 1학기 기준 국내 4년제 대학교 2학년 1학기 재학생",
+      "quote": "‘25년 1학기 기준 국내 4년제 대학교 2학년 1학기 재학생",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "성적 평점평균 3.0/4.5(2.8/4.3)이상",
+      "quote": "성적 평점평균 3.0/4.5(2.8/4.3)이상",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적 보유자",
+      "quote": "대한민국 국적 보유자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "멘토링 봉사활동 가능자(학기당 30시간)",
+      "quote": "멘토링 봉사활동 가능자(학기당 30시간)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2+4과정 전공 또는 5/6년제 전공의 경우, ‘25년 1학기를 포함하여 남은 정규학기가 6학기일 경우 지원 가능",
+      "quote": "2+4과정 전공 또는 5/6년제 전공의 경우, ‘25년 1학기를 포함하여 남은 정규학기가 6학기일 경우 지원 가능",
+      "source_id": "R0002",
+      "scope": "2+4과정 전공 또는 5/6년제 전공",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "전공 제한 없음(예체능 전공자 지원 가능)",
+      "quote": "전공 제한 없음(예체능 전공자 지원 가능)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "타 재단 장학금 중복수혜 불가(생활비 장학금 선택 시 등록금 성격의 국가장학금 및 교내 장학금 중복수혜 가능)",
+      "quote": "타 재단 장학금 중복수혜 불가(생활비 장학금 선택 시 등록금 성격의 국가장학금 및 교내 장학금 중복수혜 가능)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "60명 내외",
+      "quote": "선발 인원 : 60명 내외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "최대 5학기 등록금 전액 또는 생활비 장학금(매학기 170만 원) 중 택 1",
+      "quote": "최대 5학기 등록금 전액 또는 생활비 장학금(매학기 170만 원) 중 택 1",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "멘토링 보조금 40만원 / 우수 멘토 시상",
+      "quote": "멘토링 보조금 40만원 / 우수 멘토 시상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2025년 3월 10일(월) 10:00 ~ 3월 31일(월) 18:00",
+      "quote": "2025년 3월 10일(월) 10:00 ~ 3월 31일(월) 18:00",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "서류접수는 온라인으로 진행하며 PC/크롬에서 접속 필수(핸드폰 지원 불가)",
+      "quote": "서류접수는 온라인으로 진행하며 PC/크롬에서 접속 필수(핸드폰 지원 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "온라인 지원신청은 접수 마감일 오후 6시 자동 마감",
+      "quote": "온라인 지원신청은 접수 마감일 오후 6시 자동 마감",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "재학증명서 / 필수",
+      "quote": "재학증명서 / 필수",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서 / 필수",
+      "quote": "성적증명서 / 필수",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "봉사활동확인서, 대외활동 및 수상내역 증빙서류 등 / 해당자에 한함",
+      "quote": "봉사활동확인서, 대외활동 및 수상내역 증빙서류 등 / 해당자에 한함",
+      "source_id": "R0002",
+      "scope": "해당자",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "서류심사 : 4월 중; 면접대상자 발표 : 5월 초; 면접심사 : 5월 3주차 중 하루 예정; 최종합격자 발표 : 5월 5주차 중 하루 예정",
+      "quote": "서류심사 : 4월 중",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "최종합격자는 수여식(7월 17일(목) 예정)에 반드시 참석하여야 합니다.",
+      "quote": "최종합격자는 수여식에 반드시 참석하여야 합니다.",
+      "source_id": "R0002",
+      "scope": "최종합격자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "제출된 서류는 일체 반환하지 않습니다.",
+      "quote": "제출된 서류는 일체 반환하지 않습니다.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 2,
+    "facts_in_groups": 7,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "세부사항은 첨부 및 재단 지원 페이지 참조 안내"
+    },
+    {
+      "request_id": "whole",
+      "issue": "포스터에는 평점 3.0/4.5 이상으로 표기, 본문은 3.0 이상으로만 표기"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 8424,
+        "output_tokens": 2319,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.020019
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 8424,
+    "output_tokens": 2319,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.02,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 22,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:20:52.333768+00:00"
+}

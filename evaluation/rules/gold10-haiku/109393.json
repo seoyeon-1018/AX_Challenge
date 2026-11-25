@@ -1,0 +1,181 @@
+{
+ "case": "109393",
+ "source_tag": "GOLD",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "본교 교환학생 제도로 2026 봄학기부터 두 학기 이상 미국 대학교에 파견을 희망하나요?"
+  },
+  {
+   "fact_index": 1,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "학제",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "4년제 국내 정규대학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "이공계열"
+   ],
+   "subject": "본인",
+   "basis": "복수·부전공 등이 이공계이고 해당 전공으로 파견 가는 경우도 가능",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026 봄~가을학기 재학 등록, 한·미 대학 간 교류협정, 파견교 정규학기·전공과목 1개 이상 이수 및 학점인정",
+   "alt_set": "",
+   "question": "2026 봄~가을학기 재학 등록 등 미국 대학 교환학생 파견 자격 요건을 충족하나요?"
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.00"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점, 2025년 1학기 포함 유지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "2.87"
+   ],
+   "subject": "본인",
+   "basis": "4.3 만점, 2025년 1학기 포함 유지",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "어학",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "최저 점수 제한 없음, 서류 심사 반영",
+   "alt_set": "",
+   "question": "TOEFL, TOEIC, IELTS, TOEIC-S/OPIC 등 공인영어성적을 소지하고 있나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "제외",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "인문",
+    "상경"
+   ],
+   "subject": "본인",
+   "basis": "이공계 학적이 아닌 경우 제외 (원문의 '등'에 해당하는 계열은 특정할 수 없어 추가하지 않음)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "제외",
+   "attr": "국적",
+   "op": "in",
+   "values": [
+    "복수국적",
+    "외국"
+   ],
+   "subject": "본인",
+   "basis": "이중국적, 외국 국적 등",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "현재 해외 대학에 이미 파견되어 수학 중인가요?"
+  }
+ ],
+ "notes": [
+  "fact 0은 파견 계획이라 학적·학과 조건으로 바꾸지 않고 기타 질문으로 둠. 이공계 학부생 요건은 fact 2, 3으로 나눔.",
+  "fact 3의 복수·부전공 이공계 인정은 별도 조건으로 나누지 않고 basis에만 적음.",
+  "fact 5의 3.00/4.5 만점과 2.87/4.3 만점은 같은 기준의 두 척도이므로 alt_set a1으로 묶음.",
+  "fact 7의 '인문, 상경계 등'에서 '등'이 가리키는 계열은 원문에 없어 추측하지 않고 인문·상경만 적음.",
+  "fact 8과 9는 같은 quote에서 나왔지만 대학원생과 외국인을 각각 제외 조건으로 나눔.",
+  "fact 11 해외여행 결격사유는 판단 기준이 원문에 없어 조건으로 만들지 않음.",
+  "fact 12 마감은 연도가 원문에 없어 '2026-05-09'로 추측하지 않고 조건에서 제외함. 연도 확인이 필요함.",
+  "전체 조건은 group G1(all)으로 묶여 있어 fact 사이 관계는 따로 만들지 않음."
+ ]
+}

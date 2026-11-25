@@ -1,0 +1,51 @@
+{
+  "case_id": "127108",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/127108/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MTA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 국가우수(이공계) 일시지원유형(한학기지원) 선발",
+  "list_date": "2026.11.13",
+  "collected_at": "2026-11-23T06:05:18.532594+00:00",
+  "metadata": {
+    "published": "2026.11.13",
+    "modified": "2026.11.20"
+  },
+  "html_sha256": "0ca5a31a6872109fd025b9a53bd7c4c20e7a6137a6532a46d83b012a07b9f5a0",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 국가우수(이공계) 일시지원유형(한학기지원) 선발",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MTA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d8eb4fbf18c9f67ca776431ac8f66292a345255f854c33eabd40232b04730d5b"
+    },
+    {
+      "title": "(양식)장학금 신청서(이공계) 일시지원.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/158775/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:05:19.532853+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/158775/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c7f29dea8f6daf08d8b8e5faf95a777391cab809979ce8d97e081d38602eaced"
+    },
+    {
+      "title": "2026-2학기 국가우수장학금(이공계) 일시지원 유형 신규장학생 선발(안).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/158776/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:05:20.571115+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/158776/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "77097fd62d8a0297a77f97b352de4142d25893b82061e0a53593fb0562c22c19"
+    }
+  ],
+  "complete": true
+}

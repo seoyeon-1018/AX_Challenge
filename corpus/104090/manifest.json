@@ -1,0 +1,51 @@
+{
+  "case_id": "104090",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104090/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0MDkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                2024학년도 2학기 국가근로장학생 동계방학 추가 모집 안내",
+  "list_date": "2024.12.10",
+  "collected_at": "2026-11-23T06:47:05.395363+00:00",
+  "metadata": {
+    "published": "2024.12.10",
+    "modified": "2024.12.11"
+  },
+  "html_sha256": "96ff9b640199f048b6adeb0ec0458a0c0846a52560a0e2f76c78b81f6aefeccd",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                2024학년도 2학기 국가근로장학생 동계방학 추가 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0MDkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e909f28cbceeb5f5862824f6cd1eaf660ee48ae3ae04e070d20e58e1ef3e5415"
+    },
+    {
+      "title": "장학생 신청 서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121262/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:06.395609+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121262/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1fabbe0cf324ce5cab9798b34fbb28393bc451f6eb5e4220816a271a97f1215f"
+    },
+    {
+      "title": "24-2학기 국가근로장학생 추가 모집 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121329/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:07.457527+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121329/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e8f6a1752e670bb2a76275f5d647e1e0938d73ed3e0f6a3d4ce35d684e22237a"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,234 @@
+{
+ "case": "118839",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "국내 2년제 이상 대학(고등교육법 제2조 학교)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "전북"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 2026-03-24 기준 6개월 전부터 주민등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "보호자",
+   "basis": "보호자 등록기준지 전북특별자치도",
+   "alt_set": "",
+   "question": "보호자의 등록기준지가 전북특별자치도로 되어 있나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "전북"
+   ],
+   "subject": "본인",
+   "basis": "도내 소재 고등학교 졸업",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "서울지역 신입생",
+   "alt_set": "a1",
+   "question": "수능 성적 백분위 평균이 70점 이상인가요?"
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "서울지역 신입생",
+   "alt_set": "a1",
+   "question": "고등학교 3학년 1학기 내신 성적 평균이 70점 이상인가요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "지방대 및 전문대 신입생",
+   "alt_set": "a2",
+   "question": "수능 성적 백분위 평균이 60점 이상인가요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "지방대 및 전문대 신입생",
+   "alt_set": "a2",
+   "question": "고등학교 3학년 1학기 내신 성적 평균이 60점 이상인가요?"
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "예체능 신입생",
+   "alt_set": "a3",
+   "question": "수능 성적 백분위 평균이 50점 이상인가요?"
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "예체능 신입생",
+   "alt_set": "a3",
+   "question": "고등학교 3학년 1학기 내신 성적 평균이 50점 이상인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "재학생, 4.5 만점, 백분율 환산 불가",
+   "alt_set": "a4",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "2.7"
+   ],
+   "subject": "해당없음",
+   "basis": "재학생, 4.3 만점, 백분율 환산 불가",
+   "alt_set": "a4",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "직업학교 및 전문학교",
+   "alt_set": "",
+   "question": "직업학교 또는 전문학교에 재학 중인가요?"
+  },
+  {
+   "fact_index": 15,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2년 미만 교육과정의 각종 학교",
+   "alt_set": "",
+   "question": "2년 미만 교육과정의 각종 학교(시간제, 평생교육원, 학점은행제 등)에 재학 중인가요?"
+  },
+  {
+   "fact_index": 16,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "외국 대학교의 한국 캠퍼스",
+   "alt_set": "",
+   "question": "외국 대학교의 한국 캠퍼스에 재학 중인가요?"
+  },
+  {
+   "fact_index": 17,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "수료",
+    "초과학기",
+    "졸업유예"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "전북특별자치도 서울장학숙 및 전주장학숙",
+   "alt_set": "",
+   "question": "전북특별자치도 서울장학숙 또는 전주장학숙의 재사생인가요?"
+  },
+  {
+   "fact_index": 24,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-04-12 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "제출처 미확인",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 5: 정규학기 재학 학부생 조건은 학적 재학을 추가하면 fact 4의 신입생 대상과 충돌하므로 조건으로 만들지 않음",
+  "fact 4: 국내 2년제 이상 대학 요건은 학교 유형을 나타내는 속성이 없어 조건에 넣지 않고 basis에만 적음",
+  "fact 8~10: 수능과 내신은 한 fact 안의 A 또는 B이므로 fact별 alt_set으로 묶음. 서울·지방대·예체능 구분은 basis에 적음",
+  "fact 11: 사범대 계열 분류 안내는 자격 조건이 아니므로 제외",
+  "fact 12: 4.5만점 3.0과 4.3만점 2.7은 같은 기준의 두 척도이므로 alt_set으로 묶음. 백분율 환산 불가는 basis에 적음",
+  "fact 13: 편입학 성적 산정 방식은 조건이 아닌 설명이므로 제외",
+  "fact 14~18: 학교 종류·캠퍼스·장학숙 재사생은 전용 속성이 없어 기타 is_true로 둠",
+  "fact 24: 제출처가 입력에 없어 basis를 미확인으로 둠"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:25:52.718015852Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"문우림 제6기 장학생 선발\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"한국고등교육재단\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"target_term\",\n      \"raw\": \"2026 년 11 월 9 일(월)~12 월 11 일(금) 23 시 59 분까지\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"campus\",\n      \"raw\": \"모든 대학\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_period\",\n      \"raw\": \"2026 년 11 월 9 일(월)~12 월 11 일(금) 23 시 59 분까지\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"온라인 지원서 작성 및 제출\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"△온라인 지원서 1 부 △대학교 성적증명서 (최근 학기 성적 반영)\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"recommendation\",\n      \"raw\": \"△추천서 1 부 △공인 어학 성적증명서 (마감일 기준 2년 이내 성적)\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"학력사항 작성 시 현재 시점 기준으로 고등학교, 대학교 순으로 모두 기입 (고등학교는 최종 졸업 학교만 기입, 전학 등 입력 불필요), 학점은 해당 대학 학점 체계(4.5, 4.3, 4.0 만점 등)에 맞추어 기입\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"‘학력사항’ 작성 안내: 고등학교의 경우 최종 졸업한 학교만 기입 (전학 등 입력 불필요), 현재 시점 기준으로 선택, 학점은 해당 대학 학점 체계(4.5, 4.3, 4.0 만점 등)에 맞추어 기입, 첨부: 대학 공식 성적증명서 (원본 스캔본 또는 발급처에서 다운로드 한 파일만 제출 가능)\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"exclusions\",\n      \"raw\": \"필수 제출 서류 누락, ‘대학 성적증명서’가 공식 성적증명서가 아닌 경우, 지원서 및 모든 제출 자료(첨부 서류 포함)에 허위 기재, 위·변조, 증빙 불일치, 오류 및 기타 사실과 다른 내용이 확인된 경우\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"contact\",\n      \"raw\": \"https://apply.kfas.or.kr\",\n      \"quote\": \"\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7413240663,
+  "load_duration": 562908,
+  "prompt_eval_count": 2502,
+  "prompt_eval_cached_count": 1270,
+  "prompt_eval_duration": 180065000,
+  "eval_count": 1043,
+  "eval_duration": 7011927000
+}

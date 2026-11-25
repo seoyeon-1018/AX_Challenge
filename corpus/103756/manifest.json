@@ -1,0 +1,41 @@
+{
+  "case_id": "103756",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103756/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2024-2학기 동계방학 중 교내 및 교외 일반 국가근로장학생 추가 모집 선발 안내",
+  "list_date": "2024.11.28",
+  "collected_at": "2026-11-23T06:48:04.879945+00:00",
+  "metadata": {
+    "published": "2024.11.28",
+    "modified": "2024.12.02"
+  },
+  "html_sha256": "7b620a5a457178d2e40db7a074d3c5315e7161719d975015718310858c68cfb1",
+  "discovered_links": [
+    "https://forms.gle/SVXd2HVNWaNJs4QGA"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2024-2학기 동계방학 중 교내 및 교외 일반 국가근로장학생 추가 모집 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4e07858edcea13fc1ffa98d8e41ba958b462a93d5b7108ccc940103d9a5c34eb"
+    },
+    {
+      "title": "24-2학기 동계방학 중 교내 및 교외 근로지별 모집 인원 현황.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120568/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:48:05.880194+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120568/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d6f69ca283f99c3aea69b37085d0df41d9cc1d21ee02c1ddeed6976bd6a58709"
+    }
+  ],
+  "complete": true
+}

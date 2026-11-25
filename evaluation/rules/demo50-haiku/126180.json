@@ -1,0 +1,11 @@
+{
+ "case": "126180",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [],
+ "notes": [
+  "facts 배열이 비어 있어 변환할 조건 문장이 없음",
+  "groups(g1, g2, g3)는 묶음 관계만 나타내며 조건으로 변환할 내용이 없음"
+ ]
+}

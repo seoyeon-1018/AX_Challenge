@@ -1,0 +1,51 @@
+{
+  "case_id": "118220",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118220/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MjIwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년도 (재)대구동구교육재단 장학생 선발 안내(대구 동구 거주자)",
+  "list_date": "2026.03.11",
+  "collected_at": "2026-11-23T06:20:09.211583+00:00",
+  "metadata": {
+    "published": "2026.03.11",
+    "modified": "2026.03.11"
+  },
+  "html_sha256": "1979ebead70eb0594ebfcd209e292ca2b07f32639e157dc0aac87a2d1106a448",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년도 (재)대구동구교육재단 장학생 선발 안내(대구 동구 거주자)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MjIwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d032e4dcf68a2bcc08a00f7f88661227cfec474f0a8892bfa373ed1fc9190ad2"
+    },
+    {
+      "title": "대구동구교육재단-선발 포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143827/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:10.211829+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143827/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f4eafe9a08e39217de900d2dc9195c08ddfb8190b96de039d442037e5d9396b6"
+    },
+    {
+      "title": "대구동구교육재단-선발 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143828/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:11.329274+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143828/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "17eb70da17c73fee9609b02dd0c508a78b87e4ed83beb1d07175963a862d3162"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "114242",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114242/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MjQyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 익산시 다다익산 장학생 선발 안내",
+  "list_date": "2025.10.28",
+  "collected_at": "2026-11-23T06:27:40.586664+00:00",
+  "metadata": {
+    "published": "2025.10.28",
+    "modified": "2025.10.28"
+  },
+  "html_sha256": "9983a0077663b533f92250afba3703a7a40be8f036f38cd1413f9d1d2b2ddaee",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 익산시 다다익산 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MjQyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6adf6e816a97943260b874f4c12c1d52ac1090dfd769cae7507d34cf8a19eb95"
+    },
+    {
+      "title": "익산시(2025-2익산사랑장학생)-(공고문)2025년 2학기 다다익산 장학생 선발.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137100/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:41.586957+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137100/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8ccbc3d47536612087bfa2bd2b7b3aabf6a9a3014ccfba3462d5f5c76ea9f7d4"
+    }
+  ],
+  "complete": true
+}

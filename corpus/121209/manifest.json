@@ -1,0 +1,39 @@
+{
+  "case_id": "121209",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121209/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMjA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [홍보]2026년 하반기 굿패밀리장학생 모집",
+  "list_date": "2026.06.11",
+  "collected_at": "2026-11-23T06:14:20.482646+00:00",
+  "metadata": {
+    "published": "2026.06.11",
+    "modified": "2026.06.11"
+  },
+  "html_sha256": "57f8e76d253ae4425fee0660f8c7abc927e9734d403eb59cde1503692f6c8ccf",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [홍보]2026년 하반기 굿패밀리장학생 모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMjA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e14b1518cc104db7575714a1e27e5f10eb0a629edfd82d39f39368fa1f58889d"
+    },
+    {
+      "title": "굿패밀리 대원 장학생 2026 하반기 장학생 모집 공문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149194/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:21.482936+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149194/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "52cf05560124f928eb6f720024c31b50b206a3b4d3fdb03028881c970fcc8b1d"
+    }
+  ],
+  "complete": true
+}

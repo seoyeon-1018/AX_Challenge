@@ -1,0 +1,63 @@
+{
+  "case_id": "105943",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105943/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1OTQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 주거안정장학금 신청 안내",
+  "list_date": "2025.02.03",
+  "collected_at": "2026-11-23T06:44:53.182235+00:00",
+  "metadata": {
+    "published": "2025.02.03",
+    "modified": "2025.02.03"
+  },
+  "html_sha256": "826867d4bb648c73ca264c98fddd3c0b4cf6d3ac69e8c0881453a435ea56a95a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 주거안정장학금 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1OTQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6dac9dbbf2b8fb5a7c2e5282746f070722b98022787c99a4a19990968035e7ce"
+    },
+    {
+      "title": "붙임3_(모바일) 학생 통합신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123606/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:54.182573+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123606/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4418789022e2aecb7ece5d8dd26e5972d0fa8fcfce53aff4a93d291ee2d4f4f3"
+    },
+    {
+      "title": "붙임2_(학생포털) 학생 통합신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123607/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:55.432600+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123607/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c12c1b2fde6c59b951a3de061f6a5e48254240ef551bc9410799933f33dd251e"
+    },
+    {
+      "title": "붙임_2025년 1학기 주거안정장학금 포스터_FF.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123608/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:56.639556+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123608/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f51ffc0d8ca1c5a7525877ba962e5da25fd78b761dd0e2030985add01a2c6f55"
+    }
+  ],
+  "complete": true
+}

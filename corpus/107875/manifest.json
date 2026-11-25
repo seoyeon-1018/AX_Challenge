@@ -1,0 +1,39 @@
+{
+  "case_id": "107875",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107875/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3ODc1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                 2025-1학기 일반 교내 및 교외 국가근로장학생 유의사항 안내",
+  "list_date": "2025.03.25",
+  "collected_at": "2026-11-23T06:40:58.248756+00:00",
+  "metadata": {
+    "published": "2025.03.25",
+    "modified": "2025.03.27"
+  },
+  "html_sha256": "e1a8487caa98c3d4815f1f2d0903a1c8f2733dc56dc9857d137aa6787aa2e5f1",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                 2025-1학기 일반 교내 및 교외 국가근로장학생 유의사항 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3ODc1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "674f18a7a64757634739bec2b664014e0148ab1ea411d789ea334373bc5db266"
+    },
+    {
+      "title": "1. 25-1학기 국가근로장학금 사전교육자료.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126326/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:59.249002+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126326/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9890201b6203176f8f4da9d0bcc52d84d7968c28a514134d4bb3ad872d8d101d"
+    }
+  ],
+  "complete": true
+}

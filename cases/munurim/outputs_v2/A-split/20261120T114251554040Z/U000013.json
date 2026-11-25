@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:45:33.440441917Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"문우림 제6기 장학생 선발 안내\",\n      \"quote\": \"문우림 제6기 장학생 선발 안내\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"한국고등교육재단\",\n      \"quote\": \"한국고등교육재단\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"contact\",\n      \"raw\": \"추천서 요청 시 추천인에게 이메일이 자동으로 발송되며, 추천인은 이메일로 발송된 웹사이트 링크에 접속하여 내용 작성 후 직접 제출\",\n      \"quote\": \"추천서 요청 시 추천인에게 이메일이 자동으로 발송되며, 추천인은 이메일로 발송된 웹사이트 링크에 접속하여 내용 작성 후 직접 제출\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"추천서(선택) 요청 안내\",\n      \"quote\": \"추천서(선택) 요청 안내\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"추천서(선택)\",\n      \"quote\": \"추천서(선택)\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"recommendation\",\n      \"raw\": \"추천서 요청 안내\",\n      \"quote\": \"추천서 요청 안내\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_period\",\n      \"raw\": \"추천서 요청 마감 기간: 2026 년 12 월 11 일(금)\",\n      \"quote\": \"추천서 요청 마감 기간: 2026 년 12 월 11 일(금)\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"캡쳐본 제출 불가\",\n      \"quote\": \"캡쳐본 제출 불가\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"편입생의 경우, 전 학교 성적증명서도 병합하여 제출\",\n      \"quote\": \"편입생의 경우, 전 학교 성적증명서도 병합하여 제출\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 5107203913,
+  "load_duration": 570825,
+  "prompt_eval_count": 2524,
+  "prompt_eval_cached_count": 1269,
+  "prompt_eval_duration": 181584000,
+  "eval_count": 749,
+  "eval_duration": 4726427000
+}

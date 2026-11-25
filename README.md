@@ -1,0 +1,60 @@
+# ScholarFit (2026 가천 AX 챌린지, 팀 2232)
+
+장학 공지에서 자격·서류·마감·중복 수혜 정보를 LLM으로 뽑고, 규칙 엔진으로 "나에게 맞는 장학금"을 판정하는 프로젝트입니다.
+
+## 1. 웹 데모만 보기 (설치 필요 없음)
+
+Python 3.12만 있으면 됩니다.
+
+```bash
+python3 web/server.py                       # http://127.0.0.1:8000
+python3 web/server.py --today 2026-10-01    # 기준일을 바꿔서 보기
+```
+
+자세한 내용은 [web/README.md](web/README.md)에 있습니다. 입력 항목 기준은 [evaluation/INPUT_ITEMS.md](evaluation/INPUT_ITEMS.md)를 보세요.
+
+## 2. 스크립트까지 돌리기 (추출·규칙 구조화·평가)
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.lock.txt
+```
+
+| 하는 일 | 명령 | 비용 |
+| --- | --- | --- |
+| 규칙 엔진 단독 실행 | `.venv/bin/python rule_engine.py --profile evaluation/profiles/sample.json --rules evaluation/rules/demo50-haiku --sources evaluation/demo50_sources.csv --today 2026-09-01` | 무료 |
+| 가상 학생 시험 | `.venv/bin/python persona_test.py` | 무료 |
+| 규칙 기반 기준선 | `.venv/bin/python regex_baseline.py` | 무료 |
+| Claude 추출 | `.venv/bin/python extract_v2.py run ...` / `batch-submit ...` | **유료** |
+| 추출 결과 → 규칙 구조화 | `.venv/bin/python structure_rules.py run ...` | **유료** |
+
+### Claude API 키 (유료 명령을 돌릴 때만)
+
+키는 파일로 저장하고, 저장소와 채팅에는 절대 넣지 않습니다.
+
+```bash
+mkdir -p ~/.config/scholarfit && chmod 700 ~/.config/scholarfit
+read -rs -p "API key: " K && printf '%s' "$K" > ~/.config/scholarfit/anthropic_key && unset K && echo
+chmod 600 ~/.config/scholarfit/anthropic_key
+```
+
+**유료 실행은 한 사람만 합니다.** 비용 장부(`logs/api_spend.jsonl`)는 저장소에 없어서 사람마다 0부터 다시 시작합니다. 그래서 `--budget` 한도가 팀 전체 사용액을 반영하지 못합니다.
+
+## 3. 저장소에 없는 것
+
+| 없는 것 | 필요할 때 |
+| --- | --- |
+| 공지 원본 첨부 `corpus/*/raw/` (1.3GB) | 다시 추출할 때만 필요합니다. `.venv/bin/python collect_population.py fetch`로 받습니다 (학교 서버, 1초 간격, 이어받기 가능) |
+| Qwen 모델 (3.2GB) | Qwen 구성(A)을 돌릴 때만 필요합니다. Ollama를 설치한 뒤 `ollama pull qwen3-vl:4b-instruct-q4_K_M` |
+| 실행 로그·보고서·계획서 | 노션에서 공유합니다 |
+
+## 4. 폴더
+
+| 경로 | 내용 |
+| --- | --- |
+| `extract_v2.py`, `pipeline.py` | 추출 (스키마·프롬프트 v2.2), 원문 전처리 |
+| `structure_rules.py`, `rule_engine.py` | 추출 사실 → 판정 규칙, 판정 엔진 (충족 / 불충족 / 모름) |
+| `web/` | 웹 데모 |
+| `corpus/<공지번호>/` | 최근 2년 공지: `manifest.json`, `fulltext.txt`, 추출 결과 `outputs_v2/` |
+| `cases/<이름>/` | 개발용 공지 6건 |
+| `evaluation/` | 평가 데이터, 정답(`skeleton/gold/`), 구조화 규칙(`rules/`), 가상 학생(`personas.json`) |

@@ -1,0 +1,65 @@
+{
+  "case_id": "105703",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105703/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NzAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 브루나이 정부초청(BDGS) 장학생 모집 안내",
+  "list_date": "2025.01.20",
+  "collected_at": "2026-11-23T06:45:34.329047+00:00",
+  "metadata": {
+    "published": "2025.01.20",
+    "modified": "2025.01.20"
+  },
+  "html_sha256": "68564658ac5e88f89ae5cfcb33e99d7c0a250c9ea03e61c03c24bd839ec7f3a4",
+  "discovered_links": [
+    "https://www.mfa.gov.bn/pages/online-bdgs.aspx"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 브루나이 정부초청(BDGS) 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NzAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1c25761a0da104093d29bfafe498c25c02a43b40d3611a5099af3612f8a55a7d"
+    },
+    {
+      "title": "2025 브루나이 장학생 선발.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123390/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:35.329342+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123390/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e391a014351a92f300e231bb73419314bc6acd2a7d125bb5abbe35ee30e01fc1"
+    },
+    {
+      "title": "20240115 BDGS Flyer 24-25.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123391/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:36.441037+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123391/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3fc3a4cc3a155e05a535e783f2872e848a4df47266f4d713fc16cc967459878e"
+    },
+    {
+      "title": "[본문] 2025년 브루나이 정부초청(BDGS) 장학생 모집 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123392/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:37.820703+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123392/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "fd4f0708f10345550606b33a9b40d374865efbf68454ef1660ed737a87c518c1"
+    }
+  ],
+  "complete": true
+}

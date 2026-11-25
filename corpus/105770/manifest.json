@@ -1,0 +1,123 @@
+{
+  "case_id": "105770",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105770/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NzcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [한국장학재단] 2025년 특별상환유예대출 및 프리워크아웃 제도 홍보",
+  "list_date": "2025.01.21",
+  "collected_at": "2026-11-23T06:45:21.898971+00:00",
+  "metadata": {
+    "published": "2025.01.21",
+    "modified": "2025.01.21"
+  },
+  "html_sha256": "c31d3a5c77c2b4af6b37ec0de7cfe178741d726fcac4ecab8b5a065c2a97d72e",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [한국장학재단] 2025년 특별상환유예대출 및 프리워크아웃 제도 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NzcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5d24752e832cd11fa7f88937e79ddf21349d9957b1f2f11b728d8449508dddd9"
+    },
+    {
+      "title": "2025년 특별상환유예 제도 신청 안내문.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123447/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:22.899202+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123447/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "479a053bf9c4b0abc15b969ce3bab4812d038610a4cb84cce19289f12e858a28"
+    },
+    {
+      "title": "2025년 특별상환유예 제도 홍보 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123448/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:24.075877+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123448/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "bbd0f2769c5fa1f53e1271f8c28668e04058c01f5c7b22df01223f838fe9fefa"
+    },
+    {
+      "title": "프리워크아웃 카드뉴스1.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123449/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:25.144946+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123449/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "95c284345ae757c952c49fe529dcf07d4c64ccb8070e7021b50b7ddd183ebd26"
+    },
+    {
+      "title": "프리워크아웃 카드뉴스2.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123450/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:26.217325+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123450/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f94f546b7b2da9646419e0f4c0d4ff810d00af770c9de956f55078dc66ba63ff"
+    },
+    {
+      "title": "프리워크아웃 카드뉴스3.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123451/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:27.285139+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123451/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "cc8b68e097edd9cefd5f0983c5ab32a3cea6a893b1d7ceba1cdfa6f5586fff0d"
+    },
+    {
+      "title": "프리워크아웃 카드뉴스4.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123452/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:28.362914+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123452/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1692aed6372fa7da173ab3509664f98aabbeaf988155df7a13f4015f6ab136fe"
+    },
+    {
+      "title": "프리워크아웃 카드뉴스5.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123453/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:29.430419+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123453/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b8d69f927eddd7fec7b93ebcd6b8acca0e81242b6171e80e32569950806b8cd6"
+    },
+    {
+      "title": "프리워크아웃 카드뉴스6.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123454/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:30.501130+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123454/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6f4110a1fa06a1cb61476b2befbc7fd3c4dc591b09b9a09aa67eefe1b78b761b"
+    }
+  ],
+  "complete": true
+}

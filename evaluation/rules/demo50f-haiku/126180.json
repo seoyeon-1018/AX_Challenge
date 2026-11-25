@@ -1,0 +1,10 @@
+{
+ "case": "126180",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [],
+ "notes": [
+  "입력 facts가 비어 있어 조건을 만들 수 없음"
+ ]
+}

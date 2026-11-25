@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:35:01.161338079Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"2026-2학기 장학사정관(릴레이쉽) 장학금\",\n      \"quote\": \"2026-2학기 장학사정관(릴레이쉽) 장학금\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"장학사정관(릴레이쉽)\",\n      \"quote\": \"장학사정관(릴레이쉽)\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"target_term\",\n      \"raw\": \"2026-2학기\",\n      \"quote\": \"2026-2학기\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"감한 시민상 수상자 등(해당 건으로 장학금 기수혜자 제외)\",\n      \"quote\": \"감한 시민상 수상자 등(해당 건으로 장학금 기수혜자 제외)\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"exclusions\",\n      \"raw\": \"재입학생(재입학학기), 학기초과생, 이수학점 및 성적기준 미달 등\",\n      \"quote\": \"재입학생(재입학학기), 학기초과생, 이수학점 및 성적기준 미달 등\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"benefit\",\n      \"raw\": \"학비감면 장학금으로 수업료 범위 내 지급\",\n      \"quote\": \"학비감면 장학금으로 수업료 범위 내 지급\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"benefit\",\n      \"raw\": \"재난피해자의 경우, 본인 희망 시 생활비 장학금으로 지급 가능(단, 1인당 장학금의 50%만 지급)\",\n      \"quote\": \"재난피해자의 경우, 본인 희망 시 생활비 장학금으로 지급 가능(단, 1인당 장학금의 50%만 지급)\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"benefit\",\n      \"raw\": \"긴급가사 곤란자 중 전액장학금을 사유로 장학금 대상자에서 제외되는 경우, 본인 희망 시 생활비 장학금으로 지급 가능(단, 1인당 장학금의 50%만 지급)\",\n      \"quote\": \"긴급가사 곤란자 중 전액장학금을 사유로 장학금 대상자에서 제외되는 경우, 본인 희망 시 생활비 장학금으로 지급 가능(단, 1인당 장학금의 50%만 지급)\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_period\",\n      \"raw\": \"2027.1.15(금) 16시 까지\",\n      \"quote\": \"2027.1.15(금) 16시 까지\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"소속학과 사무실 제출\",\n      \"quote\": \"소속학과 사무실 제출\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"붙임2. 장학금 신청서\",\n      \"quote\": \"붙임2. 장학금 신청서\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"contact\",\n      \"raw\": \"☎031-750-5058\",\n      \"quote\": \"☎031-750-5058\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"장학금 규정에 의한 지급제한자는 지급 불가\",\n      \"quote\": \"장학금 규정에 의한 지급제한자는 지급 불가\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7952850489,
+  "load_duration": 439261,
+  "prompt_eval_count": 2247,
+  "prompt_eval_cached_count": 1307,
+  "prompt_eval_duration": 135819000,
+  "eval_count": 1218,
+  "eval_duration": 7631089000
+}

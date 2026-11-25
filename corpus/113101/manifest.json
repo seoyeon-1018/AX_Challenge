@@ -1,0 +1,41 @@
+{
+  "case_id": "113101",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113101/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMTAxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비) 2025년 고속도로 장학생 선발 안내",
+  "list_date": "2025.09.12",
+  "collected_at": "2026-11-23T06:29:11.709088+00:00",
+  "metadata": {
+    "published": "2025.09.12",
+    "modified": "2025.09.12"
+  },
+  "html_sha256": "0c0da3318d0ed55bf2690a9cca76518ffe9315d3fb6cd55f45c5a76666d9c0b0",
+  "discovered_links": [
+    "https://www.hsf.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비) 2025년 고속도로 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMTAxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6e6157b2a4102c1651764a227b030d0e0745aca88669a758852ee68f4ec96cf2"
+    },
+    {
+      "title": "2025년 고속도로 장학생 선발 안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135282/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:12.709322+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135282/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "974128bbd318c28f14a6edd1696a86eee2df9dfb0bccdac54311c2858066fc57"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,119 @@
+{
+  "case_id": "107962",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107962/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3OTYyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 (재)인천인재평생교육진흥원 상반기 장학생 선발 안내",
+  "list_date": "2025.03.26",
+  "collected_at": "2026-11-23T06:38:17.743655+00:00",
+  "metadata": {
+    "published": "2025.03.26",
+    "modified": "2025.03.26"
+  },
+  "html_sha256": "cce96b74e3e113b60c4e9d1132f6293f70343c795cb6ebcdbb9f76e9947abd57",
+  "discovered_links": [
+    "https://www.itle.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 (재)인천인재평생교육진흥원 상반기 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3OTYyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "bf85f3a196af0f17e7c859d4f196f87e7943832cb0ebf344d4b40218cd913104"
+    },
+    {
+      "title": "인천인재평생교육진흥원-선발 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126537/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:18.743947+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126537/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a18156a58b241a4c7ec53ef17a3348e02f98a41381f9de7acb7d5f8730db2aa2"
+    },
+    {
+      "title": "인천인재평생교육진흥원-iHUG 인천도시공사 장학생(공고문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126538/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:19.934398+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126538/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "252346104c99aaf9a377cdf8f0af3ee09adfaad125298726a28ae6142f1b986b"
+    },
+    {
+      "title": "인천인재평생교육진흥원-다자녀 가정지원 장학생(공고문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126539/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:20.985373+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126539/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e4dc4fe610b7fd5c05833dc6d022bd1e432fcb46daf0a0b520d51ba7ca5c5aab"
+    },
+    {
+      "title": "인천인재평생교육진흥원-북한이탈주민 장학생(공고문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126540/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:22.034381+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126540/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "62c95fd7701d37a45172e4883c6ac2eb6bda076b092ad276601e96dcdc9e8c2f"
+    },
+    {
+      "title": "인천인재평생교육진흥원-인천대교희망 장학생(공고문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126541/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "failed",
+      "fetched_at": "2026-11-23T06:38:23.084489+00:00",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>"
+    },
+    {
+      "title": "인천인재평생교육진흥원-인천인희망드림 장학생(공고문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126542/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:54.114118+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126542/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "50d23ca30cde0561fd992848e66dc345038337a15261ed24dab2234707af120d"
+    },
+    {
+      "title": "인천인재평생교육진흥원-재능인 장학생(공고문, 제출서식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126543/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "failed",
+      "fetched_at": "2026-11-23T06:38:55.159019+00:00",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>"
+    },
+    {
+      "title": "인천인재평생교육진흥원-재외동포 자녀지원 장학생(공고문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126544/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:39:26.184665+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126544/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8ed59ed152bcb1b1e3568c71a7a7595377e726145e536b9c6dadc46e8d252eef"
+    }
+  ],
+  "complete": true
+}

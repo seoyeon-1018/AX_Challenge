@@ -1,0 +1,39 @@
+{
+  "case_id": "124088",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/124088/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MDg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 상반기분 통영시 대학생 학자금 이자 지원 사업 홍보",
+  "list_date": "2026.09.02",
+  "collected_at": "2026-11-23T06:09:09.416679+00:00",
+  "metadata": {
+    "published": "2026.09.02",
+    "modified": "2026.09.02"
+  },
+  "html_sha256": "582cb18d4c6d0ce008cbc3f9969362126de66ce3766c1480a5aecb29c62fcd99",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 상반기분 통영시 대학생 학자금 이자 지원 사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MDg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "36fbce7bf04fce9db15a198786f405a806289321011681733197c13daa7c26b1"
+    },
+    {
+      "title": "2026년상반기분통영시대학생학자금이자지원공고안.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153916/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:10.416910+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153916/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "26c08b222a8bc3652efd945474b1a1231bebdd6869c1b278c27cdb8fa29fc121"
+    }
+  ],
+  "complete": true
+}

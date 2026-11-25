@@ -1,0 +1,183 @@
+{
+ "case": "121351",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "화공생명공학전공",
+    "바이오나노학과",
+    "생명과학과",
+    "반도체물리학과",
+    "화학과"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "기초수급"
+   ],
+   "subject": "본인",
+   "basis": "생활보호대상자",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "가계곤란"
+   ],
+   "subject": "본인",
+   "basis": "가계곤란자",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "성적우수자에 해당하나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점 (B+ 기준)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "다음 학기에도 학업을 지속하나요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "2026-2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "복학예정"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "군입대, 질병, 기타 사유로 장기간 학업을 중단했나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "학사경고를 받았나요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "제적 또는 정학 등 징계처분을 받았나요?"
+  },
+  {
+   "fact_index": 18,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-07-13 12:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부: 소속 학과를 통해 단과대학에서 추천한 서류 제출",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4의 '우선 수혜 가능자'는 장학금 명칭에 가까운 설명이라 별도 조건으로 만들지 않았다.",
+  "fact 6의 '생활보호대상자'는 특수사정 기초수급으로, '가계곤란자'는 특수사정 가계곤란으로 매핑하고 alt_set a1로 'A 또는 B'를 표시했다.",
+  "fact 6의 '성적우수자' 기준이 원문에 없어 기타 질문으로 두었다.",
+  "fact 7은 원문의 B+(3.5/4.5)를 평점 3.5, 기준 4.5 만점으로 적었다.",
+  "fact 8의 '다음 학기 학업지속자'는 기준이 불명확해 기타 질문으로 두었다.",
+  "fact 12의 군입대·질병·기타 사유는 학적 항목에 없어 기타 질문으로 두었다.",
+  "fact 13, 14는 학적 항목에 해당 값이 없어 기타 질문으로 두었다.",
+  "fact 18은 마감 조건으로 두었고, 시각이 원문에 있어 시각까지 적었다.",
+  "group g2는 조건 간 관계 계산에 쓰이지 않아 별도 조건으로 만들지 않았다."
+ ]
+}

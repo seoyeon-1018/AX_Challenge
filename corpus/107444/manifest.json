@@ -1,0 +1,63 @@
+{
+  "case_id": "107444",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107444/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NDQ0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 몽당연필 장학생 모집 안내",
+  "list_date": "2025.03.13",
+  "collected_at": "2026-11-23T06:42:01.816144+00:00",
+  "metadata": {
+    "published": "2025.03.13",
+    "modified": "2025.03.13"
+  },
+  "html_sha256": "0c8b234616412cd8840ba1242603d94c7b48e8c4a3ae31ef9c8daee62e3d3350",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 몽당연필 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NDQ0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9ce848097d25fad4f177ae10576f45c59096f2150f5d0f9f4aafed7c5392edc9"
+    },
+    {
+      "title": "(3)2025 몽당연필 장학생 지원양식.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125602/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:02.816371+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125602/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e1af9f4d1d26dde3b8a91770c922eb79422f55c5742c0fa24c250fc1833f8df4"
+    },
+    {
+      "title": "(2)2025 몽당연필 장학생 모집공고.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125603/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:03.927183+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125603/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "64c53a849237779de41a139743be607abc700f01636c043dec59a6bcb880724f"
+    },
+    {
+      "title": "(4)2025 몽당연필 장학생 모집공고 웹포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125604/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:04.976823+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125604/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "64522ec6377301b752a83f512152fda3a876dbbc6b9b651674d2075b43cb7685"
+    }
+  ],
+  "complete": true
+}

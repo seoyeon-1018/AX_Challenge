@@ -1,0 +1,66 @@
+{
+  "case_id": "124062",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/124062/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MDYyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 2학기 국가장학금 신청자 가구원 동의 독려",
+  "list_date": "2026.09.02",
+  "collected_at": "2026-11-23T06:09:11.837931+00:00",
+  "metadata": {
+    "published": "2026.09.02",
+    "modified": "2026.09.02"
+  },
+  "html_sha256": "d8f2617ddc770ad3e2cf525684b1c5a3404eae05424317a3645adc82f584c95f",
+  "discovered_links": [
+    "http://www.kosaf.go.kr",
+    "https://mo.kosaf.go.kr/apps"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 2학기 국가장학금 신청자 가구원 동의 독려",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MDYyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "30fb56784c46769a2376fb2d72d36cf21c7f83f330462f6bedf2079c9360fd54"
+    },
+    {
+      "title": "붙임1.가구원정보제공동의안내사항.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153889/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:12.838224+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153889/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "efa8713a97efd8eba9a3976306abbcd3156b2af8683827bf638c5c317de5d232"
+    },
+    {
+      "title": "붙임2.가구원정보제공동의매뉴얼홈페이지모바일앱.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153890/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:14.126482+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153890/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "da0fc688280cfb7310dc6d9ab27ebfa1a0a86cd09703f2bfcda1e3693c3b1e34"
+    },
+    {
+      "title": "붙임3.가구원정보제공동의매뉴얼웰로Wello앱.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153891/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:15.401481+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153891/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "46240bd3d15924308ec2582b0045c2871ebc2686e58bb3f32ed2634e60753a21"
+    }
+  ],
+  "complete": true
+}

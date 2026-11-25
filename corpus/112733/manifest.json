@@ -1,0 +1,77 @@
+{
+  "case_id": "112733",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112733/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNzMzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 한국산림복지진흥원 녹색장학사업 장학생 모집 안내",
+  "list_date": "2025.09.02",
+  "collected_at": "2026-11-23T06:29:48.457548+00:00",
+  "metadata": {
+    "published": "2025.09.02",
+    "modified": "2025.09.02"
+  },
+  "html_sha256": "49b031a0c3ddadcd7e515af5a9e8bc0aad40c5fec07049a0cd1b6fc0f532acb8",
+  "discovered_links": [
+    "https://www.fowi.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 한국산림복지진흥원 녹색장학사업 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNzMzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2195ee4bd778611dcf3789ccceca7b5cd76ac1308c91027587ce9a1e766d755e"
+    },
+    {
+      "title": "한국산림복지진흥원(녹색장학사업장학생)-서류 서식 일체(서식1~13).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134767/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:49.457846+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134767/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "50d6c03aaa6a348148cb29fe04c81fdcecf24b7bb2afef3645bf9118e64e6d62"
+    },
+    {
+      "title": "한국산림복지진흥원(녹색장학사업장학생)-참고자료(붙임1~7) (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134768/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:50.525480+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134768/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "280638c32d72fdaec7e0a36fba0e305e0b04cf90d279f40f032f95912c8bae59"
+    },
+    {
+      "title": "한국산림복지진흥원(녹색장학사업장학생)-모집공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134769/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:51.718679+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134769/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2f74709135d1fbf61cb6a64228b16659dd5834543c30b248a535cedf7fa51bab"
+    },
+    {
+      "title": "한국산림복지진흥원(녹색장학사업장학생)-포스터 (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134770/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:52.799064+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134770/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "05ad391b8947b2bca7572f02aefb36821ca50e801d4362da407fad97508c6ca1"
+    }
+  ],
+  "complete": true
+}

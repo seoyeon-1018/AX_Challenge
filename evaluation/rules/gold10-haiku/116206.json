@@ -1,0 +1,152 @@
+{
+ "case": "116206",
+ "source_tag": "GOLD",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "공과",
+    "바이오나노",
+    "반도체",
+    "IT융합대학"
+   ],
+   "subject": "본인",
+   "basis": "소속 학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 1,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "직전 학기 성적, 만점 기준 원문 미표기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "학기 계속 등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "in",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "subject": "본인",
+   "basis": "국가장학금 지급대상자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "<=",
+   "values": [
+    "36만원"
+   ],
+   "subject": "가족",
+   "basis": "부모 합산, 회사부담금 포함",
+   "alt_set": "",
+   "question": "가정의 총 월 건강보험료(부모 합산, 회사부담금 포함)가 36만원 이하인가요?"
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "직전 학기 휴학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "초과학기 등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학예정"
+   ],
+   "subject": "본인",
+   "basis": "휴학 예정",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "현장실습/인턴 예정",
+   "alt_set": "",
+   "question": "현장실습 또는 인턴 예정자인가요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-01-16"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 마감, 단과대학 추천",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 1: 성적 만점 기준이 원문에 없어 basis에 만점을 적지 않았다.",
+  "fact 3: 원문의 0~6분위를 소득구간 목록으로 풀었다.",
+  "fact 4: 건강보험료는 학자금 소득구간이 아니므로 attr 기타로 두고 question을 썼다.",
+  "fact 7과 fact 5는 휴학 관련 제외 조건으로 원문 그대로 유지했다.",
+  "fact 9: 단과대학 추천 마감은 학교 내부 마감이다."
+ ]
+}

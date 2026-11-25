@@ -1,0 +1,53 @@
+{
+  "case_id": "112630",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112630/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNjMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                두을장학재단 제28기 두을장학생 선발 안내(1학년 2학기 재학중인 여자 대학생)",
+  "list_date": "2025.09.01",
+  "collected_at": "2026-11-23T06:30:06.095983+00:00",
+  "metadata": {
+    "published": "2025.09.01",
+    "modified": "2025.09.01"
+  },
+  "html_sha256": "ed6071a313286ddcf3bd423511f6701466dce15dba74f3a6d456807972f559f4",
+  "discovered_links": [
+    "https://www.dooeul.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                두을장학재단 제28기 두을장학생 선발 안내(1학년 2학기 재학중인 여자 대학생)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNjMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e3126145aed63741750bf50aebee4a3cb532dc27e7964278fed2f58ae4a436e7"
+    },
+    {
+      "title": "두을장학재단-28기장학생모집포스터_최종.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134627/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:07.096281+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134627/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9a4b0212d394ff330fbc0f5ec423b86e59badd9ea55e005bb12c2263d385b8cf"
+    },
+    {
+      "title": "두을장학재단-제28기 두을장학생 선발요강.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134628/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:08.392866+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134628/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5e8ceb2ff4ef9d2981d84af565b19464760563a3a1fc5a083e8b5fcb9274299e"
+    }
+  ],
+  "complete": true
+}

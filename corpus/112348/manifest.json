@@ -1,0 +1,41 @@
+{
+  "case_id": "112348",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112348/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMzQ4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 충청남도 학자금 대출이자 지원사업 홍보",
+  "list_date": "2025.08.20",
+  "collected_at": "2026-11-23T06:30:54.417455+00:00",
+  "metadata": {
+    "published": "2025.08.20",
+    "modified": "2025.08.20"
+  },
+  "html_sha256": "68d71d82167571bd6018ab83858a8a8c45e35a4f39e34c1c22ec9fe5500efaf2",
+  "discovered_links": [
+    "https://www.clehrd.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 충청남도 학자금 대출이자 지원사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMzQ4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "cd5b0396885be0a028f8fede204231a82bd22ac1cd7ffc1df8a5b9c81354465f"
+    },
+    {
+      "title": "(붙임 1) 2025년 학자금 대출이자 지원사업 선발 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134074/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:55.417743+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134074/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5c7b6aac6bfdb6a37323629b53953f850fc7f9df3f09145e4e7fc329548ee5e7"
+    }
+  ],
+  "complete": true
+}

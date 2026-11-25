@@ -1,0 +1,65 @@
+{
+  "case_id": "126412",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126412/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 하반기 강화군 대학생 등록금 지원 사업 안내",
+  "list_date": "2026.10.27",
+  "collected_at": "2026-11-23T06:06:14.919200+00:00",
+  "metadata": {
+    "published": "2026.10.27",
+    "modified": "2026.10.27"
+  },
+  "html_sha256": "b80c7efc8b2c66490fcf1df920cc76e9f7ea08961524c429e4f766be40280701",
+  "discovered_links": [
+    "https://www.ganghwa.go.kr/open_content/main/part/job/tuition.jsp"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 하반기 강화군 대학생 등록금 지원 사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d556bf37a544b24d20926ae32911557cc608ee0005fb81f1c0c374c40f6761f9"
+    },
+    {
+      "title": "공고문(2026년 하반기 강화군 대학생 등록금 지원사업).hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157507/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:15.919393+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157507/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "27c9dca8ae7189f74274c948d1fce85a13f48788a236386eb91ded61153fbe5e"
+    },
+    {
+      "title": "대학생 등록금 지원사업 1.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157508/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:16.982691+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157508/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ecde4471a1fffd2263dba63de6429a9aad6d6b72bed21855e53e2bc83c6b3a2d"
+    },
+    {
+      "title": "대학생 등록금 지원사업 2.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157509/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:18.030437+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157509/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "19cde432e1f076ab032c3bc5931a0b56be851862823a09c007c14bad80dd4134"
+    }
+  ],
+  "complete": true
+}

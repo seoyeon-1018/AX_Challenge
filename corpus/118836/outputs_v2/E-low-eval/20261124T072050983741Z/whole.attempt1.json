@@ -1,0 +1,35 @@
+{
+  "id": "msg_011ChMLTaZBme9ntk1iD9NqU",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "{\"facts\":[{\"field\":\"scholarship_name\",\"raw\":\"2026년 우양재단 기명ㆍ기타 장학생\",\"quote\":\"(생활비)2026년 우양재단 기명ㆍ기타 장학생 모집 안내\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"organization\",\"raw\":\"우양재단\",\"quote\":\"우양재단의 요청에 따라\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"campus\",\"raw\":\"[공통]\",\"quote\":\"[공통]\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_period\",\"raw\":\"2026년 4월 9일(목) 밤 11시 59분까지\",\"quote\":\"2026년 4월 9일(목) 밤 11시 59분까지\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_method\",\"raw\":\"우양재단 홈페이지 공지사항에 게시된 구글폼을 통해 신청\",\"quote\":\"우양재단 홈페이지 공지사항에 게시된 구글폼을 통해 신청\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_method\",\"raw\":\"신청서 접수 : 우양재단 홈페이지(www.wooyang.org)\",\"quote\":\"신청서 접수 : 우양재단 홈페이지(www.wooyang.org)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"required_documents\",\"raw\":\"우양재단 홈페이지 공지사항에서 신청 서식 다운로드, 신청서 작성 및 필수서류 구비\",\"quote\":\"신청서 작성 및 필수서류 구비\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"2026년 1학기 학자금지원구간 4분위 이하\",\"quote\":\"2026년 1학기 학자금지원구간 4분위 이하\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g_common\"},{\"field\":\"eligibility\",\"raw\":\"직전학기 성적 3.0/4.5(2.8/4.3) 이상인 자\",\"quote\":\"직전학기 성적 3.0/4.5(2.8/4.3) 이상인 자\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g_common\"},{\"field\":\"other\",\"raw\":\"모집부문 : 자매애 장학생, 북평고 졸업 대학 장학생, 故남진순 장학생, 강릉여고 졸업 대학 장학생, 농어촌 목회자 자녀 장학생, 상반기 늘품(대학원) 장학생, 꿈꾸는 법(法) 장학생, 소다 장학생\",\"quote\":\"자매애 장학생, 북평고 졸업 대학 장학생, 故남진순 장학생, 강릉여고 졸업 대학 장학생,\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"1학기 150만원 1년간 300만원 지원\",\"quote\":\"1학기 150만원\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"어머니가 홀로 가정을 책임지고 있는 한부모 가정의 여대생\",\"quote\":\"어머니가 홀로 가정을 책임지고 있는 한부모 가정의 여대생\",\"source_id\":\"R0002\",\"scope\":\"자매애 장학\",\"group\":\"g_sis\"},{\"field\":\"eligibility\",\"raw\":\"서울/경인/충청/강원 소재 대학의 4학년 1학기 재학 중인 자\",\"quote\":\"서울/경인/충청/강원 소재 대학의 4학년 1학기 재학 중인 자\",\"source_id\":\"R0002\",\"scope\":\"자매애 장학\",\"group\":\"g_sis\"},{\"field\":\"eligibility\",\"raw\":\"북평고등학교(강원도 동해시 소재) 졸업생\",\"quote\":\"북평고등학교(강원도 동해시 소재) 졸업생\",\"source_id\":\"R0002\",\"scope\":\"북평고졸업대학 장학\",\"group\":\"g_buk\"},{\"field\":\"eligibility\",\"raw\":\"서울/경인/강원/지방국립 4년제 대학생\",\"quote\":\"서울/경인/강원/지방국립 4년제 대학생\",\"source_id\":\"R0002\",\"scope\":\"북평고졸업대학 장학\",\"group\":\"g_buk\"},{\"field\":\"eligibility\",\"raw\":\"강릉여고 졸업생으로서 국내 4년제 대학생\",\"quote\":\"강릉여고 졸업생으로서 국내 4년제 대학생\",\"source_id\":\"R0002\",\"scope\":\"강릉여고졸업대학 장학\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"국가 독립유공자 가정의 후손 中 국내 4년제 대학생\",\"quote\":\"국가 독립유공자 가정의 후손 中 국내 4년제 대학생\",\"source_id\":\"R0002\",\"scope\":\"故남진순 장학\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"농어촌(읍,면,리) 미자립 교회 감리교 목회자의 자녀\",\"quote\":\"농어촌(읍,면,리) 미자립 교회 감리교 목회자의 자녀\",\"source_id\":\"R0002\",\"scope\":\"농어촌 목회자 자녀 장학\",\"group\":\"g_rur\"},{\"field\":\"eligibility\",\"raw\":\"국내 대학(전문대 포함) 4학년 1학기 재학생(2~3년제는 막학년)\",\"quote\":\"국내 대학(전문대 포함) 4학년 1학기 재학생(2~3년제는 막학년)\",\"source_id\":\"R0002\",\"scope\":\"농어촌 목회자 자녀 장학\",\"group\":\"g_rur\"},{\"field\":\"eligibility\",\"raw\":\"우양재단 1년 이상 장학 수혜자, 재단 프로그램 참여 탈북민\",\"quote\":\"우양재단 1년 이상 장학 수혜자, 재단 프로그램 참여 탈북민\",\"source_id\":\"R0002\",\"scope\":\"늘품(대학원-석사과정) 장학\",\"group\":\"g_neul\"},{\"field\":\"eligibility\",\"raw\":\"대학원 한 학기 이상 수료, 직전학기 성적 3.5/4.5 이상\",\"quote\":\"대학원 한 학기 이상 수료, 직전학기 성적 3.5/4.5 이상\",\"source_id\":\"R0002\",\"scope\":\"늘품(대학원-석사과정) 장학\",\"group\":\"g_neul\"},{\"field\":\"eligibility\",\"raw\":\"서울/경인 4년제 대학의 법대생 or 로스쿨 진학 준비생\",\"quote\":\"서울/경인 4년제 대학의 법대생 or 로스쿨 진학 준비생\",\"source_id\":\"R0002\",\"scope\":\"꿈꾸는법(法) 장학\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"한부모 가정의 이화여자대학교 3학년 1학기(5학기) 재학생\",\"quote\":\"한부모 가정의 이화여자대학교 3학년 1학기(5학기) 재학생\",\"source_id\":\"R0002\",\"scope\":\"소다 장학\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"3학년 선발 후, 졸업 시까지 지원(최대 4학기, 600만원)\",\"quote\":\"3학년 선발 후, 졸업 시까지 지원(최대 4학기, 600만원)\",\"source_id\":\"R0002\",\"scope\":\"소다 장학\",\"group\":\"\"},{\"field\":\"contact\",\"raw\":\"장학담당자 02-333-1287\",\"quote\":\"전화문의 : 장학담당자 02-333-1287\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"}],\"groups\":[{\"id\":\"g_common\",\"logic\":\"all\",\"scope\":\"전체\",\"parent\":\"\"},{\"id\":\"g_sis\",\"logic\":\"all\",\"scope\":\"자매애 장학\",\"parent\":\"\"},{\"id\":\"g_buk\",\"logic\":\"all\",\"scope\":\"북평고졸업대학 장학\",\"parent\":\"\"},{\"id\":\"g_rur\",\"logic\":\"all\",\"scope\":\"농어촌 목회자 자녀 장학\",\"parent\":\"\"},{\"id\":\"g_neul\",\"logic\":\"all\",\"scope\":\"늘품(대학원-석사과정) 장학\",\"parent\":\"\"}],\"issues\":[\"기타 자세한 내용은 첨부 및 우양재단 홈페이지 공지사항 참조 안내가 있어 외부 페이지 확인 필요\",\"늘품 장학의 '우양재단 1년 이상 장학 수혜자, 재단 프로그램 참여 탈북민' 관계(또는/및)가 불명확\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 6638,
+    "output_tokens": 2902,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": null,
+    "service_tier": "batch",
+    "speed": "standard"
+  }
+}

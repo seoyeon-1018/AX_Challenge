@@ -1,0 +1,35 @@
+{
+  "id": "msg_011ChMLTqjVM9aZTcPNDkdW6",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "{\"facts\":[{\"field\":\"scholarship_name\",\"raw\":\"2025년 다문화 탈북학생 멘토링 장학금\",\"quote\":\"[글로벌] 2025년 다문화 탈북학생 멘토링 장학금 신청 안내\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"campus\",\"raw\":\"[글로벌]\",\"quote\":\"[글로벌] 2025년 다문화 탈북학생 멘토링 장학금 신청 안내\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_period\",\"raw\":\"2025. 3. 1.(토) ~3. 5. (수) 17:30까지 (기한 엄수)\",\"quote\":\"신청기간: 2025. 3. 1.(토) ~3. 5. (수) 17:30까지 (기한 엄수)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"가천대 재학생(휴학생, 휴학 예정자 불가)\",\"quote\":\"가천대 재학생(휴학생, 휴학 예정자 불가)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"eligibility\",\"raw\":\"직전학기 성적 C0 이상인자\",\"quote\":\"직전학기 성적 C0 이상인자\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"eligibility\",\"raw\":\"8학기 이내 재학생(초과학기생 불가, 5년제일 경우 10학기 이내)\",\"quote\":\"8학기 이내 재학생(초과학기생 불가, 5년제일 경우 10학기 이내)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"application_method\",\"raw\":\"한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr - 인재육성- 다문화탈북학생 멘토링 신청 신청서 작성(아래 파일 참조) 후 업로드\",\"quote\":\"한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr - 인재육성- 다문화탈북학생 멘토링 신청 신청서 작성(아래 파일 참조) 후 업로드\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_method\",\"raw\":\"신청서 미제출시 선발 제외\",\"quote\":\"신청서 미제출시 선발 제외\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"선발인원: 31명\",\"quote\":\"선발인원: 31명\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"합격발표: 2025. 3. 10. (월) 이후 장학 공지란 확인 (탈락 시 개별 연락 취하지 않음)\",\"quote\":\"합격발표: 2025. 3. 10. (월) 이후 장학 공지란 확인 (탈락 시 개별 연락 취하지 않음)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"preferences\",\"raw\":\"다문화교육 이수자 또는 교직이수자, 농어촌(원거리) 지원자 우선 선발 (단, 신청 자격에 부합하는 기준 하에 우선 선발)\",\"quote\":\"다문화교육 이수자 또는 교직이수자, 농어촌(원거리) 지원자 우선 선발 (단, 신청 자격에 부합하는 기준 하에 우선 선발)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"근로장학금 지급( 도시: 시간당 14,000원, 농어촌: 18,000원)\",\"quote\":\"근로장학금 지급( 도시: 시간당 14,000원, 농어촌: 18,000원)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"contact\",\"raw\":\"가천ESG센터 (내선5782)\",\"quote\":\"가천ESG센터 (내선5782)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"required_documents\",\"raw\":\"참가신청서 (A형) ※신청자 전원 작성(본인서명 필수)\",\"quote\":\"※신청자 전원 작성(본인서명 필수)\",\"source_id\":\"R0002\",\"scope\":\"A형\",\"group\":\"g2\"},{\"field\":\"required_documents\",\"raw\":\"참가신청서 (B형) ※ 신청자 전원 작성(본인서명 필수)\",\"quote\":\"※ 신청자 전원 작성(본인서명 필수)\",\"source_id\":\"R0003\",\"scope\":\"B형\",\"group\":\"g2\"},{\"field\":\"required_documents\",\"raw\":\"B형: 기관협의 완료 시 활동기관명, 주소, 기관사업자등록번호(필수)\",\"quote\":\"※ 기관협의 완료 시 활동기관명, 주소, 기관사업자등록번호(필수)\",\"source_id\":\"R0003\",\"scope\":\"B형\",\"group\":\"g2\"},{\"field\":\"required_documents\",\"raw\":\"별첨1 다문화·탈북학생멘토링 활동계획서 (B유형), 기관 담당자 서명\",\"quote\":\"다문화·탈북학생멘토링 활동계획서 (B유형)\",\"source_id\":\"R0003\",\"scope\":\"B형\",\"group\":\"g2\"},{\"field\":\"other\",\"raw\":\"활동 내용은 유아 및 초․중․고교생을 직접 대상으로 하는 학습지도․진로상담 등의 멘토링 활동으로 제한하며 활동기관 업무보조(단순노무) 등의 활동은 인정되지 않습니다.\",\"quote\":\"활동 내용은 유아 및 초․중․고교생을 직접 대상으로 하는 학습지도․진로상담 등의 멘토링 활동으로 제한하며 활동기관 업무보조(단순노무) 등의 활동은 인정되지 않습니다.\",\"source_id\":\"R0003\",\"scope\":\"B형\",\"group\":\"\"},{\"field\":\"recommendation\",\"raw\":\"자기소개서(필수) 제출, 지도교수 추천서(선택)\",\"quote\":\"자기소개서(필수) 및(지도) 교수추천서(선택) 제출\",\"source_id\":\"R0005\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"other\",\"raw\":\"소속대학이 다문화탈북학생멘토링장학금에 참여하는 학생만 신청이 가능\",\"quote\":\"소속대학이 다문화탈북학생멘토링장학금에 참여하는 학생 만 신청이 가능합니다.\",\"source_id\":\"R0004\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"exclusions\",\"raw\":\"대한민국 국적으로 외국대학에 재학 중인 대학생; 휴학생, 졸업생, 자퇴생, 대학원생, 조기취업자, 산업체 위탁생, 시간제 등록생, 평생교육시설 등록생\",\"quote\":\"휴학생, 졸업생, 자퇴생, 대학원생, 조기취업자, 산업체 위탁생, 시간제 등록생, 평생교육시설 등록생\",\"source_id\":\"R0005\",\"scope\":\"전체\",\"group\":\"\"}],\"groups\":[{\"id\":\"g1\",\"logic\":\"all\",\"scope\":\"전체\",\"parent\":\"\"},{\"id\":\"g2\",\"logic\":\"list\",\"scope\":\"전체\",\"parent\":\"\"}],\"issues\":[\"자세한 신청 방법은 첨부 파일 또는 한국장학재단 홈페이지 확인 필요\",\"신청서 서식에 B형 신청서 문구가 2024년도로 적혀 있음\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 100363,
+    "output_tokens": 2574,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": null,
+    "service_tier": "batch",
+    "speed": "standard"
+  }
+}

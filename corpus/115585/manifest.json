@@ -1,0 +1,39 @@
+{
+  "case_id": "115585",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115585/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NTg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 제13회 인슐레이션코리아 드림재단 장학생 선발 안내",
+  "list_date": "2025.12.08",
+  "collected_at": "2026-11-23T06:25:27.459782+00:00",
+  "metadata": {
+    "published": "2025.12.08",
+    "modified": "2025.12.08"
+  },
+  "html_sha256": "55afc38cf7cecba781328fd35ef3b5ee22f0dac57802fca921d76f9c9f3ed6ad",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 제13회 인슐레이션코리아 드림재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NTg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f543103b6747c5712122e96940513aff92e2458e157c50cb4967ac66684160d4"
+    },
+    {
+      "title": "인슐레이션코리아 드림재단-선발공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139495/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:28.460094+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139495/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "513705d9fd06e1d0dab62940fd876855500d896b7f3ee29e8818f69b12de0769"
+    }
+  ],
+  "complete": true
+}

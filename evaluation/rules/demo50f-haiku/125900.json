@@ -1,0 +1,178 @@
+{
+ "case": "125900",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "대학원 진학을 목표로 하고 있나요?"
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "가계곤란"
+   ],
+   "subject": "해당없음",
+   "basis": "경제적 사유로 학업 또는 대학원 진학에 어려움이 있음",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "아산재단 선정 대학",
+   "alt_set": "",
+   "question": "현재 재학 중인 대학이 아산재단에서 선정한 대학인가요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "2",
+    "3",
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "2027년 신규학기 진학 예정 학년 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "뇌과학",
+    "미생물학",
+    "분자생물학",
+    "생명공학(바이오공학)",
+    "생명과학",
+    "생물학",
+    "생물공학",
+    "생화학",
+    "시스템생물학",
+    "유전공학",
+    "의공학",
+    "화학생물공학"
+   ],
+   "subject": "해당없음",
+   "basis": "재단 선정 대학의 신청 가능 관련 학과",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.7"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "아니오여야 충족",
+   "alt_set": "",
+   "question": "2027년 신규학기에 타 기관(민간재단, 기업체) 장학금 수혜 대상인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "장학생 결격 사유",
+   "alt_set": "",
+   "question": "제적 또는 정학 등 징계 처분을 받았나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "해당없음",
+   "basis": "장학생 결격 사유",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "장학생 결격 사유",
+   "alt_set": "",
+   "question": "재단 장학사업의 취지 또는 장학금 지급규정에 위배된 행위를 한 적이 있나요?"
+  },
+  {
+   "fact_index": 20,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-26"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 (제출처 원문 확인 필요)",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4: 성적 우수 기준은 별도 수치가 없어 fact 9 평점 조건과 중복되므로 대학원 진학 목표 여부만 질문으로 둠.",
+  "fact 5: 경제적 사유는 특수사정 중 가계곤란으로 매핑함.",
+  "fact 6: 학과 목록은 fact 8의 목록을 사용하므로 학과 조건은 fact 8에만 둠.",
+  "fact 7: 2027년 신규학기 진학 예정 학년 기준으로 학년 2,3,4를 둠.",
+  "fact 9: 원문의 4.3 만점 환산(3.54 이상)은 같은 기준의 대체 표현이므로 4.5 만점 기준 조건만 둠. 성적 종류(직전/전체)가 원문에 없어 성적_직전평점으로 둠.",
+  "fact 10: 수혜 대상이 아니어야 충족되므로 질문 응답이 아니오일 때 자격 충족.",
+  "fact 13: 질병 등으로 학업을 중단한 경우는 학적 조건으로 표현할 수 없어 휴학만 반영함.",
+  "fact 20: 접수 기간 종료일만 있고 시각이 없으며 제출처가 원문에 없어 basis는 확인 필요.",
+  "group g2~g5 (제출 서류, 학자금 지원구간 통지서, 부모 소득·직업 증명): 서류 안내이므로 조건으로 만들지 않음."
+ ]
+}

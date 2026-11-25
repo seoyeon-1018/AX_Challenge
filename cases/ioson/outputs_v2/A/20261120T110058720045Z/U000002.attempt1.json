@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:01:19.988520745Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"[공통] (생활비-학비보조)2027-1학기 (재)이오순장학재단 장학생 선발 안내\",\n      \"quote\": \"[공통] (생활비-학비보조)2027-1학기 (재)이오순장학재단 장학생 선발 안내\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"이오순장학재단\",\n      \"quote\": \"이오순장학재단\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"target_term\",\n      \"raw\": \"2027-1학기\",\n      \"quote\": \"2027-1학기\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_period\",\n      \"raw\": \"2026.12.4.(금)까지\",\n      \"quote\": \"2026.12.4.(금)까지\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"소속 학과를 통해 해당 단과대학을 경유하여 제출\\n(학과 및 단과대학 경유 소요시일을 감안하여 사전 요청 바람)\\n- 글로벌캠퍼스 소속 학생 추천시 해당 단과대학에서 장학복지팀에 제출\\n- 메디컬캠퍼스 소속 학생 추천시 해당 단과대학에서 학생복지팀에 제출\",\n      \"quote\": \"소속 학과를 통해 해당 단과대학을 경유하여 제출\\n(학과 및 단과대학 경유 소요시일을 감안하여 사전 요청 바람)\\n- 글로벌캠퍼스 소속 학생 추천시 해당 단과대학에서 장학복지팀에 제출\\n- 메디컬캠퍼스 소속 학생 추천시 해당 단과대학에서 학생복지팀에 제출\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"2026-2학기 복학생은 이전학기 일반기준 적용\",\n      \"quote\": \"2026-2학기 복학생은 이전학기 일반기준 적용\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"selection\",\n      \"raw\": \"선발기준 : 성적30%(백분율*0.3) + 소득분위20%(복지,1~4분위 구간별 1점차) + 사회봉사 50%(시행 시간 및 주요사례 중심)\\n*동점시 성적(전체학기, 직전학기순), 소득분위 순으로 선발\",\n      \"quote\": \"선발기준 : 성적30%(백분율*0.3) + 소득분위20%(복지,1~4분위 구간별 1점차) + 사회봉사 50%(시행 시간 및 주요사례 중심)\\n*동점시 성적(전체학기, 직전학기순), 소득분위 순으로 선발\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"benefit\",\n      \"raw\": \"생활비-학비보조\",\n      \"quote\": \"생활비-학비보조\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"본 사항은 해당 단과대학에도 안내함\",\n      \"quote\": \"본 사항은 해당 단과대학에도 안내함\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 6815366060,
+  "load_duration": 507401,
+  "prompt_eval_count": 2183,
+  "prompt_eval_cached_count": 1306,
+  "prompt_eval_duration": 126843000,
+  "eval_count": 1042,
+  "eval_duration": 6503963000
+}

@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:42:38.214578982Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"나비 장학생 신청서\",\n      \"quote\": \"나비 장학생 신청서\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"재단법인 은평구민장학재단\",\n      \"quote\": \"재단법인 은평구민장학재단\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"은평구민장학재단 장학금 지원을 위해 구비서류를 갖추어 신청합니다.\",\n      \"quote\": \"은평구민장학재단 장학금 지원을 위해 구비서류를 갖추어 신청합니다.\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"exclusions\",\n      \"raw\": \"제출된 서류의 내용이 허위이거나 선발 기준에 부합하지 않음이 확인될 경우 장학금 회수 등 어떠한 조치에도 따를 것을 서약 합니다.\",\n      \"quote\": \"제출된 서류의 내용이 허위이거나 선발 기준에 부합하지 않음이 확인될 경우 장학금 회수 등 어떠한 조치에도 따를 것을 서약 합니다.\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"신청서 및 개인정보 수집 이용 동의서 제출\",\n      \"quote\": \"신청서 및 개인정보 수집 이용 동의서 제출\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"신청서, 개인정보 수집 이용 동의서, 자격증 취득 내역, 장학금 수령 계좌 정보\",\n      \"quote\": \"신청서, 개인정보 수집 이용 동의서, 자격증 취득 내역, 장학금 수령 계좌 정보\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"recommendation\",\n      \"raw\": \"추천서 필요 여부 명시 없음\",\n      \"quote\": \"추천서 필요 여부 명시 없음\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"contact\",\n      \"raw\": \"재단법인 은평구민장학재단 이사장 귀하\",\n      \"quote\": \"재단법인 은평구민장학재단 이사장 귀하\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"서명 또는 인 필수, 보호자 동의 필수, 주소와 보호자 주소 동일 시 제외, 자격증 발급일 조건 없음, 계좌는 1년 이상 거래 중인 학생 본인 계좌\",\n      \"quote\": \"서명 또는 인 필수, 보호자 동의 필수, 주소와 보호자 주소 동일 시 제외, 자격증 발급일 조건 없음, 계좌는 1년 이상 거래 중인 학생 본인 계좌\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 5881784891,
+  "load_duration": 571581,
+  "prompt_eval_count": 2317,
+  "prompt_eval_cached_count": 1271,
+  "prompt_eval_duration": 148609000,
+  "eval_count": 890,
+  "eval_duration": 5570957000
+}

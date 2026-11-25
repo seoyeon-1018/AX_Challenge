@@ -1,0 +1,51 @@
+{
+  "case_id": "114382",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114382/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MzgyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                한국고등교육재단 문우림 제5기 장학생 선발 안내",
+  "list_date": "2025.10.30",
+  "collected_at": "2026-11-23T06:27:30.292845+00:00",
+  "metadata": {
+    "published": "2025.10.30",
+    "modified": "2025.10.30"
+  },
+  "html_sha256": "3021d232749c1be52ad4a230f6b4a9c0a5e38a0b02cc54dc54748968c53bdf00",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                한국고등교육재단 문우림 제5기 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MzgyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9760ed798d2e3c948134bb2180fae241d7bb6e75e220a45e4ba5966c468ccad9"
+    },
+    {
+      "title": "한국고등교육재단(문우림)-제5기 선발 포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137366/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:31.293033+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137366/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c398ec70ba4fdd06f458699096f4d99f7dddce58c5b89a0c5cbe60919651b83d"
+    },
+    {
+      "title": "한국고등교육재단(문우림)-문우림 제5기 장학생 선발 모집 요강.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137367/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:32.525313+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137367/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b1a3427740456078462771cc15469df8351010b61e3f57effd0d2da78d17585f"
+    }
+  ],
+  "complete": true
+}

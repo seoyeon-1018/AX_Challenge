@@ -1,0 +1,39 @@
+{
+  "case_id": "119619",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119619/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NjE5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 상반기 다다익산 장학생 선발 안내",
+  "list_date": "2026.04.17",
+  "collected_at": "2026-11-23T06:17:32.145569+00:00",
+  "metadata": {
+    "published": "2026.04.17",
+    "modified": "2026.04.17"
+  },
+  "html_sha256": "5f8e3b3e82f9a02d414360a3dfb983ea0645e41c37265a553cca21af76fb17a7",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 상반기 다다익산 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NjE5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7b039acce459ad674ce15c28a6731dc208eb9d7c5f8301e22a36217ed8d958bb"
+    },
+    {
+      "title": "익산시(다다익산장학생)-공고문(2026년 상반기 다다익산 장학생 선발).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145997/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:33.145803+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145997/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "06404f49dbacdd9334d381ff582b7ba30d984e224dd807794ace44e106871426"
+    }
+  ],
+  "complete": true
+}

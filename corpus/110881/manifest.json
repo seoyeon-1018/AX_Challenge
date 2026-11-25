@@ -1,0 +1,27 @@
+{
+  "case_id": "110881",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110881/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwODgxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 다자녀(10구간) 장학금 지급 안내",
+  "list_date": "2025.06.20",
+  "collected_at": "2026-11-23T06:33:37.632341+00:00",
+  "metadata": {
+    "published": "2025.06.20",
+    "modified": "2025.06.20"
+  },
+  "html_sha256": "62c8b122169dddfeb7122468a8cf37491c0816539da69f02a7a2298544810d28",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 다자녀(10구간) 장학금 지급 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwODgxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "37e78f22b74bcc1679076d64f566e72995dc61294483d3e738a80881ab8cb0d3"
+    }
+  ],
+  "complete": true
+}

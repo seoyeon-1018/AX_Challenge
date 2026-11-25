@@ -1,0 +1,65 @@
+{
+  "case_id": "109036",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109036/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MDM2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2026 이탈리아 정부초청 장학생 선발 안내",
+  "list_date": "2025.04.24",
+  "collected_at": "2026-11-23T06:36:06.456992+00:00",
+  "metadata": {
+    "published": "2025.04.24",
+    "modified": "2025.04.24"
+  },
+  "html_sha256": "b55dfd8276b752a103d008ab2b9e9dd4bdb1c4715e77dfe56456a3754dba6010",
+  "discovered_links": [
+    "https://studyinitaly.esteri.it/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2026 이탈리아 정부초청 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MDM2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a8d539b6664f774fc14517da7ed0a72822053e8241ea57972a261e3d43e0afaf"
+    },
+    {
+      "title": "[본문] 2025-2026 이탈리아 정부초청 장학생 선발 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128200/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:07.457252+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128200/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "09599698607f6ef8e0a55a4715d198370a21eeff03016014bb441ae87b9d92c9"
+    },
+    {
+      "title": "1. 2025-2026 이탈리아 정부초청 장학생 선발요강(ENG).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128201/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:08.545227+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128201/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b1e49be7f7893efc3c76271f2289d2635092b29235ca1f06a96d9a54f967e801"
+    },
+    {
+      "title": "2. 2025-2026 이탈리아 정부초청 장학생 선발요강(ITA).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128202/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:09.691707+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128202/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f66acf48b97824bc8f041e074d255c6d66c1348c4b227a7ed303dfdb87c320ad"
+    }
+  ],
+  "complete": true
+}

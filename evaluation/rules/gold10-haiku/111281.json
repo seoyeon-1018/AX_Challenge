@@ -1,0 +1,91 @@
+{
+ "case": "111281",
+ "source_tag": "GOLD",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "본인",
+   "basis": "한국장학재단 소득분위 증명 가능자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 1,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2025-2학기 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 성적 평균 80점 이상 (100점 기준)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2025.8.30 장학증서 전달식 예정",
+   "alt_set": "",
+   "question": "2025.8.30 장학증서 전달식에 참석할 수 있나요?"
+  },
+  {
+   "fact_index": 4,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-07-18 12:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 소속 학과를 통해 단과대학에서 추천한 서류 제출",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-07-24"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관, 재단 추천·접수",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 0: 구간 8 이하는 학자금 지원구간 숫자 조건으로 변환했다.",
+  "fact 2: 성적 평균 80점은 직전학기 백분위(100점 기준)로 변환했다.",
+  "fact 3: 전달식 참석은 학생에게 확인하는 예/아니오 질문(기타)으로 변환했다.",
+  "fact 4: 단과대학 추천 서류 마감은 학교 내부 마감으로 분류했다.",
+  "fact 5: 원문에 연도가 없어 2025년으로 보았다(fact 4의 2025.7.18 및 요일 일치 기준). 7.4 접수 시작일은 마감이 아니므로 조건에서 제외했다."
+ ]
+}

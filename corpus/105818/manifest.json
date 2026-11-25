@@ -1,0 +1,39 @@
+{
+  "case_id": "105818",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105818/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1ODE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                한국해양수산개발원 「제3차 극지연구 전문인력 양성 장학사업」신규 장학생 모집 안내(석·박사과정 신입생, 재학생)",
+  "list_date": "2025.01.22",
+  "collected_at": "2026-11-23T06:45:07.819405+00:00",
+  "metadata": {
+    "published": "2025.01.22",
+    "modified": "2025.01.22"
+  },
+  "html_sha256": "802bc9cce29f49b386fac88ab7928409f07c322b55d3ec2cafa93ef72a169f11",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                한국해양수산개발원 「제3차 극지연구 전문인력 양성 장학사업」신규 장학생 모집 안내(석·박사과정 신입생, 재학생)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1ODE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0de93964f6752e6aa5f3be7352205c47792adef51691a2266160893754094a36"
+    },
+    {
+      "title": "한국해양수산개발원(선발공고).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123499/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:08.819643+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123499/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "803fab5a0607f3e4e70bb312aa97de00564d3017c7174c8b4f6665ffbd0b7a2d"
+    }
+  ],
+  "complete": true
+}

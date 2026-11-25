@@ -1,0 +1,39 @@
+{
+  "case_id": "116418",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116418/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2NDE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2026학년도 (재)삼송장학회 장학생 선발 안내(전기/전자/기계/신소재/화공생명/배터리/컴퓨터/반도체/차세대반도체설계 공학)",
+  "list_date": "2026.01.14",
+  "collected_at": "2026-11-23T06:23:42.015629+00:00",
+  "metadata": {
+    "published": "2026.01.14",
+    "modified": "2026.01.21"
+  },
+  "html_sha256": "8c8f19dbf8e5f0c852a1e1fd4bafdf53cb08f0a40b80d9d3b4df0f9d851227ef",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2026학년도 (재)삼송장학회 장학생 선발 안내(전기/전자/기계/신소재/화공생명/배터리/컴퓨터/반도체/차세대반도체설계 공학)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2NDE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8a93c40b5e9730472a689a7b23cf7b3ffc345d4afdc225f6f49facdb27804616"
+    },
+    {
+      "title": "삼송장학회-요강 및 양식.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140998/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:43.015858+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140998/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "bcbce8782d53f75ab12e65d5bd5de2a79e41fe128f7a4230c8ee784fb77bbd14"
+    }
+  ],
+  "complete": true
+}

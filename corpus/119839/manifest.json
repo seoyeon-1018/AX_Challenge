@@ -1,0 +1,39 @@
+{
+  "case_id": "119839",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119839/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5ODM5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 외국인 유학생 다자녀장학금 신청 안내",
+  "list_date": "2026.04.23",
+  "collected_at": "2026-11-23T06:16:54.093288+00:00",
+  "metadata": {
+    "published": "2026.04.23",
+    "modified": "2026.04.23"
+  },
+  "html_sha256": "e0a0542de47943fedde63af522d1997c128f623141d73fca8a2cce77ee48cf13",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 외국인 유학생 다자녀장학금 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5ODM5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "272488edb73eb4595fd5270f77b98706ff84c7a233ff5fdf2111a3a29f835948"
+    },
+    {
+      "title": "(붙임) OECD DAC ODA Recipients List.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146429/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:55.093525+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146429/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "38c61b78e0e34dc10f7a546d4d8c8658cd549757c3494c224f29952fa3bb2a5c"
+    }
+  ],
+  "complete": true
+}

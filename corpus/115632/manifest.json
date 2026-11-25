@@ -1,0 +1,41 @@
+{
+  "case_id": "115632",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115632/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NjMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                [메디컬] 25-2학기 동계방학 중 국가근로장학생 유의사항 안내",
+  "list_date": "2025.12.09",
+  "collected_at": "2026-11-23T06:25:24.312672+00:00",
+  "metadata": {
+    "published": "2025.12.09",
+    "modified": "2025.12.09"
+  },
+  "html_sha256": "3268b738a5f13c4ea449ba6a462b123ed23d57318fd6bb9156517814105c1df3",
+  "discovered_links": [
+    "https://buly.kr/G3DOaeH"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                [메디컬] 25-2학기 동계방학 중 국가근로장학생 유의사항 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NjMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a5d24da5a440196fd2d9a0dc8561a78c6109bcfdd99ad6830b41b99366914d98"
+    },
+    {
+      "title": "2025년 2학기 국가근로장학금 사전교육 자료.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139612/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:25.312926+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139612/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0b98951f8ee43d4de43a1b1bfcb3cc60f9fc80f5b885557861ed17ff8faa0e0b"
+    }
+  ],
+  "complete": true
+}

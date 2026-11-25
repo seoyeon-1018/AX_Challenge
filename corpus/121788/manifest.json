@@ -1,0 +1,53 @@
+{
+  "case_id": "121788",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121788/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNzg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                 (한국장학재단) 2026년 2학기 농촌출신대학생 학자금대출 시행계획 안내",
+  "list_date": "2026.07.01",
+  "collected_at": "2026-11-23T06:13:26.271853+00:00",
+  "metadata": {
+    "published": "2026.07.01",
+    "modified": "2026.07.01"
+  },
+  "html_sha256": "63ae25e5fc7180b4e07115fda9891da653c757da8321a8e106f82d08c09f1526",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                 (한국장학재단) 2026년 2학기 농촌출신대학생 학자금대출 시행계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNzg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4007b2d00d9cc43da73bc5c4e250464834899ed9bc57349b249978b8bd167b87"
+    },
+    {
+      "title": "2026년 2학기 농촌출신대학(원)생 학자금대출 시행계획(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150324/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:27.272145+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150324/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "369e9645a588338735cd27d6cb9b11d4f33c50d1c5bf2bc1747f1b7cbbc22f1d"
+    },
+    {
+      "title": "2026년 2학기 농촌출신대학(원)생 학자금대출 홍보 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150325/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:28.456850+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150325/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "db5d6e4fedb39459afdf9ae3218c7af37da1a05f260e8c2ac124f44d8d1e1423"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,105 @@
+case_id,gold_id,field,gold_item,critical,source_id,notes,verdict_final,verdict_raw,judge_note
+body,B01,application_period,2026.11.5(목)~11.16(월),yes,R0001,,correct,correct,
+body,B02,eligibility,1~4학년 8학기 이내 재학 중인 순수 외국인 유학생 (아래 조건 모두 충족),yes,R0001,,correct,correct,
+body,B03,exclusions,초과학기자 및 졸업유예자 제외,yes,R0001,,correct,correct,eligibility 사실 안에 포함
+body,B04,eligibility,지급받을 수 있는 장학금보다 적은 금액이 등록금에 반영되어 추가 지급이 필요한 학생 (예: 개강 전 TOPIK 취득 미반영),yes,R0001,,correct,correct,
+body,B05,exclusions,단순히 장학금을 추가로 받고 싶은 학생은 대상 아님,no,R0001,,missing,correct,인용문 불일치로 탈락
+body,B06,eligibility,2020학번 이전: 직전학기 평균평점 2.0 이상,yes,R0001,,missing,correct,other로 추출 후 인용 불일치 탈락
+body,B07,eligibility,2021학번 이후: 직전학기 평균평점 2.5 이상 및 TOPIK 3급 이상,yes,R0001,,missing,correct,동일
+body,B08,eligibility,재학생 직전학기 12학점 이상 / 최종학년 9학점 이상 이수,yes,R0001,,missing,correct,동일
+body,B09,required_documents,통장 사본,yes,R0001,,missing,correct,목록을 한 인용문으로 합쳐 탈락
+body,B10,required_documents,TOPIK 성적표 (우측 상단 진위확인번호 표시 필수),yes,R0001,,missing,partial,진위확인번호 조건 누락
+body,B11,application_method,WIND 온라인 신청,yes,R0001,,correct,correct,
+body,B12,benefit,추가 지급 금액은 학번·TOPIK 등급·직전학기 평점 기준으로 결정; 서류 확인 후 최종 결정,no,R0001,,correct,correct,
+body,B13,benefit,2026-2학기 내 지급 예정,no,R0001,,missing,missing,
+body,B14,overlap_policy,다른 장학금과 합산하여 등록금 100% 초과 지급 불가,yes,R0001,,correct,correct,exclusions로 오분류
+body,B15,overlap_policy,이미 다른 장학금으로 감면받은 경우 실제 추가 지급액 달라질 수 있음,no,R0001,,correct,correct,
+body,B16,scholarship_name,2026-2학기 외국인 장학금 추가 신청,no,R0001,,correct,correct,
+ioson,I01,scholarship_name,2027-1학기 (재)이오순장학재단 장학생 (생활비-학비보조),no,R0001,,correct,correct,
+ioson,I02,exclusions,기수혜자 제외,yes,R0001,,correct,correct,overlap_policy로 오분류
+ioson,I03,eligibility,올바른 가치관·봉사정신 투철 및 장학금지급규정에 반하지 않는 자,no,R0001,,correct,correct,
+ioson,I04,preferences,주요 사회봉사활동자 우대,no,R0001,,correct,correct,
+ioson,I05,eligibility,2027-1학기 재학생으로서 2026-2학기 한국장학재단 소득분위 4분위 이내,yes,R0001,서류는 2026-1학기 통지서 요구 - 원문 내 학기 불일치 가능,correct,correct,
+ioson,I06,eligibility,공고일 현재 본교 4개학기(편입생 2개학기) 이상 이수 & 전체학기 백분율 90점 이상,yes,R0001,,correct,correct,
+ioson,I07,eligibility,공고일 현재 1365/VMS 사회봉사 30시간 이상 (대학 재학중에 한함),yes,R0001,,correct,correct,
+ioson,I08,exclusions,2027-1학기 학적변동자(휴학·자퇴 등) 신청 불가,yes,R0001,,correct,correct,
+ioson,I09,eligibility,장학증서수여식(2027.1.16) 참석 가능자; 불참 시 선발 취소 가능,yes,R0001,,partial,partial,"수여식 날짜를 contact로 오분류, 참석가능자 자격 누락"
+ioson,I10,overlap_policy,2027-1학기 휴학·자퇴 시 수혜장학금 반환,no,R0001,,correct,correct,
+ioson,I11,benefit,생활비-학비보조 200만원/인 (2027-1학기 개강 후 지급),yes,R0001,,correct,correct,
+ioson,I12,selection,학과/전공당 1명 이내 추천 (학교선발 3명),no,R0001,,correct,correct,
+ioson,I13,required_documents,사회봉사활동 자소서 (첨부서식; 1365/VMS 실적·증빙 포함),yes,R0001,,correct,correct,
+ioson,I14,required_documents,성적증명서(2026-1학기 포함 전체학기) 및 재학증명서 각 1부,yes,R0001,,correct,correct,
+ioson,I15,required_documents,한국장학재단 학자금지원구간 통지서(2026-1학기) 1부,yes,R0001,,correct,correct,
+ioson,I16,required_documents,본인명의 통장사본 1부,yes,R0001,,correct,correct,
+ioson,I17,application_period,2026.12.4.(금)까지,yes,R0001,,correct,correct,
+ioson,I18,application_method,소속 학과 → 단과대학 경유 제출 (경유 소요시일 감안해 사전 요청),yes,R0001,학교 내부 경유 = 진짜 마감 계산 대상,correct,correct,
+ioson,I19,selection,성적30%(백분율×0.3)+소득분위20%+사회봉사50%; 동점 시 성적·소득분위 순,no,R0001,,correct,correct,
+ioson,I20,other,2026-2학기 복학생은 이전학기 일반기준 적용,no,R0001,,correct,correct,
+sajeong,S01,eligibility,[유형1] 2026학년도 특별재난지역 선포 지역 피해자,yes,R0001/R0002,,partial,partial,U000001 length 실패; 취지 문장만 추출
+sajeong,S02,exclusions,[유형1] 동일 재난피해 기수혜자 제외,yes,R0001/R0002,,correct,correct,
+sajeong,S03,eligibility,[유형2] 긴급가사 곤란자: 가계부양자 부재로 본인 홀로 가사 책임,yes,R0001/R0002,,partial,partial,'제외되지 않음'으로 왜곡
+sajeong,S04,eligibility,[유형3] 2026 하반기 가계부양자 실직·폐업·중대질병으로 가계곤란,yes,R0001/R0002,,missing,missing,U000001 length 실패
+sajeong,S05,exclusions,[유형3] 기간 내 재취업 및 폐업 후 개업한 경우 제외,yes,R0001/R0002,,missing,correct,인용 불일치 탈락
+sajeong,S06,required_documents,[유형3] 실직·폐업 증빙서류는 2027.1.1. 이후 발급분만 인정,yes,R0001/R0002표,발급일 조건,missing,missing,본문 구간 실패 + HWP 표 누락
+sajeong,S07,eligibility,[유형4] 학교발전 위상제고 기여자(대통령상 등) / 인명구조자·용감한시민상 수상자,yes,R0001/R0002,,missing,partial,
+sajeong,S08,exclusions,[유형4] 가천인상·가천인재상 지급 대상자 제외; 해당 건 기수혜자 제외,no,R0002,,correct,correct,
+sajeong,S09,selection,[유형3] 예산 초과 시 백분위성적 순(총성적→직전학기),no,R0001/R0002,,correct,correct,
+sajeong,S10,benefit,학비감면 장학금으로 수업료 범위 내 지급,yes,R0001/R0002,,partial,correct,'학비감면'만 남음
+sajeong,S11,benefit,재난피해자·긴급가사(전액장학 사유 제외자) 희망 시 생활비 지급 가능(1인당 장학금의 50%만),yes,R0001/R0002,,correct,correct,
+sajeong,S12,benefit,재난피해 전파 400만원 / 반파 200만원,yes,R0002표,hwp5txt에서 표 누락,missing,missing,HWP 표 누락(입력에 없음)
+sajeong,S13,benefit,긴급가사 곤란자 200만원,yes,R0002표,hwp5txt에서 표 누락,missing,missing,HWP 표 누락
+sajeong,S14,benefit,한시적 가계곤란 100만원 / 기타 특별지원 100만원,yes,R0002표,hwp5txt에서 표 누락,missing,missing,HWP 표 누락
+sajeong,S15,exclusions,장학금 규정상 지급제한자 불가(재입학학기·학기초과·이수학점/성적 미달 등),yes,R0001/R0002,,correct,correct,
+sajeong,S16,application_period,2027.1.15(금) 16시까지,yes,R0001,,correct,correct,
+sajeong,S17,application_method,소속학과 사무실 제출,yes,R0001,,correct,correct,
+sajeong,S18,required_documents,장학금 신청서(붙임2) + 유형별 증빙(피해사실확인서·가족관계증명서 등),yes,R0001/R0002표,,partial,partial,"신청서만, 유형별 증빙 누락(표)"
+sajeong,S19,eligibility,해당학기 재학생 및 등록휴학생에게 지급,no,R0002,,correct,correct,
+sajeong,S20,contact,031-750-5058,no,R0001,,correct,correct,
+tongyeong,T01,benefit,1인당 상한 100만원 (선발결과에 따라 조정 가능),yes,R0001/R0002,,correct,correct,
+tongyeong,T02,eligibility,기초생활수급자 및 차상위 계층 대학생,yes,R0001/R0002,,correct,correct,
+tongyeong,T03,eligibility,2026년 1학기 평균 C학점 이상,yes,R0001/R0002,,correct,correct,
+tongyeong,T04,eligibility,관내 고교 졸업 & 공고일 현재 주민등록 6년 이상 통영시 주소 & 관내 학교 6년 이상 (모두),yes,R0001/R0002,,correct,correct,
+tongyeong,T05,exclusions,통영시 저소득 대학생 장학금 4회 이상 수혜자,yes,R0002,,correct,correct,
+tongyeong,T06,exclusions,2026 통영시 성적우수·지역대학생·인재육성장학금 수혜자,yes,R0002,,correct,correct,
+tongyeong,T07,exclusions,등록금이 아닌 생활비 성격 장학금 수혜자,yes,R0002,,correct,correct,
+tongyeong,T08,exclusions,대학원생·휴학생,yes,R0002,,correct,correct,
+tongyeong,T09,application_period,2026.11.2(월)~11.23(월),yes,R0001/R0002,,correct,correct,
+tongyeong,T10,application_method,방문(평일 09~18시) 또는 등기우편(마감일 소인 인정),yes,R0001/R0002,,partial,correct,상세(소인 인정·업무시간) 탈락
+tongyeong,T11,required_documents,신청서(동의서 포함)·수급자/차상위 증명서·재학·성적·생활기록부·주민등록초본(전체주소이력)·통장사본 7종,yes,R0002,,correct,correct,
+tongyeong,T12,required_documents,모든 서류 공고일 이후 발급분,yes,R0002,발급일 조건,correct,correct,application_period로 오분류
+tongyeong,T13,benefit,2026년 12월 일괄 지급 (본인/보호자 계좌),no,R0002,,correct,correct,
+tongyeong,T14,contact,통영시 평생교육과 평생학습팀 ☎650-2622,no,R0002,,correct,correct,
+tongyeong,T15,scholarship_name,2026년도 통영시 저소득 대학생 장학금,no,R0001,,correct,correct,
+eunpyeong,E01,eligibility,[공통] 공고일 현재 주민등록상 은평구 2년 이상 계속 거주 (학업사유 타지역 예외),yes,R0001/R0002,,correct,correct,
+eunpyeong,E02,application_period,2026.10.12(월)~10.28(수) 18:00 (주말·공휴일·점심 제외),yes,R0001/R0002,,correct,correct,
+eunpyeong,E03,application_method,등기우편(도착일 기준·소인 미인정) 또는 방문; 팩스·스캔본 불가,yes,R0001/R0002,,correct,correct,세부(도착일 기준·팩스 불가)는 preferences로 오분류
+eunpyeong,E04,benefit,[일반] 최대 200만원(2026-2 등록금); 타 등록금성 장학금 수령 시 차액 지급,yes,R0002,,correct,correct,
+eunpyeong,E05,eligibility,[일반] 2026-1학기 평점 3.0/4.5 이상,yes,R0002,,correct,correct,
+eunpyeong,E06,eligibility,[일반] 2026-2학기 재학 중인 대학생,yes,R0002,,correct,correct,
+eunpyeong,E07,eligibility,[일반] 2026-2 학자금 지원구간 8구간 이내,yes,R0002,,correct,correct,
+eunpyeong,E08,required_documents,[일반] 신청서(별지1; 총장·학장·학생처장 직인) 등 11종,yes,R0002,,correct,correct,
+eunpyeong,E09,required_documents,공고일(10/8) 이후 발급분만 유효 (상장·자격증 사본 제외),yes,R0002/R0003,발급일 조건,correct,correct,
+eunpyeong,E10,exclusions,학점은행제·사이버(원격)대학·방송통신대학 제외,yes,R0002,,correct,correct,
+eunpyeong,E11,overlap_policy,등록금성 장학금 중복 지원 시 초과금액 반납,yes,R0002,,correct,correct,
+eunpyeong,E12,benefit,[특기] 초30·중40·고50만원; [나비] 10만원,no,R0002,,correct,correct,
+eunpyeong,E13,eligibility,[특기] 2026.1.1~6.30 전국규모 3위 이내 입상 & 중위소득 180% 이하,no,R0002,,correct,correct,
+eunpyeong,E14,eligibility,[나비] 특성화고 재학 & 자격증 3개 이상(2025.9.1~2026.8.31),no,R0002,,correct,correct,
+eunpyeong,E15,preferences,가점: 장애인 15 / 군인·소방관·경찰관 자녀 10 / 다문화 10,no,R0002,,correct,correct,
+eunpyeong,E16,other,기초수급자는 학교·한국장학재단 장학금 우선 신청,no,R0002,,correct,correct,
+eunpyeong,E17,selection,장학생 선정심사위원회 심의; 2026년 11월 중 개별 통지,no,R0001/R0002,,correct,correct,
+eunpyeong,E18,contact,02-351-8512~3,no,R0002,,correct,correct,
+munurim,M01,benefit,교육비(및 답사비) 전액 + 장학금 800만원/년 + 교통비(수도권 외),yes,R0001/R0002/R0003,,correct,correct,
+munurim,M02,benefit,기간 2년(2027.2~2029.2),no,R0001/R0003,,correct,correct,
+munurim,M03,selection,10명 내외,no,R0001/R0003,,correct,correct,
+munurim,M04,eligibility,4년제 학부 2·3학년 & 2개 학기 이상 이수(계절학기 불포함),yes,R0001/R0003,,correct,correct,
+munurim,M05,eligibility,대한민국 국적 (복수국적 가능),yes,R0001/R0003,,correct,correct,
+munurim,M06,eligibility,평균 학점 3.5 이상(4.5 만점),yes,R0001/R0003,,correct,correct,
+munurim,M07,eligibility,2년간 대면 참여 가능; 어학연수·교환학생·군복무로 중단 불가,yes,R0001/R0003,,correct,correct,
+munurim,M08,application_period,2026.11.9(월)~12.11(금) 23:59,yes,R0001/R0002/R0003,,correct,correct,
+munurim,M09,application_method,온라인 apply.kfas.or.kr,yes,R0001/R0002/R0003,,correct,correct,
+munurim,M10,required_documents,(필수) 온라인 지원서 + 대학 공식 성적증명서(최근 학기),yes,R0003,,correct,correct,
+munurim,M11,required_documents,(선택) 추천서 + 공인어학성적(마감일 기준 2년 이내); 추천서 마감=지원 마감,no,R0003,추천서 준비 일정,correct,correct,
+munurim,M12,selection,서류발표 1.18 / 대면면접 2.1(필수) / 최종 2.10 / OT 2.26~27 필수,no,R0002/R0003,,partial,correct,"일정 사실 인용 불일치 탈락, OT만 남음"
+munurim,M13,exclusions,필수서류 누락·비공식 성적증명서·허위 기재 시 서류심사 미진행,no,R0003,,correct,correct,
+munurim,M14,required_documents,essay 3문항 각 800자 이내,no,R0003,,missing,missing,
+munurim,M15,contact,forest.learning@kfas.or.kr / 02-6310-7878,no,R0001/R0002/R0003,,correct,correct,

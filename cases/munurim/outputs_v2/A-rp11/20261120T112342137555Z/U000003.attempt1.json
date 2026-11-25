@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:24:00.129973094Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 351266229,
+  "load_duration": 474519,
+  "prompt_eval_count": 2009,
+  "prompt_eval_cached_count": 1270,
+  "prompt_eval_duration": 109476000,
+  "eval_count": 18,
+  "eval_duration": 113669000
+}

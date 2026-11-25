@@ -1,0 +1,51 @@
+{
+  "case_id": "112819",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112819/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyODE5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 하반기 익산시 대학생 학자금 대출이자 지원 홍보",
+  "list_date": "2025.09.04",
+  "collected_at": "2026-11-23T06:29:32.009164+00:00",
+  "metadata": {
+    "published": "2025.09.04",
+    "modified": "2025.09.04"
+  },
+  "html_sha256": "32994a274581eb7b5180e691e3a2f650b284d1c402a5924ffd456936486676d7",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 하반기 익산시 대학생 학자금 대출이자 지원 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyODE5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e34b739b79a9d3278a54b066b5511ae4ab0436941c0078ed709a1e83ff06125e"
+    },
+    {
+      "title": "[안내문]2025년 하반기 익산시 대학생 학자금 대출이자 지원 신청.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134882/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:33.009454+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134882/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a195682b2744c1db332b9efebe03d72d791f905505afd9208357bdbfa515652d"
+    },
+    {
+      "title": "[공고문]2025년 하반기 익산시 대학(원)생 학자금 이자지원 신청자 접수 공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134883/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:34.104900+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134883/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "33cd6dbd5f7813c2e36264499d0ebd7292c2c3d96172225a2eb817aaf4f20821"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,137 @@
+{
+  "case_id": "107903",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107903/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3OTAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 우양재단 장학생 모집 안내",
+  "list_date": "2025.03.26",
+  "collected_at": "2026-11-23T06:40:40.344564+00:00",
+  "metadata": {
+    "published": "2025.03.26",
+    "modified": "2025.03.26"
+  },
+  "html_sha256": "d7a1a78887dd80a2fb91af7d0246b3a0ecf72d98a6d5a4bef54bfa0f97d82863",
+  "discovered_links": [
+    "https://www.wooyang.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 우양재단 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3OTAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "63c905a1fce362f75529d9c745ed3cdbc02ae98c9d39f84b6908c24618908589"
+    },
+    {
+      "title": "우양재단-강릉여고졸업 장학 공고문 및 신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126396/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:41.344919+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126396/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ad7d20160632235e801e04f50cfcdb10153edd5157cdf824ad84a03fa87d5f8d"
+    },
+    {
+      "title": "우양재단-북평고졸업 장학 공고문 및 신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126397/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:42.397012+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126397/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f7ebbb47ff330cf6557f38ee66ad0633d9e70603e85840015311e35ad7e68df5"
+    },
+    {
+      "title": "우양재단-꿈꾸는 법 장학 공고문 및 신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126398/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:43.455123+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126398/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "22e60ef25f9d94c8d9ade8517cbe958a779a9aca68ca78bc5f4328536657f068"
+    },
+    {
+      "title": "우양재단-자매애 장학 공고문 및 신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126399/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:44.499646+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126399/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "06f6e27c2ddcde72f0da3c615d88dd47649f89af607a1c9ae490d993b395bcc6"
+    },
+    {
+      "title": "우양재단-개인정보동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126400/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:45.548855+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126400/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b0851610d336a47129fc396bbaf93e4d1a13b353457eb2c4d0e83d8c81eec1d8"
+    },
+    {
+      "title": "우양재단-강릉여고졸업 장학.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126401/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:46.613638+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126401/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "141484a5e15221f332be2f770433c83e5f15aeb43d5ff65cef984ac762a09050"
+    },
+    {
+      "title": "우양재단-꿈꾸는법 장학.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126402/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:47.770607+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126402/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "de7dbae8d19c7557e77a4b9f6b03924134b6033171bed14729f86761769af527"
+    },
+    {
+      "title": "우양재단-북평고 졸업 장학.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126403/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:48.923438+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126403/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "902029475964ba6140a19c22a4e2b18366af5122130ffc52abe98c3ad1721326"
+    },
+    {
+      "title": "우양재단-자매애 장학.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126404/download.do",
+      "kind": "attachment",
+      "id": "R0010",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:50.058497+00:00",
+      "local_path": "raw/R0010.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126404/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4433135ba986d3dfb7752770112779ed78ec694862eb96d0652f13ad9abde828"
+    }
+  ],
+  "complete": true
+}

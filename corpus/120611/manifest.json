@@ -1,0 +1,30 @@
+{
+  "case_id": "120611",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120611/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                [글로벌] 국가근로장학생 2026년 하계방학 중 \"계속근로\" 여부 조사",
+  "list_date": "2026.05.20",
+  "collected_at": "2026-11-23T06:15:44.933470+00:00",
+  "metadata": {
+    "published": "2026.05.20",
+    "modified": "2026.05.20"
+  },
+  "html_sha256": "f207ada93176d40b9738f1e8925537847e336c88cdf6d1b63ab9aa8f96821317",
+  "discovered_links": [
+    "https://buly.kr/6tdVEj1",
+    "https://forms.gle/x1vnYY4jMGuabcKaA"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                [글로벌] 국가근로장학생 2026년 하계방학 중 \"계속근로\" 여부 조사",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "14993b1e84b878f6973ad1b5bd052f162640f88e719b7e2caad1c621d6acea4a"
+    }
+  ],
+  "complete": true
+}

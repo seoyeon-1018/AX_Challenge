@@ -1,0 +1,51 @@
+{
+  "case_id": "116370",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116370/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 1학기 국가근로장학금 2차 학생신청 안내",
+  "list_date": "2026.01.13",
+  "collected_at": "2026-11-23T06:23:50.652715+00:00",
+  "metadata": {
+    "published": "2026.01.13",
+    "modified": "2026.01.13"
+  },
+  "html_sha256": "c8a8326cf9d7d601c60752c0e25d30917f1814ae03d8696dd8d821e0cf265626",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 1학기 국가근로장학금 2차 학생신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5435207e502f48235ede53a8402430f05843cfa72784883eb57269b6e2c08315"
+    },
+    {
+      "title": "1. 2026년 1학기 국가근로장학금 2차 학생신청 매뉴얼(홈페이지).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140909/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:51.653023+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140909/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c43b76dd41addf5175a0ef68b8811c9a2f3e3adcc23d2b1ec3ce4fde871344b4"
+    },
+    {
+      "title": "2. 2026년 1학기 국가근로장학금 2차 학생신청 매뉴얼(모바일).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140910/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:53.011393+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140910/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "80864cc3a322d56f7158969e4cfa03586947bb256612a3dfde3e54934b8e8139"
+    }
+  ],
+  "complete": true
+}

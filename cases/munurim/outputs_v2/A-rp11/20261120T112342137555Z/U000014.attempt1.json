@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:27:00.063156789Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"추천인이 추천서를 제출하면 지원자에게 제출 완료 문자 발송\",\n      \"quote\": \"추천인이 추천서를 제출하면 지원자에게 제출 완료 문자 발송\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"추천인이 추천서 작성에 필요한 시간을 고려하여 기본사항 및 학력사항 작성 후, 추천인에게 먼저 추천서를 발송할 것을 권장함\",\n      \"quote\": \"추천인이 추천서 작성에 필요한 시간을 고려하여 기본사항 및 학력사항 작성 후, 추천인에게 먼저 추천서를 발송할 것을 권장함\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_period\",\n      \"raw\": \"(마감 기간) 2026 년 12 월 11 일(금)\",\n      \"quote\": \"(마감 기간) 2026 년 12 월 11 일(금)\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"온라인 지원서 마감과 함께 추천서 제출 마감\",\n      \"quote\": \"온라인 지원서 마감과 함께 추천서 제출 마감\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3078101992,
+  "load_duration": 546742,
+  "prompt_eval_count": 2011,
+  "prompt_eval_cached_count": 1270,
+  "prompt_eval_duration": 109523000,
+  "eval_count": 416,
+  "eval_duration": 2717565000
+}

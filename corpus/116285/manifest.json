@@ -1,0 +1,39 @@
+{
+  "case_id": "116285",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116285/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2Mjg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 (재)은평구민장학재단 지역사회기여장학생 모집 사전 안내",
+  "list_date": "2026.01.09",
+  "collected_at": "2026-11-23T06:24:07.269913+00:00",
+  "metadata": {
+    "published": "2026.01.09",
+    "modified": "2026.01.09"
+  },
+  "html_sha256": "13d073d748fed6ace9f18c7f7f2f08aad019c55e4f352c03226bbc438bc26710",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 (재)은평구민장학재단 지역사회기여장학생 모집 사전 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2Mjg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "638b115c4fe6797143a9910209961da9036ceae72472d954c3f16d4307bbe8fa"
+    },
+    {
+      "title": "은평구민장학재단(지역사회기여장학생)-사전 안내문 (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140801/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:08.270198+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140801/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ec5e4fe7aac88feae9f2b533b31e2a1d6c72d37be84756016e802e9db7b54ef7"
+    }
+  ],
+  "complete": true
+}

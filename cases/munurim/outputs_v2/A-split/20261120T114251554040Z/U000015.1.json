@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:45:59.336158334Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (기타) 편입생의 경우, 전 학교 성적증명서도 병합하여 제출\",\n      \"quote\": \"캠퍼스: (기타) 편입생의 경우, 전 학교 성적증명서도 병합하여 제출\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) 현재 상태\",\n      \"quote\": \"캠퍼스: (예시) 현재 상태\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) 작성 방법\",\n      \"quote\": \"캠퍼스: (예시) 작성 방법\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) 중퇴, 편입없이 재학 중인 경우\",\n      \"quote\": \"캠퍼스: (예시) 중퇴, 편입없이 재학 중인 경우\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) 편입의 경우\",\n      \"quote\": \"캠퍼스: (예시) 편입의 경우\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) 중퇴 후 신규 입학 및 재학 중인 경우\",\n      \"quote\": \"캠퍼스: (예시) 중퇴 후 신규 입학 및 재학 중인 경우\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) 일반 휴학의 경우\",\n      \"quote\": \"캠퍼스: (예시) 일반 휴학의 경우\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) 군휴학 중인 경우\",\n      \"quote\": \"캠퍼스: (예시) 군휴학 중인 경우\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) '추천서(선택)' 요청 안내\",\n      \"quote\": \"캠퍼스: (예시) '추천서(선택)' 요청 안내\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"캠퍼스: (예시) (내용) 기본사항 및 학력사항 입력 후, 추천인에게 추천서 요청 진행\",\n      \"quote\": \"캠퍼스: (예시) (내용) 기본사항 및 학력사항 입력 후, 추천인에게 추천서 요청 진행\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 6538068445,
+  "load_duration": 2397920,
+  "prompt_eval_count": 2946,
+  "prompt_eval_cached_count": 1257,
+  "prompt_eval_duration": 441984000,
+  "eval_count": 926,
+  "eval_duration": 5883753000
+}

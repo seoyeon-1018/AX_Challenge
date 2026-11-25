@@ -1,0 +1,35 @@
+{
+  "id": "msg_011ChMLT5CqRomaT3a1VAMX1",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "{\"facts\":[{\"field\":\"scholarship_name\",\"raw\":\"2025 대학생 청소년 교육지원 장학금\",\"quote\":\"[글로벌] 2025 대학생 청소년 교육지원 장학금 신청 안내\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"campus\",\"raw\":\"[글로벌]\",\"quote\":\"[글로벌]\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_period\",\"raw\":\"2025. 3. 1. (토) ~ 3. 5. (수) 17:30까지 (기한 엄수)\",\"quote\":\"신청기간: 2025. 3. 1. (토) ~ 3. 5. (수) 17:30까지 (기한 엄수)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"가천대 재학생(휴학생, 휴학예정자 불가)\",\"quote\":\"가. 가천대 재학생(휴학생, 휴학예정자 불가)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"elig\"},{\"field\":\"eligibility\",\"raw\":\"직전 학기 성적 C0 이상인 자\",\"quote\":\"나. 직전 학기 성적 C0 이상인 자\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"elig\"},{\"field\":\"eligibility\",\"raw\":\"8학기 이내 재학생( 초과학기생 불가, 5년제일 경우 10학기 이내)\",\"quote\":\"다. 8학기 이내 재학생( 초과학기생 불가, 5년제일 경우 10학기 이내)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"elig\"},{\"field\":\"application_method\",\"raw\":\"한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr -인재육성 - 대학생 청소년 교육지원 장학금 신청- 아래 파일 신청서 작성 후 업로드 (신청서 미제출시 선발에서 제외함)\",\"quote\":\"한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr -인재육성 - 대학생 청소년 교육지원 장학금 신청- 아래 파일 신청서 작성 후 업로드 (신청서 미제출시 선발에서 제외함)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"required_documents\",\"raw\":\"신청자 전원 작성(본인서명 필수)하여 한국장학재단 온라인신청 시 파일 업로드 하여야 함(jpg, pdf파일)\",\"quote\":\"※신청자 전원 작성(본인서명 필수)하여 한국장학재단 온라인신청 시 파일 업로드 하여야 함(jpg, pdf파일)\",\"source_id\":\"R0002\",\"scope\":\"A형\",\"group\":\"\"},{\"field\":\"required_documents\",\"raw\":\"신청자 전원 작성(본인서명 필수)\",\"quote\":\"※ 신청자 전원 작성(본인서명 필수)\",\"source_id\":\"R0003\",\"scope\":\"B형\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"30명\",\"quote\":\"선발인원: 30명\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"2025. 3. 10. (월) 이후 장학 공지란 확인( 탈락 시 개별 연락 취하지 않음)\",\"quote\":\"합격발표: 2025. 3. 10. (월) 이후 장학 공지란 확인( 탈락 시 개별 연락 취하지 않음)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"근로장학금 지급( 시간당 12,430원)\",\"quote\":\"지원사항: 근로장학금 지급( 시간당 12,430원)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"contact\",\"raw\":\"가천ESG센터 (내선5782)\",\"quote\":\"문의사항: 가천ESG센터 (내선5782)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"prerequisite\",\"raw\":\"온라인 사전교육 6차시까지 모두 이수하여야 출근부 작성 가능, 25년도 참여 멘토는 2025. 3. 1.(토)부터 수강 가능\",\"quote\":\"※ 사전교육은6회에걸쳐이루어지며, 6차시까지모두이수하여야출근부작성이가능\",\"source_id\":\"R0004\",\"scope\":\"선발 멘토\",\"group\":\"\"},{\"field\":\"exclusions\",\"raw\":\"휴학생, 대학원생, 조기취업자, 산업체 위탁생, 시간제 등록생, 평생교육시설 등록생은 신청 불가능\",\"quote\":\"※ 휴학생, 대학원생, 조기취업자, 산업체 위탁생, 시간제 등록생, 평생교육시설 등록생은 신청 불가능합니다.\",\"source_id\":\"R0004\",\"scope\":\"전체\",\"group\":\"\"}],\"groups\":[{\"id\":\"elig\",\"logic\":\"all\",\"scope\":\"전체\",\"parent\":\"\"}],\"issues\":[\"공지 본문은 성적 C0 이상으로 안내하나 매뉴얼에는 C0(70점/100점 만점) 이상이며 소속대학 승인 특별추천활동자는 미달이라도 참여 가능하다고 되어 있음\",\"신청서 양식 직전학기 성적은 4.5 만점 평점평균 기재\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 184185,
+    "output_tokens": 1857,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": null,
+    "service_tier": "batch",
+    "speed": "standard"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "case_id": "116363",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116363/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 일본정부(문부과학성) 초청 일한공동 고등교육 유학생 교류사업(학부 1년 코스) 장학생 선발 안내",
+  "list_date": "2026.01.12",
+  "collected_at": "2026-11-23T06:23:54.691927+00:00",
+  "metadata": {
+    "published": "2026.01.12",
+    "modified": "2026.01.12"
+  },
+  "html_sha256": "e323df707b74a533f9e0164848d44e2d5e42cd1c4841e5abc11dae49c4338850",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 일본정부(문부과학성) 초청 일한공동 고등교육 유학생 교류사업(학부 1년 코스) 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f4e7e33e0ff9856ef9d3f50ab7005a8d8413a92948f57000d4a7fe731c7714af"
+    },
+    {
+      "title": "[붙임 1] 2026년도 일한공동 고등교육 유학생교류사업 모집요강(학부 1년 코스) 일본어.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140899/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:55.692134+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140899/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d8eecc6739d4e88663738d6ad681d731933cc4ec6b6a5b289063bedba86c01c1"
+    },
+    {
+      "title": "[붙임 2] 2026년도 일본정부(문부과학성) 장학금 유학생 응모 절차 및 선발 일정(학부 1년 코스).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140900/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:56.822935+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140900/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "10b5a2812058ff7f1609a93aab23764ff4aa462dac690b24d41c7b01f9f10ef8"
+    },
+    {
+      "title": "[붙임 3] 2026년도 국비유학 추천양식(학부1년 코스).docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140901/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:57.966041+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140901/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4482a4c1d2f0c152664e788a3ea02c26e4802ac4be03f30515b02dcf16f318b9"
+    },
+    {
+      "title": "[붙임 4] 2026년도 추천자 리스트(학부 1년 코스).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140902/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:59.023866+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140902/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e5e8fa9bf003e34c6d788fbdd8121f39a8f66137cce021bc4e42ba78959db44c"
+    },
+    {
+      "title": "[붙임 5] 2026년도 일한공동 고등교육 유학생교류사업 학부 1년 코스 모집요강 한국어 가번역본(기관 참고용).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140903/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:00.104945+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140903/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "89823c2b61d9c5f0be4c3b9bffa09bd5a856ec4c69da8695e1ca2c9a8f1339fd"
+    },
+    {
+      "title": "[본문] 2026년도 일본정부(문부과학성) 초청 일한공동 고등교육 유학생 교류사업(학부 1년 코스) 장학생 선발 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140904/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:01.308881+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140904/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "46309faa0fde8a49605a22edb931255de03c3e6b39979c935caf1fc329a21475"
+    }
+  ],
+  "complete": true
+}

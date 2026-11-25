@@ -1,0 +1,27 @@
+{
+  "case_id": "107786",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107786/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3Nzg2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                학기초과생 국가장학금 및 학자금대출 관련 안내",
+  "list_date": "2025.03.21",
+  "collected_at": "2026-11-23T06:41:28.041842+00:00",
+  "metadata": {
+    "published": "2025.03.21",
+    "modified": "2025.08.22"
+  },
+  "html_sha256": "9bf6e36e72abfdcd508fd230e407add048ebccce453170563d303ec92c4fe152",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                학기초과생 국가장학금 및 학자금대출 관련 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3Nzg2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "584be1caff727a2f40aa5641557ba81a1b3a05de55d583a6d4ca33475483bd9f"
+    }
+  ],
+  "complete": true
+}

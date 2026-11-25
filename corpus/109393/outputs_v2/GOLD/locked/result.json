@@ -1,0 +1,131 @@
+{
+ "case_id": "109393",
+ "tag": "GOLD",
+ "facts": [
+  {
+   "field": "eligibility",
+   "raw": "본교 교환학생 제도로 2026 봄학기부터 두 학기 이상 미국 대학교 파견을 희망하는 첨단분야 유관 이공계 학부생",
+   "quote": "본교의 교환학생 제도를 활용하여 2026 봄학기부터 두 학기 이상 미국 대학교로",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E1",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "대한민국 국적",
+   "quote": "대한민국 국적이며",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E2",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "4년제 국내 정규대학에 재학 중인 학부생",
+   "quote": "4년제 국내 정규대학에 재학 중인 학부생으로",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E3",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "이공계열 전공자 (복수·부전공 등이 이공계이고 해당 전공으로 파견 가는 경우도 가능)",
+   "quote": "복수, 부전공 등이 이공계이며 해당 전공으로",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E4",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "본교에서 美대학 교환학생 파견 자격 취득이 가능한 자 (2026 봄~가을학기 재학 등록, 韓-美 대학 간 교류협정, 파견교 정규학기·전공과목 1개 이상 이수 및 학점인정)",
+   "quote": "본교에서 美대학으로 교환학생 파견 자격 취득이 가능한 자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E5",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "총 평점 3.00/4.5 만점(2.87/4.3 만점) 이상 (2025년 1학기 포함 유지)",
+   "quote": "총 평점이 3.00/4.5 만점(2.87/4.3 만점) 이상인 자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E6",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "공인영어성적(TOEFL, TOEIC, IELTS, TOEIC-S/OPIC 등) 소지자 (최저 점수 제한 없음, 서류 심사 반영)",
+   "quote": "공인영어성적 소지자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E7",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "인문, 상경계 등 이공계 학적의 학부생이 아닌 경우 제외",
+   "quote": "인문, 상경계 등 이공계 학적의 학부생이 아닌 경우",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X1",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "대학원생 제외",
+   "quote": "대학원생, 외국인(이중국적, 외국 국적 등)",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X2",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "외국인(이중국적, 외국 국적 등) 제외",
+   "quote": "대학원생, 외국인(이중국적, 외국 국적 등)",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X3",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "현재 해외 대학에 이미 파견되어 수학 중인 자 제외",
+   "quote": "현재 해외 대학에 이미 파견되어 수학 중인 자",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X4",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "해외여행에 결격사유가 있는 사람 등 제외",
+   "quote": "해외여행에 결격사유가 있는 사람 등",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X5",
+   "tier": "2"
+  },
+  {
+   "field": "application_period",
+   "raw": "지원기간 ~ 5.9(금) (기간연장), 대학 국제교류지원팀 이메일 제출",
+   "quote": "~ 5. 9.(금) (기간연장)",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D1",
+   "tier": "1"
+  }
+ ],
+ "groups": [
+  {
+   "id": "G1",
+   "logic": "all",
+   "parent": "",
+   "scope": ""
+  }
+ ]
+}

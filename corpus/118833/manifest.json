@@ -1,0 +1,53 @@
+{
+  "case_id": "118833",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118833/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4ODMzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                울산광역시 남구 『우듬지 인재키움』 장학생 모집기간 안내(연장)",
+  "list_date": "2026.03.27",
+  "collected_at": "2026-11-23T06:18:45.395535+00:00",
+  "metadata": {
+    "published": "2026.03.27",
+    "modified": "2026.03.27"
+  },
+  "html_sha256": "99a9e39d92b544423065a582b14c2d9833ce833046b608e181f7b593d3d6fbbc",
+  "discovered_links": [
+    "https://www.unsf.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                울산광역시 남구 『우듬지 인재키움』 장학생 모집기간 안내(연장)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4ODMzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "69203631bd18263fe55ace7b0a6db2ed072d07a862f95de2d96618063075105e"
+    },
+    {
+      "title": "울산광역시 남구-장학생모집-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144826/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:46.395794+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144826/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5bce680682c5255eeeab3c3513a3a6771c8cffd792b87d1d3658b809ddcff43f"
+    },
+    {
+      "title": "울산광역시 남구-(공고문)우듬지 인재 키움 사업 장학생 모집 공고_재공고 (1).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144827/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:47.607410+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144827/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "78da477aeaa6c4e287d5d18ebaf965c031ceb43885dd4844898e4ba0d28555b7"
+    }
+  ],
+  "complete": true
+}

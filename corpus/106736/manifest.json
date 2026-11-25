@@ -1,0 +1,27 @@
+{
+  "case_id": "106736",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106736/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NzM2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 주거안정장학금 관련 우선지원 및 지급 기준 관련 안내",
+  "list_date": "2025.02.26",
+  "collected_at": "2026-11-23T06:43:47.307023+00:00",
+  "metadata": {
+    "published": "2025.02.26",
+    "modified": "2025.02.26"
+  },
+  "html_sha256": "6afb6570c01e4bf9d904931375ab19a2d0dc3204d665adfd99c703d93a29d92a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 주거안정장학금 관련 우선지원 및 지급 기준 관련 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NzM2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "df24e4ab75502b6808b97eb8e993a645fa7bf809006a880f2a91ad7533546a67"
+    }
+  ],
+  "complete": true
+}

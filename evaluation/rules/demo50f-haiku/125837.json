@@ -1,0 +1,106 @@
+{
+ "case": "125837",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "대학교 재학 대학생 (사이버대학교 불가)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "사이버대학교"
+   ],
+   "subject": "본인",
+   "basis": "사이버대학교 불가",
+   "alt_set": "",
+   "question": "사이버대학교에 재학 중인가요?"
+  },
+  {
+   "fact_index": 4,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [
+    "기존 선발 학생"
+   ],
+   "subject": "본인",
+   "basis": "기존 선발 학생 지원 불가 (중/고등학생 선정 학생 제외)",
+   "alt_set": "",
+   "question": "이 장학사업에서 기존에 선발된 적이 있나요?"
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "휴학생 지원 불가",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "5"
+   ],
+   "subject": "본인",
+   "basis": "학자금 지원구간 5구간 이내",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "중위소득 100% 이하"
+   ],
+   "subject": "본인",
+   "basis": "한국장학재단 학자금 지원구간 경계값",
+   "alt_set": "",
+   "question": "중위소득 100% 이하에 해당하나요?"
+  },
+  {
+   "fact_index": 15,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-08 17:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 제출처 원문 미확인",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 6의 '복지자격, 1~5구간' 부분은 복지자격의 구체적 항목이 원문에 없어 조건으로 만들지 않았다.",
+  "fact 35는 학자금 지원구간 통지서 제출자에 한정된 안내 문장이라 별도 조건으로 만들지 않았다.",
+  "fact 13(사업목적 외 사용 우려 시 선발 제외)은 학생 정보로 계산할 수 없는 판단 기준이라 조건에서 제외했다.",
+  "fact 15의 접수 시작일(2026-09-01 10:00)은 마감이 아니므로 조건에 넣지 않았다.",
+  "fact 4의 괄호 문구(중/고등학생 선정 학생 제외)는 기존 선발 학생의 범위를 한정하는 설명으로 보고 별도 조건을 만들지 않았다."
+ ]
+}

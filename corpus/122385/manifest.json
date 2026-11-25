@@ -1,0 +1,51 @@
+{
+  "case_id": "122385",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122385/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMzg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 화성시인재육성재단「소상공인 장학금」 안내",
+  "list_date": "2026.07.24",
+  "collected_at": "2026-11-23T06:12:21.429593+00:00",
+  "metadata": {
+    "published": "2026.07.24",
+    "modified": "2026.07.24"
+  },
+  "html_sha256": "7eb9f7dbb0e5b0920e22a21ac9965d83011e9c90126724a9e9f62d5fb14bdf99",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 화성시인재육성재단「소상공인 장학금」 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMzg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7c39f8deaa37aa9be2fec9b642a2224a0c56742d4b647a6061e9cfe5f6051d26"
+    },
+    {
+      "title": "화성시인재육성재단(소상공인장학금)-모집 포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151487/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:22.429853+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151487/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "17a0cd01578fc06562f426a933e9e3381a41e37b39926630a754f1b13d4b1a15"
+    },
+    {
+      "title": "화성시인재육성재단(소상공인장학금)-장학생 선발 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151488/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:23.576019+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151488/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "a5bb5f6e99f80357f26302c6d77ca3d5692b1563b72f9381166abe474ea24da3"
+    }
+  ],
+  "complete": true
+}

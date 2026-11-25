@@ -1,0 +1,27 @@
+{
+  "case_id": "106591",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106591/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 전액장학생 (고지서상 실납입금액 0원 학생) 등록 안내",
+  "list_date": "2025.02.21",
+  "collected_at": "2026-11-23T06:44:05.683193+00:00",
+  "metadata": {
+    "published": "2025.02.21",
+    "modified": "2025.02.21"
+  },
+  "html_sha256": "25096c7084c69971f2e43e8f29b59cf4481a8e52b0bacf4ff9a31daff3794543",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 전액장학생 (고지서상 실납입금액 0원 학생) 등록 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "13ee617f97e1bd819a4f5874a60a79720ffe4a359c27be98d63e3031424399ea"
+    }
+  ],
+  "complete": true
+}

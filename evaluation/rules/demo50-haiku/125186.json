@@ -1,0 +1,272 @@
+{
+ "case": "125186",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-22 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "포항시"
+   ],
+   "subject": "본인",
+   "basis": "선발 공고일 기준 1년 이상 계속 주민등록",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "포항시"
+   ],
+   "subject": "보호자",
+   "basis": "선발 공고일 기준 1년 이상 계속 주민등록",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2026-2학기 한국장학재단 학자금 지원구간 통지서 발급",
+   "alt_set": "",
+   "question": "한국장학재단 학자금 지원구간 통지서(2026-2학기)를 발급받았나요?"
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "대학교 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 20,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "전문대학교 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 22,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "포항시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상 계속 주민등록, 선발 공고일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 23,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "포항시·연접 지역 대학교(선린대학교, 위덕대학교, 포스텍, 포항대학교, 한동대학교)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2024년 8월 25일 이후 4년제 대학 주최 전국 규모 실기 대회 3위 이내 입상",
+   "alt_set": "",
+   "question": "2024년 8월 25일 이후 개최된 4년제 대학 주최 전국 규모 실기 대회에서 3위 이내 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 26,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "언론사 및 관련 협회 주최(주관) 전국 규모 실기대회 3위 이내 입상(미술 공모전 입상 제외)",
+   "alt_set": "",
+   "question": "언론사 및 관련 협회 주최(주관) 전국 규모 실기대회에서 3위 이내 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 27,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2024년 8월 25일 이후 도 단위 이상 기관 주관 전국대회 또는 도 대회 3위 이내 입상",
+   "alt_set": "",
+   "question": "2024년 8월 25일 이후 도 단위 이상 기관이 주관한 전국대회 또는 도 대회에서 3위 이내 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 29,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "장애"
+   ],
+   "subject": "본인",
+   "basis": "장애 정도가 심한 경우",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 31,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2024년 8월 25일 이후 도 단위 이상 기관 주관 전국대회 또는 도 대회 3위 이내 입상",
+   "alt_set": "",
+   "question": "2024년 8월 25일 이후 도 단위 이상 기관이 주관한 전국대회 또는 도 대회에서 3위 이내 입상한 체육 특기가 있나요?"
+  },
+  {
+   "fact_index": 32,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "공고일 현재 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 33,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "각종 학자금(기관, 기업체) 등록금 전액 수혜",
+   "alt_set": "",
+   "question": "다른 학자금(기관·기업체)으로 등록금 전액을 받고 있나요?"
+  },
+  {
+   "fact_index": 34,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "당해학기 등록금 면제",
+   "alt_set": "",
+   "question": "당해학기 등록금 면제를 받았나요?"
+  },
+  {
+   "fact_index": 34,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "당해학기 본인 부담금 50만원 미만",
+   "alt_set": "",
+   "question": "당해학기 본인 부담금이 50만원 미만인가요?"
+  },
+  {
+   "fact_index": 35,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "서울 포항학사 입사",
+   "alt_set": "",
+   "question": "서울 포항학사에 입사해 있나요?"
+  },
+  {
+   "fact_index": 36,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "학점은행제 또는 직업학교 재학",
+   "alt_set": "",
+   "question": "학점은행제 또는 직업학교에 재학 중인가요?"
+  }
+ ],
+ "notes": [
+  "fact 3의 제출처(학교 내부, 재단·기관 등)가 입력에 없어 학교 내부로 임시 표기했으니 확인이 필요하다.",
+  "fact 18은 소득구간 숫자가 아니라 통지서 발급 여부이므로 기타 질문으로 두었다.",
+  "fact 19·20은 대학교와 전문대학의 구분을 scope로만 표현되어 있어 학적 재학만 조건화했다.",
+  "fact 24는 학교 목록과 포항시 연접 지역 조건을 학적 재학과 함께 basis에만 적었다.",
+  "fact 25·26·27·31은 입상 실적이라 학적·거주지 등 기존 attr에 맞지 않아 기타 질문으로 두었다. 미술 분야 공모전 제외 등 세부 단서는 question에 반영하지 않았다.",
+  "fact 32의 퇴학 등 징계 처분은 학적 목록에 없어 휴학만 조건화했다.",
+  "fact 33·34·35·36의 제외 조건은 해당하면 제외되는 방향 그대로 적었다.",
+  "fact 29 곰두리장학금은 장애 정도가 심한 학생이므로 특수사정 장애로 조건화했다.",
+  "g_household, g_bonus, g_docs 묶음에 해당하는 fact가 입력에 없어 조건을 만들지 않았다."
+ ]
+}

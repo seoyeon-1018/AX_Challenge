@@ -1,0 +1,51 @@
+{
+  "case_id": "107605",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107605/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NjA1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 (재)달서인재육성장학재단 진학장학생 선발 안내",
+  "list_date": "2025.03.17",
+  "collected_at": "2026-11-23T06:41:43.374323+00:00",
+  "metadata": {
+    "published": "2025.03.17",
+    "modified": "2025.03.17"
+  },
+  "html_sha256": "3ce809f7c2650f1b8576fff3a1731e827b48a8bbdd9c4765dd3eb21668995b0e",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 (재)달서인재육성장학재단 진학장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NjA1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1e1670f7db2e78e3197a850888cd348e136a303e13ac3cde48736f53a6878626"
+    },
+    {
+      "title": "대구광역시 달서구(달서인재육성장학재단)-신청서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125821/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:44.374609+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125821/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3b69ba1b94509a08fc4989b41ec860dd583b0cd2e17229bd086d2088e1959dd8"
+    },
+    {
+      "title": "대구광역시 달서구(달서인재육성장학재단)-선발계획 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125822/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:45.427521+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125822/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "46e3df1f1124537051195a0899d60db72d591603600dddb555d5a51f6229abbc"
+    }
+  ],
+  "complete": true
+}

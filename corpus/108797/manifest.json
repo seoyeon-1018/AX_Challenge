@@ -1,0 +1,41 @@
+{
+  "case_id": "108797",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108797/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4Nzk3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 제주특별자치도 학자금 대출 신용회복 지원 홍보",
+  "list_date": "2025.04.17",
+  "collected_at": "2026-11-23T06:36:28.605976+00:00",
+  "metadata": {
+    "published": "2025.04.17",
+    "modified": "2025.04.17"
+  },
+  "html_sha256": "72cd32c9e6d36aec41ccb268531acbd0c7d29795a0c59bd030c2140c07eef89e",
+  "discovered_links": [
+    "https://www.gov.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 제주특별자치도 학자금 대출 신용회복 지원 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4Nzk3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "31c7c02be569b4f1167715cff42695936cab01f3889d80399a8ff0ae5df31c7c"
+    },
+    {
+      "title": "2025 학자금대출신용회복_웹포스터 700x1000 최종.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127855/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:29.606270+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127855/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "dcfc616fafc4f506126ea5f4aad442d5ca073539294733e49c43af296bc0f9ca"
+    }
+  ],
+  "complete": true
+}

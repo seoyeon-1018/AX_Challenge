@@ -1,0 +1,265 @@
+{
+ "case": "126358",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 5,
+   "kind": "마감",
+   "attr": "마감",
+   "op": ">=",
+   "values": [
+    "2026-10-22 09:00"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-12 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "국내 4년제 대학교 또는 전문대학교에 재학 중인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "본인이 다니는 학교가 전공대, 대학원대, 원격대(방송통신대, 사이버대 등), 기능대, 평생교육원에 해당하나요?"
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "편입생"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "잔여학기",
+   "op": ">=",
+   "values": [
+    "1"
+   ],
+   "subject": "해당없음",
+   "basis": "신청 시작일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "2023년 이후(프로그램 수료일 기준) 고립·은둔 지원 프로그램을 수료했나요?"
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "제출한 증빙 서류의 프로그램 주요 활동 내용에 고립·은둔 지원 관련 목적 및 활동이 명시되어 있나요?"
+  },
+  {
+   "fact_index": 20,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "수료한 프로그램이 단순 취미·문화 등 고립·은둔 지원을 주된 목적으로 하지 않는 프로그램인가요?"
+  },
+  {
+   "fact_index": 21,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "본인 소속 학교(본교 또는 캠퍼스) 소재지 기준",
+   "alt_set": "",
+   "question": "본인 소속 학교(본교 또는 캠퍼스)가 지방에 있나요?"
+  },
+  {
+   "fact_index": 23,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "본인 소속 학교(본교 또는 캠퍼스) 소재지 기준",
+   "alt_set": "",
+   "question": "본인 소속 학교(본교 또는 캠퍼스)가 서울·인천·경기도에 있나요?"
+  },
+  {
+   "fact_index": 24,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "편입생"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "자격",
+   "attr": "잔여학기",
+   "op": ">=",
+   "values": [
+    "1"
+   ],
+   "subject": "해당없음",
+   "basis": "신청 시작일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 26,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "농업 관련 학과",
+    "수산업 관련 학과",
+    "축산업 관련 학과",
+    "산림업 관련 학과"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 28,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "해당 전공이 복수전공 또는 부전공인가요?"
+  },
+  {
+   "fact_index": 29,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "재외국민 특별전형으로 입학했고 입학 정보를 미입력하여 국외 소득·재산을 미신고했나요?"
+  }
+ ],
+ "notes": [
+  "fact 5: 신청기간 마감일 제외 문구의 의미가 불명확하므로 마감 시각 판단 시 확인이 필요하다. 제출처가 원문에 명시되지 않아 basis는 재단·기관으로 두었다.",
+  "fact 15: 자격 ②의 내용이 facts에 없고 fact 18로 분리되어 있다.",
+  "fact 18: 원문의 '2023년*' 각주 내용은 확인되지 않았다.",
+  "fact 22: 지역 구분 기준(본인 소속 학교 소재지)은 조건이 아니라 해석 규칙이므로 notes에 두고, 조건 14·15에 반영했다.",
+  "fact 24: '신·편입생 제외'는 fact 16과 중복이고, 잔여학기 문구는 fact 25와 중복이라 조건을 만들지 않았다.",
+  "fact 27: 최종 전공 적합성 판단 주체에 대한 안내 문장이라 조건으로 만들지 않았다.",
+  "fact 29: 기초생활수급자 및 차상위계층으로 확인되어 소득재산조사 없이 지원구간이 확정된 경우는 예외로 원문에 명시되어 있으나, 예외 조건은 별도로 만들지 않았다.",
+  "groups G3·G4: 목록형 묶음으로 별도 조건을 만들지 않았다."
+ ]
+}

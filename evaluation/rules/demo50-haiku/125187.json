@@ -1,0 +1,187 @@
+{
+ "case": "125187",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "보호자",
+   "basis": "1년 이상 거주, 공고일 현재 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상 거주, 공고일 현재 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "총장, 학장 또는 학과장의 추천을 받았나요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "보호자",
+   "basis": "1년 이상 거주, 공고일 현재 기준",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "경주시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상 거주, 공고일 현재 기준",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 13,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "2025.09.01. ~ 공고일 현재 기간 중 도 단위 이상 규모 대회에서 3위 이내 수상(입상)한 실적이 있나요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "총장, 학장 또는 학과장의 추천을 받았나요?"
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "체육분야 장학생 대상",
+   "alt_set": "",
+   "question": "경주시 체육회장의 추천을 받았나요?"
+  },
+  {
+   "fact_index": 19,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 20,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "휴학예정"
+   ],
+   "subject": "해당없음",
+   "basis": "공고일 현재 기준",
+   "alt_set": "a3",
+   "question": ""
+  },
+  {
+   "fact_index": 20,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "공고일 현재 기준, 추후 확인 시 지급정지",
+   "alt_set": "a3",
+   "question": "공고일 현재 정학, 퇴학 등 징계처분을 받은 상태인가요?"
+  },
+  {
+   "fact_index": 33,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-23 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 온라인 접수",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 8(1세대 1인 신청)은 신청 횟수 제한이라 학생 정보로 계산할 수 없어 조건으로 만들지 않음",
+  "fact 10의 직전학기 평점 기준은 만점 기준이 원문에 없어 basis를 비워 둠",
+  "fact 19·20의 지급정지 안내 문장은 조건이 아닌 설명으로 제외하고 제외 조건만 반영함",
+  "groups의 G_bonus, G_doc_gen, G_doc_spec은 가산점·서류 안내라 조건으로 만들지 않음"
+ ]
+}

@@ -1,0 +1,496 @@
+{
+  "case_id": "118385",
+  "config": "F",
+  "tag": "F-medium-eval",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01SNPXi2amviD3mXbDopBJR3",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 2,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2026학년도 새얼문화재단 장학생",
+      "quote": "(재공고)2026학년도 새얼문화재단 장학생 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "재단법인 새얼문화재단",
+      "quote": "재단법인 새얼문화재단의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026학년도",
+      "quote": "2026학년도 새얼장학생 선발을 안내하오니",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "품행이 단정하고 학교생활에 모범이 되는 학생",
+      "quote": "- 품행이 단정하고 학교생활에 모범이 되는 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026-1학기 재학생 중 학업 석차 상위 25% 이내",
+      "quote": "2026-1학기 재학생 중 학업 석차 상위 25% 이내",
+      "source_id": "R0001",
+      "scope": "2026-1학기 재학생",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "2026학년도 신·편입생 불가",
+      "quote": "(2026학년도 신·편입생 불가)",
+      "source_id": "R0001",
+      "scope": "2026학년도 신·편입생",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "중위소득 100% 이하",
+      "quote": "- 중위소득 100% 이하",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "연간 4,000,000원(등록금 범위 내 장학금)",
+      "quote": "연간 4,000,000원(등록금 범위 내 장학금)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "등록금 범위 내에서 타 장학금과 중복 수혜 가능",
+      "quote": "※ 등록금 범위 내에서 타 장학금과 중복 수혜 가능",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "유사한 장학금을 받고 있음이 판명될 경우 장학금지급 중지",
+      "quote": "유사한 장학금(학교, 회사, 동문, 친목회, 단체 및 공무원자녀와 생활보호대상자로 학비를 전액 지원받거나 또는 일부 면제 받는것도 포함)을 받고 있음이 판명될 경우에는 장학금지급을 중지합니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "selection",
+      "raw": "학교 추천인원 1명",
+      "quote": "4. 학교 추천인원: 1명",
+      "source_id": "R0001",
+      "scope": "학교 추천",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "전체 학기 성적순, 직전 학기 성적순(동점자 발생 시)으로 최종 선발",
+      "quote": "- 전체 학기 성적순 - 직전 학기 성적순(동점자 발생 시)으로 최종 선발 예정",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026.03.16.(월) 17:00 까지",
+      "quote": "5. 신청기한: 2026.03.16.(월) 17:00 까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026. 3. 16 ~ 3. 18",
+      "quote": "신청기간 : 2026. 3. 16 ~ 3. 18",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "application_method",
+      "raw": "글로벌캠퍼스 장학복지팀 제출(학생서비스센터 내)",
+      "quote": "- 글로벌캠퍼스: 장학복지팀 제출(학생서비스센터 내)",
+      "source_id": "R0001",
+      "scope": "글로벌캠퍼스",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "메디컬캠퍼스 학생복지팀 제출(의과학대학 1층)",
+      "quote": "- 메디컬캠퍼스: 학생복지팀 제출(의과학대학 1층)",
+      "source_id": "R0001",
+      "scope": "메디컬캠퍼스",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "재단사무국 접수",
+      "quote": "접 수 처 : 재단사무국(인천 중구 서혜대로 366, 정석빌딩 신관 803호(신흥동3가))",
+      "source_id": "R0004",
+      "scope": "첨부 기준 접수처",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "application_method",
+      "raw": "각 서류 원본 제출 필수, 서류 미비 시 심사 제외",
+      "quote": "각 서류 원본 제출 필수, 서류 미비 시 심사 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "학교확인란 학교장 직인 날인 필수",
+      "quote": "지원서의 학교확인란에 학교장인은 반드시 직인으로 날인하여야 합니다.",
+      "source_id": "R0004",
+      "scope": "지원서 학교확인란",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "application_method",
+      "raw": "학교장 날인은 학생복지처에서 시행",
+      "quote": "※ 양식 내 학교장 날인은 학생복지처에서 시행하므로 이 외 사항만 작성",
+      "source_id": "R0001",
+      "scope": "장학금 지급 원서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "제출한 서류는 반환하지 않음",
+      "quote": "본 재단에 제출한 서류는 일체 반환치 않습니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금 지급 원서",
+      "quote": "장학금 지급 원서 및 장학생 추천서(붙임 1,2)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서(석차 표기 필수)",
+      "quote": "- 성적증명서(석차 표기 필수)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "학업성적증명서는 前학년말성적 기준이며 소속 학교장 발행",
+      "quote": "학업성적증명서(前학년말성적. 소속 학교장 발행)",
+      "source_id": "R0004",
+      "scope": "학업성적증명서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "required_documents",
+      "raw": "주민등록등본",
+      "quote": "- 주민등록등본",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "반명함판 사진 2장(원서 부착용 1장, 여유분 1장)",
+      "quote": "- 반명함판 사진 2장 (원서 부착용 1장, 여유분 1장)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "건강보험 납입확인서(최근 3개월)",
+      "quote": "- 건강보험 납입확인서(최근 3개월)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "장학생 추천서(학과장)",
+      "quote": "2. 장학생 추천서(학과장) 1부.",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "새얼문화재단 032)885-3611~4",
+      "quote": "- 문의: 새얼문화재단 032)885-3611~4",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 2,
+    "facts_in_groups": 9,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "본문 신청기한(2026.03.16. 17:00)과 첨부 신청기간(2026.3.16~3.18)이 다르며, 본문에 첨부와 내용이 상이하면 본문을 우선한다고 적혀 있음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "제출처가 본문의 캠퍼스별 제출처(글로벌캠퍼스, 메디컬캠퍼스)와 첨부의 재단사무국 접수처로 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "중복수혜는 본문에서는 등록금 범위 내 타 장학금과 중복 가능이라고 적혀 있으나 첨부에서는 유사 장학금 수혜가 판명되면 지급을 중지한다고 적혀 있어 상충함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "성적증명서는 본문에서 석차 표기 필수로 적혀 있고 첨부에서는 前학년말성적, 소속 학교장 발행으로 적혀 있어 발행 기준이 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "중위소득 100% 기준 금액은 첨부 건강보험료 소득판정기준표 이미지의 가구원수별 표에 있어 텍스트로 추출하지 않았으며 해당 표는 직접 확인이 필요함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 이미지의 일부 문구(유사한 장학금 괄호 안 내용 등)는 흐리거나 밑줄로 가려져 읽기 어려움"
+    },
+    {
+      "request_id": "whole",
+      "issue": "외부 페이지(notice_url)에서 최신 공고 내용과 첨부 파일을 확인해야 함"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 9733,
+        "output_tokens": 13253,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.0038
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 9733,
+    "output_tokens": 13253,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0038,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 30,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:20:57.709609+00:00"
+}

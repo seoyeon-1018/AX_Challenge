@@ -1,0 +1,99 @@
+{
+  "case_id": "115506",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115506/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NTA2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                '2026년 협성문화재단 신규 협성장학생' 선발계획 안내",
+  "list_date": "2025.12.05",
+  "collected_at": "2026-11-23T06:25:40.495667+00:00",
+  "metadata": {
+    "published": "2025.12.05",
+    "modified": "2025.12.05"
+  },
+  "html_sha256": "a774bcbeecf9e04a4089a6103bf14befdb58cbf315c48dc14da67a1fc6d1b1d6",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                '2026년 협성문화재단 신규 협성장학생' 선발계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NTA2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "54483c54af9e7ba3c5d7ad1b362ce4888e535f8b4fc9b59233dde6075f675a9e"
+    },
+    {
+      "title": "협성문화재단-추천서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139378/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:41.495956+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139378/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a8fa1ebbab96595c2180d8396047a743d7b6c35cb428e53d009bb71365c2ed99"
+    },
+    {
+      "title": "협성문화재단=어떻게 생각하시나요.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139379/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:42.565909+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139379/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c5d0336fd61c7c1cca3014bb8ea8b0d95c243a5a8225a676c01cc5842ad8693d"
+    },
+    {
+      "title": "협성문화재단-자기소개서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139380/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:43.609352+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139380/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6756606e8968c9d6082276da26b99fb443c9eafc06bc04df08f176c05eca4097"
+    },
+    {
+      "title": "협성문화재단-지원서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139381/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:44.666658+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139381/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7047cd383639fa5f02965ac28854ba3862e2f8ee4cc08b0e5a4a0067d1896f87"
+    },
+    {
+      "title": "협성문화재단-2026 건설근로자 자녀 대학생 신규 협성장학생 선발계획안.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139382/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:45.722062+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139382/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "43e109938836099ae018de52c442d6e6ea894066e9e7729801dd287af96e504e"
+    },
+    {
+      "title": "협성문화재단-2026 부산울산경남지역 고교 출신 신규 협성장학생 선발계획안.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139383/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:46.817135+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139383/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c908f852bb858d4b700c5d2ced0b4f1bfecf3b8b232da15dc2d58a804d8dd141"
+    }
+  ],
+  "complete": true
+}

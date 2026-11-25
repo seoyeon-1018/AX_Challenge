@@ -1,0 +1,89 @@
+{
+  "case_id": "118488",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118488/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4NDg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 상반기 서울장학재단 서울인재대학장학생 선발 안내",
+  "list_date": "2026.03.17",
+  "collected_at": "2026-11-23T06:19:24.354360+00:00",
+  "metadata": {
+    "published": "2026.03.17",
+    "modified": "2026.03.17"
+  },
+  "html_sha256": "966787ae9aa5f26506bcd41c83ea9b4ccb3e8cd242ef9d1e45b585cecc368d00",
+  "discovered_links": [
+    "https://www.hissf.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 상반기 서울장학재단 서울인재대학장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4NDg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0df35bcf05513d841f98537fc2693bfa240a589b8cc69b1e2c0f7ba65b172eab"
+    },
+    {
+      "title": "서울장학재단(서울인재대학장학생)-선발 공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144300/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:25.354622+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144300/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6240adcc50b24c7e19d098f59dfde53b4910dae074bf65ff65ce8923c0b7d52e"
+    },
+    {
+      "title": "서울장학재단(서울인재대학장학생)-신청방법 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144301/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:26.433798+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144301/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "17624211c3dabf6ac8d3e333e849b437d6c71d4093d6878373cd478694406ff2"
+    },
+    {
+      "title": "서울장학재단(서울인재대학장학생)-자가 체크리스트.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144302/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:27.604210+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144302/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c47eb55f55c1b5be15dd4875606fd48856da598c6248408bd42d5208bcced9f3"
+    },
+    {
+      "title": "서울장학재단(서울인재대학장학생)-자기소개서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144303/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:28.649025+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144303/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4759326c72a821007048948d43492c675957c508cc8f267f0371c2270e47292b"
+    },
+    {
+      "title": "서울장학재단(서울인재대학장학생)-홍보 안내문.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144304/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:29.695677+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144304/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "12ab40a5b025a8e1a769fc0a5d85fefe3ab5cec8a0247b500c1b6664bc32e2ec"
+    }
+  ],
+  "complete": true
+}

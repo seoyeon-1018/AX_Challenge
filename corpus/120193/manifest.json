@@ -1,0 +1,63 @@
+{
+  "case_id": "120193",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120193/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwMTkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2027 이스라엘 정부초청 장학생 선발 안내",
+  "list_date": "2026.05.07",
+  "collected_at": "2026-11-23T06:16:05.646561+00:00",
+  "metadata": {
+    "published": "2026.05.07",
+    "modified": "2026.05.07"
+  },
+  "html_sha256": "7f330ea87ad15347fa912596cc48a177d6b43bf76d456d5cccd28d94c86d6912",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2027 이스라엘 정부초청 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwMTkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "71a6a53ea05f93f37dd018c96cf726d1fba586a0267813529c56385c06aa7907"
+    },
+    {
+      "title": "2026-2027 이스라엘 정부장학금 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147137/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:06.646852+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147137/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e9e56a76f8609a4802a2f0cd18723b330c96ed8ea4ee04853363fa7cf72ead92"
+    },
+    {
+      "title": "지원서 양식.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147138/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:07.764138+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147138/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5074d3192281215d70691f6af0bf3b3baddc9ade2fc1cb6af549303711c6b02f"
+    },
+    {
+      "title": "[본문] 2026-2027 이스라엘 정부초청 장학생 선발 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147139/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:08.855957+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147139/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "032c88ea2e2273bc612729d5fa7dd2c087865565052be880c14607dfc6d016f7"
+    }
+  ],
+  "complete": true
+}

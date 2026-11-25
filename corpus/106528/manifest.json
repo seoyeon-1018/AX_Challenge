@@ -1,0 +1,51 @@
+{
+  "case_id": "106528",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106528/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 통영시 대학생 등록금 전액 지원사업 안내",
+  "list_date": "2025.02.19",
+  "collected_at": "2026-11-23T06:44:19.300248+00:00",
+  "metadata": {
+    "published": "2025.02.19",
+    "modified": "2025.02.19"
+  },
+  "html_sha256": "d05fa765699ec9cdb0ab24a4f4c55d13b02bbe0193cfa92e301d494468015914",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 통영시 대학생 등록금 전액 지원사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a5125f184f654e0b6b186e99f6cd31343647263db6d8fcf3b0564d1e140835d9"
+    },
+    {
+      "title": "통영시지속가능발전교육재단-안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124420/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:20.300525+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124420/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "afd83686ff9ddfc54745e882ebe8bd7b94dec5f072ba9d41c24fb57a361d001b"
+    },
+    {
+      "title": "통영시지속가능발전교육재단-포스터 (1).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124421/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:22.279831+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124421/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4ade33df9fe19310187a127d5c8e0953e7c422df41240ac2e3574e1c8e26f34a"
+    }
+  ],
+  "complete": true
+}

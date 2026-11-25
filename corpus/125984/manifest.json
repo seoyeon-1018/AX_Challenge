@@ -1,0 +1,53 @@
+{
+  "case_id": "125984",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125984/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1OTg0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 하반기 (재)은평구민장학재단 장학생 선발계획 안내",
+  "list_date": "2026.10.08",
+  "collected_at": "2026-11-23T06:07:00.284794+00:00",
+  "metadata": {
+    "published": "2026.10.08",
+    "modified": "2026.10.08"
+  },
+  "html_sha256": "e4c22fa6f755bb909d36d0893aa8246eba311aaa9f929191fdd0198bface17ea",
+  "discovered_links": [
+    "https://www.epjh.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 하반기 (재)은평구민장학재단 장학생 선발계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1OTg0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "abd617fb073a070fcea46d2f84ff3bfab90a9aea9f9f14bcc4be6e99010684dd"
+    },
+    {
+      "title": "[붙임1]2026.하반기은평구민장학생선발공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156586/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:01.285106+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156586/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5def10de6f23a8616282f24ea67484a4dfe3f5fd6d4dcb123a0d61d3dfecd059"
+    },
+    {
+      "title": "[붙임2]신청서및개인정보수집이용제공및조회동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156587/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:02.383236+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156587/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0760a6b952fc4779643604d4da96a7073e328ca568bddd9db0038d3ac141d338"
+    }
+  ],
+  "complete": true
+}

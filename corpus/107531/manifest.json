@@ -1,0 +1,51 @@
+{
+  "case_id": "107531",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107531/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 상반기 (재)춘천시민장학재단 봄내장학생 선발 안내",
+  "list_date": "2025.03.14",
+  "collected_at": "2026-11-23T06:41:51.889318+00:00",
+  "metadata": {
+    "published": "2025.03.14",
+    "modified": "2025.03.14"
+  },
+  "html_sha256": "9251491852edf2047776092ccf4dbab0b4aeb9a983f275e02f756b44b02e06e0",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 상반기 (재)춘천시민장학재단 봄내장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "951d760d042349f49f146a048759ac35ed95ca30655cd274f65b664ac0afa04b"
+    },
+    {
+      "title": "춘천시민장학복지재단-봄내장학금 자주묻는질문(25년 상반기).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125733/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:52.889611+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125733/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3c93a5cba67c0182d6d140b8c97308fafdbd53a318a1d69f1e3a15ceaf6fed5a"
+    },
+    {
+      "title": "춘천시민장학복지재단-봄내장학생 선발공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125734/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:53.950502+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125734/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4e3340bea852b823b6880db12dbff0368de9d810de654ddf235e54622e39a786"
+    }
+  ],
+  "complete": true
+}

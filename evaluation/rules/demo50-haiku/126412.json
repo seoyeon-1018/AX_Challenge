@@ -1,0 +1,324 @@
+{
+ "case": "126412",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 14,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "본인",
+   "basis": "소득분위 1~8구간",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "다자녀"
+   ],
+   "subject": "가족",
+   "basis": "다자녀가정은 소득기준 미적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "강화군"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 3년 이상 계속 주민등록",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "강화군"
+   ],
+   "subject": "본인",
+   "basis": "강화군 내 중학교 또는 고등학교 3년 재학 후 졸업",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "강화군"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 기준 3년 이상 계속 주민등록",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "강화군"
+   ],
+   "subject": "보호자",
+   "basis": "현재 강화군 주민등록 및 과거 합산 10년 이상 주민등록",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "나이",
+   "op": "<",
+   "values": [
+    "30"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1월 1일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "외국대학 및 대학원 제외",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "외국대학 및 대학원 제외",
+   "alt_set": "",
+   "question": "외국대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 22,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "편입생"
+   ],
+   "subject": "본인",
+   "basis": "첫 학기에 한해 성적기준 미적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 23,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 이수 학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 23,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "60"
+   ],
+   "subject": "본인",
+   "basis": "100분위 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "졸업예정"
+   ],
+   "subject": "본인",
+   "basis": "12학점 미만 이수 졸업예정자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": "<",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "졸업예정자 직전학기 이수 학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "60"
+   ],
+   "subject": "본인",
+   "basis": "100분위 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위"
+   ],
+   "subject": "본인",
+   "basis": "수급권자 또는 차상위계층",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "50"
+   ],
+   "subject": "본인",
+   "basis": "수급권자·차상위계층 성적기준 100분위 50점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 26,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "장애"
+   ],
+   "subject": "본인",
+   "basis": "성적기준 미적용 대상",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 29,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "등록금 지원을 위해 해당 학기 국가장학금 신청 필요",
+   "alt_set": "",
+   "question": "2026년도 2학기 국가장학금을 신청했나요?"
+  },
+  {
+   "fact_index": 31,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "장학금 제외 실질 납부액 필요",
+   "alt_set": "",
+   "question": "장학금을 제외하고 실제로 납부해야 할 등록금이 있나요?"
+  },
+  {
+   "fact_index": 34,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "부정한 방법으로 학자금 지원",
+   "alt_set": "",
+   "question": "부정한 방법으로 학자금을 지원받은 적이 있나요?"
+  },
+  {
+   "fact_index": 35,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "자퇴 또는 퇴학 등으로 학업 중지",
+   "alt_set": "",
+   "question": "자퇴 또는 퇴학 등의 사유로 학업을 중지했나요?"
+  },
+  {
+   "fact_index": 36,
+   "kind": "제외",
+   "attr": "거주지",
+   "op": "!=",
+   "values": [
+    "강화군"
+   ],
+   "subject": "본인",
+   "basis": "지원일 기준 주민등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 38,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-09 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "제출처 원문 미기재",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "16번은 대상자와 보호자 요건을 모두 충족해야 한다는 묶음 설명이므로 별도 조건을 만들지 않고 g_res 묶음으로 표현했다.",
+  "17번과 18번의 거주 요건은 A 또는 B 구조로 나누어 같은 alt_set을 주었다. 18번 B는 현재 주민등록과 과거 합산 10년 요건을 함께 충족해야 한다.",
+  "20번 대상대학 유형은 학적·학과 등 계산 가능한 속성이 없어 조건으로 만들지 않았다.",
+  "22번의 재입학생은 학적 목록에 없어 조건에 포함하지 않았다.",
+  "23번과 24번의 재학생·졸업예정자 성적 분기는 g_grade_cur 묶음 구조로 처리된다.",
+  "24번의 졸업예정증명서 제출은 서류 안내이므로 조건에서 제외했다.",
+  "27번 백분위 소수점 절사는 성적 계산 방식 안내이므로 조건에서 제외했다.",
+  "28번 복학생의 휴학 직전 학기 성적 적용은 성적 산정 방식 안내이므로 조건에서 제외했다.",
+  "19번의 1997년 1월 1일 이후 출생 문구는 나이 조건과 같은 내용이라 별도 조건을 만들지 않았다.",
+  "38번 접수기간의 제출처가 원문에 없어 basis를 추측하지 않고 제출처 원문 미기재로 두었다. 원문 확인이 필요하다."
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "113197",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113197/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMTk3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 하반기 춘천시 (재)춘천시민장학재단 봄내장학생 선발 안내",
+  "list_date": "2025.09.15",
+  "collected_at": "2026-11-23T06:29:04.604176+00:00",
+  "metadata": {
+    "published": "2025.09.15",
+    "modified": "2025.09.15"
+  },
+  "html_sha256": "661e7226e3eeb1e81ae43841af351c5043db26f06d80ee54ab579e13d5f1120a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 하반기 춘천시 (재)춘천시민장학재단 봄내장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMTk3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "74413b4bd8a01a9ee30a4a6e5a2ec56234c1c075275a8c2b58afd373dc33a4e5"
+    },
+    {
+      "title": "춘천시(2025-2춘천시민장학복지재단)-자주 묻는 질문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135456/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:05.604467+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135456/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5b7124c8752997493acc0b6b1a6a78d8916e2484393b09a43e92f089568c9ebb"
+    },
+    {
+      "title": "춘천시(2025-2춘천시민장학복지재단)-선발 공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135457/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:06.678432+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135457/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "064a1ffe0ad89c6e70cc6c0d2e7f15afb29c3fb52d74808224cadee8f2ec9c80"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,187 @@
+{
+ "case": "125843",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-18"
+   ],
+   "subject": "해당없음",
+   "basis": "신청기간 종료일, 제출처 원문 미기재",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "국내 정규 4년제 대학 또는 2~3년제 전문대학 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "국내 정규 4년제 대학 또는 2~3년제 전문대학",
+   "alt_set": "",
+   "question": "국내 정규 4년제 대학 또는 2~3년제 전문대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "2"
+   ],
+   "subject": "가족",
+   "basis": "학자금지원구간 2분위 이하",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "기초수급"
+   ],
+   "subject": "본인",
+   "basis": "국민기초생활수급자",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "차상위"
+   ],
+   "subject": "본인",
+   "basis": "차상위계층",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "2"
+   ],
+   "subject": "가족",
+   "basis": "2026년 2학기 기준, 한국장학재단 학자금 지원구간 2구간 이내",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "가족돌봄청년 정의: 직계가족(부모·조부모·형제자매)의 질병·건강 문제로 돌봄과 학업을 병행하며 생계에 어려움",
+   "alt_set": "",
+   "question": "직계가족(부모·조부모·형제자매)의 질병·건강 문제로 돌봄과 학업을 병행하며 생계에 어려움을 겪고 있나요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "가족돌봄청년 정의: 장애·정신 및 신체 질병 등 직계가족을 돌보며 생계에 어려움",
+   "alt_set": "",
+   "question": "장애, 정신 및 신체의 질병 등의 문제를 가진 직계가족을 돌보고 있어 생계에 어려움을 겪고 있나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "돌봄 대상 가족: 장기요양등급 판정자(1~5등급, 인지지원등급)",
+   "alt_set": "",
+   "question": "돌봄 대상 가족이 장기요양등급 판정자(1~5등급 또는 인지지원등급)인가요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "장애"
+   ],
+   "subject": "가족",
+   "basis": "장애의 정도가 심한 장애인으로 등록된 사람(중증장애인)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "돌봄 대상 가족: 장기적인 치료·돌봄이 필요한 정신질환자",
+   "alt_set": "",
+   "question": "돌봄 대상 가족이 장기적인 치료·돌봄이 필요한 정신질환자인가요?"
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "돌봄 대상 가족과 신청자 본인의 주민등록상 주소지 동일",
+   "alt_set": "",
+   "question": "돌봄 대상 가족과 신청자 본인의 주민등록상 주소지가 동일한가요?"
+  },
+  {
+   "fact_index": 17,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "휴학생·초과학기생 제외",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4(지원자격 모두 만족), fact 9(가족돌봄청년 상세 범위 안내), fact 12(돌봄 대상 가족은 세 가지 중 하나 해당)는 조건 자체가 아닌 묶음 안내 문장이라 조건으로 만들지 않음; 관계는 groups로 표현됨",
+  "fact 3 신청기간은 마감으로 만들었으나 제출처(학교 내부/재단·기관/합격 후 절차)가 원문에 없어 basis에 미기재로 둠; 시각 정보도 없어 날짜만 기록함",
+  "fact 17의 졸업생, 학점은행제, 사이버대학은 학적 속성 목록에 대응하는 값이 없어 조건으로 만들지 않음",
+  "fact 6과 fact 8은 같은 소득 구간 기준을 다른 기준 시점으로 적은 것이라 기준 시점을 basis에 구분해 둠",
+  "fact 13·14·15는 G1c 안의 대안이며 fact 사이 관계는 group G1c(any)로 표현되어 alt_set을 두지 않음",
+  "groups에 있는 G2(제출서류), G2a, G2b는 입력 facts에 해당 항목이 없어 조건을 만들지 않음"
+ ]
+}

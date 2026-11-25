@@ -1,0 +1,101 @@
+i,case_id,field,unit_id,kind,evidence_status,label,label_desc,raw
+0,eunpyeong,eligibility,U000013,image,quote_found_in_page_text,F,"내용은 원문과 일치, 필드 오분류",건강보험료 납부 확인서
+1,tongyeong,organization,U000001,text,quote_found,G,내용·필드 모두 맞음,통영시
+2,eunpyeong,eligibility,U000021,text,quote_found,F,"내용은 원문과 일치, 필드 오분류","신청 학생 본인 명의 발급, 최근 2년 이상 주소 변동 이력 포함, 주민번호 뒷자리 비공개 필수"
+3,munurim,target_term,U000018,image,visual_check_required,G,내용·필드 모두 맞음,2027년 2월~2029년 2월
+4,ioson,preferences,U000001,text,quote_found,G,내용·필드 모두 맞음,주요 사회봉사활동자 우대
+5,sajeong,scholarship_name,U000003,text,quote_found,G,내용·필드 모두 맞음,2026-2학기 장학사정관(릴레이쉽) 장학금
+6,munurim,application_method,U000014,text,quote_found,G,내용·필드 모두 맞음,"추천인이 추천서 작성에 필요한 시간을 고려하여 기본사항 및 학력사항 작성 후, 추천인에게 먼저 추천서를 발송할 것을 권장함"
+7,eunpyeong,required_documents,U000012,text,quote_found,G,내용·필드 모두 맞음,건강보험료 납부 확인서(3개월분: 2026. 7. 1.~ 2026. 9. 30.)
+8,sajeong,exclusions,U000003,text,quote_segments_found,F,"내용은 원문과 일치, 필드 오분류","가. 2026학년도 재난피해자 - 동일한 재난피해로 인한 기수혜자는 제외
+나. 해당학기 긴급가사 곤란자 - 해당학기 긴급하게 가사곤란이 발생한 자(갑작스러운 가계부양자 부재로 본인 홀로 가사를 직접 책임져야 하는 학생)
+다. 2026년 하반기(7월~12월) 한시적 가계경제사정 곤란자 - 재취업 및 폐업후 개업한 경우 제외
+라. 기타 특별지원이 필요하다고 인정되는 자 - 자랑스러운 가천인상 및 가천인재상 지급 대상자는 제외
+마. 선발유형별 장학금액 - 해당 건 장학금 기수혜자 제외"
+9,eunpyeong,eligibility,U000013,image,quote_found_in_page_text,F,"내용은 원문과 일치, 필드 오분류",공고일 기준 1년 이상 거래 중인 신청 학생 명의 계좌
+10,eunpyeong,contact,U000001,text,quote_found,N,제목·조각·무의미,첨부 참조
+11,ioson,application_method,U000002,text,quote_found,G,내용·필드 모두 맞음,소속 학과를 통해 해당 단과대학을 경유하여 제출
+12,eunpyeong,required_documents,U000007,image,visual_check_required,G,내용·필드 모두 맞음,8. 동록금 납부 입증 서류
+13,tongyeong,other,U000001,text,quote_found,N,제목·조각·무의미,기타 세부내용은 첨부 참조
+14,ioson,organization,U000001,text,quote_found,G,내용·필드 모두 맞음,이오순장학재단
+15,sajeong,eligibility,U000003,text,quote_found,N,제목·조각·무의미,"재난 피해, 긴급가사 곤란 및 기타 특별지원이 필요한 경우, 장학금 지원을 통한 대학 생활 동기 부여 및 학업 전념 기회 제공"
+16,eunpyeong,benefit,U000005,text,quote_found,G,내용·필드 모두 맞음,최대 200만원(2026년 2학기 등록금)
+17,eunpyeong,exclusions,U000021,text,quote_found,G,내용·필드 모두 맞음,구비서류가 누락되거나 내용식별이 불가능한 경우 심사에서 제외될 수 있음
+18,ioson,other,U000002,text,quote_found,F,"내용은 원문과 일치, 필드 오분류","1) 2026-2학기 복학생은 이전학기 일반기준 적용
+2) 선발기준 : 성적30%(백분율*0.3) + 소득분위20%(복지,1~4분위 구간별 1점차) + 사회봉사 50%(시행 시간 및 주요사례 중심)
+*동점시 성적(전체학기, 직전학기순), 소득분위 순으로 선발
+3) 본 사항은 해당 단과대학에도 안내함"
+19,eunpyeong,organization,U000002,text,quote_found,G,내용·필드 모두 맞음,재단법인 은평구민장학재단
+20,sajeong,exclusions,U000001,text,quote_segments_found,W,틀림/환각/왜곡,"기수혜자, 긴급가사 곤란자 중 전액장학금을 사유로 장학금, 인명 구조자 및 용감한 시민상 수상자 등(해당 건으로 장학금 기수혜자 제외)"
+21,eunpyeong,required_documents,U000016,image,visual_check_required,G,내용·필드 모두 맞음,2. 개인정보 수집·이용·제공 및 조회 동의서(별지4)
+22,eunpyeong,preferences,U000017,text,quote_found,G,내용·필드 모두 맞음,"장애인: 15점, 제출서류: 장애인증명서, 비고: 본인에 한함"
+23,ioson,required_documents,U000001,text,quote_found,G,내용·필드 모두 맞음,"- 사회봉사활동 자소서 : 첨부서식(1365 또는 VMS 사회봉사실적 및 관련 증빙 포함)
+- 성적증명서(2026-1학기 포함 전체학기), 재학증명서 각 1부
+- 한국장학재단 학자금지원구간 통지서(2026-1학기) 1부
+- 본인명의의 통장사본 1부"
+24,munurim,required_documents,U000001,text,quote_found,N,제목·조각·무의미,지원방법 등 기타 자세한 내용은 첨부 모집요강 참조
+25,eunpyeong,required_documents,U000017,text,quote_found,G,내용·필드 모두 맞음,제출서류에 표기되는 주민등록번호 뒷자리(7자리)는 비공개 처리
+26,sajeong,required_documents,U000002,text,quote_found,G,내용·필드 모두 맞음,"붙임1. 장학금 시행(안), 2. 장학금 신청서"
+27,eunpyeong,scholarship_name,U000002,text,quote_found,G,내용·필드 모두 맞음,2026년 하반기 은평구민 장학생 선발 계획
+28,munurim,scholarship_name,U000010,image,visual_check_required,G,내용·필드 모두 맞음,문우림 제6기 장학생 선발
+29,munurim,scholarship_name,U000006,image,quote_found_in_page_text,G,내용·필드 모두 맞음,문우림 프로그램
+30,ioson,required_documents,U000002,text,quote_found,N,제목·조각·무의미,의의 통장사본 1부
+31,eunpyeong,selection,U000010,image,quote_found_in_page_text,W,틀림/환각/왜곡,"선발 인원: 1인, 2인, 3인, 4인, 5인, 6인, 7인"
+32,eunpyeong,contact,U000002,text,quote_found,G,내용·필드 모두 맞음,02-351-8512~3
+33,eunpyeong,eligibility,U000021,text,quote_found,F,"내용은 원문과 일치, 필드 오분류",공고일 기준 1년 이상 거래 중인 신청학생 명의계좌
+34,ioson,benefit,U000001,text,quote_found,G,내용·필드 모두 맞음,(생활비-학비보조) 200만원/인(2027-1학기 개강 후 지급)
+35,eunpyeong,scholarship_name,U000001,text,quote_found,G,내용·필드 모두 맞음,2026년 하반기 (재)은평구민장학재단 장학생 선발계획
+36,ioson,exclusions,U000001,text,quote_found,F,"내용은 원문과 일치, 필드 오분류","5) 2027-1학기 학적변동자(휴학, 자퇴 등) 신청 불가
+6) 장학증서수여식 참석가능자(2027.1.16. 이오순재단사무실 / 용인 처인구 모현읍 일원(예정))
+* 장학증서수여식 불참 시 장학생 선발이 취소될 수 있음
+* 2027-1학기 휴학, 자퇴 시 수혜장학금을 반환하여야 함"
+37,eunpyeong,required_documents,U000016,image,quote_found_in_page_text,G,내용·필드 모두 맞음,5. 자격증 증명서
+38,munurim,other,U000001,text,quote_found,N,제목·조각·무의미,"공지제목: [공통]
+                
+                한국고등교육재단 문우림 제6기 장학생 선발 안내
+등록일: 2026.11.10
+수정일: 2026.11.17
+본문:
+한국고등교육재단의 요청에 따라, 동아시아 고전이 가진 지혜를 바탕으로 현대 사회의 문제 해결과
+미래 대비에 기여하고자 하는 학부생을 위해 시행하는 인재양성 프로그램 ‘문우림 제6기 장학생 선발’을 아래와 같이 안내합니다."
+39,sajeong,contact,U000002,text,quote_found,G,내용·필드 모두 맞음,☎031-750-5058
+40,eunpyeong,eligibility,U000008,text,quote_found,G,내용·필드 모두 맞음,고등학교 3학년은 2026년 1월 1일~10월 7일까지의 입상 성적
+41,sajeong,other,U000004,text,quote_found,F,"내용은 원문과 일치, 필드 오분류",2026-2학기 장학금 신청 시 2027.1.1. 이후 서류만 인정
+42,eunpyeong,required_documents,U000012,text,quote_found,G,내용·필드 모두 맞음,"기타 소득증빙 서류(국민기초생활수급자 증명서, 차상위계층 증명서 등)"
+43,sajeong,application_method,U000002,text,quote_found,G,내용·필드 모두 맞음,소속학과 사무실 제출
+44,eunpyeong,selection,U000002,text,quote_found,G,내용·필드 모두 맞음,장학생 선정심사위원회 심의에 따른 선발
+45,eunpyeong,eligibility,U000010,image,quote_found_in_page_text,G,내용·필드 모두 맞음,"기능: 국가, 특별시·광역시·특별자치시·도·특별자치도 이상 광역자치단체, 국제기능올림픽 대회 한국위원회 등이 주관·주최하는 전국규모 이상의 대회에서 최상위 등위를 1위로 인정하여 3위권 이내 입상"
+46,eunpyeong,required_documents,U000016,image,quote_found_in_page_text,G,내용·필드 모두 맞음,6. 통장 사본
+47,munurim,application_method,U000012,image,visual_check_required,G,내용·필드 모두 맞음,지원 방법: 모집 기한 내에 하기 제출처에서 '온라인 지원서'를 작성하여 제출
+48,munurim,eligibility,U000009,text,quote_found,G,내용·필드 모두 맞음,대한민국 국적 보유자 ※복수국적자 지원 가능
+49,tongyeong,exclusions,U000004,text,quote_found,W,틀림/환각/왜곡,"기초생활수급자 또는 차상위계층 증명서 소지자, 재학증명서 소지자, 성적증명서 소지자, 생활기록부 소지자, 주민등록초본 소지자, 통장사본 소지자"
+50,sajeong,benefit,U000003,text,quote_found,G,내용·필드 모두 맞음,"재난피해자: 400만원, 반파: 200만원, 긴급가사 곤란자: 200만원, 한시적 가계경제사정 곤란자: 100만원"
+51,eunpyeong,selection,U000016,image,visual_check_required,W,틀림/환각/왜곡,"선발 인원 및 기준은 공고일 이후 발급된 서류만 인정(개인 상장 사본, 기타 입증 증빙 서류 제외)"
+52,munurim,organization,U000006,image,visual_check_required,N,제목·조각·무의미,"동아시아의 역사와 현재, 그리고 미래에 남다른 흥미와 관심이 있는 학부생을 선발하여 인재 양성"
+53,tongyeong,application_period,U000001,text,quote_found,G,내용·필드 모두 맞음,2026. 11. 2.(월) ~ 11. 23.(월)
+54,eunpyeong,eligibility,U000016,image,quote_found_in_page_text,G,내용·필드 모두 맞음,가) 특성화고등학교 재학 중인 고등학생
+55,sajeong,exclusions,U000004,text,quote_found,G,내용·필드 모두 맞음,장학금규정에 의한 지급제한자는 지급 불가
+56,eunpyeong,required_documents,U000015,text,quote_found,G,내용·필드 모두 맞음,"제출 서류는 공고일 이후 발급된 서류만 인정(개인 상장 사본, 기타 입증 증빙 서류 제외)"
+57,munurim,eligibility,U000011,text,quote_found,F,"내용은 원문과 일치, 필드 오분류","학력사항 작성: 고등학교, 대학교 순으로 모두 기입. 고등학교의 경우 최종 졸업한 학교만 기입. 현재 시점 기준으로 선택. 학점: 해당 대학 학점 체계(4.5, 4.3, 4.0 만점 등)에 맞추어 기입. 대학 공식 성적증명서 제출."
+58,ioson,selection,U000001,text,quote_found,G,내용·필드 모두 맞음,학과/전공당 1명 이내(학교선발 3명)
+59,eunpyeong,required_documents,U000017,text,quote_found,G,내용·필드 모두 맞음,"직인, 이름, 생년월일, 발급일자가 반드시 확인되어야 함"
+60,eunpyeong,other,U000021,text,quote_found,F,"내용은 원문과 일치, 필드 오분류",공고일(10/8)이후 발급받은 서류만 가능합니다.(자격증 증명서 제외)
+61,tongyeong,required_documents,U000004,text,quote_found,G,내용·필드 모두 맞음,"장학금 지급신청서(개인정보수집‧이용동의서 포함), 기초생활수급자 또는 차상위계층 증명서, 재학증명서, 성적증명서, 생활기록부, 주민등록초본, 통장사본"
+62,eunpyeong,required_documents,U000007,image,quote_found_in_page_text,G,내용·필드 모두 맞음,3. 주민등록초본
+63,munurim,eligibility,U000006,image,quote_found_in_page_text,F,"내용은 원문과 일치, 필드 오분류",2년(2027년 2월~2029년 2월)
+64,eunpyeong,required_documents,U000011,text,quote_found,G,내용·필드 모두 맞음,8. 건강보험자격득실 확인서 - 부·모 각각 1부씩
+65,eunpyeong,preferences,U000017,text,quote_found,G,내용·필드 모두 맞음,"군인·소방관·경찰관: 10점, 제출서류: 재직증명서, 비고: 부모에 한함"
+66,munurim,application_period,U000002,text,quote_found,G,내용·필드 모두 맞음,온라인 지원서 제출: 2026. 11. 9.(월)~2026. 12. 11.(금）오후 11:59
+67,eunpyeong,eligibility,U000013,image,visual_check_required,F,"내용은 원문과 일치, 필드 오분류",개인정보 수집·이용·제공 및 조회 동의서(별지4)
+68,eunpyeong,application_method,U000004,image,visual_check_required,G,내용·필드 모두 맞음,동기우편·방문 접수
+69,eunpyeong,application_period,U000002,text,quote_found,G,내용·필드 모두 맞음,2026년 10월 12일(월) ~ 10월 28일(수) 18:00까지
+70,eunpyeong,eligibility,U000013,image,quote_found_in_page_text,F,"내용은 원문과 일치, 필드 오분류","(국민기초생활수급자 증명서, 차상위계층 증명서 등)"
+71,eunpyeong,eligibility,U000008,text,quote_found,W,틀림/환각/왜곡,"중위소득 기준: 1인 가구 100%, 2인 가구 2,565,000원, 3인 가구 4,200,000원, 4인 가구 5,360,000원, 5인 가구 6,495,000원, 6인 가구 7,557,000원, 7인 가구 8,556,000원, 180% 기준: 1인 가구 4,616,000원, 2인 가구 7,559,000원, 3인 가구 9,647,000원, 4인 가구 11,691,000원, 5인 가구 13,603,000원, 6인 가구 15,556,000원"
+72,eunpyeong,target_term,U000001,text,quote_found,G,내용·필드 모두 맞음,2026년 하반기
+73,munurim,application_period,U000018,image,visual_check_required,G,내용·필드 모두 맞음,2026.11.09(월) - 12.11(금) 23:59
+74,munurim,eligibility,U000010,image,quote_found_in_page_text,G,내용·필드 모두 맞음,"학부 2, 3학년이며 2개 학기 이상 이수자 (학년 수료 기준은 재학 중인 학교 기준을 따름)"
+75,munurim,application_period,U000010,image,quote_found_in_page_text,G,내용·필드 모두 맞음,서류접수 (온라인) 2026.11.9.(월)~12.11.(금)
+76,eunpyeong,organization,U000004,image,quote_found_in_page_text,G,내용·필드 모두 맞음,재단법인 은평구민장학재단
+77,sajeong,target_term,U000003,text,quote_found,G,내용·필드 모두 맞음,2026-2학기
+78,eunpyeong,selection,U000007,image,visual_check_required,F,"내용은 원문과 일치, 필드 오분류",※ 공고일 이후 발급불만 유효/ 연번 순서 준수하여 제출
+79,eunpyeong,required_documents,U000011,text,quote_found,G,내용·필드 모두 맞음,4. 주민등록등본 - 신청 학생 본인 명의 발급

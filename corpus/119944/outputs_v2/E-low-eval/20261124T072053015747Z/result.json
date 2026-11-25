@@ -1,0 +1,435 @@
+{
+  "case_id": "119944",
+  "config": "E",
+  "tag": "E-low-eval",
+  "model": "claude-sonnet-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01MAxqXFk6TT6Xq14RktBP5Y",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "image",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    },
+    {
+      "source_id": "R0004",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 2,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "KICS 한국통신학회 장학금 지원 대상자 선발",
+      "quote": "KICS 한국통신학회 장학금 지원 대상자 선발 지원자 모집",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국통신학회",
+      "quote": "한국통신학회의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[글로벌]",
+      "quote": "[글로벌] KICS 한국통신학회 장학금",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "공통자격 : KICS 학생회원, 정회원 또는 온라인 회원 가입자",
+      "quote": "공통자격 : KICS 학생회원, 정회원 또는 온라인 회원 가입자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학부생 : 국내 대학교 통신, 전자, 컴퓨터, 소프트웨어 등 ICT 관련 학과 재학생",
+      "quote": "학부생 : 국내 대학교 통신, 전자, 컴퓨터, 소프트웨어 등 ICT 관련 학과 재학생",
+      "source_id": "R0001",
+      "scope": "학부생",
+      "group": "g_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대학원생 : 국내외 대학 통신 관련 전공 전일제(Full-time) 석·박사 과정 재학생",
+      "quote": "대학원생 : 국내외 대학 통신 관련 전공 전일제(Full-time) 석·박사 과정 재학생",
+      "source_id": "R0001",
+      "scope": "대학원생",
+      "group": "g_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 : 20명",
+      "quote": "선발인원 : 20명",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금액 : 1인당 100만원",
+      "quote": "장학금액 : 1인당 100만원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금 수여식 참가 시 여비 지원(항공료, 숙박비 등 최대 15만원)",
+      "quote": "장학금 수여식 참가 시 여비 지원(항공료, 숙박비 등 최대 15만원)",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "2026년 KICS 하계종합학술발표회 등록비 면제",
+      "quote": "2026년 KICS 하계종합학술발표회 등록비 면제",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "2026년 KICS 학생회원 연회비 면제",
+      "quote": "2026년 KICS 학생회원 연회비 면제",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026년 4월16일(목)~5월14일(목)",
+      "quote": "신청기간 : 2026년 4월16일(목)~5월14일(목)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "온라인 지원(학회 홈페이지 공지사항 참고)",
+      "quote": "온라인 지원(학회 홈페이지 공지사항 참고)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "신청서",
+      "quote": "신청서, 장래 활동계획서(2장이내), 추천서, 개인정보동의서, 성적증빙서류(직전학기까지)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장래 활동계획서(2장이내)",
+      "quote": "장래 활동계획서(2장이내)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "개인정보동의서",
+      "quote": "개인정보동의서",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증빙서류(직전학기까지)",
+      "quote": "성적증빙서류(직전학기까지)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "KICS 한국통신학회 학술대회/워크샵/단기강좌 참가 증빙 서류 및 논문집 게재 논문, 학술대회 발표 논문 PDF로 제출",
+      "quote": "KICS 한국통신학회 학술대회/워크샵/단기강좌 참가 증빙 서류 및 논문집 게재 논문, 학술대회 발표 논문 PDF로 제출",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "연구계획서(대학원)",
+      "quote": "연구계획서(대학원)",
+      "source_id": "R0004",
+      "scope": "대학원생",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천서",
+      "quote": "지도교수 혹은 학과장 추천서",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "정량 50% + 정성 50% 기준으로, 선발위원회에서 학업 성적, 연구 성과 및 발전 가능성을 종합적으로 평가",
+      "quote": "정량 50% + 정성 50% 기준으로, 선발위원회에서 학업 성적, 연구 성과 및 발전 가능성을 종",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "학부생 정량: 학회 참여도(25%), 평점 성적(25%); 정성: 발전 가능성(30%), 추천서(20%)",
+      "quote": "학부생 학회 참여도(25%), 평점 성적(25%) 발전 가능성(30%), 추천서(20%)",
+      "source_id": "R0004",
+      "scope": "학부생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "대학원생 정량: 학회 참여도(25%), 연구 성과(25%); 정성: 연구 계획(30%), 지도교수 추천(20%)",
+      "quote": "대학원생 학회 참여도(25%), 연구 성과(25%) 연구 계획(30%), 지도교수 추천(20%)",
+      "source_id": "R0004",
+      "scope": "대학원생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "최종 결과 발표: 5월 25일 (월) 예정",
+      "quote": "최종 결과 발표: 5월 25일 (월) 예정",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "학부생: 수혜 후 학업 정진 상황 또는 학술 활동 결과 보고(1회)",
+      "quote": "학부생: 수혜 후 학업 정진 상황 또는 학술 활동 결과 보고(1회)",
+      "source_id": "R0004",
+      "scope": "학부생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "대학원생: 수혜 후 1년 이내 세 개 항목 중 주저자로 1편 게재",
+      "quote": "대학원생: 수혜 후 1년 이내 세 개 항목 중 주저자로 1편 게재",
+      "source_id": "R0004",
+      "scope": "대학원생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_type",
+      "logic": "branch",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 9,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "신청 방법 상세는 학회 홈페이지 공지사항 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "제출서류 안내가 자료마다 다름(R0002 신청서·활동계획서·추천서·개인정보동의서·성적증빙, R0004 지원서·성적증명서·연구계획서(대학원)·추천서)"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 12337,
+        "output_tokens": 2746,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.026067
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 12337,
+    "output_tokens": 2746,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0261,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 26,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:20:53.019510+00:00"
+}

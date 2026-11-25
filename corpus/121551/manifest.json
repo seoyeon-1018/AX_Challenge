@@ -1,0 +1,39 @@
+{
+  "case_id": "121551",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121551/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNTUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (한국장학재단)2026-1학기 주거안정장학금 지급 안내(4~6월)",
+  "list_date": "2026.06.25",
+  "collected_at": "2026-11-23T06:14:02.796339+00:00",
+  "metadata": {
+    "published": "2026.06.25",
+    "modified": "2026.06.26"
+  },
+  "html_sha256": "97c44e7f96e7eb24dc8a2e5fdfe5d64865fb1b10b52e2a8f036bac59559d2a41",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (한국장학재단)2026-1학기 주거안정장학금 지급 안내(4~6월)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNTUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "fe05e8a76c2e043540f825847d900c728d6c88128d9720e659564e1017d635a2"
+    },
+    {
+      "title": "장학생 지급요청서 작성 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149988/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:03.796634+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149988/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "51924982ddf9f55c65c45112122b7c4a5c455a80ed37c3b923f76ca2825b48cb"
+    }
+  ],
+  "complete": true
+}

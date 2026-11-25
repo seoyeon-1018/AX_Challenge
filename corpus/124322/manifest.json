@@ -1,0 +1,113 @@
+{
+  "case_id": "124322",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/124322/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MzIyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 (재)인천인재평생교육진흥원 하반기 장학생 선발 안내",
+  "list_date": "2026.09.04",
+  "collected_at": "2026-11-23T06:08:54.943031+00:00",
+  "metadata": {
+    "published": "2026.09.04",
+    "modified": "2026.09.04"
+  },
+  "html_sha256": "cad444c524e74b4c3030af6226e788ebec13d23b41fe4c2b132b6df7e64d0ec0",
+  "discovered_links": [
+    "https://www.itle.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 (재)인천인재평생교육진흥원 하반기 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MzIyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3a67fe7ba634ef1b5075594859438a4a007bc92c5d5b65cbd53f1de3a8aa1f23"
+    },
+    {
+      "title": "붙임2-126년하반기_인천인희망드림장학생공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154444/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:55.943318+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154444/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e723a4f7f325be3f83b10ba4072730bd26da60bf50387a98788a5c2682771e04"
+    },
+    {
+      "title": "붙임2-226년하반기_관외대학거주비지원공고문1.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154445/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:57.028652+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154445/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d4ac7412ec7b4b231d786e6016b7285b5bc9370892ee32184fd2c37cfeebf911"
+    },
+    {
+      "title": "붙임2-326년하반기_공익인재공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154446/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:58.094649+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154446/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "184974d79fe1ed58c94e6acb62a26b12f0449373ea069f3f3bb340d0b72dba11"
+    },
+    {
+      "title": "붙임2-426년하반기_재외동포자녀지원장학생공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154447/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:59.144690+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154447/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3b731d148dfe958f58e7af7e57fe4ccd6256c5b38f87103595e165a295eedd2f"
+    },
+    {
+      "title": "붙임2-526년하반기_SK행복공고문1.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154448/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:00.196635+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154448/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7ac1cbdb83f83c8f4a58a49a5069090766a5958dda94057a5bc0d967364dd1e2"
+    },
+    {
+      "title": "붙임2-626년하반기_iHUG인천도시공사장학생공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154449/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:01.247729+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154449/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a5bbeeb12818d87cfb7f14c88cd2b80bb81a75525803753820ad2b71d0018a50"
+    },
+    {
+      "title": "사본-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154450/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:02.297777+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154450/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "879b02f434661b854c03d91085fe3ab422a4f208c5f92dddee8fa0d54327c968"
+    }
+  ],
+  "complete": true
+}

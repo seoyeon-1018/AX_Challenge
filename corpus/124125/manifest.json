@@ -1,0 +1,75 @@
+{
+  "case_id": "124125",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/124125/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MTI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 국가유산진흥원 전통 기 예능 · 분야 및 매장유산 관련 분야 우수 장학생 선발 안내",
+  "list_date": "2026.09.02",
+  "collected_at": "2026-11-23T06:09:03.781843+00:00",
+  "metadata": {
+    "published": "2026.09.02",
+    "modified": "2026.09.02"
+  },
+  "html_sha256": "9ebd2e87253cc519c4f608f0ac3f89bbe473c9d4b377869237753db044f81389",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 국가유산진흥원 전통 기 예능 · 분야 및 매장유산 관련 분야 우수 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI0MTI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ed9e7bf8f0900e26803ea6a5dcc06e3e93e39933a05451e9075dac2d9da7c568"
+    },
+    {
+      "title": "국가유산진흥원-개인정보수집이용동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153954/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:04.782133+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153954/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4620ae769663c77601f560767b56e5c73870a6bcd1180ae2599aef4636162c72"
+    },
+    {
+      "title": "국가유산진흥원-장학생후보자추천서양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153955/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:05.851738+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153955/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d7698a0bf5c04ded9d88cd07e179d8ed8b37053943cb54268651ed8e33ffa0ac"
+    },
+    {
+      "title": "국가유산진흥원-장학생지원신청서및자기소개서양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153956/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:06.896682+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153956/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8325e824a62659daaec575df44e349bf54970d41b14237fe3ce8e77962e36048"
+    },
+    {
+      "title": "국가유산진흥원-선발공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153957/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:07.988604+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153957/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ca0ebd5a035a39bff9af2698e4d4808900e551018bdd6929fb6207605f3660e4"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,41 @@
+{
+  "case_id": "123855",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123855/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 하반기 울산연구원 장학생 선발 안내",
+  "list_date": "2026.08.27",
+  "collected_at": "2026-11-23T06:09:29.073065+00:00",
+  "metadata": {
+    "published": "2026.08.27",
+    "modified": "2026.08.27"
+  },
+  "html_sha256": "809674cec905e1073cfd37d4a9c7600ce20357c0458ce3f7821e36b8af839e29",
+  "discovered_links": [
+    "https://uill.uri.re.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 하반기 울산연구원 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "74de5dacc019366e9704bdd88e794770f7445f08837eabcb0907b88450ca8881"
+    },
+    {
+      "title": "울산연구원2026-2-선발계획공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153671/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:30.073294+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153671/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "308eea768a3e78c36d2e4a5cdbdaf6237c4194992e657412d920dedb3535c451"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "111446",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/111446/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExNDQ2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 성적향상 장학금 신청 안내",
+  "list_date": "2025.07.14",
+  "collected_at": "2026-11-23T06:32:23.954301+00:00",
+  "metadata": {
+    "published": "2025.07.14",
+    "modified": "2025.07.14"
+  },
+  "html_sha256": "79a44ee54452c094fa09860e143bf097ad1826e567f0f8367e79702be6cc81b7",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 성적향상 장학금 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExNDQ2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "428e43e3eb169048391b9fdac9f1de161eb002ad4dcdefd656ee21d4d0e4c642"
+    },
+    {
+      "title": "성적향상 장학금 신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/132383/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:32:24.954634+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/132383/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9596ec9b93783d67a3346baffbf9c7bb8f5787a8f99f772edb71db3375790f08"
+    }
+  ],
+  "complete": true
+}

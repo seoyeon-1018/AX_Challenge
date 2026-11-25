@@ -1,0 +1,51 @@
+{
+  "case_id": "104750",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104750/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                2024학년도 2학기 국가근로장학생 동계방학 추가 모집 안내[~1.2(목)]",
+  "list_date": "2024.12.31",
+  "collected_at": "2026-11-23T06:46:24.898730+00:00",
+  "metadata": {
+    "published": "2024.12.31",
+    "modified": "2024.12.31"
+  },
+  "html_sha256": "feed709d9f62d4413d04575b865d5db58a1bc34cbb2ab12999c0295fe9139c56",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                2024학년도 2학기 국가근로장학생 동계방학 추가 모집 안내[~1.2(목)]",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "92ef197f63aefeb1f351a5bf39883e405d6ca8e9ad62a75f5f8daa8e741eede3"
+    },
+    {
+      "title": "장학생 신청 서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121993/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:25.898990+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121993/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1fabbe0cf324ce5cab9798b34fbb28393bc451f6eb5e4220816a271a97f1215f"
+    },
+    {
+      "title": "24-2학기 국가근로장학생 추가 모집 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121994/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:26.944496+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121994/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "24ef74065fbd03bf1ef1af461d285d6dd8fdbbe0d13678e3ea00c83122b8924b"
+    }
+  ],
+  "complete": true
+}

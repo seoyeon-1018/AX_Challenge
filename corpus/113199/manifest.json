@@ -1,0 +1,39 @@
+{
+  "case_id": "113199",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113199/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMTk5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                 2025-2학기 국가장학금 관련 계절학기 성적 포함 신청 안내",
+  "list_date": "2025.09.15",
+  "collected_at": "2026-11-23T06:29:02.204698+00:00",
+  "metadata": {
+    "published": "2025.09.15",
+    "modified": "2025.09.15"
+  },
+  "html_sha256": "ce030fa9d75901f5606d77dcc33e0d2db3d834fab4af82c08170fcceb7b06720",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                 2025-2학기 국가장학금 관련 계절학기 성적 포함 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMTk5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "eb136344f4fbc95ed929d6ca79712e708b43ab11df7a5c42d974e975589e609f"
+    },
+    {
+      "title": "계절학기 성적 합산 신청 방법.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135458/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:03.204933+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135458/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "faca28bfb0afe98e8e274ecb1ec32c0c236714583af796176c27ef4aeb526165"
+    }
+  ],
+  "complete": true
+}

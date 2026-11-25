@@ -1,0 +1,708 @@
+{
+  "case_id": "125899",
+  "config": "D",
+  "tag": "D-medium-demo",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01596wRNA6rkLv2UxRcVknia",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 5,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2027년 북한이탈청소년장학생",
+      "quote": "'2027년 북한이탈청소년장학생 선발'",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "아산사회복지재단",
+      "quote": "아산사회복지재단의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] (생활비)2027년 아산사회복지재단 북한이탈청소년장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "정부기관의 보호결정을 받은 북한이탈청소년",
+      "quote": "정부기관의 보호결정을 받은 북한이탈청소년",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2027년 신규학기에 2,3,4학년 진학 예정인 대학생(재학생)",
+      "quote": "2027년 신규학기에 2,3,4학년 진학 예정인 대학생(재학생)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "아산재단의 지원대상 4년제 대학에 재학 중 (신청가능 대학 명단 별첨, 가나다 순 167개교)",
+      "quote": "아산재단의 지원대상 4년제 대학에 재학 중으로",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "신규학기에 타 기관(민간재단, 기업체) 장학금 수혜 대상이 아닌 학생",
+      "quote": "신규학기에 타 기관(민간재단, 기업체) 장학금 수혜 대상이 아닌 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "지원접수 : 2026년 10월 6일(화) ~ 10월 26일(월)",
+      "quote": "지원접수 : 2026년 10월 6일(화) ~ 10월 26일(월)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "접수 기한(10월 26일 23시 59분) 종료 후 제출서류는 무효 처리함",
+      "quote": "접수 기한(10월 26일 23시 59분) 종료 후 제출서류는 무효 처리함",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "온라인 접수, 주소 : https://welfare.asanfoundation.or.kr/welfare/main.do",
+      "quote": "주소 : https://welfare.asanfoundation.or.kr/welfare/main.do",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "아산장학생 신청 – 북한이탈청소년 장학생 메뉴에서 개별 신청",
+      "quote": "아산장학생 신청 – 북한이탈청소년 장학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "모든 서류는 스캔하여 온라인으로 제출하며 미제출시 서류심사에서 탈락됨",
+      "quote": "모든 서류는 스캔하여 온라인으로 제출하며 미제출시 서류심사에서 탈락됨.",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "학기당 300만원 생활비(연 600만원)",
+      "quote": "장 학 금 : 학기당 300만원 생활비(연 600만원)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금은 학업보조비, 생활비로 사용 가능",
+      "quote": "장학금은 학업보조비, 생활비로 사용 가능",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "학기별로 구분하여 소속 대학으로 2월 말, 8월 말 송금",
+      "quote": "학기별로 구분하여 소속 대학으로 2월 말, 8월 말 송금",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "매 학기마다 성적 등 장학생 자격 상실사유가 없을시, 정규학기 수료시까지 최대 6학기",
+      "quote": "매 학기마다 성적 등 장학생 자격 상실사유가 없을시, 정규학기 수료시까지 최대 6학기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 : 00명",
+      "quote": "선발인원 : 00명",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발과정 : 온라인 지원 → 서류심사 → 면접심사 → 합격자 발표",
+      "quote": "선발과정 : 온라인 지원 → 서류심사 → 면접심사 → 합격자 발표",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "서류 심사 : 2026년 11월 초순 ~ 11월 말",
+      "quote": "서류 심사 : 2026년 11월 초순 ~ 11월 말",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접 심사 : 개별 안내 예정",
+      "quote": "면접 심사 : 개별 안내 예정",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접심사는 온라인 화상면접으로 진행",
+      "quote": "면접심사는 온라인 화상면접으로 진행",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "합격 발표 : 2027년 1월 초순",
+      "quote": "합격 발표 : 2027년 1월 초순",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "장학증서 수여식 : 2027년 2월 말 (예정)",
+      "quote": "장학증서 수여식 : 2027년 2월 말 (예정)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "학자금 지원구간 통지서 (한국장학재단 2026년 2학기 기준)",
+      "quote": "학자금 지원구간 통지서 (한국장학재단 2026년 2학기 기준)",
+      "source_id": "R0003",
+      "scope": "학자금 지원구간 통지서가 있는 경우",
+      "group": "g_doc_inc",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "학자금 지원구간 통지서가 없는 경우 아래 서류 모두 제출",
+      "quote": "학자금 지원구간 통지서가 없는 경우 아래 서류 모두 제출",
+      "source_id": "R0003",
+      "scope": "학자금 지원구간 통지서가 없는 경우",
+      "group": "g_doc_noinc",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "① 부모 모두의 2025년 지방세 세목별 과세 증명서(자동차세 등 모든 세목 포함)",
+      "quote": "① 부모 모두의 2025년 지방세 세목별 과세 증명서(자동차세 등 모든 세목 포함)",
+      "source_id": "R0003",
+      "scope": "학자금 지원구간 통지서가 없는 경우",
+      "group": "g_doc_noinc",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "② 부모 모두의 2025년 소득·부채 관련 증명 서류",
+      "quote": "② 부모 모두의 2025년 소득·부채 관련 증명 서류",
+      "source_id": "R0003",
+      "scope": "학자금 지원구간 통지서가 없는 경우",
+      "group": "g_doc_noinc",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "부모가 직장을 다닐 경우 : 2025년 근로소득원천징수영수증(직장, 인터넷 발급)",
+      "quote": "부모가 직장을 다닐 경우 : 2025년 근로소득원천징수영수증(직장, 인터넷 발급)",
+      "source_id": "R0003",
+      "scope": "부모가 직장을 다닐 경우",
+      "group": "g_doc_income2",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "부모가 자영업에 종사할 경우 : 2025년 소득금액증명원(세무서, 인터넷 발급)",
+      "quote": "부모가 자영업에 종사할 경우 : 2025년 소득금액증명원(세무서, 인터넷 발급)",
+      "source_id": "R0003",
+      "scope": "부모가 자영업에 종사할 경우",
+      "group": "g_doc_income2",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "소득금액이 없는 경우 : 2025년 사실증명원(세무서, 인터넷 발급)",
+      "quote": "소득금액이 없는 경우 : 2025년 사실증명원(세무서, 인터넷 발급)",
+      "source_id": "R0003",
+      "scope": "소득금액이 없는 경우",
+      "group": "g_doc_income2",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "부모가 실직한 경우 : 건강보험자격득실 확인서(국민건강보험공단 발급)",
+      "quote": "부모가 실직한 경우 : 건강보험자격득실 확인서(국민건강보험공단 발급)",
+      "source_id": "R0003",
+      "scope": "부모가 실직한 경우",
+      "group": "g_doc_income2",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "가계 부채 증명 : 부채증명서 (은행 등)",
+      "quote": "가계 부채 증명 : 부채증명서 (은행 등)",
+      "source_id": "R0003",
+      "scope": "가계 부채가 있는 경우",
+      "group": "g_doc_income2",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "기초생활수급자, 차상위계층, 한부모가족은 ①,②번 서류 제출 없이 해당 증명서만 제출함",
+      "quote": "기초생활수급자, 차상위계층, 한부모가족은 ①,②번 서류 제출 없이",
+      "source_id": "R0003",
+      "scope": "기초생활수급자, 차상위계층, 한부모가족",
+      "group": "g_doc_inc",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "부모 중 한 분 명의의 가족관계증명서(또는 본인 가족관계증명서)",
+      "quote": "부모 중 한 분 명의의 가족관계증명서(또는 본인 가족관계증명서)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "g_doc",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서 : 2026년 1학기 포함 전체 성적이 나온 증명서",
+      "quote": "성적증명서 : 2026년 1학기 포함 전체 성적이 나온 증명서",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "g_doc",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "직인이 있는 성적증명서만 인정됨",
+      "quote": "(직인이 있는 성적증명서만 인정됨)",
+      "source_id": "R0003",
+      "scope": "성적증명서",
+      "group": "g_doc",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "북한이탈주민확인서",
+      "quote": "북한이탈주민확인서",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "g_doc",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "교수 추천서 : 서류심사 합격자에 한하여 제출",
+      "quote": "교수 추천서 : 서류심사 합격자에 한하여 제출",
+      "source_id": "R0003",
+      "scope": "서류심사 합격자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "보호자 동의서 : 최종 합격자에 한하여 제출",
+      "quote": "보호자 동의서 : 최종 합격자에 한하여 제출",
+      "source_id": "R0003",
+      "scope": "최종 합격자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 결격 사유: 전체 학업성적 평점이 기준 학점 3.0(4.5 기준)에 미달하는 학생",
+      "quote": "전체 학업성적 평점이 기준 학점 3.0(4.5 기준)에 미달하는 학생",
+      "source_id": "R0003",
+      "scope": "장학생 결격 사유",
+      "group": "g_dq",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 결격 사유: 제적, 정학 등 징계 처분을 받은 학생",
+      "quote": "제적, 정학 등 징계 처분을 받은 학생",
+      "source_id": "R0003",
+      "scope": "장학생 결격 사유",
+      "group": "g_dq",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 결격 사유: 휴학, 질병 등으로 학업을 중단한 학생",
+      "quote": "휴학, 질병 등으로 학업을 중단한 학생",
+      "source_id": "R0003",
+      "scope": "장학생 결격 사유",
+      "group": "g_dq",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 결격 사유: 타 기관(민간재단, 기업체) 장학금 수혜 학생",
+      "quote": "타 기관(민간재단, 기업체) 장학금 수혜 학생",
+      "source_id": "R0003",
+      "scope": "장학생 결격 사유",
+      "group": "g_dq",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 결격 사유: 기타 재단 장학사업의 취지 및 장학금 지급규정에 위배된 행위를 한 학생",
+      "quote": "기타 재단 장학사업의 취지 및 장학금 지급규정에 위배된 행위를 한 학생",
+      "source_id": "R0003",
+      "scope": "장학생 결격 사유",
+      "group": "g_dq",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학금 받은 학기를 이수하지 않을 경우, 해당학기 장학금은 반환해야 함",
+      "quote": "장학금 받은 학기를 이수하지 않을 경우, 해당학기 장학금은 반환해야 함.",
+      "source_id": "R0003",
+      "scope": "장학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "02-3010-2586, 2582 (아산사회복지재단 복지사업팀) / asanf@amc.seoul.kr",
+      "quote": "유 선 : 02-3010-2586, 2582 (아산사회복지재단 복지사업팀) / asanf@amc.seoul.kr",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "전화통화가 어려울 수 있으니 가급적 이메일로 연락",
+      "quote": "전화통화가 어려울 수 있으니 가급적 이메일로 연락바랍니다.",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_doc",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_doc_inc",
+      "logic": "branch",
+      "scope": "소득 증빙 서류",
+      "parent": "g_doc",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_doc_noinc",
+      "logic": "all",
+      "scope": "학자금 지원구간 통지서가 없는 경우",
+      "parent": "g_doc_inc",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_doc_income2",
+      "logic": "branch",
+      "scope": "② 소득·부채 관련 증명 서류",
+      "parent": "g_doc_noinc",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_dq",
+      "logic": "any",
+      "scope": "장학생 결격 사유",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 6,
+    "facts_in_groups": 23,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "선발인원이 '00명'으로 표기되어 실제 인원 미기재"
+    },
+    {
+      "request_id": "whole",
+      "issue": "준비서류·양식 등 세부 내용은 아산사회복지재단 홈페이지(www.asanfoundation.or.kr) 공지사항 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "신청가능 대학 167개교 명단은 별첨(R0003) 참조"
+    },
+    {
+      "request_id": "whole",
+      "issue": "포스터의 신청 주소는 http://welfare.asanfoundation.or.kr, 본문·안내문은 https://welfare.asanfoundation.or.kr/welfare/main.do로 표기"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 17399,
+        "output_tokens": 7358,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.108378
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 17399,
+    "output_tokens": 7358,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.1084,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 47,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:08:25.081847+00:00"
+}

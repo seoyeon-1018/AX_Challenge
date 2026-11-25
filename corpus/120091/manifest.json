@@ -1,0 +1,63 @@
+{
+  "case_id": "120091",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120091/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwMDkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2027 불가리아 정부초청 장학생 선발 안내",
+  "list_date": "2026.05.06",
+  "collected_at": "2026-11-23T06:16:21.300242+00:00",
+  "metadata": {
+    "published": "2026.05.06",
+    "modified": "2026.05.06"
+  },
+  "html_sha256": "7c209cfbcdc5bf19b1f37747b382ddb9ea7cc15b5a92e03bd008a92cb216980c",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2027 불가리아 정부초청 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwMDkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f85079275cc1337e0c54ef710d9cc69a2708863aaa79b78e15e657ebf90383d4"
+    },
+    {
+      "title": "Scholarship Requirements.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146935/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:22.300534+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146935/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5fef70b25336c1cbf14e4a90d02edd18bc0c2f86bf25505cf099c0ee381eeb6c"
+    },
+    {
+      "title": "지원서(Application Form).docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146936/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:23.397895+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146936/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "731890a9a411bdaa9738448fe1b15db6fd5ecc569ef89da75341f99027287bdc"
+    },
+    {
+      "title": "[본문] 2026-2027 불가리아 정부초청 장학생 선발 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146937/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:24.466106+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146937/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d14505dfdd8748efb7d89d2affb11163c0d306b16ab03739df4c7d6ad1c7c163"
+    }
+  ],
+  "complete": true
+}

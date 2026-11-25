@@ -1,0 +1,53 @@
+{
+  "case_id": "120768",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120768/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNzY4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 대학생 봉사자 연계 지역돌봄 지원사업(여름방학) 참여대학생 모집 안내",
+  "list_date": "2026.05.27",
+  "collected_at": "2026-11-23T06:14:54.575401+00:00",
+  "metadata": {
+    "published": "2026.05.27",
+    "modified": "2026.05.27"
+  },
+  "html_sha256": "ee549464dee0abba73dc6c935c21497133bb2816e51e6a4bbb924f2c9dee3f40",
+  "discovered_links": [
+    "https://www.rhof.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 대학생 봉사자 연계 지역돌봄 지원사업(여름방학) 참여대학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNzY4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c16e688e47b12eceec709993950df2e3a4708bb174f3ee62461dd2abac89ffd0"
+    },
+    {
+      "title": "한국농어촌희망재단(지역돌봄지원사업)-[붙임]1.안내.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148210/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:55.575724+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148210/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d234a1704aa75739d13ec2511021e353ea8cfc9ca7a046c31ec0264d4a066da4"
+    },
+    {
+      "title": "한국농어촌희망재단(지역돌봄지원사업)-2026년 대학생 봉사자 연계 지역돌봄 지원사업(KRA지역돌봄-여름방학)선발안내(260526-1).hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148211/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:56.822575+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148211/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "bb494c2b7e182035e71c2fe833fb606d3182cafb1bebb161a6b18fb33d609519"
+    }
+  ],
+  "complete": true
+}

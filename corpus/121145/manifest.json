@@ -1,0 +1,41 @@
+{
+  "case_id": "121145",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121145/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [화성시인재육성재단] 2026년 화성 into 테크노폴 11기·12기 해외탐방 장학생 모집",
+  "list_date": "2026.06.10",
+  "collected_at": "2026-11-23T06:14:36.418505+00:00",
+  "metadata": {
+    "published": "2026.06.10",
+    "modified": "2026.06.10"
+  },
+  "html_sha256": "01d1b974b6861660d1dc7111027969e2f3310f1c56ec949b03615792fb4f0ff5",
+  "discovered_links": [
+    "https://www.hstree.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [화성시인재육성재단] 2026년 화성 into 테크노폴 11기·12기 해외탐방 장학생 모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6eb68e9d4949c714ad20f9d37e341c626a0456372b9f611d67f6f688f818193a"
+    },
+    {
+      "title": "화성 into 테크노폴 홍보 포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149089/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:37.418745+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149089/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "eadecb162d5701dfac9c20b2da3c1ca936d4423e39ebab9a9527b67578cc9282"
+    }
+  ],
+  "complete": true
+}

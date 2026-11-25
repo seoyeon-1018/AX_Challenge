@@ -1,0 +1,51 @@
+{
+  "case_id": "113542",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113542/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNTQyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2025년 하반기 (재)논산시장학회 학업장려 장학생 선발계획 안내",
+  "list_date": "2025.09.29",
+  "collected_at": "2026-11-23T06:28:29.065919+00:00",
+  "metadata": {
+    "published": "2025.09.29",
+    "modified": "2025.09.29"
+  },
+  "html_sha256": "2d0a890264784aa21706a2b6e6808e1f1d0d7d12c49fc59fe15b1ba4a81a5713",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2025년 하반기 (재)논산시장학회 학업장려 장학생 선발계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNTQyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a54cbfa28fb528ed8a70d0856b2396221126c52b979d0f0a3e0ec0837af6eae3"
+    },
+    {
+      "title": "논산시(2025-2논산시장학회)-신청 서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136061/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:30.066214+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136061/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "939d51087d12384f0d819e68ac02d25502d0a367ad97d77bcd43403f59f20bf7"
+    },
+    {
+      "title": "논산시(2025-2논산시장학회)-선발 공고문(발췌본).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136062/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:31.125034+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136062/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c97e7b89744f5388b1fc0b3f1e6e989a344688ae6287be60304b98f258d9d546"
+    }
+  ],
+  "complete": true
+}

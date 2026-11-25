@@ -1,0 +1,51 @@
+{
+  "case_id": "114050",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114050/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MDUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                안산인재육성재단 2025-2학기 안산시 대학생 본인부담 등록금 반값 지원 사업 안내",
+  "list_date": "2025.10.21",
+  "collected_at": "2026-11-23T06:27:56.334692+00:00",
+  "metadata": {
+    "published": "2025.10.21",
+    "modified": "2025.10.21"
+  },
+  "html_sha256": "0200bc7858564846e967ddcf0bab855ee89c767b8575e9c388c1da6a1253d131",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                안산인재육성재단 2025-2학기 안산시 대학생 본인부담 등록금 반값 지원 사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MDUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "74188d4f7a7c8a0c8faa575e1e1fcb36786ba43b2f92778378a96c0cca416860"
+    },
+    {
+      "title": "안산인재육성재단(2025-2(2025-2자주하는 질문 카드뉴스).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136807/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:57.334985+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136807/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5d95cae7b6164cd5464ef4570512687a6b3f8fc0aa6defe160664d88ee5fb3a3"
+    },
+    {
+      "title": "안산인재육성재단(2025-2대학생 본인부담 등록금 반값지원 포스터).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136808/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:58.653981+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136808/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d54b3867f8b33ed159dbaa1e2ed49b1918ebf25d5acce7eb470818cba60bcb0a"
+    }
+  ],
+  "complete": true
+}

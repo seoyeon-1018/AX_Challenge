@@ -1,0 +1,63 @@
+{
+  "case_id": "120617",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120617/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjE3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 한국장학재단 주거안정장학금 신청 안내",
+  "list_date": "2026.05.20",
+  "collected_at": "2026-11-23T06:15:39.367925+00:00",
+  "metadata": {
+    "published": "2026.05.20",
+    "modified": "2026.05.20"
+  },
+  "html_sha256": "58a8de8903663bf64dc80aeabdb82a7f9f63625ef5dbde496ffb8e3ea77b5a9a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 한국장학재단 주거안정장학금 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjE3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8f805bf35bb9f1885e6712cdef65eb5f0e2c9adcc5db341548471340b15b00ed"
+    },
+    {
+      "title": "01. (홈페이지) 주거안정장학금 장학생 통합신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147888/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:40.368215+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147888/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7ae3c69494f98a5a9e210e3fb04f105078276779ac143f875ff803a04547db53"
+    },
+    {
+      "title": "02. (모바일) 주거안정장학금 장학생 통합신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147889/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:41.598129+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147889/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "1913e6d3ba88d15580970e821111259f3bedbdba49957012d9fbfa523f54b358"
+    },
+    {
+      "title": "03. 26년 2학기 1차 주거안정장학금 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147890/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:42.801765+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147890/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ea64dd42048e8e212d6181a084ceec978495f89e38b97036bb7cc52ba9e709bd"
+    }
+  ],
+  "complete": true
+}

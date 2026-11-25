@@ -1,0 +1,104 @@
+{
+ "case_id": "106743",
+ "tag": "GOLD",
+ "facts": [
+  {
+   "field": "eligibility",
+   "raw": "가천대 재학생 (휴학생, 휴학예정자 불가)",
+   "quote": "가천대 재학생(휴학생, 휴학예정자 불가)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E1",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "직전 학기 성적 C0 이상",
+   "quote": "직전 학기 성적 C0 이상인 자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E2",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "8학기 이내 재학생 (초과학기생 불가, 5년제는 10학기 이내)",
+   "quote": "8학기 이내 재학생( 초과학기생 불가, 5년제일 경우 10학기 이내)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E3",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "휴학생 신청 불가",
+   "quote": "휴학생, 대학원생, 조기취업자, 산업체위탁생,",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X1",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "대학원생 신청 불가",
+   "quote": "휴학생, 대학원생, 조기취업자, 산업체위탁생,",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X2",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "조기취업자 신청 불가",
+   "quote": "휴학생, 대학원생, 조기취업자, 산업체위탁생,",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X3",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "산업체 위탁생 신청 불가",
+   "quote": "휴학생, 대학원생, 조기취업자, 산업체위탁생,",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X4",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "시간제 등록생 신청 불가",
+   "quote": "시간제등록생, 평생교육시설등록생은신청불가능합니다.",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X5",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "평생교육시설 등록생 신청 불가",
+   "quote": "시간제등록생, 평생교육시설등록생은신청불가능합니다.",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X6",
+   "tier": "2"
+  },
+  {
+   "field": "application_period",
+   "raw": "신청기간 2025.3.1(토) ~ 3.5(수) 17:30 (기한 엄수)",
+   "quote": "2025. 3. 1. (토) ~ 3. 5. (수) 17:30까지 (기한 엄수)",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D1",
+   "tier": "1"
+  }
+ ],
+ "groups": [
+  {
+   "id": "G1",
+   "logic": "all",
+   "parent": "",
+   "scope": ""
+  }
+ ]
+}

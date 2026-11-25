@@ -1,0 +1,525 @@
+{
+  "case_id": "126192",
+  "config": "F",
+  "tag": "F-medium-demo",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01JA1oQooHNmjmPJcsh5cqkT",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "image",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    }
+  ],
+  "facts": [
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통] 한국고등교육재단 인재림 제7기 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "scholarship_name",
+      "raw": "인재림 제7기 장학생 선발",
+      "quote": "인재림 제7기 장학생 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국고등교육재단",
+      "quote": "한국고등교육재단의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 20명 내외",
+      "quote": "1. 선발인원 : 20명 내외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적 보유자(복수국적자 포함) 지원 가능",
+      "quote": "대한민국 국적 보유자(복수국적자 포함) 지원 가능",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2028년 2월까지 학부생 자격 유지 필수",
+      "quote": "2028년 2월까지 학부생 자격 유지 필수",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "전국 4년제 대학 2~3학년(학년 수료기준은 재학 중인 학교 규정에 따름) 지원 가능",
+      "quote": "전국 4년제 대학 2~3학년(학년 수료기준은 재학 중인 학교 규정에 따름) 지원 가능",
+      "source_id": "R0002",
+      "scope": "2~3학년 기준",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학제 5~6년인 전공의 2~4학년과 2~5학년 재학생 지원 가능",
+      "quote": "학제 5~6년인 전공에 한하여, 각 2~4학년과 2~5학년에 재학 중인 학생 지원 가능",
+      "source_id": "R0002",
+      "scope": "학제 5~6년 전공",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "성적표에 2개 학기 이상(계절 학기 불포함) 교과목 이수 기록이 있는 학생 지원 가능",
+      "quote": "(지원 가능) 성적표에 2개 학기 이상(계절 학기 불포함) 교과목 이수 기록이 있는 학생",
+      "source_id": "R0002",
+      "scope": "2~3학년 기준 예시",
+      "group": "G4",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "1학년 2학기 이수 후 ~ 3학년 2학기 이수 후 휴학 중인 학생 지원 가능",
+      "quote": "(지원 가능) 1학년 2학기 이수 후 ~ 3학년 2학기 이수 후 휴학 중인 학생",
+      "source_id": "R0002",
+      "scope": "2~3학년 기준 예시",
+      "group": "G4",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "지원 시점 기준 4학년 재학생 및 초과 학기 이수 예정자 지원 불가",
+      "quote": "(지원 불가능) 지원 시점 기준, 4학년 재학생 및 초과 학기 이수 예정자 지원 불가",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G2",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "어학연수, 교환학생, 취업 및 군 복무 등으로 프로그램 불참 및 중단 불가",
+      "quote": "어학연수, 교환학생, 취업 및 군 복무 등으로 프로그램 불참 및 중단 불가",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금 800만원/년",
+      "quote": "장학금 800 만원/년",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "프로그램 교육비 전액 지원 (기간 1년)",
+      "quote": "프로그램 교육비 전액 지원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "Design Thinking Project 활동비 팀별 200만원",
+      "quote": "Design Thinking Project 활동비(팀별 200만원)",
+      "source_id": "R0001",
+      "scope": "Design Thinking Project 팀",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "Design Thinking Project 우수팀 200만원",
+      "quote": "Design Thinking Project 우수팀(200만원)",
+      "source_id": "R0001",
+      "scope": "Design Thinking Project 우수팀",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "소속 대학, 한국장학재단 등 타 기관의 장학금 및 장학 프로그램과 중복수혜 가능",
+      "quote": "소속 대학, 한국장학재단 등 타 기관의 장학금 및 장학 프로그램과 중복수혜 가능",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026.10.08(목) ~ 2026.10.29(목) 15:00까지",
+      "quote": "[지원 기간] 2026. 10. 8.(목) ~ 10. 29.(목) 15:00까지",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "한국고등교육재단 지원 홈페이지에서 회원가입 후 인재림 모집공고 확인",
+      "quote": "한국고등교육재단 지원 홈페이지(클릭) 회원가입 후 인재림 모집공고 확인",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "학교 직인이 없는 성적 조회 페이지 등 제출 시 서류 미비로 탈락",
+      "quote": "학교 직인이 없는, 성적 조회 페이지 등 제출 시, 서류 미비로 탈락",
+      "source_id": "R0002",
+      "scope": "성적 증명서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적 증명서(학교 직인이 있는 공식 문서)",
+      "quote": "대학교 성적 증명서는 학교에서 제공하는 직인이 있는 공식 문서 외에 인정하지 않음",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G5",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "교내외 활동 증빙자료(면접 대상자에 한해 제출 요청)",
+      "quote": "교내외 활동 증빙자료(면접 대상자에 한하여 제출 요청 예정)",
+      "source_id": "R0002",
+      "scope": "면접 대상자",
+      "group": "G5",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "자격증 및 공인 어학 성적 등(선택 서류)",
+      "quote": "자격증 및 공인 어학 성적 등",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G5",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "교내외 활동이 여러 개인 경우 모든 활동에 대해 각각의 증빙 자료 제출",
+      "quote": "교내외 활동이 여러 개인 경우: 모든 활동에 대해 각각의 증빙 자료를 반드시 제출",
+      "source_id": "R0002",
+      "scope": "교내외 활동이 여러 개인 경우",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "편입생은 이전 학교 성적 증명서 제출 필수",
+      "quote": "편입생의 경우 이전 학교 성적 증명서 제출 필수",
+      "source_id": "R0002",
+      "scope": "편입생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "지원 마감일 기준 유효한 자격증/성적표(PDF 스캔본)를 제출, 유효기간이 지난 성적은 인정되지 않음",
+      "quote": "지원 마감일 기준 유효한 자격증/성적표(PDF 스캔본)를 제출, 유효기간이 지난 성적은 인정되지 않음",
+      "source_id": "R0002",
+      "scope": "자격증 및 공인 어학 성적",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접 대상자 발표 2026.12.21(월)",
+      "quote": "면접 대상자 발표 *지원 시 기재한 이메일로 개별 안내 예정",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접 심사 2027.1.4(월)",
+      "quote": "면접 심사",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "최종 합격자 발표 2027.1.7(목)",
+      "quote": "최종 합격자 발표 *지원 시 기재한 이메일로 개별 안내 예정",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "forest.talent@kfas.or.kr",
+      "quote": "[이메일] forest.talent@kfas.or.kr",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "연수에 불성실하게 참여하는 등 장학생 의무 불이행 시 자격이 취소될 수 있음",
+      "quote": "연수에 불성실하게 참여하는 등 장학생 의무 불이행시, 자격이 취소될 수 있음",
+      "source_id": "R0002",
+      "scope": "장학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "재단 사정에 의해 프로그램 일정이 변동될 수 있음",
+      "quote": "상기 일정은 재단 사정에 의해 변동될 수 있음",
+      "source_id": "R0002",
+      "scope": "프로그램 일정",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G2",
+      "logic": "all",
+      "scope": "학적 요건",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G3",
+      "logic": "any",
+      "scope": "2~3학년 또는 학제 5~6년 전공",
+      "parent": "G2",
+      "request_id": "whole"
+    },
+    {
+      "id": "G4",
+      "logic": "any",
+      "scope": "2~3학년 기준 예시",
+      "parent": "G2",
+      "request_id": "whole"
+    },
+    {
+      "id": "G5",
+      "logic": "list",
+      "scope": "제출 서류",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 5,
+    "facts_in_groups": 10,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "R0001 지원기간은 '2026..10.29(목) 15:00 까지'로 시작일이 없고, R0002와 포스터는 2026.10.08 시작으로 기재되어 있어 R0002 기준으로 추출함."
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0002 지원 방법과 문의 항목에 외부 페이지(지원 홈페이지, 문의사항 바로가기 링크)가 있어 외부 페이지 확인이 필요함."
+    },
+    {
+      "request_id": "whole",
+      "issue": "G4의 두 항목은 '(지원 가능)' 예시로 표기되어 2~3학년 기준과의 정확한 관계가 원문에서 명확하지 않아 예시 항목으로 묶음."
+    },
+    {
+      "request_id": "whole",
+      "issue": "포스터에는 우수팀 상금이 '최종 우수팀 상금(200만 원)'으로 표기되어 본문의 'Design Thinking Project 우수팀(200만원)'과 표현이 다르나 금액은 같음."
+    },
+    {
+      "request_id": "whole",
+      "issue": "프로그램 일정 표의 일부 날짜는 '중 하루'와 같은 범위로 표기되어 있어 정확한 날짜를 특정할 수 없어 생략함."
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 9724,
+        "output_tokens": 12307,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.003563
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 9724,
+    "output_tokens": 12307,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0036,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 32,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:07:55.655751+00:00"
+}

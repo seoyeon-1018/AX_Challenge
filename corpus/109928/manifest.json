@@ -1,0 +1,51 @@
+{
+  "case_id": "109928",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109928/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5OTI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 2학기 국가근로장학금 1차 학생신청 안내",
+  "list_date": "2025.05.21",
+  "collected_at": "2026-11-23T06:34:43.773858+00:00",
+  "metadata": {
+    "published": "2025.05.21",
+    "modified": "2025.05.21"
+  },
+  "html_sha256": "3b791ce3601f4e7b2d1bc578b4df576b1ba5b98ee5826db195fb55057c47ffae",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 2학기 국가근로장학금 1차 학생신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5OTI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7934b8ef6b64b934f6f069af4d1e445ad213fbab42e7e7cdd11032ef8fd25ada"
+    },
+    {
+      "title": "(붙임1) 2025년 2학기 국가근로장학금 1차 학생신청 매뉴얼(홈페이지).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129666/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:44.774152+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129666/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c92b228b7d870be46e2d0180f823a8cac68d4363807f9e9c66fd7ef11109505f"
+    },
+    {
+      "title": "(붙임2) 2025년 2학기 국가근로장학금 1차 학생신청 매뉴얼(모바일앱).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129667/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:46.079360+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129667/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3ee71873a2576f262f8ef325d8327dd2d50366bf9daba4926e9af8503ffbba13"
+    }
+  ],
+  "complete": true
+}

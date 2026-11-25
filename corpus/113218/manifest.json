@@ -1,0 +1,53 @@
+{
+  "case_id": "113218",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113218/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMjE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 고속도로 장학생 선발 안내",
+  "list_date": "2025.09.16",
+  "collected_at": "2026-11-23T06:28:58.708970+00:00",
+  "metadata": {
+    "published": "2025.09.16",
+    "modified": "2025.09.16"
+  },
+  "html_sha256": "72571a8374295a7b9eac42eb417a9260f9f834517a0c4f8342d869dc0b474661",
+  "discovered_links": [
+    "https://www.hsf.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 고속도로 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMjE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3bd286319c2c9842b84bd13e3a2780a461d63efbece77a0e3dc83d8e4e99d174"
+    },
+    {
+      "title": "고속도로장학재단(신청서 양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135478/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:59.709265+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135478/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7c20148674968c5d8927d25a6d5ae2ad5b3528515aa4929926c2fc7e2dca134b"
+    },
+    {
+      "title": "고속도로장학재단(선발안내문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135479/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:00.773014+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135479/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b80681f5019ca805266970dc6cd9d98c3ddfe3dcb53dd2dd5d93d2da74e6b2d7"
+    }
+  ],
+  "complete": true
+}

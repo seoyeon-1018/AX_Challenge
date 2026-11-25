@@ -1,0 +1,63 @@
+{
+  "case_id": "106875",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106875/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2ODc1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (등록금) 2025학년도 새얼문화재단 장학생 신청 안내",
+  "list_date": "2025.03.04",
+  "collected_at": "2026-11-23T06:43:26.012672+00:00",
+  "metadata": {
+    "published": "2025.03.04",
+    "modified": "2025.03.07"
+  },
+  "html_sha256": "76d4015bd3a409e9336506c12ea9135771dadac0a5f2eaa60773a9339718d08e",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (등록금) 2025학년도 새얼문화재단 장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2ODc1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6e744034b22f9e62235bed1cefa00797b6add2eae1604d66f988d510bcea6af0"
+    },
+    {
+      "title": "[붙임1]장학금 지급 원서 .pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124885/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:27.012908+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124885/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "cdc1a1e30f1170aabb325c8497946ab6321e634e2d7122eb4a7719485a7076e4"
+    },
+    {
+      "title": "[붙임2]장학생 추천서(학과장).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124886/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:28.077031+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124886/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "43932fb0314bf180b3a26ceadc6cb84866b7bfb8b578d097053d1becac8536bf"
+    },
+    {
+      "title": "[붙임3]장학생 선발 안내, 소득판정기준표.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124887/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:29.118658+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124887/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "732793e6034391048c86b73a5eef182fcc49f4ad12b65ee04abdf7624ec504ad"
+    }
+  ],
+  "complete": true
+}

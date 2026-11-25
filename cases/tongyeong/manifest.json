@@ -1,0 +1,43 @@
+{
+  "case_id": "tongyeong",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126488/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NDg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+  "collected_at": "2026-11-19T14:44:03.101018+00:00",
+  "metadata": {
+    "published": "2026.10.28",
+    "modified": "2026.10.28"
+  },
+  "html_sha256": "e5226b1457a2809922caeabc451b72c4a91fb1ae1f4c132d1f45431e69137c29",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NDg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ceb4d276afbfa44766e932c74b814c6342a2286e64ef7e8b4465cb7e1048db9e"
+    },
+    {
+      "title": "2026년 통영시 저소득 대학생 장학금 지원대상자 선발 공고.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157673/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-19T14:44:03.101268+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157673/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2c70d384e51c177f1130a787f7a5d6b166eb059be5a12dcf0a619ef0bba079a1"
+    }
+  ],
+  "reparse_log": [
+    {
+      "at": "2026-11-19T15:06:43.658718+00:00",
+      "previous_body": "raw/body.before_reparse_20261119T150643Z.txt"
+    }
+  ]
+}

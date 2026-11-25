@@ -1,0 +1,39 @@
+{
+  "case_id": "126350",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126350/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MzUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 한국선원복지고용센터 선원가족 장학사업 접수기간 연장 안내",
+  "list_date": "2026.10.23",
+  "collected_at": "2026-11-23T06:06:24.563992+00:00",
+  "metadata": {
+    "published": "2026.10.23",
+    "modified": "2026.10.23"
+  },
+  "html_sha256": "115ad6265929b43494cb28c4477272be417d5bb28160322e203c03eb64fddcc9",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 한국선원복지고용센터 선원가족 장학사업 접수기간 연장 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MzUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3f145422c2fa3e571c1d3a78c176dcaea723ab779cf2ef3c5cc3b4ac051a08cf"
+    },
+    {
+      "title": "한국선원복지고용센터(2026-2)-모집 요강(연장).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157376/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:25.564286+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157376/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5c37a97da7f0f886e5eb59e501401374a932e3083859b55d44f2ca616f0dc09e"
+    }
+  ],
+  "complete": true
+}

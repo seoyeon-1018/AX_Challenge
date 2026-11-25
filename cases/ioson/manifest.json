@@ -1,0 +1,43 @@
+{
+  "case_id": "ioson",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126731/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NzMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비-학비보조)2027-1학기 (재)이오순장학재단 장학생 선발 안내",
+  "collected_at": "2026-11-19T14:43:56.833137+00:00",
+  "metadata": {
+    "published": "2026.11.04",
+    "modified": "2026.11.10"
+  },
+  "html_sha256": "4be9ce923f04a7e6624b50d35082f6f0df12ee2757ac8618e25fa6e75464240d",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비-학비보조)2027-1학기 (재)이오순장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NzMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5376a526e7d2f63085be8933c0c5cca3acc6a058aba4d42739e3410846b6f57d"
+    },
+    {
+      "title": "사회봉사활동 자기소개서-이오순장학재단(2027-1).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/158054/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-19T14:43:56.833404+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/158054/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "01d500b68645f2fee195c13d955bfedca95b7f6bf75c99441d2f5a234ed41e07"
+    }
+  ],
+  "reparse_log": [
+    {
+      "at": "2026-11-19T15:06:42.066418+00:00",
+      "previous_body": "raw/body.before_reparse_20261119T150642Z.txt"
+    }
+  ]
+}

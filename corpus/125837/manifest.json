@@ -1,0 +1,66 @@
+{
+  "case_id": "125837",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125837/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 hy사회복지재단 든든 학업지원금 선발 공고",
+  "list_date": "2026.10.01",
+  "collected_at": "2026-11-23T06:07:23.959244+00:00",
+  "metadata": {
+    "published": "2026.10.01",
+    "modified": "2026.10.01"
+  },
+  "html_sha256": "3d178bdec5b3867b4d8d808440c6bf53951a17e59afe48c27651c24dde39eefe",
+  "discovered_links": [
+    "https://www.ybz.or.kr",
+    "https://www.ybz.or.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 hy사회복지재단 든든 학업지원금 선발 공고",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d7c994a16e37d9a5cc53291435c9109202c6f710691097f35059cbfbf9757c98"
+    },
+    {
+      "title": "26년든든학업지원금.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156310/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:24.959487+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156310/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6c1ec0db8c34da33b907b9890191335c1bc733f2261602682dc07de6ca51500d"
+    },
+    {
+      "title": "2026년든든학업지원금연장공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156311/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:26.116532+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156311/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e3d511ad029f1e5ef76aeaa76f17daee3a8b40364c561d6c029ff55eb32caa8d"
+    },
+    {
+      "title": "든든학업지원금_개인정보수집이용제공동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156312/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:27.203546+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156312/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "118bb00ec8f83998090cc1ce881041f7022d9dffff6ac87f55700cc612d4dd31"
+    }
+  ],
+  "complete": true
+}

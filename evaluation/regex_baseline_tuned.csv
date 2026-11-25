@@ -1,0 +1,76 @@
+﻿case,gold_id,filter_attr,rule,image_only,detected,value_found
+106743,E1,학적,학적 = 재학 AND 휴학예정 = 아니오,False,True,True
+106743,E2,성적,직전학기 성적 >= C0,False,True,False
+106743,E3,학년·학기,이수학기 <= 8 (5년제: <= 10) AND 학적 != 초과학기,False,True,True
+106743,X1,학적,학적 = 휴학,False,True,True
+106743,X2,학적,과정 = 대학원,False,True,True
+106743,D1,마감,마감 = 2025-03-05 17:30 (한국장학재단 온라인),False,True,True
+109393,E2,국적,국적 = 대한민국,False,True,True
+109393,E3,학적,학적 = 재학 AND 과정 = 학부 AND 학교 = 4년제 국내 정규대학,False,True,True
+109393,E4,전공,전공계열 = 이공계 (복수·부전공 포함),False,True,True
+109393,E6,성적,전체평점 >= 3.00 (4.5 만점) 또는 >= 2.87 (4.3 만점),False,True,True
+109393,X1,전공,전공계열 != 이공계,False,True,True
+109393,X2,학적,과정 = 대학원,False,True,True
+109393,X3,국적,"국적 IN {외국, 이중국적}",False,True,True
+109393,D1,마감,"마감 = 2025-05-09 (기간연장, 학교 국제교류지원팀)",False,True,True
+111281,E1,소득,소득구간 <= 8,False,True,True
+111281,E2,학적,학적 = 재학 (2025-2학기),False,True,True
+111281,E3,성적,백분율 >= 80 (직전학기),False,True,True
+111281,D1,마감,마감 = 2025-07-18 12:00 (단과대학 추천 기준),False,True,True
+116206,E1,전공,"단과대학 IN {공과, 바이오나노, 반도체, IT융합}",False,True,False
+116206,E2,성적,"평점 >= 3.5 (직전학기, 만점 표기 없음)",False,True,True
+116206,E3,학적,학적 = 재학 (계속 등록),False,True,False
+116206,E4,소득,국가장학금 지급대상 = 예 AND 소득구간 <= 6,False,True,True
+116206,E5,소득,"월건강보험료(부모합산, 회사부담금 포함) <= 360000",False,True,False
+116206,X1,학적,직전학기 학적 = 휴학,False,True,True
+116206,X2,학적,학적 = 초과학기,False,True,True
+116206,X3,학적,휴학예정 = 예,False,True,True
+116206,D1,마감,마감 = 2026-01-16 (단과대학 추천 기준),False,True,True
+118385,E2,학적,학적 = 재학 (2026-1학기),False,True,True
+118385,E3,성적,석차 상위비율 <= 25%,False,True,True
+118385,E4,소득,중위소득 대비 <= 100% (건강보험료 소득판정기준표),False,True,True
+118385,X1,학적,"학적 IN {신입생, 편입생} (2026학년도)",False,True,False
+118385,D1,마감,마감 = 2026-03-16 17:00 (교내 제출),False,True,True
+118779,E1,국적,국적 = 대한민국,False,True,True
+118779,E2,학적,"학적 = 재학 AND 학교 IN {국내 4년제, 전문대}",False,True,True
+118779,E3,학년·학기,잔여 정규학기 >= 2 (신청 시작일 기준) AND 학적 != 초과학기,False,True,True
+118779,E6,성적,백분위 >= 80 (직전 정규학기),False,True,True
+118779,E7,이수학점,취득학점 >= 12 (직전 정규학기),False,True,True
+118779,X1,학적,"학적 IN {신입생, 편입생}",False,True,True
+118779,D1,마감,마감 = 2026-04-07 18:00 (한국장학재단 신청),False,True,True
+118839,E1,학적,"학교 >= 2년제 AND 학적 IN {신입생, 재학생}",False,True,True
+118839,E2,거주,보호자 주민등록 = 전북 AND 기간 >= 6개월 (공고일 2026-03-24 기준),False,True,False
+118839,E3,출신지역,보호자 등록기준지 = 전북 AND 출신고교 소재지 = 전북,False,True,False
+118839,E4,성적,수능백분위 >= 70 OR 고3-1 내신 >= 70,False,True,True
+118839,E5,성적,수능백분위 >= 60 OR 고3-1 내신 >= 60,False,True,True
+118839,E6,성적,수능백분위 >= 50 OR 고3-1 내신 >= 50,False,True,True
+118839,E7,성적,전체평점 >= 3.0 (4.5 만점) 또는 >= 2.7 (4.3 만점),False,True,True
+118839,X4,학적,"학적 IN {휴학, 수료, 초과학기, 졸업유예}",False,True,True
+118839,D1,마감,마감 = 2026-04-12 18:00 (진흥원 홈페이지 온라인),False,True,True
+121351,E1,전공,"학과 IN {화공생명공학, 바이오나노, 생명과학, 반도체물리, 화학} AND 학적 = 재학",False,True,True
+121351,E2,특수사정,"특수사정 IN {생활보호(기초수급), 가계곤란}",False,True,False
+121351,E3,성적,"평점 >= 3.5 (4.5 만점, 직전학기)",False,True,True
+121351,E4,학적,학적 = 재학 (다음 학기),False,True,True
+121351,X2,학년·학기,학년 = 4 (2026-2학기),False,True,True
+121351,X3,학적,"학적 IN {휴학, 복학예정, 장기 학업중단}",False,True,True
+121351,D1,마감,마감 = 2026-07-13 12:00 (단과대학 추천 기준),False,True,True
+123831,E1,거주,(본인 OR 보호자) 주민등록 = 대구 달서구 AND 기간 >= 1년 (공고일 기준),True,True,True
+123831,E2,학적,학적 = 재학 OR 청소년,True,False,False
+123831,E3,이수학점,"취득학점 >= 12 (2026-1학기, pass 제외)",True,False,False
+123831,E4,성적,"평균 >= 90 (100점 만점, 2026-1학기)",True,False,False
+123831,E5,소득,소득구간 <= 9,True,True,True
+123831,E8,소득,중위소득 대비 <= 100% (2026년),True,True,False
+123831,E10,이수학점,"취득학점 >= 12 (2026-1학기, pass 제외)",True,False,False
+123831,E11,성적,"평균 >= 70 (100점 만점, 2026-1학기)",True,False,False
+123831,X3,학적,"학적 IN {휴학, 2학기 복학} (2026년도)",True,False,False
+123831,D1,마감,마감 = 2026-09-28 18:00,False,True,True
+126212,E1,나이,나이 < 30 (만),False,True,True
+126212,E3,학년·학기,"학년 IN {최종학년, 최종학년-1}",False,True,True
+126212,E4,이수학점,취득학점 >= 12 (직전학기),False,True,True
+126212,E5,성적,"평점 >= 2.5 (4.5 만점, 직전학기)",False,True,True
+126212,E6,거주,"본인 주민등록 = 거창군 AND 기간 >= 3년 (공고일 기준, 계속)",False,True,True
+126212,E7,출신지역,출신 중·고 소재지 = 거창군 AND 재학 3년,False,True,True
+126212,E8,거주,"가족 1명 이상 주민등록 = 거창군 AND 기간 >= 3년 (공고일 기준, 계속)",False,True,True
+126212,X1,학적,"학적 IN {자퇴, 퇴학, 학업중지}",False,True,True
+126212,X8,학적,과정 = 대학원,False,True,True
+126212,D1,마감,마감 = 2026-11-16 18:00,False,True,True

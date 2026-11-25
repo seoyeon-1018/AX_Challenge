@@ -1,0 +1,63 @@
+{
+  "case_id": "118051",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118051/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 우수학생 국가장학사업(인문100년, 예술체육비전) 학생 사전신청 안내(선발기준 포함)",
+  "list_date": "2026.03.06",
+  "collected_at": "2026-11-23T06:20:40.924859+00:00",
+  "metadata": {
+    "published": "2026.03.06",
+    "modified": "2026.03.16"
+  },
+  "html_sha256": "87a68d5d15d25c5b9403c269e0f4cd9380a2313e28667b91d0aadd22fc916165",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 우수학생 국가장학사업(인문100년, 예술체육비전) 학생 사전신청 안내(선발기준 포함)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8be3d8f46d9a34076c54d25df2b4b9014d81640ea4bb6cab30d3097066894d15"
+    },
+    {
+      "title": "2026년 국가우수(인문100년) 신규장학생 선발기준(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143526/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:41.925080+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143526/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "45b722260c64401774afd2a76dcaf1269aad8661928e645f7630b60a44a2b721"
+    },
+    {
+      "title": "2026년 국가우수(예술체육비전) 신규장학생 선발기준(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143527/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:42.972129+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143527/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5636a011299f4e97494f56f3fcffb94b8bae9979f67862026b40cc08151c8820"
+    },
+    {
+      "title": "2026년 우수학생 국가장학사업 신규장학생 신청 매뉴얼(학생용).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143528/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:44.012424+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143528/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c9be60919c117b9c4844e61c86cd51f05b620adc52ef6d3b829656809589fbbe"
+    }
+  ],
+  "complete": true
+}

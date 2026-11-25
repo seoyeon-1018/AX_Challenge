@@ -1,0 +1,144 @@
+{
+ "case": "125413",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "외국"
+   ],
+   "subject": "본인",
+   "basis": "외국인 유학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "다자녀"
+   ],
+   "subject": "가족",
+   "basis": "자녀 3명 이상인 다자녀가구의 구성원",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2025년 현재 OECD 기준 하위중소득국 이하 국가, 붙임2 참조",
+   "alt_set": "",
+   "question": "OECD 기준 하위중소득국 이하 국가의 국적자인가요? (2025년 기준, 붙임2 참조)"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 평점평균, 만점 기준 미기재",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 취득학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": "=",
+   "values": [
+    "1"
+   ],
+   "subject": "해당없음",
+   "basis": "첫학기 미적용(직전학기 성적·학점 기준 제외)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "졸업예정"
+   ],
+   "subject": "본인",
+   "basis": "졸업학기 기준 적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "9"
+   ],
+   "subject": "해당없음",
+   "basis": "졸업학기 취득학점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 13,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-09"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 13 신청기간의 basis(학교 내부/재단·기관/합격 후 절차)와 제출처는 입력에 없어 비워 두었다.",
+  "fact 6 평점의 만점 기준은 원문에 없어 basis에 적지 않았다.",
+  "fact 7과 8은 g1a(any) 묶음의 대안 조건으로 쓰이는 예외 조항이며, 그룹 관계는 입력 group을 따른다.",
+  "g2 묶음(list)에 연결된 fact가 없어 조건을 만들지 않았다.",
+  "fact 4의 '다자녀가구의 구성원'은 가구 기준이므로 subject를 가족으로 두었다.",
+  "fact 8의 졸업예정 학적 조건은 '졸업학기' 범위를 옮긴 것이다."
+ ]
+}

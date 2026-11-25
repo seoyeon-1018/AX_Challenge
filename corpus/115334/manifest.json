@@ -1,0 +1,53 @@
+{
+  "case_id": "115334",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115334/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1MzM0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                DB김준기문화재단 '제16회 DB보험금융공모전(IFC)' 개최 재안내",
+  "list_date": "2025.12.02",
+  "collected_at": "2026-11-23T06:25:53.164034+00:00",
+  "metadata": {
+    "published": "2025.12.02",
+    "modified": "2025.12.02"
+  },
+  "html_sha256": "580c1a03e2dc3a56f6ae7ad8de1d2425fc1d5fb63282c42e1713c230d5dd8b5a",
+  "discovered_links": [
+    "https://www.dbifc.co.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                DB김준기문화재단 '제16회 DB보험금융공모전(IFC)' 개최 재안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1MzM0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "19b75a579e1b0018146e72f57944268813f9aa8d63afe4414eaf9b0baa357e9f"
+    },
+    {
+      "title": "DB김준기문화재단(DB보험금융공모전)-(수정)공모전 공모요강.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139119/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:54.164292+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139119/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "135c178e0469284a7b0058fb02a123f69cf0475267a8572f94859e3f833bda2d"
+    },
+    {
+      "title": "DB김준기문화재단(DB보험금융공모전)-(수정)공모전 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139120/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:55.255349+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139120/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7811633f5d94988b7afd03da015b83db054af0bf85231676b674354a5a9f6c7e"
+    }
+  ],
+  "complete": true
+}

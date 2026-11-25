@@ -1,0 +1,53 @@
+{
+  "case_id": "117120",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/117120/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3MTIwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                [글로벌] 2026-1학기 일반 교내 및 교외 국가근로장학생 희망근로지 신청",
+  "list_date": "2026.02.04",
+  "collected_at": "2026-11-23T06:22:23.452475+00:00",
+  "metadata": {
+    "published": "2026.02.04",
+    "modified": "2026.02.04"
+  },
+  "html_sha256": "6d670e803c12e3073de3d7a62353eec8fe8902bb93a55395f87861d4cea14111",
+  "discovered_links": [
+    "https://forms.gle/GWa48X9NXnXVX23Q6"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                [글로벌] 2026-1학기 일반 교내 및 교외 국가근로장학생 희망근로지 신청",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3MTIwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "80e5e41e0909c7eee56ad2fd4820ddfd088380494608f2b07dfda86983328a3e"
+    },
+    {
+      "title": "붙임3-1. 2026년도 1학기 희망근로지 신청 매뉴얼(학생용_모바일).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141939/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:24.452732+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141939/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f88c3714fbd18c61839b5c5be88fea0508b098875ff6349f8afa6c7edec9e13b"
+    },
+    {
+      "title": "붙임3-2. 2026년도 1학기 희망근로지 신청 매뉴얼(학생용_홈페이지).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141940/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:25.655416+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141940/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "8ee2f1e952ee41a45d426853667d7bf66d568b96844752fd2707ef8db702a656"
+    }
+  ],
+  "complete": true
+}

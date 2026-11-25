@@ -1,0 +1,232 @@
+{
+ "case": "126084",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학제",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": "=",
+   "values": [
+    "2"
+   ],
+   "subject": "해당없음",
+   "basis": "2027년 3월(1학기) 기준 2학년 1학기 진학 예정",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "선발 후 2027년 1학기·2학기 모두 재학 가능",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "한국장학재단 소득분위 2026년 2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "2027년 2월 22일(월) 장학증서 수여식 등 재단 행사에 참석이 가능한가요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2027년 2월 22일(월) 장학증서 수여식",
+   "alt_set": "",
+   "question": "2027년 2월 22일(월) 장학증서 수여식에 불참하나요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "학제",
+   "op": "in",
+   "values": [
+    "5",
+    "6"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "복학예정"
+   ],
+   "subject": "해당없음",
+   "basis": "2027년 3월 1학년 2학기(8학기 중 2학기) 복학 예정",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "3"
+   ],
+   "subject": "해당없음",
+   "basis": "3학년 1학기(8학기 중 5학기) 재학 예정",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "편입생"
+   ],
+   "subject": "해당없음",
+   "basis": "선발 후 편입",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "휴학"
+   ],
+   "subject": "해당없음",
+   "basis": "장학생 최종 선발 이후 1년 이내",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 30,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-13 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "제출처 원문 미확인",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 67,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "직전 2개 학기, 4.5 만점, 졸업 시까지 계속 지원 요건",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 68,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "재단 행사(장학증서 수여식, 워크숍 등)에 참여했나요?"
+  },
+  {
+   "fact_index": 69,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "교내 징계나 무단 휴학 등 이슈가 없나요?"
+  }
+ ],
+ "notes": [
+  "fact 4의 '국내 대학교'는 계산 가능한 attr이 없어 조건으로 만들지 않았다.",
+  "fact 5, 13, 14의 이수학기·학년 값은 원문의 학기 표기(8학기 중 n학기)에서 옮겼으므로 학기 수 해석을 확인할 필요가 있다.",
+  "fact 8은 공고일 현재 1학년 2학기 재학자의 성적 산정 규칙이라 조건이 아닌 안내로 둔다.",
+  "fact 9의 소득분위는 학자금 지원구간(소득구간)과 다를 수 있어 확인이 필요하다.",
+  "fact 13은 학적과 학기를 함께 봐야 하지만 단일 비교로 학적만 기록했다.",
+  "fact 30의 접수 시작 시각(2026-10-14 09:00)은 마감 조건이 아니므로 제외했고, 제출처는 원문에 없어 미확인으로 두었다.",
+  "fact 69의 재단 내부 기준은 원문상 판단 기준이 모호해 질문형으로만 옮겼다.",
+  "g3, g4의 제출 서류 안내는 조건이 아니므로 제외했다."
+ ]
+}

@@ -1,0 +1,111 @@
+{
+  "case_id": "118393",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118393/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                풀브라이트 미국 대학원 장학 프로그램 및 설명회 안내",
+  "list_date": "2026.03.16",
+  "collected_at": "2026-11-23T06:19:38.651098+00:00",
+  "metadata": {
+    "published": "2026.03.16",
+    "modified": "2026.03.16"
+  },
+  "html_sha256": "c6aebb97db4073ef53c97fddf7de620f28a9891353a7a638ceca71232e996273",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                풀브라이트 미국 대학원 장학 프로그램 및 설명회 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0f827c0992878db0027b2725b3a4d925dcace35574b45b22f9cd3126b0e27db3"
+    },
+    {
+      "title": "[한미교육위원단] 풀브라이트 미국 대학원 장학 프로그램 및 설명회 안내 요청.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144192/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:39.651362+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144192/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "cac13926917591b14097ea05a65d67cb57969352c808a7cca28198d220fe3277"
+    },
+    {
+      "title": "[붙임1] 2027-28년도 풀브라이트 미국 대학원 장학 프로그램 선발 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144193/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:40.734059+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144193/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "99f74d4ef064cbb12f2a76ba8dfb3b4ea7785cd428bf925daebc2c187b15732f"
+    },
+    {
+      "title": "[붙임2] 2027-28년도 풀브라이트 장학 프로그램 상반기 설명회 일정 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144194/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:41.860086+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144194/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b913ce5634509a130773948e5546ce5368de8ad0c7c386dbc8b7b804bdbe65c2"
+    },
+    {
+      "title": "[붙임3] 풀브라이트 미국 대학원 장학 프로그램 포스터 (인스타용).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144195/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:42.968352+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144195/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "553c2f646ba049d982bed6ed6fc6bd035b348d34587453d138737ff52ce640ab"
+    },
+    {
+      "title": "[붙임4] 풀브라이트 미국 대학원 장학 프로그램 포스터 (인쇄용).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144196/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:44.071419+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144196/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "91d0f86ed57bcbdafc8a9d523217751fd15e73177e7d364ec7d2df0a9c050552"
+    },
+    {
+      "title": "[붙임5] 풀브라이트 장학 프로그램 설명회 포스터 (인스타용).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144197/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:45.247205+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144197/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "26da8add781deaad5d8f93c613a58f3d17abcfc5a2f5fed796089274536dcd11"
+    },
+    {
+      "title": "[붙임6] 풀브라이트 장학 프로그램 설명회 포스터 (인쇄용).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144198/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:46.369167+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144198/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "183afa21e7ae0d00219e3b42d8519601ca2ac6c5946e038afe073e8a4c8a33a7"
+    }
+  ],
+  "complete": true
+}

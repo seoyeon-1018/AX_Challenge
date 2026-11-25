@@ -1,0 +1,87 @@
+{
+  "case_id": "112551",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112551/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNTUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 통영시 대학생 등록금 전액 지원사업",
+  "list_date": "2025.08.28",
+  "collected_at": "2026-11-23T06:30:13.651520+00:00",
+  "metadata": {
+    "published": "2025.08.28",
+    "modified": "2025.08.28"
+  },
+  "html_sha256": "66052d85dc1b0d458fab16f0ede5968fb999b70d399f22c89c85d97c31f3661e",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 통영시 대학생 등록금 전액 지원사업",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNTUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "591be7b57c3d3bf19c2ba446e2ffc1a52ae3a141016c2c48499a676340e266b9"
+    },
+    {
+      "title": "통영시지속가능발전교육재단(2025-2)-카드뉴스4.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134506/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:14.651814+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134506/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "158d28855f6cfb811ffb98b165fbfd700bd84369491d8dbbf921b411731fe667"
+    },
+    {
+      "title": "통영시지속가능발전교육재단(2025-2)-카드뉴스3.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134507/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:15.719430+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134507/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2321dd95397bc500bca989a07a97dd6b6ec2865328a4e124d6700280263bc4f0"
+    },
+    {
+      "title": "통영시지속가능발전교육재단(2025-2)-카드뉴스2.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134508/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:16.809859+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134508/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0519dd0c77406ed729fab639ac98bf3049aa885914fe9bceee999b18f0cb26e6"
+    },
+    {
+      "title": "통영시지속가능발전교육재단(2025-2)-카드뉴스1.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134509/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:17.873759+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134509/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "270c2494cda8511280a9bf4bf0e94628c9a6d0b5d4296bd7b3275476602ad29b"
+    },
+    {
+      "title": "통영시지속가능발전교육재단(2025-2)-홍보포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134510/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:18.936150+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134510/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6ddcb42e4478c8ef49b052d0d07dc98a6c86ed3763a0fd3d900d8f319b5259f4"
+    }
+  ],
+  "complete": true
+}

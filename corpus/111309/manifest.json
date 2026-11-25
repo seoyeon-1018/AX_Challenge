@@ -1,0 +1,41 @@
+{
+  "case_id": "111309",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/111309/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMzA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 롯데장학재단 신격호 롯데 취업준비생 장학금 7기 모집 안내",
+  "list_date": "2025.07.08",
+  "collected_at": "2026-11-23T06:32:35.961551+00:00",
+  "metadata": {
+    "published": "2025.07.08",
+    "modified": "2025.07.08"
+  },
+  "html_sha256": "5fcc361a008d059a9edbac1eb5422113e3908f0eeee7743c6b2ec477ca229e1b",
+  "discovered_links": [
+    "https://naver.me/5u9PJinO"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 롯데장학재단 신격호 롯데 취업준비생 장학금 7기 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMzA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e28e0333c8d34d8afbc502ab8d73f29a9a214929b63ace0a4973a101a4853c73"
+    },
+    {
+      "title": "롯데장학재단(취업준비생장학생)-모집공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/132165/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:32:36.961835+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/132165/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "95a744b37f9a480d351f0109c6f5d12ec6cc0e76e0f4b3ff781c910dc5cfb323"
+    }
+  ],
+  "complete": true
+}

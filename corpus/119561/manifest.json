@@ -1,0 +1,39 @@
+{
+  "case_id": "119561",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119561/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NTYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [공통] 2026년 1학기 국가근로장학금 추가신청 안내(1, 2차 미 신청자)",
+  "list_date": "2026.04.16",
+  "collected_at": "2026-11-23T06:17:34.565747+00:00",
+  "metadata": {
+    "published": "2026.04.16",
+    "modified": "2026.04.16"
+  },
+  "html_sha256": "457a10ed6749dd13f7abae9053f11150c25d7edcb50198635bd20b7271a3a1a6",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [공통] 2026년 1학기 국가근로장학금 추가신청 안내(1, 2차 미 신청자)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NTYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8f185a048ca97f14e59bba26c89720c82b512623e40b32aa332bc2b52f7e760d"
+    },
+    {
+      "title": "붙임1. 2026년 1학기 국가근로장학금 일반유형(추가) 학생신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145951/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:35.565984+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145951/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "6a1a26c18abe2326978f5a9491e3126c398496804f3afcc5dd33b1d49e132b2d"
+    }
+  ],
+  "complete": true
+}

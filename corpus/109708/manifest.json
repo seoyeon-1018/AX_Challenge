@@ -1,0 +1,51 @@
+{
+  "case_id": "109708",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109708/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NzA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 화성시인재육성재단 「꿈드림 장학금」 안내",
+  "list_date": "2025.05.14",
+  "collected_at": "2026-11-23T06:35:11.810208+00:00",
+  "metadata": {
+    "published": "2025.05.14",
+    "modified": "2025.05.14"
+  },
+  "html_sha256": "8eb6f1208f1a8c54df6e845cf68fce6a918c7b168e53f3bcf84279f3b83337fe",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 화성시인재육성재단 「꿈드림 장학금」 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NzA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1e94aa1fda302ec7a730bae0102c3b91160014e41a0e9747092f90a421059236"
+    },
+    {
+      "title": "화성시인재육성재단(꿈드림장학금)-포스터(최종).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129202/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:12.810494+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129202/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "88d0c6e002c4b657b8575fcc30c83f9306fdaee8c126161a5f16f70987cd6f35"
+    },
+    {
+      "title": "화성시인재육성재단(꿈드림장학금)-선발공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129203/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:14.030259+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129203/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4d0c98ab68e2dd919d8992ea93b68dc4db4e5e24445c6a91835675e897ee98c0"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,63 @@
+{
+  "case_id": "123261",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123261/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzMjYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (생활비)2026-2학기 (재)삼원장학재단 제24기 후기(2026년 2학기) 삼원장학생 선발 안내(시각디자인전공)",
+  "list_date": "2026.08.18",
+  "collected_at": "2026-11-23T06:10:52.915990+00:00",
+  "metadata": {
+    "published": "2026.08.18",
+    "modified": "2026.08.18"
+  },
+  "html_sha256": "44edb6ffa2bc727f1903323a72c139f37ed660b550a2fdf825db45a77ff626c0",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (생활비)2026-2학기 (재)삼원장학재단 제24기 후기(2026년 2학기) 삼원장학생 선발 안내(시각디자인전공)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzMjYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "47fbe203aa948174c7444a3e24b57316add1337241c264c3ce398b10ae1c420e"
+    },
+    {
+      "title": "삼원장학재단2026-2-모집포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152877/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:10:53.916332+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152877/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3b355beafadd76b2ebdd2d5181c6e6a74a908acd3fdb591b2afcf9e8afc63598"
+    },
+    {
+      "title": "삼원장학재단2026-2-장학생선발원서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152878/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:10:55.096661+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152878/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8d3ff2ccdef6b5e75f9d13bd20da4753535a878c4fad473d3bb06e4f26ea5bb0"
+    },
+    {
+      "title": "삼원장학재단2026-2-장학생선발요강.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152879/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:10:56.141770+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152879/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "502fb12e6e760c156a60861c3d9391ccb3bec8b90ebf54b0eb89f3e7cafef64d"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,99 @@
+{
+  "case_id": "108560",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108560/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 ASEM DUO-Korea 장학생 모집 홍보 협조 요청",
+  "list_date": "2025.04.14",
+  "collected_at": "2026-11-23T06:37:15.994924+00:00",
+  "metadata": {
+    "published": "2025.04.14",
+    "modified": "2025.04.14"
+  },
+  "html_sha256": "75460d206a225bc1651040c29ba48b235feb04012d6ade9f15572dd7b4d06a8e",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 ASEM DUO-Korea 장학생 모집 홍보 협조 요청",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9b7f670c9f28ba821b608ee4e1d4985e7fc0ba916ab9f0984ecf6109ecf23d17"
+    },
+    {
+      "title": "1. DUO-Korea 2025 General Deion.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127506/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:16.995209+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127506/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3453b6bf8ba33a9c2455eced7c33048ca485b52d07ba62f5f7b1725e09c8dfe0"
+    },
+    {
+      "title": "2. DUO-Korea 2025 안내문(국문).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127507/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:18.133611+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127507/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "eac2a854034b77e85f68e18cb22cfe3faea0ffc68b41a0164b52eeed1f767574"
+    },
+    {
+      "title": "3. DUO-Korea 2025 Application Form.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127508/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:19.220567+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127508/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b2e4f2eb2b71d27659ccb8d64204849d28469c7d692c84a5a54ec2d03c375d4f"
+    },
+    {
+      "title": "4. DUO-Korea 2025 Motivation Letter.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127509/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:20.293202+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127509/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2e9d6ef2462051b83175d19f97a6350a2245936a36200646fdc8443aa67d8d1b"
+    },
+    {
+      "title": "5. DUO-Korea 2025 FAQ (국문_영문).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127510/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:21.337800+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127510/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "be3a1e4e8120af55ac315fee5cfefe35fe64b1b4b294e983410b7635edbe42a9"
+    },
+    {
+      "title": "6. [본문] 2025년 ASEM DUO-Korea 장학생 모집 홍보 협조 요청.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127511/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:22.512647+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127511/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "91fcf6086f60c8db2ce0e54362279495dcd9873ca8578f9f4396db4572efd18a"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,87 @@
+{
+  "case_id": "107877",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107877/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3ODc3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2025학년도 형남진장학재단 장학생 선발 안내",
+  "list_date": "2025.03.25",
+  "collected_at": "2026-11-23T06:40:51.531291+00:00",
+  "metadata": {
+    "published": "2025.03.25",
+    "modified": "2025.03.26"
+  },
+  "html_sha256": "50f492868eca412ade93c2591222e2fe4e7d81f76a7f97c48bfca5f38e2d9c00",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2025학년도 형남진장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3ODc3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "aa69c5df4e3e6c9337a608720eb18ee6278329717fe089dcc7095db30a613c11"
+    },
+    {
+      "title": "00.2025 장학생 선발요강 (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126339/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:52.531588+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126339/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4129edd9601ba9118fc72181a76e8c73e5a3113ee1affc0259b3566854b586f0"
+    },
+    {
+      "title": "1. 2025 장학생 신청 및 추천서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126340/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:53.637972+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126340/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b4a2d4c1725d05c1031e5f71ebb0d2ccdf90bf8c1bb76e957881bc77da88ca3d"
+    },
+    {
+      "title": "2. 2025 장학금 지급규정 준수 및 개인정보이용 동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126341/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:54.696872+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126341/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "952b9fb197b5900b87fff1c254a0ac75979535706e8057989194781ece0e8f71"
+    },
+    {
+      "title": "3. 2025 자기소개서-인권위권고(새양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126342/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:55.766714+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126342/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "56d4ea4b23cc73e28736114a7097453e36ad57541f0de38cc8e3ae190ee60a35"
+    },
+    {
+      "title": "4. 장학생 추천서(학과장).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126343/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:56.824474+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126343/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "95e82e501444d89f043d7c7643b0a459b5832753af51c5c3cd143ffb32ba4723"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,54 @@
+{
+  "case_id": "109333",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109333/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MzMzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                다문화탈북학생 멘토링 장학생 추가 선발 안내",
+  "list_date": "2025.04.30",
+  "collected_at": "2026-11-23T06:35:36.525098+00:00",
+  "metadata": {
+    "published": "2025.04.30",
+    "modified": "2025.04.30"
+  },
+  "html_sha256": "7d4c42f510854671a1ceebf01c5ba3054a268ad363f31cf8b48a848fafe75cf2",
+  "discovered_links": [
+    "http://www.kosaf.go.kr",
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                다문화탈북학생 멘토링 장학생 추가 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MzMzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4e90a919024449eb3313f9ccf530a696b5376a22f9f043ca9c2796f1db50c2ab"
+    },
+    {
+      "title": "2025다문화. A형 신청서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128516/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:37.525420+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128516/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5360076bec25fa3843f4e82a02593ec5b98295e12b60524322786476cc468267"
+    },
+    {
+      "title": "2025 다문화·탈북학생 멘토링장학금 멘토 가이드북_내지(인쇄용)_c7e0f56c0a8c4165bbd7b321b3d5bcac.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128517/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:38.603966+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128517/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9be5b9f833c52dfc299d7e4c0868eddb84707e240989d986e3964b6db9c0ff5f"
+    }
+  ],
+  "complete": true
+}

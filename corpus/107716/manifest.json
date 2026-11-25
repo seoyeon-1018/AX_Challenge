@@ -1,0 +1,53 @@
+{
+  "case_id": "107716",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107716/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NzE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [한국장학재단] 대학생 홍보대사 모집 안내",
+  "list_date": "2025.03.20",
+  "collected_at": "2026-11-23T06:41:30.779751+00:00",
+  "metadata": {
+    "published": "2025.03.20",
+    "modified": "2025.03.20"
+  },
+  "html_sha256": "70d235b52e15ac2c42ae32f63f0885da4a35a3bde8202bca70e73c2095411792",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [한국장학재단] 대학생 홍보대사 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NzE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "290d6043f2e78d42baec7b671d244f9588a33d3fcf1384dcc133a45ef70d92d0"
+    },
+    {
+      "title": "붙임2. 한국장학재단 대학생 홍보대사 접수 가이드.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126054/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:31.779942+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126054/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "88b2669b6956def7e293ca866f42d72b8e4c0f5b0874f4f08894f96be3a88f33"
+    },
+    {
+      "title": "붙임1. 한국장학재단 대학생 홍보대사(제16기) 모집 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126055/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:32.935656+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126055/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2b4ca920c0a866a36dd46738918b45037d846b0937ece6dbc9c75a20bced1d17"
+    }
+  ],
+  "complete": true
+}

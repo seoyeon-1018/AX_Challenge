@@ -1,0 +1,247 @@
+{
+ "case": "125659",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 7,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-08 17:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 제출처 원문 미기재",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "본인",
+   "basis": "1년 전부터 계속, 공고일 2026-09-01 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "학교(총)장 또는 단과대학장 추천",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "본인",
+   "basis": "1년 전부터 계속, 공고일 2026-09-01 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "보호자",
+   "basis": "1년 전부터 계속, 공고일 2026-09-01 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "학교(총)장 또는 단과대학장 추천",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.3"
+   ],
+   "subject": "본인",
+   "basis": "4.3 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "징계(정학 이상) 처분을 받은 적이 있나요?"
+  },
+  {
+   "fact_index": 20,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "형사처벌(처분)을 받은 적이 있나요?"
+  },
+  {
+   "fact_index": 20,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "사회적 물의를 일으킨 적이 있나요?"
+  },
+  {
+   "fact_index": 21,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "장학금을 받기 위해 허위 기재를 하여 사실이 밝혀진 적이 있나요?"
+  },
+  {
+   "fact_index": 22,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "!=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "최종 발표일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 23,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "졸업유예",
+    "수료",
+    "초과학기",
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 24,
+   "kind": "제외",
+   "attr": "이수학점_직전",
+   "op": "<",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "교육부 비인가 학교, 원격(사이버)대학, 한국방송통신대학교 등에 재학 중인가요?"
+  }
+ ],
+ "notes": [
+  "fact 13은 ①②③을 모두 충족하라는 묶음 안내 문장이라 조건으로 만들지 않았다. 세부 조건은 fact 14~18과 group으로 표현된다.",
+  "fact 7은 신청기간의 마감일과 시각만 조건으로 만들었다. 제출처는 원문에 없어 basis에 적지 않았다.",
+  "fact 14~17의 대학 소재지(대전 소재 대학/타지역 소재 대학)는 계산 가능한 학생 속성이 없어 조건으로 만들지 않았다. group g_branch로 분기만 표현된다.",
+  "fact 14와 16의 거주지 기준일 2026-09-01은 공고일('26.9.1.)을 옮긴 값이다.",
+  "fact 16의 '본인 또는 부모'는 alt_set a1으로 본인/보호자 두 조건을 만들었다.",
+  "fact 18의 두 기준(4.5 만점 3.5 이상, 4.3 만점 3.3 이상)은 alt_set a1으로 묶었다.",
+  "fact 22의 자퇴는 학적 attr 목록에 없어 '재학이 아닌 경우'를 학적 != 재학으로 표현했다.",
+  "fact 23의 졸업유예·수료·초과학기·대학원생은 나열이라 alt_set을 쓰지 않고 학적 in 목록 하나로 만들었다.",
+  "fact 19, 20, 21, 25는 계산 가능한 attr이 없어 기타 항목에 예/아니오 질문으로 표현했다.",
+  "group g_docs(서류 목록)는 입력에 해당 fact가 없어 조건을 만들지 않았다."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "118014",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118014/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDE0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                [메디컬] 2026-1학기 일반(교내, 교외) 국가근로장학생 추가모집 안내",
+  "list_date": "2026.03.05",
+  "collected_at": "2026-11-23T06:20:54.726131+00:00",
+  "metadata": {
+    "published": "2026.03.05",
+    "modified": "2026.03.09"
+  },
+  "html_sha256": "f115f27844dca651be2a6539ceb0862d82a678f856f39f26dc86dd48936fdd74",
+  "discovered_links": [
+    "https://naver.me/xD83qPDI",
+    "https://www.gachon.ac.kr/kor/1146/ naver.me=",
+    "https://www.gachon.ac.kr/kor/1146/%20naver.me="
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                [메디컬] 2026-1학기 일반(교내, 교외) 국가근로장학생 추가모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDE0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1a5cc2b78bd554e6da7a7606f4a17be3d6065f706dcf0f11b2764dd73e3a85dc"
+    },
+    {
+      "title": "26-1학기 국가근로장학생 1차 추가모집 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143457/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:55.726381+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143457/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "19b6663694385aa481ca9a38a84ceae2b4206a94775b8858d4a8430c869f7c27"
+    }
+  ],
+  "complete": true
+}

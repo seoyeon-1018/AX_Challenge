@@ -1,0 +1,63 @@
+{
+  "case_id": "108632",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108632/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NjMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 케이티그룹희망나눔재단 'KT랜선야학 인천지역 대학생 멘토 선발' 신청 안내",
+  "list_date": "2025.04.15",
+  "collected_at": "2026-11-23T06:36:49.540041+00:00",
+  "metadata": {
+    "published": "2025.04.15",
+    "modified": "2025.04.15"
+  },
+  "html_sha256": "4aee6b628b317ba7fb9ad96f04b5fe2ef388d4a759c5316dc51d4322279e78d1",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 케이티그룹희망나눔재단 'KT랜선야학 인천지역 대학생 멘토 선발' 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NjMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6e5bef5c302012077e8ee502d7ccdd90310a37963d734c023104a732133d7120"
+    },
+    {
+      "title": "케이티그룹희망나눔재단(랜선야학)-장학생 추천서(학과장).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127625/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:50.540265+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127625/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "eba14f49b4f5b91ace412c7dd1787c0b953063c0a534d9f27862dd3ba4229561"
+    },
+    {
+      "title": "케이티그룹희망나눔재단(랜선야학)-인천지역 멘토 선발 안내(학생용).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127626/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:51.618899+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127626/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8037293f15a78d4e6716e54ea1b59ab9ba147cd32decc183430efb86561cc7d7"
+    },
+    {
+      "title": "케이티그룹희망나눔재단(랜선야학)-대학생멘토 지원서(학교,이름)_인천 (1).docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127627/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:52.686772+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127627/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d2a4248cb706132a0face23a4fb71ba1df2a77cf036555c1bdc50a666e0d040c"
+    }
+  ],
+  "complete": true
+}

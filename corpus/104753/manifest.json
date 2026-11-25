@@ -1,0 +1,63 @@
+{
+  "case_id": "104753",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104753/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (등록금+생활비)전기공학과 2025년도 한국전력공사 장학생 추천 안내",
+  "list_date": "2024.12.31",
+  "collected_at": "2026-11-23T06:46:18.753145+00:00",
+  "metadata": {
+    "published": "2024.12.31",
+    "modified": "2024.12.31"
+  },
+  "html_sha256": "47447b1169d38738f702db4d8506281968713360fb1470d49181d93fad74af47",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (등록금+생활비)전기공학과 2025년도 한국전력공사 장학생 추천 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7001fd33053f104bca109d4eb0dc6f9b49967c41c319278a2290a2e91ac7d607"
+    },
+    {
+      "title": "한국전력공사(추천 요청 관련 공문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121995/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:19.753397+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121995/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "89805cd7ae8417fd69d64e48eae73db3d9024434d37b800e57c7d1bd7e30cabf"
+    },
+    {
+      "title": "한국전력공사(신청서류 양식 (1).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121996/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:22.468478+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121996/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f8bffe738f2a60d99ff9a0f9f68f884af737ac9d4aed8b90028ed1610b0665de"
+    },
+    {
+      "title": "한국전력공사(신청안내문).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121997/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:23.512554+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121997/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b399138a3c3e24e7c418a222effb656fedd2550abcc68ee22c5686dad5651750"
+    }
+  ],
+  "complete": true
+}

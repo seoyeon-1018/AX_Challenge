@@ -1,0 +1,53 @@
+{
+  "case_id": "108452",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108452/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NDUyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 (재)인천인재평생교육진흥원 '대학생 해외연수 장학생 선발' 안내",
+  "list_date": "2025.04.10",
+  "collected_at": "2026-11-23T06:37:44.091733+00:00",
+  "metadata": {
+    "published": "2025.04.10",
+    "modified": "2025.04.10"
+  },
+  "html_sha256": "1064251b12787ca35ad51b2b68f5b9b902713dfb95f845e80c7d7e242108d52f",
+  "discovered_links": [
+    "https://www.itle.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 (재)인천인재평생교육진흥원 '대학생 해외연수 장학생 선발' 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NDUyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "80830aec77826e2c155e71c97e10842732d36df87b05350d1a94b41d6cdbcda9"
+    },
+    {
+      "title": "인천인재평생교육진흥원(대학생해외연수장학생)-선발공고 (2).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127263/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:45.092021+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127263/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7c26547ae22a1507d7f5d1ac205541bb1c453316141ff1575bbb64579d42cd79"
+    },
+    {
+      "title": "인천인재평생교육진흥원(대학생해외연수장학생)-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127264/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:46.156337+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127264/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f04b0edd5ba8aa67d9c8e6eab3a8c8fc509eea4b7fa94ef431bb93dfd6c54722"
+    }
+  ],
+  "complete": true
+}

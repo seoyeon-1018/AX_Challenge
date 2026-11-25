@@ -1,0 +1,671 @@
+{
+  "case_id": "124125",
+  "config": "F",
+  "tag": "F-medium-demo",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01JA1oQooHNmjmPJcsh5cqkT",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0005",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2026년 국가유산진흥원 전통 기·예능 분야 및 매장유산 관련 분야 우수 장학생 선발",
+      "quote": "2026년 국가유산진흥원 전통 기 예능 · 분야 및 매장유산 관련 분야 우수 장학생 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "국가유산진흥원",
+      "quote": "“국가유산진흥원”은 「국가유산기본법」제32조에 근거하여 설립된 국가유산청 산하 공공기관입니다.",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026년 2학기",
+      "quote": "재 학 여 부 (2026년 2학기)",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통] 2026년 국가유산진흥원 전통 기 예능 · 분야 및 매장유산 관련 분야 우수 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "전통 기·예능 분야 및 매장유산 관련 분야 전공자",
+      "quote": "전통 기·예능 분야 및 매장유산 관련 분야 전공자로",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "전체학기 성적평점 4.5만점 기준 3.0이상",
+      "quote": "(전체학기 성적평점 4.5만점 기준 3.0이상)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학교생활이 모범적인 2학년 이상 재학 중인 대학생",
+      "quote": "학교생활이 모범적인 2학년 이상 재학 중인 대학생",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "국가 또는 타 기관(단체)로부터 장학금 중복수혜를 받지 않는 대학생 (’26. 2학기 기준)",
+      "quote": "국가 또는 타 기관(단체)로부터 장학금 중복수혜를 받지 않는 대학생",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "전통예술학과, 한국음악과, 전통미술공예학과, 전통연희학과, 국악과, 전통조경학과 등(이와 유사한 전통 기·예능 관련 학과 포함)",
+      "quote": "전통예술학과, 한국음악과, 전통미술공예학과, 전통연희학과, 국악과, 전통조경학과 등(이와 유사한 전통 기·예능 관련 학과 포함)",
+      "source_id": "R0005",
+      "scope": "전통 기·예능 전공",
+      "group": "g2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "고고인류학과, 고고미술사학과, 국가유산관리학과, 문화유산보존학과, 사학과, 문화인류학과 등(이와 유사한 매장유산 관련 학과 포함)",
+      "quote": "고고인류학과, 고고미술사학과, 국가유산관리학과, 문화유산보존학과, 사학과, 문화인류학과 등(이와 유사한 매장유산 관련 학과 포함)",
+      "source_id": "R0005",
+      "scope": "매장유산 관련 전공",
+      "group": "g2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "국가유산 및 문화예술 관련 기관(단체) 추천 학생",
+      "quote": "국가유산 및 문화예술 관련 기관(단체) 추천 학생",
+      "source_id": "R0005",
+      "scope": "우대 해당자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "사회봉사활동에 적극적으로 참여한 학생",
+      "quote": "사회봉사활동에 적극적으로 참여한 학생",
+      "source_id": "R0005",
+      "scope": "우대 해당자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "국가 또는 공공기관, 단체 등에서 표창이나 상장을 수여받은 학생",
+      "quote": "국가 또는 공공기관, 단체 등에서 표창이나 상장을 수여받은 학생",
+      "source_id": "R0005",
+      "scope": "우대 해당자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "국민기초생활 보장법에 따른 국민기초생활 수급자",
+      "quote": "「국민기초생활 보장법」에 따른 국민기초생활 수급자",
+      "source_id": "R0005",
+      "scope": "우대 해당자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "장애인복지법 제32조에 따른 등록장애인",
+      "quote": "「장애인복지법」제32조에 따른 등록장애인",
+      "source_id": "R0005",
+      "scope": "우대 해당자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "등록금을 초과하는 타 장학금 및 학자금대출과 중복수혜 불가",
+      "quote": "등록금을 초과하는 타 장학금 및 학자금대출과 중복수혜 불가",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "등록금 범위 내에서만 중복수혜 가능",
+      "quote": "등록금 범위 내에서만 중복수혜 가능",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "장학금 선발자 지급내역은 한국장학재단 시스템에 등록, 이중수혜 여부 확인 자료로 제공됨",
+      "quote": "장학금 선발자 지급내역은 한국장학재단 시스템에 등록, 이중수혜 여부 확인 자료로 제공됨",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "1인당 장학금 150만원",
+      "quote": "1인당 장학금 150만원 지원",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "진흥원 문화행사 초청 및 간행물·문화상품 등 지원",
+      "quote": "진흥원 문화행사 초청 및 간행물·문화상품 등 지원",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026. 9. 1.(화)～9. 30.(수)",
+      "quote": "2026. 9. 1.(화)～9. 30.(수)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "지원서 작성 후 제출서류와 함께 이메일 접수",
+      "quote": "지원방법: 지원서 작성 후 제출서류와 함께 이메일 접수",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "janghak@kh.or.kr 이메일 접수",
+      "quote": "janghak@kh.or.kr(이메일 접수)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "PDF로 변환 후 각 서류 파일을 1개로 병합하여 제출",
+      "quote": "PDF로 변환 후 각 서류 파일을 1개로 병합하여 제출",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "파일명 2026년_국가유산진흥원_장학생_지원자_◯◯◯",
+      "quote": "파일명: 2026년_국가유산진흥원_장학생_지원자_◯◯◯",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "장학생 지원신청서는 원본 작성파일(HWP)도 함께 제출",
+      "quote": "장학생 지원신청서는 원본 작성파일(HWP)도 제출",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출 시 서식과 다른 양식으로 작성되거나 변형된 지원신청서는 접수되지 않음",
+      "quote": "제출 시 서식과 다른 양식으로 작성되거나 변형된 지원신청서는 접수되지 않으며",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학생 지원신청서(별지서식 제1-1호) 필수",
+      "quote": "<별지서식 제1-1호> 장학생 지원신청서",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "개인정보 수집‧이용 및 제공 동의서(별지서식 제3호) 필수",
+      "quote": "<별지서식 제3호> 개인정보 수집‧이용 및 제공 동의서",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "재학증명서 필수(각 학교 증빙서류)",
+      "quote": "재학증명서",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서 필수(각 학교 증빙서류)",
+      "quote": "성적증명서",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "g4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "기타활동 증빙서류 추가서류(해당자) (봉사활동, 교육이수, 보유 자격증, 표창 및 상장 사본 등 증빙서류) 각 1부",
+      "quote": "기타활동 증빙서류",
+      "source_id": "R0005",
+      "scope": "해당자",
+      "group": "g4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장애인, 국민기초생활수급 관련 증명서 추가서류(해당자) (관공서 증빙서류)",
+      "quote": "장애인, 국민기초생활수급 관련 증명서",
+      "source_id": "R0005",
+      "scope": "해당자",
+      "group": "g4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "기타활동 증빙서류는 2026.9.30.(수) 기준 모두 유효한 것에 한해 인정함",
+      "quote": "기타활동 증빙서류는 2026.9.30.(수) 기준 모두 유효한 것에 한해 인정함",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서(별지서식 제1-2호) 필수",
+      "quote": "<별지서식 제1-2호> 자기소개서",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "장학생 후보자 추천서(별지서식 제2호) 추가서류, 학교/기관/단체 추천시에만 해당",
+      "quote": "<별지서식 제2호> 장학생 후보자 추천서",
+      "source_id": "R0005",
+      "scope": "추천 해당자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 2명",
+      "quote": "3. 선발인원 : 2명",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "서류심사 2026. 10. 1.(목)∼10. 16.(금), 장학생선발 심의위원회 개최",
+      "quote": "2026. 10. 1.(목)∼10. 16.(금)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "결과발표 2026. 10. 27.(화), 진흥원 홈페이지 및 개별통보",
+      "quote": "2026. 10. 27.(화)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "장학증서 수여(예정) 2026. 10. 30.(금)",
+      "quote": "2026. 10. 30.(금)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "일정은 진흥원 내부 사정에 따라 변경될 수 있음",
+      "quote": "상기 일정은 진흥원 내부 사정에 따라 변경될 수 있음",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "국가유산진흥원 안전관리실 운영관리팀 02-3011-2160~2161",
+      "quote": "국가유산진흥원 안전관리실 운영관리팀(☎ 02-3011-2160~2161)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "지원신청서 허위기재 및 기재착오·누락, 제출서류 미비 등 결격 사유 발생 시 선발결정 취소, 장학금 지급정지 또는 환수",
+      "quote": "지원신청서 허위기재 및 기재착오·누락, 제출서류 미비 등 결격 사유가 발생한 경우 선발결정 취소, 장학금 지급정지 또는 환수 조치됩니다.",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "개인정보 수집·이용 동의를 거부하면 원활한 장학 심사를 할 수 없어 선발에 제한을 받을 수 있음",
+      "quote": "동의를 거부할 경우 원활한 장학 심사를 할 수 없어 선발에 제한을 받을 수 있습니다",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g2",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g1",
+      "request_id": "whole"
+    },
+    {
+      "id": "g4",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 12,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "R0001 본문의 성적 기준은 '(성적평점 4.5 3.0 ), 만점 기준'으로 깨져 있어 R0005의 '4.5만점 기준 3.0이상'을 사용함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0001 본문은 중복수혜 기준을 '26.2 기준'으로, R0005는 '’26. 2학기 기준'으로 표기해 기준 시점이 다르게 적혀 있어 확인이 필요함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0001 본문의 기타 우대사항은 공고문 참조로 되어 있어 우대사항은 R0005 기준으로 추출함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0004 지원신청서 양식의 자격증·표창 표 일부가 비어 있어 내용을 읽을 수 없음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "최신 공고 내용과 일정은 외부 공고 페이지(notice_url)에서 확인이 필요함"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 8450,
+        "output_tokens": 19103,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.005198
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 8450,
+    "output_tokens": 19103,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0052,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 44,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:07:52.843226+00:00"
+}

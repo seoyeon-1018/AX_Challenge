@@ -1,0 +1,39 @@
+{
+  "case_id": "123794",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123794/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzNzk0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 고졸 후학습자 장학금(희망사다리Ⅱ유형) 신규장학생 신청 안내(기간연장)",
+  "list_date": "2026.08.26",
+  "collected_at": "2026-11-23T06:10:09.309619+00:00",
+  "metadata": {
+    "published": "2026.08.26",
+    "modified": "2026.09.18"
+  },
+  "html_sha256": "2ec85eca20253620df0d8ce8658384ceb8fc718bd57d6b6c09754ac8532377d1",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 고졸 후학습자 장학금(희망사다리Ⅱ유형) 신규장학생 신청 안내(기간연장)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzNzk0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "b57f1a811d1bdbf882d0f217894fac9ee688661ecfaaeabaa0c6c91def8beef2"
+    },
+    {
+      "title": "26년2학기고졸후학습자장학금포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153552/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:10:10.309912+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153552/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e7709b76164b7f5d5e3a9d9992f579611dd5b2a1e0e4ed985c7c541787a05f14"
+    }
+  ],
+  "complete": true
+}

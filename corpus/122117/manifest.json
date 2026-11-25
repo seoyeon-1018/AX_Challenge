@@ -1,0 +1,104 @@
+{
+  "case_id": "122117",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122117/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMTE3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (연장) 2026년 대학생 청소년 AI 교육지원장학금 멘토 신청 안내",
+  "list_date": "2026.07.10",
+  "collected_at": "2026-11-23T06:12:45.503389+00:00",
+  "metadata": {
+    "published": "2026.07.10",
+    "modified": "2026.10.15"
+  },
+  "html_sha256": "284de78678f86f8598933bd6c8aeafe6e960df2676494eef44735680348c8e71",
+  "discovered_links": [
+    "http://www.kosaf.go.kr/",
+    "https://ai-mentoring.kr/faq",
+    "https://www.kosaf.go.kr",
+    "https://www.kosaf.go.kr/ko/mkinfo.do?pg=aiES&naviParam=MK,03,06,01"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (연장) 2026년 대학생 청소년 AI 교육지원장학금 멘토 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMTE3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3a847e9ff445e14780adf797d0a1a843a8b3d7e1fa04fc9046e18f768b36df34"
+    },
+    {
+      "title": "붙임. 멘토 활동계획서 양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150882/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:46.503644+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150882/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0305c966e7a6d2d198d1355bcf059fbc28f88edbf289b70b763e4eb488aaaf93"
+    },
+    {
+      "title": "2026 대학생 청소년 AI 교육지원 장학금 근로지 목록(공지용).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150883/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:47.567903+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150883/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b35af100b1fef97b3bffd7b2bfa44fc291cbc70256ef02bcd0df9e56132b182b"
+    },
+    {
+      "title": "2026년 대학생 청소년 AI 교육지원장학금 사업 리플릿.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150884/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:48.625746+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150884/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "34f06896afe15db7f194eea9185d63d78fcd4ea4d56384a174ca1062925278e6"
+    },
+    {
+      "title": "2026년 대학생 청소년 AI 교육지원장학금 멘토 모집 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150885/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:49.726256+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150885/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "828b6e2bb64444638b730367fdaccc6fcd3cea6123884d7a27d6ae078bb8552c"
+    },
+    {
+      "title": "(멘토용) 대학생 멘토 신청 관련 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150886/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:51.632892+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150886/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "6c36ee1fab4dd01177326b7ca381800f493f97a82e5f2765facdbc314b194659"
+    },
+    {
+      "title": "2026년도대학생청소년AI교육지원장학금시스템매뉴얼(멘토용)_Re25c10e39e3d7.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156942/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:52.898446+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156942/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "a92ac0ac234307e6ebc668f554bb041f15ba2d08487a5b1d9f4023f7310c9f45"
+    }
+  ],
+  "complete": true
+}

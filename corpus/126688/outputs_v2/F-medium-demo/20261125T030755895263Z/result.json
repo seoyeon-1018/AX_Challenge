@@ -1,0 +1,785 @@
+{
+  "case_id": "126688",
+  "config": "F",
+  "tag": "F-medium-demo",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01JA1oQooHNmjmPJcsh5cqkT",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": null,
+      "status": "failed",
+      "error": "ZIP type unsupported; not HWPX/DOCX",
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2027학년도 한독제석재단 장학생 후보 선발 안내",
+      "quote": "2027학년도 한독제석재단 장학생 후보 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "메디컬",
+      "quote": "[메디컬]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "재단법인 한독제석재단",
+      "quote": "재단법인 한독제석재단",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "추천대상: 2027학년도 기준 의학과 2학년, 약학과 4학년 진학 예정자 각 1명",
+      "quote": "추천대상: 2027학년도 기준 의학과 2학년, 약학과 4학년 진학 예정자 각 1명",
+      "source_id": "R0001",
+      "scope": "의학과 2학년 진학 예정자, 약학과 4학년 진학 예정자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "3년 또는 1년간 등록금 범위 내 장학금 전액 지급(재단 최종 선발 결과에 따름)",
+      "quote": "3년 또는 1년간 등록금 범위 내 장학금 전액 지급(재단 최종 선발 결과에 따름)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "타 장학금 수혜자의 경우 차액 지급",
+      "quote": "타 장학금 수혜자의 경우 차액 지급",
+      "source_id": "R0001",
+      "scope": "타 장학금 수혜자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "타 장학금 전액 수혜자의 경우 소정의 금액을 생활비성 장학금 지급 가능(재단 방침에 따름)",
+      "quote": "타 장학금 전액 수혜자의 경우 소정의 금액을 생활비성 장학금 지급 가능(재단 방침에 따름)",
+      "source_id": "R0001",
+      "scope": "타 장학금 전액 수혜자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "학과별 추천 - 대학 추천 - 재단 심사(서류, 면접 등) - 최종 선발('27.02월 중)",
+      "quote": "학과별 추천 - 대학 추천 - 재단 심사(서류, 면접 등) - 최종 선발('27.02월 중)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "소속 학과 사무실 방문 제출",
+      "quote": "신청방법: 소속 학과 사무실 방문 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "원본 제출",
+      "quote": "제출서류(원본 제출)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "2026.11.30.(월) 까지",
+      "quote": "추천기한: 2026.11.30.(월) 까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "학과별로 신청 기간이 상이할 수 있으니 소속 학과로 개별 문의",
+      "quote": "학과별로 신청 기간이 상이할 수 있으니 소속 학과로 개별 문의",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "행정 처리 절차를 거쳐 위 기한 내 학생복지처로 모든 서류가 제출되어야 하므로 소요 시일을 감안하여 사전 신청 바랍니다.",
+      "quote": "행정 처리 절차를 거쳐 위 기한 내 학생복지처로 모든 서류가 제출되어야 하므로 소요 시일을 감안하여 사전 신청 바랍니다.",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 및 장학생 추천서 각 1부(붙임 양식)",
+      "quote": "자기소개서 및 장학생 추천서 각 1부(붙임 양식)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_body",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "전학년 성적증명서 1부",
+      "quote": "전학년 성적증명서 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_body",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "2026-2학기 한국장학재단 학자금 지원구간 통지서 1부",
+      "quote": "2026-2학기 한국장학재단 학자금 지원구간 통지서 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_body",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "붙임의 선발 공고를 반드시 숙지 후 신청",
+      "quote": "붙임의 선발 공고를 반드시 숙지 후 신청",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "한독제석재단 02-527-5160",
+      "quote": "한독제석재단 02-527-5160",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "학생복지팀 032-820-4062",
+      "quote": "학생복지팀 032-820-4062",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학업성적이 우수하나 경제적으로 어려움을 겪는 학생",
+      "quote": "학업성적이우수하나경제적으로어려움을겪는학생",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "대학 장학생(4명): 의대(본과2학년진학예정자) 재학생2명, 약대(4학년진학예정자) 재학생2명",
+      "quote": "대학 장학생(4명): 의대(본과2학년진학예정자) 재학생2명, 약대(4학년진학예정자) 재학생2명",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "의학대(의대 본과 2학년 진학 예정자) 2명",
+      "quote": "·의학대(의대 본과 2학년 진학 예정자) 2명",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "약학대(약대 4학년 진학 예정자) 2명",
+      "quote": "·약학대(약대 4학년 진학 예정자) 2명",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "학교별 의/약대생 각 1명씩 추천",
+      "quote": "* 학교별 의/약대생 각 1명씩 추천",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "전체 학교 추천 후보 중 선발",
+      "quote": "* 전체 학교 추천 후보 중 선발",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "3년 등록금 전액(타 장학금 수혜시 잔액 지원) 의대, 약대 재학생 각 1명",
+      "quote": "3년 등록금 전액(타 장학금 수혜시 잔액 지원) 의대, 약대 재학생 각 1명",
+      "source_id": "R0002",
+      "scope": "장학금 3년 지원 유형",
+      "group": "g_ben",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "1년 등록금 전액(타 장학금 수혜시 잔액 지원) 의대, 약대 재학생 각 1명",
+      "quote": "1년 등록금 전액(타 장학금 수혜시 잔액 지원) 의대, 약대 재학생 각 1명",
+      "source_id": "R0002",
+      "scope": "장학금 1년 지원 유형",
+      "group": "g_ben",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "연구 지원금(2명): 의학·약학술 부문 각 1편씩 총 2편 → 각 3,000만원",
+      "quote": "연구 지원금(2명): 의학·약학술 부문 각 1편씩 총 2편 → 각 3,000만원",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "각 대학의 후보자 추천",
+      "quote": "각 대학의 후보자 추천",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "본 재단 장학금 운영위원회의 서류 및 면접전형",
+      "quote": "본 재단 장학금 운영위원회의 서류 및 면접전형",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "재단 이사장 승인",
+      "quote": "재단 이사장 승인",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한의학회, 대한약학회 추천",
+      "quote": "대한의학회, 대한약학회 추천",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "(의학분야 1명, 약학 분야 1명)",
+      "quote": "(의학분야 1명, 약학 분야 1명)",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한의학회, 대한약학회에 소속된 학회의 추천을 받아 신청 가능",
+      "quote": "대한의학회, 대한약학회에 소속된 학회의 추천을",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "각 학회의 후보자 추천",
+      "quote": "각 학회의 후보자 추천",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "본 재단 연구지원금 운영위원회의 서류전형",
+      "quote": "본 재단 연구지원금 운영위원회의 서류전형",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "재단 이사장 승인",
+      "quote": "재단 이사장 승인",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "각 대학 장학과 문의",
+      "quote": "신청방법: 각 대학 장학과 문의",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "대한의학회 및 대한약학회 문의",
+      "quote": "신청방법: 대한의학회 및 대한약학회 문의",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "이메일 접수 foundation@handok.com",
+      "quote": "제출서류 – 이메일 접수 foundation@handok.com",
+      "source_id": "R0002",
+      "scope": "장학금·연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "지원신청서: 한독제석재단 홈페이지 공지사항 내 다운로드 가능",
+      "quote": "지원신청서: 한독제석재단 홈페이지 공지사항 내 다운로드 가능",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 1부*",
+      "quote": "자기소개서 1부*",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "g_sch",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "장학생 추천서 1부*",
+      "quote": "장학생 추천서 1부*",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "g_sch",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "전 학년 성적증명서 1부",
+      "quote": "전 학년 성적증명서 1부",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "g_sch",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "2026년 2학기 소득분위 결정통지서(최종본)",
+      "quote": "2026년 2학기 소득분위 결정통지서(최종본)",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "g_inc",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "학교 장학과에서 발급한 소득분위 확인서류",
+      "quote": "학교 장학과에서 발급한 소득분위 확인서류",
+      "source_id": "R0002",
+      "scope": "장학금",
+      "group": "g_inc",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "연구비지원 신청서 1부*",
+      "quote": "연구비지원 신청서 1부*",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "g_res",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "학회 추천서 1부",
+      "quote": "학회 추천서 1부",
+      "source_id": "R0002",
+      "scope": "연구지원금",
+      "group": "g_res",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "접수마감: 2026. 12. 14(월) 오후 2시",
+      "quote": "접수마감: 2026. 12. 14(월) 오후 2시",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "서류전형: 2026. 12월 중",
+      "quote": "서류전형: 2026. 12월 중",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접전형: 2027. 1월 중(서류 합격자에 한해 개별통보 예정)",
+      "quote": "면접전형: 2027. 1월 중(서류 합격자에 한해 개별통보 예정)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "합격발표: 2027. 2월 중",
+      "quote": "합격발표: 2027. 2월 중",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "재단운영팀 foundation@handok.com",
+      "quote": "재단운영팀 foundation@handok.com",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_body",
+      "logic": "list",
+      "scope": "본문 제출서류",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_sch",
+      "logic": "list",
+      "scope": "장학금 제출서류",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_inc",
+      "logic": "any",
+      "scope": "장학금 소득 증빙 중 하나",
+      "parent": "g_sch",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_res",
+      "logic": "list",
+      "scope": "연구지원금 제출서류",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_ben",
+      "logic": "branch",
+      "scope": "장학금 지급 유형",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 5,
+    "facts_in_groups": 12,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "R0003(자기소개서 및 추천서 양식 .doc)은 읽기에 실패하여 양식 내용을 확인할 수 없음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문은 소속 학과 사무실 방문 제출, 추천기한 2026.11.30이고 PDF는 각 대학 장학과 문의와 이메일 접수, 접수마감 2026.12.14로 서로 달라 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "제출서류가 본문은 전학년 성적증명서와 한국장학재단 학자금 지원구간 통지서이고 PDF는 소득분위 결정통지서 또는 학교 발급 소득분위 확인서류로 달라 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "선발 인원이 본문은 의학과·약학과 진학 예정자 각 1명이고 PDF는 의대 2명·약대 2명(학교별 의약대생 각 1명 추천)으로 달라 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "타 장학금 수혜 시 본문은 차액 지급, PDF는 잔액 지원으로 표현이 달라 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "PDF 텍스트 일부 줄바꿈과 이미지 표기로 인용문이 끊겨 있어 원문 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "지원신청서와 학과별 신청 기간은 재단 홈페이지 공지 및 소속 학과에 추가 확인 필요"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7323,
+        "output_tokens": 18990,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.005114
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 7323,
+    "output_tokens": 18990,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0051,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 53,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:07:55.900719+00:00"
+}

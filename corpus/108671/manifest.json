@@ -1,0 +1,51 @@
+{
+  "case_id": "108671",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108671/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NjcxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                안산인재육성재단 2025-1학기 안산시 대학생 본인부담 등록금 반값 지원 사업 안내",
+  "list_date": "2025.04.16",
+  "collected_at": "2026-11-23T06:36:39.113550+00:00",
+  "metadata": {
+    "published": "2025.04.16",
+    "modified": "2025.04.16"
+  },
+  "html_sha256": "8b335c0be53c2b8233f6a4555d533e65e6f2a488029a9eaac6324fcc8ec05393",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                안산인재육성재단 2025-1학기 안산시 대학생 본인부담 등록금 반값 지원 사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NjcxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3cc4b18647873f710bf41a6e641c3cfbf1dc0a8a44f026269ff34f0013127b16"
+    },
+    {
+      "title": "안산인재육성재단-자주하는 질문 FAQ 카드뉴스(수정).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127676/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:40.113837+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127676/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7b164811482f981edff431ccabf4c8642eb608df10cd43311d028717497e1ca2"
+    },
+    {
+      "title": "안산인재육성재단-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127677/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:41.629705+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127677/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "aae2b2923c16f18fd87569859c6ab2112e543a65cf67c5c71b09eef4d878a11e"
+    }
+  ],
+  "complete": true
+}

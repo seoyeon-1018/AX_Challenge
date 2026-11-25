@@ -1,0 +1,51 @@
+{
+  "case_id": "107513",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107513/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NTEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 주거안정장학금 관련 우선지원 및 지급 제외 기준 안내",
+  "list_date": "2025.03.14",
+  "collected_at": "2026-11-23T06:41:55.413428+00:00",
+  "metadata": {
+    "published": "2025.03.14",
+    "modified": "2025.03.14"
+  },
+  "html_sha256": "67271a6b6c9bf4597156cebdbc38b11d055e0db334df1933f16802374b000971",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 주거안정장학금 관련 우선지원 및 지급 제외 기준 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NTEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e3e746a26a18feeba0bfc38fcab5a575c37adecca6d9641663fcff681a8d7700"
+    },
+    {
+      "title": "붙임_2025년도 주거안정장학금 시행계획 학생 FAQ.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125698/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:56.413647+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125698/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f2d8d455ea9853461207d78399f84b45d6ade0d2f4545ba00dc3d8bba25457ab"
+    },
+    {
+      "title": "(가천대) 2025학년도 주거안정장학금 설명.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125699/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:57.636885+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125699/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c6f28263c21e4feef08181723f6e5b774e621569809bc74999469061cf29cbb2"
+    }
+  ],
+  "complete": true
+}

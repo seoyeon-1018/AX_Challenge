@@ -1,0 +1,441 @@
+{
+  "case_id": "120091",
+  "config": "F",
+  "tag": "F-medium-eval",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01SNPXi2amviD3mXbDopBJR3",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 2,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    },
+    {
+      "source_id": "R0004",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2026-2027 불가리아 정부초청 장학생 선발 안내",
+      "quote": "[공통] 2026-2027 불가리아 정부초청 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "국립국제교육원",
+      "quote": "국립국제교육원 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026/2027 학년도",
+      "quote": "for the 2026/2027 academic year.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "학사·석사·박사 과정 정규(full-time) 지원",
+      "quote": "가. 선발과정: 학사과정, 석사과정, 박사과정",
+      "source_id": "R0001",
+      "scope": "학사·석사·박사 과정 지원자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대상: 한국 국적자",
+      "quote": "(대상: 한국 국적자)",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "수업료 면제, 기숙사 제공, 장학금",
+      "quote": "나. 장학내역: 수업료 면제, 기숙사 제공, 장학금",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "선발자 대상 전문 어학연수 무상 제공(필요한 경우)",
+      "quote": "provided with free of charge specialized language training before the beginning of their professional education (if required)",
+      "source_id": "R0002",
+      "scope": "선발자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "원본 제출서류 대사관으로 우편 제출",
+      "quote": "1) 지원방법: 원본 제출서류 대사관으로 우편 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출처: 주한불가리아대사관(서울시 용산구 한남대로 102-8, 우 04418)",
+      "quote": "2) 제출처: 주한불가리아대사관(주소: 서울시 용산구 한남대로 102-8 <우:04418>)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "지원마감일 2026.9.1.(화)",
+      "quote": "3) 지원마감일: 2026.9.1.(화)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "지원서에 희망 대학과 전공을 명확히 표시해야 함",
+      "quote": "All candidates are required to select and indicate clearly in their applications forms (attached) the preferred Higher educational institution/s and major/s.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "2·3·4·5·7번 서류는 불가리아어 공식 번역 및 아포스티유 합법화 필요",
+      "quote": "The documents under points 2, 3, 4, 5 and 7 must be officially translated into Bulgarian language and legalized, according to the standard procedure for legalization of official papers (Apostille).",
+      "source_id": "R0002",
+      "scope": "2·3·4·5·7번 서류",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "주한불가리아대사관 embassy.seoul@mfa.bg, 유선문의 불가",
+      "quote": "마. 문의처: 주한불가리아대사관(embassy.seoul@mfa.bg / 유선문의 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "마감 후 모든 지원서는 해당 불가리아 고등교육기관에 제공되어 심사",
+      "quote": "Following the application deadline, all applications will be provided to the respective Bulgarian Higher educational institutions for consideration",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "해당 기관의 결정은 최종이며 이의 제기 불가",
+      "quote": "the decisions of the abovementioned institutions are final and are not to be subjected to appeals.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "작성된 신청서 또는 간략한 CV를 포함한 지원서, 희망 대학·전공 명시",
+      "quote": "1. A completed application form or a letter of application containing a brief CV and specifying the Higher educational institutions and the majors applied for (attached form).",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "고등학교 졸업증명서 사본(재학기간과 과목별 성적이 기재된 부속서류 포함)",
+      "quote": "2. A High school diploma - a copy of the document for completed secondary education including a supplement specifying the period of attendance and the grades in different subjects",
+      "source_id": "R0002",
+      "scope": "한국 국적자 학부 정규과정 지원자",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "지원자의 현 학력 과정 진학 자격 증명서(발급기관 발급)",
+      "quote": "3. A Certificate, issued by a competent body certifying the applicant’s eligibility to continue their studies in Higher educational institutions in the country in which they have completed their secondary education.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "학사 또는 석사 학위 졸업증명서 사본",
+      "quote": "A University diploma - a copy of the diploma for completed higher education - bachelor’s or master's degree",
+      "source_id": "R0002",
+      "scope": "한국 국적자 대학원 지원자",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서(최신 이수 기록)",
+      "quote": "5. Transcript of Records – an up-to-date record of the students’ progress in their studies",
+      "source_id": "R0002",
+      "scope": "한국 국적자 시간제(part-time) 과정 지원자",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "불가리아 고등교육기관 발급 언어능력 증명서",
+      "quote": "6. A language proficiency certificate issued by a Higher educational institution in Bulgaria",
+      "source_id": "R0002",
+      "scope": "한국 국적자 중 불가리아어를 공부하지 않을 예정이거나 전문 어학 훈련을 받는 자",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "의료증명서",
+      "quote": "7. A medical certificate, issued within a month before the application is submitted.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "의료증명서는 본국 관계기관의 인증(legalization) 필요",
+      "quote": "The certificate has to be validated (legalized) by the respective authorities of the applicant’s country of origin.",
+      "source_id": "R0002",
+      "scope": "의료증명서",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "지원서 제출 1개월 이내 발급",
+      "quote": "issued within a month before the application is submitted",
+      "source_id": "R0002",
+      "scope": "의료증명서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "유효한 여권 사본",
+      "quote": "8. Valid passport copy.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "여권용 사진 2매",
+      "quote": "9. Two passport size photos.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 1,
+    "facts_in_groups": 10,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "장학금 금액, 지급 방식과 시기, 선발 인원과 선발 기준은 제공된 자료에 없어 추출하지 않음."
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0003 지원서는 연구 장학 등 여러 양식을 포함하고 있어 연구계획서, 출판목록 등 연구 장학 대상 조건부 항목은 본 공고 해당 여부 확인이 필요하여 추출하지 않음."
+    },
+    {
+      "request_id": "whole",
+      "issue": "대학 순위 및 정보는 외부 페이지(https://rvu.nacid.bg/home, https://rsvu.mon.bg/rsvu4/#/)에서 확인해야 함."
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0001과 R0004의 본문 내용이 동일하여 중복 추출하지 않음."
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 12184,
+        "output_tokens": 11628,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.003516
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 12184,
+    "output_tokens": 11628,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0035,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 27,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:21:00.921593+00:00"
+}

@@ -1,0 +1,77 @@
+{
+ "case_id": "118385",
+ "tag": "GOLD",
+ "facts": [
+  {
+   "field": "eligibility",
+   "raw": "품행이 단정하고 학교생활에 모범이 되는 학생",
+   "quote": "품행이 단정하고 학교생활에 모범이 되는 학생",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E1",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "2026-1학기 재학생",
+   "quote": "2026-1학기 재학생 중 학업 석차 상위 25% 이내",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E2",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "학업 석차 상위 25% 이내",
+   "quote": "2026-1학기 재학생 중 학업 석차 상위 25% 이내",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E3",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "중위소득 100% 이하",
+   "quote": "중위소득 100% 이하",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E4",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "2026학년도 신·편입생 불가",
+   "quote": "2026학년도 신·편입생 불가",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X1",
+   "tier": "1"
+  },
+  {
+   "field": "internal_deadline",
+   "raw": "교내 신청 2026.03.16(월) 17:00까지",
+   "quote": "2026.03.16.(월) 17:00 까지",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D1",
+   "tier": "1"
+  },
+  {
+   "field": "application_period",
+   "raw": "재단 신청기간 2026.3.16 ~ 3.18",
+   "quote": "2026. 3. 16 ~ 3. 18",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D2",
+   "tier": "2"
+  }
+ ],
+ "groups": [
+  {
+   "id": "G1",
+   "logic": "all",
+   "parent": "",
+   "scope": ""
+  }
+ ]
+}

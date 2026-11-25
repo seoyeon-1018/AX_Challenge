@@ -1,0 +1,516 @@
+{
+  "case_id": "119983",
+  "config": "D",
+  "tag": "D-medium-eval",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01CwAv78CpQNxwyXfJGL1NbQ",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "중소기업취업연계(희망사다리1유향) 장학금",
+      "quote": "중소기업취업연계(희망사다리1유향) 장학금",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026-1학기",
+      "quote": "2026-1학기 중소기업취업연계(희망사다리1유향) 장학금 신규 장학생 선발 기준",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] 2026-1학기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적자",
+      "quote": "대한민국 국적자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "선발 학기 기준으로 3학년 이상 학생",
+      "quote": "선발 학기 기준으로 3학년 이상 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "단, 조기취업형 계약학과 학생은 1학년에 한해 최대 2회까지 지원 가능",
+      "quote": "※ 단, 조기취업형 계약학과 학생은 1학년에 한해 최대 2회까지 지원 가능",
+      "source_id": "R0001",
+      "scope": "조기취업형 계약학과 학생",
+      "group": "g_elig_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전학기 12학점 이상 및 백분위 70점 이상",
+      "quote": "직전학기 12학점 이상 및 백분위 70점 이상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig_score",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "편입생 첫학기의 경우 성적 및 이수학점 기준 미적용",
+      "quote": "6) 편입생 첫학기의 경우 성적 및 이수학점 기준 미적용",
+      "source_id": "R0002",
+      "scope": "편입생 첫학기(취업지원형 선발기준에 기재)",
+      "group": "g_elig_score",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "등록금 : 학기당 등록금 전액",
+      "quote": "- 등록금 : 학기당 등록금 전액",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "취창업장학금 : 학기당 200만원",
+      "quote": "- 취창업장학금 : 학기당 200만원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학생 선발 후 선발 개별 문자 통보 후 장학금 지급",
+      "quote": "장학생 선발 후 선발 개별 문자 통보 후 장학금 지급",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "창업지원형 : 학업성적 + 창업준비계획 + 자체기준 + 저소득층 우대(가산점)",
+      "quote": "- 창업지원형 : 학업성적 + 창업준비계획 + 자체기준 + 저소득층 우대(가산점)",
+      "source_id": "R0001",
+      "scope": "창업지원형",
+      "group": "g_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "취업지원형 : 학업성적 + 취업준비계획 + 자체기준 + 저소득층 우대(가산점)",
+      "quote": "- 취업지원형 : 학업성적 + 취업준비계획 + 자체기준 + 저소득층 우대(가산점)",
+      "source_id": "R0001",
+      "scope": "취업지원형",
+      "group": "g_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "학업성적 배점(50점): 백분위점수 100~97점 50, 96~93점 48, 92~90점 46, 89~87점 44, 86~83점 42, 82~80점 40, 80점 미만 30",
+      "quote": "평가 기준 | 100점 ~ 97점 | 50",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "학생 취업·창업 의지 배점(50점): 준비 계획 20 + 대학자체기준 30",
+      "quote": "대학자체기준3) | 30",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "저소득층 우대 가산점(10점), 저소득층 우대 가산점은 필수로 반영",
+      "quote": "4) 저소득층 우대 가산점은 필수로 반영하되 세부사항(평가기준 등)은 대학 자체기준 마련",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "기초생활수급자(생계급여수급자, 의료급여수급자) 10점",
+      "quote": "기초생활수급자 | 생계급여수급자 | 10점",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "차상위계층(주거급여수급자, 교육급여수급자, 한부모가족보호대상자, 차상위장애연금대상자, 차상위장애수당/장애아동수당대상자, 차상위자활대상자, 차상위본인부담경감대상자, 차상위계층대상자) 5점",
+      "quote": "차상위계층 | 주거급여수급자 | 5점",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "취·창업지원금 사용계획서 제출 여부 및 사용계획서 작성의 충실성 평가",
+      "quote": "2) 취·창업지원금 사용계획서 제출 여부 및 사용계획서 작성의 충실성 평가",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "동점자는 ① 백분위 점수 ② 백분위 ③ 이수학점 기준으로 순위 산정",
+      "quote": "5) 동점자는 ① 백분위 점수 ② 백분위 ③ 이수학점 기준으로 순위 산정",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "창업강의 이수자: 성적증명서(1강좌당 3점), 15점",
+      "quote": "창업강의 이수자 | 성적증명서(1강좌당 3점) | 15",
+      "source_id": "R0002",
+      "scope": "창업지원형",
+      "group": "g_sel_startup",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "수상실적: 창업관련 교내외 경진대회 수상실적, 5점",
+      "quote": "수상실적 | 창업관련 교내외 경진대회 수상실적 | 5",
+      "source_id": "R0002",
+      "scope": "창업지원형",
+      "group": "g_sel_startup",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "창업여부: 사업자등록증(본인이 대표일 경우), 10점",
+      "quote": "창업여부 | 사업자등록증(본인이 대표일 경우) | 10",
+      "source_id": "R0002",
+      "scope": "창업지원형",
+      "group": "g_sel_startup",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "취업활동 연관성 및 타당성 10점",
+      "quote": "1 | 취업활동 연관성 및 타당성 | 10점",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "지원금 사용의 적합성(생활비성X) 5점",
+      "quote": "2 | 지원금 사용의 적합성(생활비성X) | 5점",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "계획서 충실성 및 성실도 5점",
+      "quote": "3 | 계획서 충실성 및 성실도 | 5점",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "현장실습 참여 여부: 장기현장실습 10점, 단기현장실습 5점, 현장실습은 최대 각 1회 인정",
+      "quote": "현장실습 참여 여부 | 장기현장실습 | 10점 | 현장실습은 최대 각 1회 인정",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "취업교과목 이수 여부: 2개 이상 이수 10점, 1개 이수 5점, 취업진로처 운영 교과목에 한함",
+      "quote": "취업교과목 이수 여부 | 2개 이상 이수 | 10점 | 취업진로처 운영 교과목에 한함",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "비교과 프로그램 참여 이력: 2회 이상 10점, 1회 5점, 대학일자리플러스센터 비교과 프로그램",
+      "quote": "비교과 프로그램 참여 이력 | 2회 이상 | 10점 | 대학일자리플러스센터 비교과 프로그램",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "비교과 프로그램 참여 이력 산정 기간은 2024.12 ~ 2025.11 한정",
+      "quote": "가) 비교과 프로그램 참여 이력 산정 기간은 2024.12 ~ 2025.11 한정",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "진로·취업교과목, 현장실습은 수강이 아닌 이수(학점부여가 완료된 상태)로 반영",
+      "quote": "나) 진로·취업교과목, 현장실습은 수강이 아닌 이수(학점부여가 완료된 상태)로 반영",
+      "source_id": "R0002",
+      "scope": "취업지원형",
+      "group": "g_sel_job",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_elig_grade",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_elig_score",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_type",
+      "logic": "branch",
+      "scope": "유형별 선발기준",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_sel_startup",
+      "logic": "all",
+      "scope": "창업지원형",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_sel_job",
+      "logic": "all",
+      "scope": "취업지원형",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 6,
+    "facts_in_groups": 18,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "신청기간, 신청방법, 제출서류가 공지에 명시되어 있지 않음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "장학금명이 '희망사다리1유향'(본문)과 '희망사다리 1유형'(첨부)으로 표기가 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 각주 1) '소득 수준은 대학 별도기준으로 사용 불가(저소득층 우대 불가)'와 저소득층 우대 가산점 필수 반영 내용이 상충됨"
+    },
+    {
+      "request_id": "whole",
+      "issue": "저소득층 우대 가산점이 기본 배점표에는 10점, 상세기준 표에는 배점(20점)으로 표기가 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "편입생 첫학기 성적·이수학점 기준 미적용 조항은 첨부의 취업지원형 기준에만 기재되어 창업지원형 적용 여부 불명확"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 표가 텍스트로 변환되어 배점표 행·열 구조 일부가 불분명함"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 6125,
+        "output_tokens": 5391,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.06616
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 6125,
+    "output_tokens": 5391,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0662,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 31,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:16:58.957105+00:00"
+}

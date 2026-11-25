@@ -1,0 +1,41 @@
+{
+  "case_id": "111861",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/111861/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExODYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 하반기 인천시 대학(원)생 학자금대출 이자지원 홍보",
+  "list_date": "2025.08.04",
+  "collected_at": "2026-11-23T06:31:49.753768+00:00",
+  "metadata": {
+    "published": "2025.08.04",
+    "modified": "2025.08.04"
+  },
+  "html_sha256": "21a7f7090f0f6ad438791b63fa0c2e49808cca2b4816757b22d94f9b9bc7123d",
+  "discovered_links": [
+    "https://www.incheon.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 하반기 인천시 대학(원)생 학자금대출 이자지원 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExODYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "90b2d9832f42d8e4873024fd8136152046bcb11ad96542e0a762188a30bc45d2"
+    },
+    {
+      "title": "포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/133116/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:31:50.754053+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/133116/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "83af4500dd93ea6596e02b1d60912319157e3bfae4715b594a1bcf563c745cb8"
+    }
+  ],
+  "complete": true
+}

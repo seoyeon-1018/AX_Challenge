@@ -1,0 +1,89 @@
+{
+  "case_id": "112028",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112028/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMDI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 국가장학금 2차 신청 안내",
+  "list_date": "2025.08.08",
+  "collected_at": "2026-11-23T06:31:29.189500+00:00",
+  "metadata": {
+    "published": "2025.08.08",
+    "modified": "2025.08.08"
+  },
+  "html_sha256": "a5943514ef659b0815c68cd18f9cf6d72973df107dfa80b4e203afbfda2b518c",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 국가장학금 2차 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMDI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "420eb3b1fe03869ca5ba6c29473c73a377ad5c71b2ff4db936a75647e952b262"
+    },
+    {
+      "title": "2025년 2학기 국가장학금 2차 신청 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/133346/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:31:30.189790+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/133346/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6b0e260e42908c27d12c55e004ae85b7b2c14cba2d6e8b62c70112776acbaa1c"
+    },
+    {
+      "title": "25년 3월 산불.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/133347/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:31:31.628823+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/133347/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "17834a121fecfac08ff6a2bc75f5691b258042a7710012f9f5fa912106726679"
+    },
+    {
+      "title": "25년 3월 전투기 오폭.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/133348/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:31:32.762651+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/133348/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e8dc24b9f5bcc72c3512d09fd989da55ed14b25390632f21430f1276f0f40b7c"
+    },
+    {
+      "title": "25년 7월 집중호우.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/133349/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:31:33.888701+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/133349/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d784a13b1063ccacff8e0f2b7b30f1a383b688ac9fdd38d3c67085169b1106b8"
+    },
+    {
+      "title": "24년 11월 대설·강풍·풍랑.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/133350/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:31:35.104454+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/133350/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "bb22830e75da0fb19442336f180cc60a8f6df170b1b09b85d8a32b611a04b34e"
+    }
+  ],
+  "complete": true
+}

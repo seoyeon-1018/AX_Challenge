@@ -1,0 +1,123 @@
+{
+  "case_id": "106910",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106910/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTEwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                [글로벌] 2026-1학기 국가근로장학생 \"근로지담당자\" 안내자료",
+  "list_date": "2025.03.04",
+  "collected_at": "2026-11-23T06:43:15.299098+00:00",
+  "metadata": {
+    "published": "2025.03.04",
+    "modified": "2026.02.26"
+  },
+  "html_sha256": "5b0dce2ba136c1b3e4a2977085426a40b08dcf61bd1c51e3de1a4aae9b078548",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                [글로벌] 2026-1학기 국가근로장학생 \"근로지담당자\" 안내자료",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTEwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "56dbe49236eb08bc332b5b99617c2921269c612383974bce978acaa1b6f2633d"
+    },
+    {
+      "title": "1. 근로지담당자매뉴얼.pptx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143026/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:16.299393+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143026/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3f3aa1e69c136ac8295c9f8c49ceee02eff09ba3b7f77ed6edcd7e9879c96332"
+    },
+    {
+      "title": "2. 2026년 1학기 국가근로장학금 사전교육 자료.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143027/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:17.546222+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143027/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9a1f8d2466c23db1b6997674f732ba17df7d9813f13d5f61fa77422936c7c387"
+    },
+    {
+      "title": "3. 근로장학생 출근부 인쇄방법.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143028/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:19.346571+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143028/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2011f2333730506fc7eed1332f6eee1dddf7cdd8d8f3119b26649639fab15d89"
+    },
+    {
+      "title": "4. 국가근로장학생 배정명단 확인 방법.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143029/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:20.403785+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143029/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "095875cad5cfb4fdc1b7f9c266410dd44a4c054426f20b756e2255fe820c44e5"
+    },
+    {
+      "title": "5. 국가근로 시간변경 사유서(양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143030/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:21.488534+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143030/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a3e2978ba2b28505955411fb01711f15830824c419953fafae5586cd13258d31"
+    },
+    {
+      "title": "6. 국가근로학생 근태평가표.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143031/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:22.529612+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143031/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0bb1bf97e2872fca297c82cf1cc8b1f596381f2c05644d777df898e6cf848bfc"
+    },
+    {
+      "title": "7. 국가근로 사직서(양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143032/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:23.580746+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143032/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7265692f0ce8658648d52626e412854170e1b6093d6460c896863be24c673148"
+    },
+    {
+      "title": "external_image",
+      "url": "https://www.gachon.ac.kr/CrossEditor/binary/images/000175/20260226170105653_NL16M3N9.png",
+      "kind": "inline_image",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:24.618785+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/CrossEditor/binary/images/000175/20260226170105653_NL16M3N9.png",
+      "content_type": "image/png",
+      "sha256": "5c05edee2c395f7c6220c2aaf6e6ea31ff64f4f19d4ec41553342636ae4b67c9"
+    }
+  ],
+  "complete": true
+}

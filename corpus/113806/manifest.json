@@ -1,0 +1,63 @@
+{
+  "case_id": "113806",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113806/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzODA2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년도 두산연강재단 대학 장학생 선발 안내",
+  "list_date": "2025.10.15",
+  "collected_at": "2026-11-23T06:28:13.110106+00:00",
+  "metadata": {
+    "published": "2025.10.15",
+    "modified": "2025.10.15"
+  },
+  "html_sha256": "77385cc8afd431bb4db172d434abd17ea0c02bf09126a008716a8e0ea765e920",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년도 두산연강재단 대학 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzODA2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8535732e0ccd2304b929ad9fb70cadaf03ed775d31c05582b2bb1f2c9c4d0079"
+    },
+    {
+      "title": "두산연강재단(선발공고문).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136517/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:14.110396+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136517/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b404c7747e58a8da0c00f67099db384a062f50de4654a5e4e296170ac84e215d"
+    },
+    {
+      "title": "두산연강재단(자주 묻는 질문(Q&A).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136518/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:15.191639+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136518/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "33b8c82c909e99455854b9687b09f6b0dd149ad853a10c79b65ce1a854981dcf"
+    },
+    {
+      "title": "두산연강재단-추천서(재단 양식).docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136519/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:16.331594+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136519/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e348c6f31cb2ecc511b4f743f0cd9202bd8556bce28482712c4b8c0eb56d64fb"
+    }
+  ],
+  "complete": true
+}

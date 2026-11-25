@@ -1,0 +1,41 @@
+{
+  "case_id": "123090",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123090/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzMDkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 2학기 국가장학금 2차 신청 안내",
+  "list_date": "2026.08.11",
+  "collected_at": "2026-11-23T06:11:15.130895+00:00",
+  "metadata": {
+    "published": "2026.08.11",
+    "modified": "2026.08.11"
+  },
+  "html_sha256": "b2d8f05ae6a80be074d7fc5f38c5add8be2deb2a667f017a1ce79e309401e293",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 2학기 국가장학금 2차 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzMDkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2e58cf86b4e58183ae6747a38637031e470bdda8bd6e9f6d0d0edddb2a6149ec"
+    },
+    {
+      "title": "포스터20262학기2차국가장학금신청.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152582/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:11:16.131203+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152582/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fe766a1e72a37456a2e771ebb959a01218bc9f9abab0f6d788f0628a66e30923"
+    }
+  ],
+  "complete": true
+}

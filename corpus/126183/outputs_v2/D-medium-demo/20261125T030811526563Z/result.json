@@ -1,0 +1,1075 @@
+{
+  "case_id": "126183",
+  "config": "D",
+  "tag": "D-medium-demo",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01596wRNA6rkLv2UxRcVknia",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 3,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0005",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0006",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0007",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0008",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 2,
+      "images": 0
+    },
+    {
+      "source_id": "R0009",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2027년도 한국지도자육성장학재단 장학생(일반장학생)",
+      "quote": "2027년도 한국지도자육성장학재단 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국지도자육성장학재단",
+      "quote": "한국지도자육성장학재단에서 요청한 ‘2027년 신규 장학생 추천’ 관련,",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2027년도 1학기",
+      "quote": "’27년도 1학기 국내 대학교(일반․ 산업․ 교육․ 전문 대학)에 재학 예정인",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "신청인원: 단과대학별 각 2명 이내(학교추천 3명)",
+      "quote": "1. 신청인원 : 단과대학별 각 2명 이내(학교추천 3명)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "재단 선발규모: 총 100명 이내",
+      "quote": "2. 선발규모 : 총 100명 이내",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학금 유형 가(등록금), 나(생활비) 중 하나를 선택하여 지원(동시지원 및 지원 이후 유형변경 불가)",
+      "quote": "2. 장학금 유형 : 가, 나 중 하나를 선택하여 지원(동시지원 및 지원 이후 유형변경 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "등록금 지원유형: 등록금 전액, 최대 2년(정규 4개학기)",
+      "quote": "가. 등록금 지원유형 : 등록금 전액, 최대 2년(정규 4개학기)",
+      "source_id": "R0001",
+      "scope": "등록금 지원유형",
+      "group": "G_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "학업지원금 생활비 지원유형: 학기당 350만원, 최대 2년(정규 4개학기)",
+      "quote": "나. 학업지원금 생활비 지원유형 : 학기당 350만원, 최대 2년(정규 4개학기)",
+      "source_id": "R0001",
+      "scope": "학업지원금(생활비) 지원유형",
+      "group": "G_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "등록금 지원유형: 등록금 내에서 중복지원 허용하나 타 장학금으로 등록금 전액 수혜 시 지원중단",
+      "quote": "허용하나 타 장학금으로 등록금 전액 수혜 시 지원중단",
+      "source_id": "R0002",
+      "scope": "등록금 지원유형",
+      "group": "G_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "학업지원금(생활비) 지원유형: 생활비성 장학금으로 중복지원을 허용함",
+      "quote": "3) 지원목적 및 중복지원 : 생활비성 장학금으로 중복지원을 허용함",
+      "source_id": "R0002",
+      "scope": "학업지원금(생활비) 지원유형",
+      "group": "G_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "본 장학금은 타 장학금에 우선하여 수혜를 받아야 함",
+      "quote": "→ 본 장학금은 타 장학금에 우선하여 수혜를 받아야 함",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "정규학기를 초과한 학기는 지원하지 않으며 학적변동 시 지급종료될 수 있음",
+      "quote": "→ 정규학기를 초과한 학기는 지원하지 않으며 학적변동 시 지급종료될 수 있음",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "전문대학 전공심화과정 인정되며, 총 지원기간(4개학기) 내에서 수혜가능",
+      "quote": "전문대학 전공심화과정 인정되며, 총 지원기간(4개학기) 내에서 수혜가능",
+      "source_id": "R0002",
+      "scope": "전문대학",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "2학년에 선발된 학생의 경우 2학년, 3학년만 수혜가능",
+      "quote": "(2학년에 선발된 학생의 경우 2학년, 3학년만 수혜가능)",
+      "source_id": "R0008",
+      "scope": "전문대학 2학년 선발자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "전공심화 과정이 아닌 초과학기 또는 복수전공은 인정되지 않음",
+      "quote": "- 전공심화 과정이 아닌 초과학기 또는 복수전공은 인정되지 않습니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2027-1학기 재학생으로서 아래의 조건을 모두 갖춘 자",
+      "quote": "3. 자격조건 : 2027-1학기 재학생으로서 아래의 조건을 모두 갖춘 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "'27년도 1학기 국내 대학교(일반·산업·교육·전문 대학)에 재학 예정인 자",
+      "quote": "’27년도 1학기 국내 대학교(일반․ 산업․ 교육․ 전문 대학)에 재학 예정인",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적보유자",
+      "quote": "대한민국 국적보유자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2027-1학기 기준 3학년 1학기에 등록예정인 자",
+      "quote": "2027-1학기 기준 3학년 1학기에 등록예정인 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "전문대학에 한해 3학년 지원자가 없을 경우 2학년 1학기 등록예정자 추천가능",
+      "quote": "(전문대학에 한해 3학년 지원자가 없을 경우 2학년 1학기 등록예정자 추천가능)",
+      "source_id": "R0002",
+      "scope": "전문대학",
+      "group": "G_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "휴학예정자 제외(휴학생 포함 선발대상 아님)",
+      "quote": "휴학예정자 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "매 정규학기 당 최소 12학점 이상 이수",
+      "quote": "매 정규학기 당 최소 12학점 이상 이수하고",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "전체학기 백분율 성적이 85점 이상인 자",
+      "quote": "전체학기 백분율 성적이 85점 이상인 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학칙에 의한 징계사실(학사징계 포함)이 없는 자",
+      "quote": "3) 학칙에 의한 징계사실(학사징계 포함)이 없는 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "편입학 예정인 학생은 지원 불가",
+      "quote": "따라서 편입학 예정인 학생분들은 지원이 불가합니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "G_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "학자금지원제한대학은 추천대상교에서 제외되어 추천이 불가능",
+      "quote": "단, 학자금지원제한대학은 추천대상교에서 제외되어 추천이 불가능합니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "우선선발(가산점 부여): 대학교입학 이후 취득한 것에 한하여 인정함",
+      "quote": "4) 우선선발(가산점 부여) : 대학교입학 이후 취득한 것에 한하여 인정함",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_pref",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "대한민국인재상 수상, 대통령상 또는 국무총리상 수상",
+      "quote": "∘ 대한민국인재상 수상, 대통령상 또는 국무총리상 수상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_pref_items",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "장관 및 광역단체장상 수상(동급 수상실적 인정)",
+      "quote": "∘ 장관 및 광역단체장상 수상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_pref_items",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "대학 총학생회장/부회장 당선⋅역임자",
+      "quote": "∘ 대학 총학생회장/부회장 당선⋅역임자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_pref_items",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "전국 규모의 이상의 학술⋅논문 공모전 입상자",
+      "quote": "∘ 전국 규모의 이상의 학술⋅논문 공모전 입상자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_pref_items",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "가산점은 기재된 항목에 한하여 부여",
+      "quote": "가산점은 기재된 항목에 한하여 가산점을 부여합니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "우선선발자 복수인 경우(우선선발자가 없는 경우 포함) 성적, 자기소개서 등 심사로 선발",
+      "quote": "* 우선선발자 복수인 경우(우선선발자가 없는 경우 포함) 성적, 자기소개서 등 심사로 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발절차: 대학추천 → 서류심사 → 면접심사 → 최종선발 → 선발자 소속대학 통보",
+      "quote": "4. 선발절차 : 대학추천 → 서류심사 → 면접심사 → 최종선발 선발자 소속대학 통보",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "동점시 전체학기, 직전학기 성적순 선발",
+      "quote": "3) 선발기준 : 동점시 전체학기, 직전학기 성적순 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발일정(예정): 서류심사 합격자발표 '26.11.24.(화), 면접심사 '26.11.28.(토), 최종합격자 발표 '26.12.04.(금)",
+      "quote": "나. 서류심사 합격자발표 : ‘26.11.24.(화) 다. 면접심사 : ’26.11.28.(토) 라. 최종합격자 발표 : ’26.12.04.(금)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접은 일대다(1:3) 면접으로 진행될 예정",
+      "quote": "- 면접은 일대다(1:3) 면접으로 진행될 예정입니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "어떠한 사유로든 대면면접을 화상면접으로 대체할 수 없음. 면접심사에 불참 시 자동 자격상실",
+      "quote": "어떠한 사유로든 대면면접을 화상면접으로 대체할 수 없습니다. 면접심사에 불참 시 자동 자격상실 됩니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "원본제출(사본 제출시 원본대조필 날인), 서류 미충족시 심사제외, 출력시 사본표기 성적증명서(온라인출력) 주의",
+      "quote": "5. 제출서류(원본제출-사본 제출시 원본대조필 날인, 서류 미충족시 심사제외-특히 출력시 사본표기 성적증명서(온라인출력) 주의)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "'27년도 서류양식(재단양식)을 다운로드 받아 해당 서식에 작성",
+      "quote": "- ’27년도 서류양식을 다운로드 받아 해당 서식에 작성하여 주시기 바랍니다.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "문서는 스테이플러 클립 등으로 철하지 않고 제출",
+      "quote": "→ 문서는 스테이플러 클립 등으로 철하지 않고 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "모든 양식은 수기작성하지 않고 컴퓨터로 작성(사인 제외)",
+      "quote": "→ 모든 양식은 수기작성하지 않고 컴퓨터로 작성(사인 제외)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "증빙서류는 스캔 또는 복사하여 PDF 형태로 제출(PPT 등 작성 제출은 인정하지 않음)",
+      "quote": "증빙서류는 스캔 또는 복사하여 PDF 형태로 제출하여 주시기 바랍니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "서류를 제출한 이후에는 추가제출할 수 없음",
+      "quote": "- 서류를 제출한 이후에는 추가제출할 수 없습니다.",
+      "source_id": "R0008",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청자는 소속 학과 사무실에 제출(이후 학과 → 단과대학 → 장학복지팀, 학생복지팀)",
+      "quote": "7. 신청방법 : 신청자 > 소속 학과 사무실에 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "대학에서 공문과 함께 추천서류 일체를 우편등기로 재단에 발송",
+      "quote": "나. 제출방법 : 우편등기 제출(대학에서 공문과 함께 추천서류 일체를 발송)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "2026.11.2(월) 17:30까지 단과대학에서 장학복지팀, 학생복지팀에 도착된 서류만 유효",
+      "quote": "8. 신청기한 : 2026.11.2(월) 17:30까지 단과대학에서 장학복지지팀,학생복지팀에 도착된 서류만 유효",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "신청기한은 각 학과, 단과대학별로 상이할 수 있으니 반드시 소속 학과에 문의",
+      "quote": "→ 신청기한은 각 학과, 단과대학별로 상이할 수 있으니 반드시 소속 학과에 문의",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "행정처리 소요시일을 감안하여 기한 3~4일전까지 신청",
+      "quote": "(학과로부터 행정처리 소요시일을 감안하여 사전 요청 바람, 기한 3~4일전까지 신청)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "재단 서류제출기간: '26.10.26.(월) ~ '26.11.10.(화) 도착분까지",
+      "quote": "가. 제출기간 : ’26.10.26.(월) ~ ’26.11.10.(화) 도착분까지",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학생 지원서(사진포함) 1부(재단양식)",
+      "quote": "① 장학생 지원서(사진포함), 추천서 각 1부(재단양식)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "개인(신용) 정보 수집⋅이용⋅제공 및 조회 동의서 1부(재단양식)",
+      "quote": "③ 개인(신용) 정보 수집⋅이용⋅제공 및 조회 동의서 1부(재단양식)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학생 의무사항 참여 동의서 1부(재단양식)",
+      "quote": "④ 장학생 의무사항 참여 동의서 1부(재단양식)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "전체학기 성적증명서(F 및 2025-1학기(휴학생은 직전학기)가 포함된 성적) 1부",
+      "quote": "⑤ 전체학기 성적증명서(F 및 2025-1학기(휴학생은 직전학기)가 포함된 성적) 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "우선선발조건 증빙자료(미제출시 미인정) 및 기타 자기소개서 관련 증빙서류",
+      "quote": "⑥ 우선선발조건 증빙자료(미제출시 미인정) 및 기타 자기소개서 관련 증빙서류",
+      "source_id": "R0001",
+      "scope": "우선선발 해당자",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "수상 실적: 수상확인서 또는 상장사본 제출(사본-담당자 확인 후 원본대조필 날인)",
+      "quote": "- 수상 실적 : 수상확인서 또는 상장사본 제출(사본-담당자 확인 후 원본대조필 날인)",
+      "source_id": "R0002",
+      "scope": "우선선발 해당자",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "지도교수 추천서 1부(재단양식)",
+      "quote": "2. 지도교수 추천서",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천인은 소속학과(학부) 지도교수에 한하며, 추천인 서명 또는 날인 후 제출",
+      "quote": "추 천 인 : 지원자의 소속학과(학부) 지도교수*에 한하며, 추천인 서명 또는 날인 후 제출",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "지도교수님의 추천서를 받기 어려운 경우에 한해 학과장 추천서 제출가능",
+      "quote": "*지도교수님의 추천서를 받기 어려운 경우에 한해 학과장 추천서 제출가능",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천서 분량은 최대 2장 이내, 소속대학교 명은 기재하지 않음",
+      "quote": "분량은 최대 2장 이내로 작성하되, 소속대학교 명은 기재하지 말아 주시기 바랍니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 1부(재단양식)",
+      "quote": "② 자기소개서 1부(재단양식)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 전체 분량은 A4 3~5매, 맑은고딕 12pt",
+      "quote": "전체 분량은 A4 3~5매, 맑은고딕 12pt 로 작성",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서에 소속 대학과 이를 유추할 수 있는 내용 기재 금지(소속대학 기재 시 심사에서 제외될 수 있음)",
+      "quote": "자기소개서에는 소속 대학과 해당정보를 유추할 수 있을만한 내용을 기재하지 않아야 함 (소속대학을 기재할 경우 심사에서 제외될 수 있음)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 양식 수정 또는 변경 불가",
+      "quote": "자기소개서 양식 수정 또는 변경 불가",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생으로 선발된 학기에 휴학할 경우 선발이 취소되고 자격을 상실",
+      "quote": "가. 장학생으로 선발된 학기에 휴학할 경우 선발이 취소되고 자격을 상실하니,",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "선발 시 의무사항: 리더십연수 연 1회(1~2월 중, 당일 또는 1박 2일), 사후 연수교육 소감문 제출",
+      "quote": "횟수 : 연 1회 시기 : 1 ~ 2월 중 실시 기간 : 당일 또는 1박 2일 사후 : 연수교육 소감문 제출",
+      "source_id": "R0007",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "선발 시 멘토링 활동(연중 활동) 참여",
+      "quote": "참여방법 : 멘토-멘티 조별 활동 혹은 개별 면담 기간 : 연중 활동",
+      "source_id": "R0007",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 의무사항 위반 시 장학금 지급 전부 또는 일부 중단 가능",
+      "quote": "장학생으로서의 의무사항을 위반하는 경우, 장학금의 지급을 전부 또는 일부를 중단할 수 있습니다.",
+      "source_id": "R0007",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "지원서 및 관련 서류 기재내용이 허위인 경우 선발 무효 및 지급된 장학금 환수",
+      "quote": "장학생 선발을 무효로 함은 물론 지급된 장학금이 환수조치됨을 인지하고,",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "한국지도자육성장학재단 (http://www.kosffl.or.kr, 02-595-6817)",
+      "quote": "다. 제출처 : 한국지도자육성장학재단(http://www.kosffl.or.kr, 02-595-6817)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G_grade",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "G_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "G_pref",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G_pref_items",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "G_pref",
+      "request_id": "whole"
+    },
+    {
+      "id": "G_type",
+      "logic": "branch",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 6,
+    "facts_in_groups": 28,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "선발일정은 예정이며 변동될 수 있음. 확정일정 및 서류심사 합격자·면접 안내는 재단 홈페이지 공지사항 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "재단양식은 재단 홈페이지(알림마당>서식다운로드)에서 받아야 함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문 성적증명서 요건의 '2025-1학기' 포함 표기가 2027-1학기 기준 공고와 맞지 않아 오기 가능성 있음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "FAQ는 '3학년 1학기에 재학하는' 자로, 본문·안내문은 '3학년 1학기에 등록예정인 자'로 표현이 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "추천서 대체 추천인: 추천서 양식은 학과장만, FAQ는 소속학과(학부)장 또는 단과대학장까지 가능으로 기재가 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문 신청인원 '단과대학별 각 2명 이내'와 '학교추천 3명'의 관계가 불명확함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문 제출서류 목록에는 '대학의 공개선발 증빙서류'가 없으나 재단 안내문은 필수 제출(대학 준비 서류)로 명시"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문 항목 번호가 5에서 7로 건너뜀(6번 누락)"
+    }
+  ],
+  "dropped": [
+    {
+      "reason": "filler",
+      "fact": {
+        "field": "application_method",
+        "raw": "대학 추천공문(지도교수 추천서와는 다름) 없는 서류는 심사 대상에 포함되지 않음",
+        "quote": "- 대학 추천공문(지도교수 추천서와는 다릅니다) 없는 서류는 심사 대상에 포함되지 않습니다.",
+        "source_id": "R0008",
+        "scope": "전체",
+        "group": "",
+        "group_logic": "single",
+        "request_id": "whole",
+        "salvaged": false
+      }
+    }
+  ],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 26206,
+        "output_tokens": 15149,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.203902
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 26206,
+    "output_tokens": 15149,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.2039,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 71,
+    "dropped": 1
+  },
+  "finished_at": "2026-11-25T03:08:11.540132+00:00"
+}

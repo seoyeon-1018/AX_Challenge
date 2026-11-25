@@ -1,0 +1,65 @@
+{
+  "case_id": "125843",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125843/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 우양재단 동행 장학생 모집 안내(가족 돌봄 청년 대상)",
+  "list_date": "2026.10.02",
+  "collected_at": "2026-11-23T06:07:15.678543+00:00",
+  "metadata": {
+    "published": "2026.10.02",
+    "modified": "2026.10.02"
+  },
+  "html_sha256": "5faf92abf5bcecf1d49f050deb4c905415f037fa31143f60fa0ac815ea9ae4c5",
+  "discovered_links": [
+    "https://www.wooyang.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 우양재단 동행 장학생 모집 안내(가족 돌봄 청년 대상)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5c1f8890db7a8c521e41be6a6ed41abed8dd3153974deeafa19ecfc7f787db3e"
+    },
+    {
+      "title": "우양재단2026-2동행장학생-장학모집공문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156319/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:16.678834+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156319/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "8ff0308a14d15df710b654897e967cfffc25e055145f9a7dbe7e9e5016184d1d"
+    },
+    {
+      "title": "우양재단2026-2동행장학생-신청서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156320/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:17.746605+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156320/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8eb308216c4fc0ae4a35ab376e653c1cf92afe5ad6708c14f07c3867dbfa4643"
+    },
+    {
+      "title": "우양재단2026-2동행장학생-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156321/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:18.834342+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156321/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "947dd2c8ce7694a267fe46dc1c4df6b7bc2ebd10b6d00fcacde4fede0face780"
+    }
+  ],
+  "complete": true
+}

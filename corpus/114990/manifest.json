@@ -1,0 +1,149 @@
+{
+  "case_id": "114990",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114990/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0OTkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2027 헝가리 정부초청 장학생 선발 안내",
+  "list_date": "2025.11.18",
+  "collected_at": "2026-11-23T06:26:11.128880+00:00",
+  "metadata": {
+    "published": "2025.11.18",
+    "modified": "2025.11.18"
+  },
+  "html_sha256": "be4eeb3303e41f9f9fc4306115418bf68228be301321b510d5a27d2923bb634b",
+  "discovered_links": [
+    "https://apply.stipendiumhungaricum.hu"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2027 헝가리 정부초청 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0OTkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "39073e57a9ad502534936d0519050e3ff8a87bf5cac3a4f31349b5b733f04c8c"
+    },
+    {
+      "title": "(붙임 1) 2026-2027 헝가리 정부초청 장학생 모집요강.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138541/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:12.129080+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138541/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "944a44fd2a36cea55d4656c26d93370d659b763250c166a5d1cfe44e9842c2ee"
+    },
+    {
+      "title": "(붙임 2) BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138542/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:13.301689+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138542/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "1ee2b26b7deab1af8ccf8bb0f836f52fdaab905c070425d8f768a872869bf19b"
+    },
+    {
+      "title": "(붙임 2) PhD_Call_for_Applications_2026_27.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138543/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:14.626177+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138543/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "030bf7dc745ac26bc2c50896e849c41e77e2f8f2f45877357744a68dd475e80f"
+    },
+    {
+      "title": "(붙임 2) Application_Guide_for_the_Stipendium_Hungaricum_Programme_2026_27_final.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138544/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:15.934250+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138544/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "fbd675af57594534299e45d864bed9db0436aea1e7ae046e91afd5c73feea61b"
+    },
+    {
+      "title": "(붙임 2) Checklist_2026.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138545/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:17.270335+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138545/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "6cc421bd25606da94bc9bbd8af726659246c383dccbf2f72438c9349ac6e54f4"
+    },
+    {
+      "title": "(붙임 2) DosandDonts_2026.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138546/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:18.359639+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138546/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c844bd04161584e15380e1ee32f00204f978303ad290dabc78806fcb09f0bce4"
+    },
+    {
+      "title": "[본문] 2026-2027 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138547/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:19.448789+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138547/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "1149bf5b87a33e2b990ba86413c2bb45e9170aab1202a0362215d5ebe17512bf"
+    },
+    {
+      "title": "(서식 1) 2026 헝가리 정부초청 장학생 지원서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138548/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:20.508788+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138548/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "aa82197b64e539633575f5d564f3a6f1eadb0d3343f46d8406351e789216ee56"
+    },
+    {
+      "title": "(서식 2) 2026 헝가리 정부초청 장학생 지원자 정보.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138549/download.do",
+      "kind": "attachment",
+      "id": "R0010",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:21.558558+00:00",
+      "local_path": "raw/R0010.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138549/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5fde614e1605be577074c2920ebf9ea66f677cb394d9317e3e8d41c05d0d9d27"
+    },
+    {
+      "title": "(서식 3) 개인정보 수집, 이용 및 제3자 제공 동의서.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138550/download.do",
+      "kind": "attachment",
+      "id": "R0011",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:22.609789+00:00",
+      "local_path": "raw/R0011.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138550/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "94ced0f1ec5dd8c7687570a7e1ef4e2a3501f56e8329a20b491f90b5604e5d10"
+    }
+  ],
+  "complete": true
+}

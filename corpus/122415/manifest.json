@@ -1,0 +1,51 @@
+{
+  "case_id": "122415",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122415/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNDE1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                주한미국대사관-평택아메리칸코너 주최「2026 Summer Youth Program」신청 안내",
+  "list_date": "2026.07.27",
+  "collected_at": "2026-11-23T06:12:03.220178+00:00",
+  "metadata": {
+    "published": "2026.07.27",
+    "modified": "2026.07.27"
+  },
+  "html_sha256": "f30208378d58ed14dd7ccc995766828b5d120f8ddb82bc4439667f8f6da8a1b6",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                주한미국대사관-평택아메리칸코너 주최「2026 Summer Youth Program」신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNDE1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6fbf06a2c71dcd52111082e4627834ac5d2d2ca378e7bb13d54a1e946e34d224"
+    },
+    {
+      "title": "[평택 아메리칸코너] 2026 Summer Youth Program.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151546/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:04.220466+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151546/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c93742471a8eb4504681233ac100715d6d7a7c7ee9c9d5f9a74500c10b6dc1a6"
+    },
+    {
+      "title": "[본문] 주한미국대사관-평택아메리칸코너 주최「2026 Summer Youth Program」신청 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151547/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:05.353790+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151547/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4c123ec6e5c9b1440f4fc6dd56acf1a9e6890d780d6f16e589535831c1e8836d"
+    }
+  ],
+  "complete": true
+}

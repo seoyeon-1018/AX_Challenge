@@ -1,0 +1,392 @@
+{
+  "case_id": "116907",
+  "config": "D",
+  "tag": "D-medium-eval",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01CwAv78CpQNxwyXfJGL1NbQ",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 40,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "『인천공항 가치점프』 6기 대학생 교육봉사자",
+      "quote": "『인천공항 가치점프』 6기 대학생 교육봉사자 모집 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "인천국제공항공사와 사단법인 점프",
+      "quote": "인천국제공항공사와 사단법인 점프가 함께하는 인천공항 가치점프 6기",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] 『인천공항 가치점프』 6기 대학생 교육봉사자 모집 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "활동기간 : 2026년 3월 ~ 12월 (10개월)",
+      "quote": "활동기간 : 2026년 3월 ~ 12월 (10개월)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "인천, 경기 지역에서 10개월간 지속적인 활동이 가능한 대학(원) 재학생",
+      "quote": "인천, 경기 지역에서 10개월간 지속적인 활동이 가능한 대학(원) 재학생",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g1a",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "휴학생, 외국 국적 대학(원)생 지원 가능",
+      "quote": "(휴학생, 외국 국적 대학(원)생",
+      "source_id": "R0002",
+      "scope": "휴학생, 외국 국적 대학(원)생",
+      "group": "g1a",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026년 1학기 기준 잔여 학기가 2학기 이상 남아있는 자",
+      "quote": "2026년 1학기 기준 잔여 학기가 2학기 이상 남아있는 자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "수료자, 졸업예정자 지원 불가",
+      "quote": "수료자, 졸업예정자 지원 불가",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금: 연간 300만원 (장학금 250만원 + 활동 지원금 50만원 / 분할 지급)",
+      "quote": "연간 300만원 (장학금 250만원 + 활동 지원금 50만원 / 분할 지급)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "중도에 활동을 포기하거나 불성실한 경우에는 장학금 지급이 취소될 수 있음",
+      "quote": "중도에 활동을 포기하거나 불성실한 경우에는 장학금 지급이 취소될 수 있음",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "활동내용: 청소년 멘티와의 1:4 학습지도 및 정서지원 멘토링 활동(주 2-3회, 6시간)",
+      "quote": "주 2-3회 6시간 교육 봉사활동 및 멘토링, 정서지원 활동 진행",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "접수기간 : 2026년 1월 16일 (금) ~ 2월 9일 (월) 23:59까지",
+      "quote": "접수기간 : 2026년 1월 16일 (금) ~ 2월 9일 (월) 23:59까지",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "온라인 접수 (www.value-jump.org)",
+      "quote": "접수방법 : 온라인 접수 (www.value-jump.org)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "온라인 지원서 작성 시 학습센터 세부 정보 확인 후 1~5지망 희망 학습센터(7번 문항) 선택",
+      "quote": "1~5지망 희망 학습센터(7번 문항)를",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "면접심사 대상자는 면접심사 시 '재학증명서(또는 휴학증명서)'를 반드시 제출해야 함 (다음 학기에 졸업이 아님을 증명할 수 있는 증명서)",
+      "quote": "면접심사 대상자는 면접심사 시 ‘재학증명서(또는 휴학증명서)’를 반드시 제출해야 함.",
+      "source_id": "R0002",
+      "scope": "면접심사 대상자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "2026년 1학기 재학 또는 휴학증명서",
+      "quote": "※ 2026년 1학기 재학 또는 휴학증명서",
+      "source_id": "R0002",
+      "scope": "면접심사 대상자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 : 130명",
+      "quote": "선발인원 : 130명",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발기준 (학습센터별 심사): 서류 및 면접 심사를 통해 장학샘 인재상에 맞는 대학(원)생 교육봉사자 선발",
+      "quote": "서류 및 면접 심사를 통해『인천공항 가치점프』 장학샘 인재상에 맞는 대학(원)생 교육봉사자 선발",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "서류심사 발표 : 2026년 2월 13일 (금)",
+      "quote": "서류심사 발표 : 2026년 2월 13일 (금)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접심사 : 2026년 2월 26일 (목) ~ 2월 28일 (토)",
+      "quote": "면접심사 : 2026년 2월 26일 (목) ~ 2월 28일 (토)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "최종발표 : 2026년 3월 5일 (목)",
+      "quote": "최종발표 : 2026년 3월 5일 (목)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "사전교육 2026년 3월 13일(금)~14일(토), 발대식 3월 13일(금); 합격자는 반드시 참석해야 하며 불참 시 합격이 취소될 수 있음",
+      "quote": "합격자는 사전교육 및 발대식에 반드시 참석해야 하며, 불참 시 합격이 취소될 수 있음.",
+      "source_id": "R0002",
+      "scope": "합격자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "신청서에 기재된 사항이 허위정보로 확인될 경우 장학샘 선발 취소",
+      "quote": "신청서에 기재된 사항이 허위정보로 확인될 경우 장학샘 선발 취소",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "070-4241-0501 (평일 10:00~18:00), info@value-jump.org",
+      "quote": "프로그램 및 활동 참고문의 : 070-4241-0501 (평일 10:00~18:00)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g1a",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g1",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 2,
+    "facts_in_groups": 4,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "온라인 접수는 외부 홈페이지(www.value-jump.org)에서 진행되므로 지원서 문항은 해당 페이지 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문은 '장학금 300만원'으로, 첨부는 '장학금 250만원 + 활동 지원금 50만원(연간 300만원)'으로 표기"
+    },
+    {
+      "request_id": "whole",
+      "issue": "학습센터별 활동 가능 시간·장소는 첨부 학습센터 리스트에서 개별 확인 필요"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 103957,
+        "output_tokens": 4052,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.248434
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 103957,
+    "output_tokens": 4052,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.2484,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 24,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:18:50.104544+00:00"
+}

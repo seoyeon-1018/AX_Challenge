@@ -1,0 +1,66 @@
+{
+  "case_id": "106037",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106037/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 ASEM DUO 벨기에 왈로니아-브뤼쉘 장학사업 지원 요강 안내",
+  "list_date": "2025.02.05",
+  "collected_at": "2026-11-23T06:44:34.488697+00:00",
+  "metadata": {
+    "published": "2025.02.05",
+    "modified": "2025.02.05"
+  },
+  "html_sha256": "214dda51ae940104ae5b290efa077610a091b573f73c3de1e3c08d723c669821",
+  "discovered_links": [
+    "https://www.ares-ac.be/en/relations-internationales/asem-duo-scholarship",
+    "https://www.asemduo.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 ASEM DUO 벨기에 왈로니아-브뤼쉘 장학사업 지원 요강 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "599a35e95e44c410c6f23b4c818f0a10576bb8eeb76bd827dcb3ff8f9c5c8c6d"
+    },
+    {
+      "title": "(붙임1) 2025년 ASEM-DUO 벨기에 왈로니아-브뤼쉘 장학사업 안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123719/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:35.488951+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123719/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "fd6f18f6bdcb99c5b8cbf9e988823fc0a6293ed9a0eefc03fbb578a05bb68952"
+    },
+    {
+      "title": "(붙임2) 2025년 ASEM-DUO 벨기에 왈로니아-브뤼쉘 장학사업 지원서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123720/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:36.653216+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123720/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "58e3826fcb5e8343e490f6e9ea118746db1a51ce8f71d1c35865866308246354"
+    },
+    {
+      "title": "[본문] 2025년 ASEM DUO 벨기에 왈로니아-브뤼쉘 장학사업 지원 요강 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123721/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:37.721329+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123721/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e55b495c59761d0e196b3265a8fd377b765821fdef91387ac502ea7c82b104d4"
+    }
+  ],
+  "complete": true
+}

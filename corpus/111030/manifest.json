@@ -1,0 +1,51 @@
+{
+  "case_id": "111030",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/111030/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMDMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2025학년도 재단법인 보건장학회 학업지원 장학생 선발 안내",
+  "list_date": "2025.06.27",
+  "collected_at": "2026-11-23T06:33:03.790371+00:00",
+  "metadata": {
+    "published": "2025.06.27",
+    "modified": "2025.06.27"
+  },
+  "html_sha256": "87f3338b22c256c3407ecf379e27304f107e6548db5e6c808e07c6a493905a7c",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2025학년도 재단법인 보건장학회 학업지원 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMDMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "71530b4856cfa00bf20e3ea41dd29b314556b551f0403fa0789f6522ecbf005f"
+    },
+    {
+      "title": "2025-2 (재)보건장학회 학업지원 장학생 지원 양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131665/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:04.790663+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131665/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2452d23ba95b4dd11aa56300b0ad0e1dc43a1f070b93f886ddb91fccf39678c7"
+    },
+    {
+      "title": "2025-2 (재)보건장학회 학업지원 장학생 선발 공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131666/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:05.838838+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131666/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "836b4ff9d6e46291d381dc33324b3f98a9c4412f26fe817e49291ea696ef057f"
+    }
+  ],
+  "complete": true
+}

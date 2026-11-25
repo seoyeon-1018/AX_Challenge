@@ -1,0 +1,39 @@
+{
+  "case_id": "112500",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112500/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNTAwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 성남시 다자녀가구 대학생(셋째부터) 등록금 지원 사업 안내",
+  "list_date": "2025.08.27",
+  "collected_at": "2026-11-23T06:30:35.094885+00:00",
+  "metadata": {
+    "published": "2025.08.27",
+    "modified": "2025.08.27"
+  },
+  "html_sha256": "bf966813102fec51f0082a8e1d76360cba4ae76e2c1440591f961778eb601afa",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 성남시 다자녀가구 대학생(셋째부터) 등록금 지원 사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNTAwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "65be522be8019e7e7584d124ca7b68f7ec1367b9b509937cb59b983fc2204164"
+    },
+    {
+      "title": "성남시(2025-2다자녀가구(셋째이상) 대학생 등록금 지원)-웹자보.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134356/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:36.095176+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134356/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "45f68b2b1fa4f9f9c7763aaf70ee91ed9ed7c0990d7156680f037758b6986166"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "123857",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123857/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODU3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 익산시 익산사랑장학생 선발 안내",
+  "list_date": "2026.08.27",
+  "collected_at": "2026-11-23T06:09:20.831244+00:00",
+  "metadata": {
+    "published": "2026.08.27",
+    "modified": "2026.08.27"
+  },
+  "html_sha256": "bf8e631e027f5688c3d1626ebc69e689c07240be6b3b01e973b65a313853f34d",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 익산시 익산사랑장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODU3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7838b67bb59bdbacbb496dcc1632dd7bfd27641645a20a12570711f767132780"
+    },
+    {
+      "title": "익산시익산사랑장학생-선발공고문.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153675/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:21.831556+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153675/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5857c65afceedbacea876714f548394fb096591fb831cdbcb1d748fd325cc6f7"
+    },
+    {
+      "title": "익산시익산사랑장학생-선발개요.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153676/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:22.946185+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153676/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d8d16bd128868f4acba0aa6479877840d4e24d714ba8af327129b659bda3dd73"
+    }
+  ],
+  "complete": true
+}

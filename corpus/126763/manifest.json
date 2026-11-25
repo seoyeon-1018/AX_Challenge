@@ -1,0 +1,39 @@
+{
+  "case_id": "126763",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126763/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                인천광역시체육회 제45회 체육장학생 신청 안내",
+  "list_date": "2026.11.05",
+  "collected_at": "2026-11-23T06:05:50.225362+00:00",
+  "metadata": {
+    "published": "2026.11.05",
+    "modified": "2026.11.05"
+  },
+  "html_sha256": "a8968ebc75e2fc1d4a8de257f4bfcd568d74426205f1e2dea918d5bd784b3aaa",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                인천광역시체육회 제45회 체육장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9006fd0aa26457ddbbb98e7045875a4e51abf3a039ce41951cd71fcb9ccd27bb"
+    },
+    {
+      "title": "체육장학생 선발계획 및 추천서류(양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/158099/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:05:51.225558+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/158099/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "73d4572b04ebc7b1ee743bd2f9b957252e288fc592f975eeae794496f9e9827e"
+    }
+  ],
+  "complete": true
+}

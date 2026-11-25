@@ -1,0 +1,41 @@
+{
+  "case_id": "104940",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104940/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0OTQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 1학기 농어촌희망재단 청년창업농장학생 선발안내 신청·접수기간 변경안내",
+  "list_date": "2025.01.08",
+  "collected_at": "2026-11-23T06:45:52.983494+00:00",
+  "metadata": {
+    "published": "2025.01.08",
+    "modified": "2025.01.08"
+  },
+  "html_sha256": "8423e05e40878759da536cce0990809e0c48d417cd05b64bea3d67a3e1a73f2a",
+  "discovered_links": [
+    "https://www.rhof.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 1학기 농어촌희망재단 청년창업농장학생 선발안내 신청·접수기간 변경안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0OTQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "097d0807e1623b0e8fceeca83fd0c44824a8357e9c2277d49395517ffc768a42"
+    },
+    {
+      "title": "농어촌희망재단(청년창업)-2025년 1학기 청창농 신청·접수기간 변경안내 공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/122240/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:53.983733+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/122240/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7585a88337b2edecd949fc9d94091c4180e335cb9d76051f99d463c983317abc"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "127094",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/127094/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MDk0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [공통] 2027학년도 대학수학능력시험 관련 일반 교내 국가근로장학생 근로 시작시간 조정 안내",
+  "list_date": "2026.11.13",
+  "collected_at": "2026-11-23T06:05:21.983553+00:00",
+  "metadata": {
+    "published": "2026.11.13",
+    "modified": "2026.11.13"
+  },
+  "html_sha256": "e4922c01c73392f3c4951fdb1b77e85a01448d0025031654c49d1469e8be02dd",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [공통] 2027학년도 대학수학능력시험 관련 일반 교내 국가근로장학생 근로 시작시간 조정 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MDk0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2025f60c0feb098a51e1cb870da366ced2e6a1a502696707a5756c5e09bd104d"
+    }
+  ],
+  "complete": true
+}

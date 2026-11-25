@@ -1,0 +1,75 @@
+{
+  "case_id": "121918",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121918/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxOTE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년  세종원구원 세종이도인재장학금 디딤돌 장학사업 학자금대출 이자지원 신청 홍보",
+  "list_date": "2026.07.06",
+  "collected_at": "2026-11-23T06:13:08.766495+00:00",
+  "metadata": {
+    "published": "2026.07.06",
+    "modified": "2026.07.06"
+  },
+  "html_sha256": "9fd50ba5d6b0bb1bfdefbf9ee588c5d27bee34659442cd520d2c5a3fc1b4439d",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년  세종원구원 세종이도인재장학금 디딤돌 장학사업 학자금대출 이자지원 신청 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxOTE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "95f228202a27e06c03126ef7d576bc2f3846dc9c75e06a19fca535bdcf3f027b"
+    },
+    {
+      "title": "1. 2026년도 세종이도인재장학금 디딤돌장학사업 학자금대출 관련분야 신청 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150538/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:09.766820+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150538/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "838d7ed2fa18425541048d09f204bec067efc2d2b467b9f3e0a8ac2b9aafd474"
+    },
+    {
+      "title": "2. 학자금대출 이자지원 Q&A.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150539/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:10.876242+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150539/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5d6874a3bd244097275e6401b487a801ae56b07c1870f75be357c4836acb976a"
+    },
+    {
+      "title": "3. 별지 서식 제출 서류(학자금대출 관련)_최종.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150540/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:12.052842+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150540/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4881a74f314da0df271423f5fcb99ff1e22790a7620ee53f14af2d933e622f51"
+    },
+    {
+      "title": "세종연구원_포스터(디딤돌장학사업) 최종시안.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150541/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:13.148453+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150541/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7ff4c445d689e7ddd04da97108e469794fce1758f4d43442af65abaa11b5f526"
+    }
+  ],
+  "complete": true
+}

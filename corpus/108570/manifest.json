@@ -1,0 +1,63 @@
+{
+  "case_id": "108570",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108570/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 (재)서울장학재단 독립유공자 후손 장학금 장학생 선발 안내",
+  "list_date": "2025.04.14",
+  "collected_at": "2026-11-23T06:36:57.556534+00:00",
+  "metadata": {
+    "published": "2025.04.14",
+    "modified": "2025.04.14"
+  },
+  "html_sha256": "34ba4c53fad26d0f639240f4c0a4db78b65e313ff551e7b729f98fd0f4155437",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 (재)서울장학재단 독립유공자 후손 장학금 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2efdba9b93c098fde5d90fd573bdd9418c966af8f0cdd90ea40eeca1027a01c3"
+    },
+    {
+      "title": "서울장학재단(독립유공자후손장학금)-선발 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127523/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:58.556830+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127523/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "900e8b9d6383a7f1fa000677af66dcff6ecf0a80fa66c3a41652bef4ca018026"
+    },
+    {
+      "title": "서울장학재단(독립유공자후손장학금)-자기소개서(양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127524/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:00.561983+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127524/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3883381b237a2694637161cc2eda5dd7d5f7b8f9168ece910ffb9d9938a84358"
+    },
+    {
+      "title": "서울장학재단(독립유공자후손장학금)-장학금 신청 방법 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127525/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:01.607105+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127525/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f69416489b60574e3d7ad70f6600863a2cfa99e3be6004254cf251bb32e3ff01"
+    }
+  ],
+  "complete": true
+}

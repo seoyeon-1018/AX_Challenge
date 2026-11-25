@@ -1,0 +1,132 @@
+{
+ "case": "111281",
+ "source_tag": "F-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "본인",
+   "basis": "한국장학재단 소득분위 증명 가능자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2025-2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "일반대학·전문대학 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 평균 80점 이상 (100점 기준)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "대학원 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "85"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 평균 85점 이상 (100점 기준)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2025.8.30 예정 장학증서 전달식",
+   "alt_set": "",
+   "question": "2025.8.30 예정 장학증서 전달식에 참석할 수 있나요?"
+  },
+  {
+   "fact_index": 21,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-07-24"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관 (추천기한, 제출처 원문 미명시)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 22,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-07-18 12:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 (소속 학과를 통해 단과대학에서 추천한 서류만 유효)",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 20 추천·접수 시작일 2025.7.4는 시작 안내이므로 마감 조건으로 만들지 않음",
+  "fact 23 경유 소요시일 안내는 사전 요청 권고이므로 조건이 아님",
+  "fact 6과 7은 g_grade 분기에 따라 학부생과 대학원생에게 각각 다른 직전학기 성적 기준이 적용됨",
+  "fact 6의 일반대학·전문대학 구분은 학적 attr에 해당 값이 없어 학적 재학으로만 표현함",
+  "fact 7의 대학원 재학은 학적 재학으로 표현하고 대학원 구분은 scope에 맡김",
+  "fact 21 추천기한의 제출처는 원문에 명시되지 않아 basis를 재단·기관으로 두었으나 확인이 필요함",
+  "fact 22 신청기한은 학과와 단과대학 경유 후 학교 내부 제출 기한으로 판단함"
+ ]
+}

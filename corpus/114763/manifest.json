@@ -1,0 +1,27 @@
+{
+  "case_id": "114763",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114763/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026학년도 대학수학능력시험일 국가근로장학생(교내) 출근시간 조정 알림",
+  "list_date": "2025.11.10",
+  "collected_at": "2026-11-23T06:26:55.036443+00:00",
+  "metadata": {
+    "published": "2025.11.10",
+    "modified": "2025.11.10"
+  },
+  "html_sha256": "f3c9bfd40468b4f2a71cf75eac413977c8bf8fe38188a3be7a35d1af3e2a3fb7",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026학년도 대학수학능력시험일 국가근로장학생(교내) 출근시간 조정 알림",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d2cd5f96053d7c73a7576d70fe5f1c0baf80c38f3c9b4878e5967fae22ef6167"
+    }
+  ],
+  "complete": true
+}

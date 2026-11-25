@@ -1,0 +1,92 @@
+{
+ "case": "126688",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "가계곤란"
+   ],
+   "subject": "본인",
+   "basis": "학업성적이 우수하나 경제적으로 어려움을 겪는 학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "학업성적이 우수하나 경제적으로 어려움을 겪는 학생",
+   "alt_set": "",
+   "question": "학업성적이 우수한가요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "의학과"
+   ],
+   "subject": "본인",
+   "basis": "의대 본과 2학년 진학 예정자, 2027학년도 기준, 2명",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "약학과"
+   ],
+   "subject": "본인",
+   "basis": "약대 4학년 진학 예정자, 2027학년도 기준, 2명",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 28,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-30"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 학생복지처 제출 (학과별 신청 기간 상이, 소속 학과 문의)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 30,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-12-14 14:00"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관, 재단 접수",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4는 추천대상 요약 문장으로 fact 6(의대)·fact 7(약대)의 내용과 중복되어 별도 조건을 만들지 않았다.",
+  "fact 4의 학년 조합(의학과 2학년, 약학과 4학년)은 학과와 학년이 짝을 이루는 조건이라 단일 비교로 표현할 수 없어 학년 조건을 만들지 않았다. 2027학년도 진학 예정 학년은 현재 학년과 달라 추측하지 않았다.",
+  "fact 6과 7은 학과별 선발 인원이라 g_elig의 all 묶음과 맞지 않을 수 있으나 입력 group을 그대로 두었다.",
+  "fact 5의 학업성적 우수 기준은 원문에 수치가 없어 학생에게 예/아니오로 확인하는 질문으로 두었다.",
+  "fact 29는 제출 절차 안내 문장이라 조건이 아니다.",
+  "groups의 g_benefit, g_docs, g_docs_income에 대응하는 fact가 입력에 없어 조건을 만들지 않았다. 서류 안내는 조건이 아니다."
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "case_id": "116160",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116160/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MTYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (한국장학재단) 2026-1학기 학자금 대출 안내 및 업무처리기준 배포",
+  "list_date": "2026.01.05",
+  "collected_at": "2026-11-23T06:24:34.407862+00:00",
+  "metadata": {
+    "published": "2026.01.05",
+    "modified": "2026.03.24"
+  },
+  "html_sha256": "9edaaee9f64d286d893302d1da22c6920a3d8abe8c354ee9b192455a40b47a1a",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (한국장학재단) 2026-1학기 학자금 대출 안내 및 업무처리기준 배포",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MTYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f21faff681a5e18384d971893c0d6aed29991da9189c11b9bfd7d63efe0ffed5"
+    },
+    {
+      "title": "2026학년도 1학기 학자금대출 업무처리기준_대학(원).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140529/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:35.408168+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140529/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3fe467d971ed9cc176fee0be1a0ed035d9dc4b618e1abf6e551c411dbbfb1cde"
+    }
+  ],
+  "complete": true
+}

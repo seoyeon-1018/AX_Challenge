@@ -1,0 +1,30 @@
+{
+  "case_id": "127240",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/127240/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MjQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                [글로벌] 2026-2학기 일반 교내 및 교외 국가근로장학생 동계방학 중 '계속근로' 여부 조사 안내",
+  "list_date": "2026.11.18",
+  "collected_at": "2026-11-23T06:05:05.294221+00:00",
+  "metadata": {
+    "published": "2026.11.18",
+    "modified": "2026.11.18"
+  },
+  "html_sha256": "35749502d65512b4500b1f8f9d416eb292bde94a549bb1069b0c9a35083f276c",
+  "discovered_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLScqHNld11WhKACe-7IKRjAZLHFLrFgkqKBqlYRYlvuqf8vAPA/viewform?usp=dialog",
+    "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODMwJTJGYXJ0Y2xWaWV3LmRvJTNGcGFnZSUzRDElMjZzcmNoQ29sdW1uJTNEJTI2c3JjaFdyZCUzRCUyNmJic0NsU2VxJTNEJTI2YmJzT3BlbldyZFNlcSUzRCUyNnJnc0JnbmRlU3RyJTNEJTI2cmdzRW5kZGVTdHIlM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZwYXNzd29yZCUzRCUyNg%3D%3D"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                [글로벌] 2026-2학기 일반 교내 및 교외 국가근로장학생 동계방학 중 '계속근로' 여부 조사 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MjQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "27ec3b76961d3d6823809a5a48dacfd9112fe413d9c3565e6c64b4a5d88541dc"
+    }
+  ],
+  "complete": true
+}

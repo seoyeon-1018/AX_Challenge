@@ -1,0 +1,123 @@
+{
+  "case_id": "108559",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108559/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 국비유학(연수)생 선발",
+  "list_date": "2025.04.14",
+  "collected_at": "2026-11-23T06:37:23.938232+00:00",
+  "metadata": {
+    "published": "2025.04.14",
+    "modified": "2025.04.14"
+  },
+  "html_sha256": "813fcb84042cfb548de0b28bb54282d62f02c0cd830c4bfd8fdf1bb4269c2c1d",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 국비유학(연수)생 선발",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5ddda3a74b120d9899b80aa01465e0041efad4e5e97cfc374c2e64e30122ee3b"
+    },
+    {
+      "title": "1. [본문] 2025년도 국비유학생·국비연수생 선발 공고 알림 및 홍보 협조 요청.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127498/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:24.938471+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127498/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9aa41ba8f28870ba77deccbf947c3de7859e50f9d2de6684c695d30be6a42354"
+    },
+    {
+      "title": "2. 2025년도 국비유학생(일반, 꿈나래, 기술·기능인) 선발 시험 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127499/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:26.046064+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127499/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "78237280e86f6b9434d82a7f639361ef3bc8beefdf728501e98dda721f4c871b"
+    },
+    {
+      "title": "3. 2025년도 국비유학생(일반, 꿈나래, 기술·기능인) 선발 시험 응시자 작성서식.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127500/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:27.552878+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127500/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9a24bd20e9a2360f28d95968818ee9decc7c4e2fa39f7173f21b3529e6ee55dc"
+    },
+    {
+      "title": "4. 2025년도 기술·기능인 국비연수생 선발시험 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127501/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:28.673494+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127501/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "54eb956240e780b63c0b8fe89bbb22d6dced0f8297e298f57f4336ca59947d1b"
+    },
+    {
+      "title": "5. 2025년도 기술·기능인 국비연수 선발 시험 응시자 작성서식.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127502/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:30.023651+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127502/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0b93c34d53d328ed7e4be6b463a2ae47dc58bebc99e2b3adce1567dcf32258b8"
+    },
+    {
+      "title": "6. 2025년도 국비유학(연수)생 선발시험 관련 자주 묻는 질문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127503/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:31.127214+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127503/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "bd66914dbc0c6b8f242ca6eab0b71aa69fd4f124028aa576d9aa8a1154285662"
+    },
+    {
+      "title": "7. 2025년 국비유학생 선발 홍보 포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127504/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:32.230650+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127504/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d0ca110e0129d35ef11d0cfe88ee32c051ccf6f52d71ef8945c3e3f170d47151"
+    },
+    {
+      "title": "8. 2025년 국비연수생 선발 홍보 포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127505/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:33.293378+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127505/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5c64be7f76db6f1f414876ad8a4748391f7b491dfa78537b5bbdc61be0a763d8"
+    }
+  ],
+  "complete": true
+}

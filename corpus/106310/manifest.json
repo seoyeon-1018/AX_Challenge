@@ -1,0 +1,39 @@
+{
+  "case_id": "106310",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106310/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MzEwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (긴급-생활비)2025학년도 (재)하림장학재단 장학생 선발 안내",
+  "list_date": "2025.02.12",
+  "collected_at": "2026-11-23T06:44:25.047579+00:00",
+  "metadata": {
+    "published": "2025.02.12",
+    "modified": "2025.02.12"
+  },
+  "html_sha256": "44668b28eb87b1baaddac251b0a757629e4a24ea50d6b7553d6d1d93d2ddbe64",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (긴급-생활비)2025학년도 (재)하림장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MzEwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3466ed2c4c45034e48d9228a6482c553da3950ef667bcf5ba157f6765f261e47"
+    },
+    {
+      "title": "(첨부1)하림_신규 장학생 신청서 및 구비서류_2025년.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124105/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:26.047834+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124105/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "cb43622fc846f77e7a160d6c4277def99510eb1d56363446ac3e2ea7db3a83ff"
+    }
+  ],
+  "complete": true
+}

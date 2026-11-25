@@ -1,0 +1,165 @@
+{
+ "case": "106743",
+ "source_tag": "GOLD",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 0,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "휴학예정"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 1,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "C0"
+   ],
+   "subject": "해당없음",
+   "basis": "직전 학기 성적 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "해당없음",
+   "basis": "5년제는 10학기 이내",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "대학원생"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "조기취업자에 해당하나요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "산업체위탁생에 해당하나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "시간제 등록생인가요?"
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "평생교육시설 등록생인가요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-03-05 17:30"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 0은 재학 자격과 휴학·휴학예정 제외로 나누었다.",
+  "fact 2의 '5년제는 10학기 이내'는 학제 조건을 표현할 attr가 없어 이수학기 8 이하의 basis에만 적었다. 5년제 학생은 별도 확인이 필요하다.",
+  "fact 5~8(조기취업자, 산업체위탁생, 시간제 등록생, 평생교육시설 등록생)은 해당 attr가 없어 기타로 두고 예/아니오 질문으로 만들었다.",
+  "fact 9의 신청 시작일(2025.3.1)은 마감 조건이 아니므로 조건으로 만들지 않았다.",
+  "fact 9는 제출처와 기관 구분이 원문에 없어 basis를 비워 두었다.",
+  "fact 1의 C0 기준은 평점 만점 정보가 원문에 없어 basis에 기준만 적었다."
+ ]
+}

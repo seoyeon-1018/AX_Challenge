@@ -1,0 +1,125 @@
+{
+  "case_id": "114979",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114979/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0OTc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2027 중국 정부초청 장학생 선발 안내",
+  "list_date": "2025.11.17",
+  "collected_at": "2026-11-23T06:26:24.075820+00:00",
+  "metadata": {
+    "published": "2025.11.17",
+    "modified": "2025.11.17"
+  },
+  "html_sha256": "d7ff729792d17f3e8d93c97c5f5c97712523f9765100aa338ebd35688381765e",
+  "discovered_links": [
+    "https://www.campuschina.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2027 중국 정부초청 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0OTc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7cfa25324de7a971787b02f2cf5f68454315b2edf30de57ac741295a775a25f6"
+    },
+    {
+      "title": "(붙임 1) 2026-2027 중국 정부초청 장학생 모집요강.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138495/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:25.076138+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138495/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f15929390600a3ac01821d77844d7042a33abb37cc9206f5a5517cbf46c1ff05"
+    },
+    {
+      "title": "(붙임 2) 중국유학관리정보시스템 이용안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138496/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:26.282980+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138496/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5bda389bea60aab9f9cd7571d2e78f286c8ba022e3b30b30b812a4606daac83b"
+    },
+    {
+      "title": "(붙임 3) 장학생 신청자료 목록.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138497/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:27.389777+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138497/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3b8394f97259f78aea56d2d88f5115fa41dc5b564ada435b656f6ee7ec1632b1"
+    },
+    {
+      "title": "[본문] 2026-2027 중국 정부초청 장학생 선발 안내(수정).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138498/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:28.499561+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138498/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "41e431439a110464c60021b8fe4bc6c676607713d7927589841b9c5a740872f8"
+    },
+    {
+      "title": "(서식 1) 2026 중국 정부초청 장학생 지원서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138499/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:29.556776+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138499/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8f5a8f2c38f3963bdcb1fc1dbe1eb6a16b7feca89592f0410c8e480da50d1fca"
+    },
+    {
+      "title": "(서식 2) 2026 중국 지원자 정보.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138500/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:30.605362+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138500/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "76d8284e66d80d77242b429540639234a79f7edde8f3b0e841084f4f5bbe599a"
+    },
+    {
+      "title": "(서식 3) 개인정보 수집, 이용 및 제3자 제공동의서.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138508/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:31.656660+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138508/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "653d491997689dd1d072689359d64bb7c19ad59f5bced4af63334a69df25b150"
+    },
+    {
+      "title": "(서식 4) 외국인 신체검사서.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138509/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:32.724884+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138509/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4e26c042e4e9b78c0c7382f89289db0944a7b8a4abd7a70b1d539d2cc2d28436"
+    }
+  ],
+  "complete": true
+}

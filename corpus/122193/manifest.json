@@ -1,0 +1,63 @@
+{
+  "case_id": "122193",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122193/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMTkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                긴급-등록금전액)2026-2학기 (재)봉은재단 장학생 추가선발 안내(화공생명, 바이오나노, 생명과학, 물리, 화학과)",
+  "list_date": "2026.07.13",
+  "collected_at": "2026-11-23T06:12:40.977855+00:00",
+  "metadata": {
+    "published": "2026.07.13",
+    "modified": "2026.07.13"
+  },
+  "html_sha256": "367abcec7f16820749dd22efeda4abc8436ec6a5d333a1f79a7630fa2b5411f9",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                긴급-등록금전액)2026-2학기 (재)봉은재단 장학생 추가선발 안내(화공생명, 바이오나노, 생명과학, 물리, 화학과)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMTkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "dbc310b63e75bbb6fc112d8a9db335993b0dd5ccfcf5a6c8cbc74b727bae65c4"
+    },
+    {
+      "title": "봉은재단(개인정보 수집.이용.제공 동의서).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150967/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:41.978151+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150967/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "762e93d257244e3603d91aa980c1cce0b6133b5070442b5438fa0ffbb7544c96"
+    },
+    {
+      "title": "봉은재단(동의서).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150968/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:43.023785+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150968/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "1bcc4c0089879bc5b773faec75bc940f7de61106561006ca77ca72aef6748ba9"
+    },
+    {
+      "title": "봉은재단(추천서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150969/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:44.077610+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150969/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8c0eac5ba1359491bb6570d13e5110f946889c8bdadca12e3c64d33538fd0605"
+    }
+  ],
+  "complete": true
+}

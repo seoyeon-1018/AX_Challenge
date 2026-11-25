@@ -1,0 +1,41 @@
+{
+  "case_id": "123296",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123296/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzMjk2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (생활비)2026년도 제7기 경원장학재단 장학생 선발 안내(공학계 전공/학과)",
+  "list_date": "2026.08.19",
+  "collected_at": "2026-11-23T06:10:49.120249+00:00",
+  "metadata": {
+    "published": "2026.08.19",
+    "modified": "2026.08.19"
+  },
+  "html_sha256": "c7da6713f882eef7cd391a61f2f6732c3543aa6a2e097c29287ebe62def804f6",
+  "discovered_links": [
+    "http://www.gyeongwon.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (생활비)2026년도 제7기 경원장학재단 장학생 선발 안내(공학계 전공/학과)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzMjk2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ed90b516ae4e2afc361643e3a1e5d52afe5b2a1ddf62f60f28983ac02497debf"
+    },
+    {
+      "title": "경원장학재단2026-2-공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152950/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:10:50.120526+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152950/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "53b5457d9b6928e2950824ad50a8a7ee0a00cb1fd24b6112a521d6221698abc1"
+    }
+  ],
+  "complete": true
+}

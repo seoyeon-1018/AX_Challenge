@@ -1,0 +1,89 @@
+{
+  "case_id": "110931",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110931/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwOTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                The가꿈 10기 대학생 멘토링 참여자 모집 안내",
+  "list_date": "2025.06.24",
+  "collected_at": "2026-11-23T06:33:17.838103+00:00",
+  "metadata": {
+    "published": "2025.06.24",
+    "modified": "2025.06.24"
+  },
+  "html_sha256": "aa2b5263b9663cc7a606f3951dd12378568e53983421aa57cf3b4d899c2c7c5c",
+  "discovered_links": [
+    "https://www.hjy.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                The가꿈 10기 대학생 멘토링 참여자 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwOTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "adb7427c93fd8de2c2333248202c91c47dbbdf4c4ea7d10aa77722f90e040ad7"
+    },
+    {
+      "title": "한국지역아동센터연합회-[추천서] 가꿈10기추천서_이름_학교_핸드폰번호뒷자리.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131414/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:18.838328+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131414/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7447e9fade86c02d72e502c7e2f16cd7acf0ff13bbe4e8a7069247af5e6f7395"
+    },
+    {
+      "title": "한국지역아동센터연합회-[첨부파일(개인정보,재학,성적증명서)] 가꿈10기지원_이름_학교_핸드폰번호뒷자리.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131415/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:19.905996+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131415/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c3f4ff8900dd7fdb16cef4fda08552e701e5b9eb0a700e0e2a7b17f35ce3d146"
+    },
+    {
+      "title": "한국지역아동센터연합회-[참가신청서(특별)] 가꿈10기지원_이름_학교_핸드폰번호뒷자리.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131416/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:20.958284+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131416/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b7197548e42a9b13a279eca628e74bfabb5c7e122e17cd8db81e6b224563e130"
+    },
+    {
+      "title": "한국지역아동센터연합회-[참가신청서(일반)] 가꿈10기지원_이름_학교_핸드폰번호뒷자리 (1).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131417/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:22.045742+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131417/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f0ef91b0c53732858996792009510c97eb517f65ea23a2798435050e8727dc71"
+    },
+    {
+      "title": "한국지역아동센터연합회-모집공고.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131418/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:23.102620+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131418/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "211f7bbe234a3ee0e66ff6cdea78130dc9f222ee9c77657c634b4e1adbb98c6a"
+    }
+  ],
+  "complete": true
+}

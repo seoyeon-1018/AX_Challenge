@@ -1,0 +1,63 @@
+{
+  "case_id": "125008",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125008/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MDA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 하반기 (재)김해시미래인재장학재단 장학생 선발 안내",
+  "list_date": "2026.09.09",
+  "collected_at": "2026-11-23T06:08:40.445220+00:00",
+  "metadata": {
+    "published": "2026.09.09",
+    "modified": "2026.09.09"
+  },
+  "html_sha256": "81f51f21ac3866128b7af5e56ca055ecc86a8dae0c6db9f4c367f9af4785754c",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 하반기 (재)김해시미래인재장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MDA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ceb067ce23c1d17ef64f880444eb34a1ddc26a4096ad78973630371f01c88873"
+    },
+    {
+      "title": "김해시2026-2김해시미래인재장학재단-신청서식.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154747/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:41.445452+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154747/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c0e58c633aa5b17f9d649307b730f34f486c438aaef53c06da22ba4205b330c0"
+    },
+    {
+      "title": "김해시2026-2김해시미래인재장학재단-선발요강.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154748/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:42.521531+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154748/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "daf07efde8256fa4c8771cfaf780dbc0149076b60edfaf5ea5a937dc8d860dba"
+    },
+    {
+      "title": "김해시2026-2김해시미래인재장학재단-공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/154749/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:43.735729+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/154749/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "a267b4791de2030ea08be1a659b7cd22f9f054232d9caa4ceecd806f4ac5b2c4"
+    }
+  ],
+  "complete": true
+}

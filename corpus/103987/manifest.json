@@ -1,0 +1,63 @@
+{
+  "case_id": "103987",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103987/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTg3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 한국 중국어과 대학생 중국 어학연수 대상자 선발 모집[기간 연장]",
+  "list_date": "2024.12.05",
+  "collected_at": "2026-11-23T06:47:13.976612+00:00",
+  "metadata": {
+    "published": "2024.12.05",
+    "modified": "2024.12.05"
+  },
+  "html_sha256": "9b1cce42c66dd9baba140bcd41d69720649aed4b7ce138d68d3f86095a845095",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 한국 중국어과 대학생 중국 어학연수 대상자 선발 모집[기간 연장]",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTg3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "54e0508f244a7b2417b674f2dbac835f35343b1cfccc979f1e4057f7efb3b9f7"
+    },
+    {
+      "title": "2025년 한국 중국어과 대학생 중국 연수 대상자 선발 요강.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121106/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:14.976921+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121106/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "373705436079d60d8c5fc455164789cb731d5f18ee7c07885a352aaceec557e1"
+    },
+    {
+      "title": "2025년 한국 중국어과 대학생 중국 연수 지원자 DB 양식.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121107/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:16.166708+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121107/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "776d5997f62cf1a5c8927086906718cbc6824953a4305e928a8cf3b67b893fe3"
+    },
+    {
+      "title": "[본문] 2025년 한국 중국어과 대학생 중국 어학연수 대상자 선발 신청 기간 연장 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121108/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:17.219449+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121108/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "208ce5a14cd873647fc0f0d04e59dab01e3c5f979d94bab4ce03ff665d2c47d6"
+    }
+  ],
+  "complete": true
+}

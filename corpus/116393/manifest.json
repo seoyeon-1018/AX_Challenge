@@ -1,0 +1,42 @@
+{
+  "case_id": "116393",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116393/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                [메디컬] 2025-2학기 동계방학 일반(교내, 교외) 국가근로장학생 2차 추가모집",
+  "list_date": "2026.01.13",
+  "collected_at": "2026-11-23T06:23:44.592124+00:00",
+  "metadata": {
+    "published": "2026.01.13",
+    "modified": "2026.01.13"
+  },
+  "html_sha256": "2da004492d18e5c7d52d8b0416b3c37b02190cdb68b374c3e21f6381e6aa7553",
+  "discovered_links": [
+    "https://buly.kr/90c6tSG",
+    "https://naver.me/FQyO2VB3"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                [메디컬] 2025-2학기 동계방학 일반(교내, 교외) 국가근로장학생 2차 추가모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5927e50e4a0bb1ecba4c223a55a10ab1dff2785d612fb957c8227f8cf63c45c7"
+    },
+    {
+      "title": "2025년 동계방학 일반근로 2차 추가모집 선발 현황.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140932/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:45.592433+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140932/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d216507bdf7153ca177df4a5d5932ae98058ba8b42f2910adaab4d674c7dba7e"
+    }
+  ],
+  "complete": true
+}

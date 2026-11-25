@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:41:20.26652616Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"군인·소방관·경찰관 10 - 재직증명서 - 부모에 한함\",\n      \"quote\": \"군인·소방관·경찰관 10 - 재직증명서 - 부모에 한함\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"다문화 가정 10 학생과의 관계 모두 - 외국인등록사실증명서 기재된 경우 인정\",\n      \"quote\": \"다문화 가정 10 학생과의 관계 모두 - 외국인등록사실증명서 기재된 경우 인정\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"※ 장애인(신청자 본인)은 장애인복지법 제32조에 의한 장애인 등록을 마치고 장애인 복지법 시행규칙 별표1에 의한 장애의 정도가 심한 장애인(기존1~3급)인 경우 해당\",\n      \"quote\": \"※ 장애인(신청자 본인)은 장애인복지법 제32조에 의한 장애인 등록을 마치고 장애인 복지법 시행규칙 별표1에 의한 장애의 정도가 심한 장애인(기존1~3급)인 경우 해당\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2834739632,
+  "load_duration": 533947,
+  "prompt_eval_count": 2079,
+  "prompt_eval_cached_count": 1272,
+  "prompt_eval_duration": 121739000,
+  "eval_count": 423,
+  "eval_duration": 2598330000
+}

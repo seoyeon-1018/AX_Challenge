@@ -1,0 +1,39 @@
+{
+  "case_id": "126245",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126245/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MjQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 2학기 국가근로장학금 일반유형 추가 신청기간 운영 안내",
+  "list_date": "2026.10.20",
+  "collected_at": "2026-11-23T06:06:27.023564+00:00",
+  "metadata": {
+    "published": "2026.10.20",
+    "modified": "2026.10.20"
+  },
+  "html_sha256": "8b80fddbdf46feec3af48caccbfa4f0d5c8e0d7d5fc5d8fae71ca275988c2091",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 2학기 국가근로장학금 일반유형 추가 신청기간 운영 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MjQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ec37c3d17fd4fdf3e76c69bd094e58c304a5465fba85784507aa7a4ab246b7a0"
+    },
+    {
+      "title": "(붙임)2026년2학기국가근로장학금일반유형(추가)학생신청매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157137/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:28.023800+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157137/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "eea2003167a9344f8893d5cf929a10f9aeb1b16614ac825d937c1cc104195337"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "121164",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121164/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTY0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [홍보] 2026년 부마민주항쟁기념재단 장학생 모집 안내",
+  "list_date": "2026.06.10",
+  "collected_at": "2026-11-23T06:14:29.454055+00:00",
+  "metadata": {
+    "published": "2026.06.10",
+    "modified": "2026.06.10"
+  },
+  "html_sha256": "3aa48c1e9f4900fea756fe9774a241180d381fc399fd57f0c6952b185f70c017",
+  "discovered_links": [
+    "http://buma1979.or.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [홍보] 2026년 부마민주항쟁기념재단 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTY0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7dd90654b84f2cd38fdcd1208d25fe0d2322b7066ce1511a141008703e157f03"
+    },
+    {
+      "title": "안내 슬라이드.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149122/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:30.454353+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149122/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "aa07a8b8be635c2e5784f8cde9605ab4ff34dda4bf90848863217a1359807e63"
+    },
+    {
+      "title": "포스터(일반).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149123/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:31.526901+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149123/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "8ebafeb85a361b44644e2832bc25f1594c35ad889b19cf8d062d092b43b4fc5c"
+    },
+    {
+      "title": "2026 공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149124/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:32.614656+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149124/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8f7eb8d7bbd9fbca14f219185d7cff2eb5dae06597b838ff80c79ca12c3eef60"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,41 @@
+{
+  "case_id": "105769",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105769/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NzY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2024년 하반기 발생 울산광역시 대학(원)생 학자금대출 이자지원사업 안내",
+  "list_date": "2025.01.21",
+  "collected_at": "2026-11-23T06:45:31.906835+00:00",
+  "metadata": {
+    "published": "2025.01.21",
+    "modified": "2025.01.21"
+  },
+  "html_sha256": "4bbf2b7f78f96b0ae999cd4d5ecabdb5747b6e99411abc49cda39c8db84efae1",
+  "discovered_links": [
+    "https://www.ulsan.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2024년 하반기 발생 울산광역시 대학(원)생 학자금대출 이자지원사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NzY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "cfab99b6b78350ed9fd6a755c7733bef576f7e300976dbf71b508c06cb3bde2e"
+    },
+    {
+      "title": "2024년 하반기 발생 대학(원)생 학자금대출 이자지원사업 공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123446/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:32.907139+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123446/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7e48161ec29fa5581159ab6091dbcc252bc9d6458199c802920569b75888d0bb"
+    }
+  ],
+  "complete": true
+}

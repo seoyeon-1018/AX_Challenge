@@ -1,0 +1,41 @@
+{
+  "case_id": "104573",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104573/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NTczJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025 DB김준기문화재단 DB 드림리더 장학생 모집 안내",
+  "list_date": "2024.12.20",
+  "collected_at": "2026-11-23T06:46:40.277753+00:00",
+  "metadata": {
+    "published": "2024.12.20",
+    "modified": "2024.12.20"
+  },
+  "html_sha256": "bec63fcaa9067b9ee6944a895ee7625da66eb962d55d41b770b880e714f09993",
+  "discovered_links": [
+    "https://www.dbfoundation.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025 DB김준기문화재단 DB 드림리더 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NTczJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9aad897815e80ec2c07540ca7c6ae5a7ee6f4786e0bf10d9fb50047efbc58541"
+    },
+    {
+      "title": "DB김준기문화재단(드림리더장학생)-모집공고문.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121789/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:41.278045+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121789/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "643f9a4d1b23583e25886065f7bff2a12805b41180f8e28e878205423855488b"
+    }
+  ],
+  "complete": true
+}

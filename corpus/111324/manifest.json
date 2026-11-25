@@ -1,0 +1,63 @@
+{
+  "case_id": "111324",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/111324/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMzI0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 정읍시 정읍시민장학재단 장학생(우수인재 장학금) 선발 안내",
+  "list_date": "2025.07.09",
+  "collected_at": "2026-11-23T06:32:31.015603+00:00",
+  "metadata": {
+    "published": "2025.07.09",
+    "modified": "2025.07.09"
+  },
+  "html_sha256": "d24cd78a099043994e2ca58337281958fbc245f714e40d7c3db737893f3cdef8",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 정읍시 정읍시민장학재단 장학생(우수인재 장학금) 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMzI0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ea13070e7918b50b655d6a3aee2e97e6e7d31feb6f4549bff9391d386f1bcb87"
+    },
+    {
+      "title": "정읍시(정읍시민장학재단)-선발 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/132197/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:32:32.015890+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/132197/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5901733a3c164058718b8917d6f51e7c86acfd92fd90328a0e5288197dcb5ef8"
+    },
+    {
+      "title": "정읍시(정읍시민장학재단)-지원서(서식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/132198/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:32:33.440510+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/132198/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1d836bc282671a0731af999c4daf531f7113dc159bf992d644e11e82e4581e9d"
+    },
+    {
+      "title": "정읍시(정읍시민장학재단)-선발공고문 (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/132199/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:32:34.492324+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/132199/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f54bc37d9d7d59393a195467a7779867de24de6ba8d3fea33fe517347e193ac8"
+    }
+  ],
+  "complete": true
+}

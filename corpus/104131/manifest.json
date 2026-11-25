@@ -1,0 +1,30 @@
+{
+  "case_id": "104131",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104131/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0MTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2024-2학기 국가장학금 2유형 지급 안내",
+  "list_date": "2024.12.11",
+  "collected_at": "2026-11-23T06:47:04.061163+00:00",
+  "metadata": {
+    "published": "2024.12.11",
+    "modified": "2024.12.11"
+  },
+  "html_sha256": "9c3c4b2dfdc5848d724333d5a73c5109333d0c294044e8925c16d79e3a3789ab",
+  "discovered_links": [
+    "https://url.kr/b1qvxd",
+    "https://url.kr/dg2nh9"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2024-2학기 국가장학금 2유형 지급 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0MTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "80dd47a8f46671511350107a7c912a89e9f9affbc90538c8b4e3e6ba39c7d2cc"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "112755",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112755/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNzU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 상반기분 통영시 대학생 학자금 이자 지원 사업 홍보",
+  "list_date": "2025.09.02",
+  "collected_at": "2026-11-23T06:29:40.572197+00:00",
+  "metadata": {
+    "published": "2025.09.02",
+    "modified": "2025.09.02"
+  },
+  "html_sha256": "a7afce97700254a15e515d7b66d04a805a01d32ddb060431c54d9f55ba4c4752",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 상반기분 통영시 대학생 학자금 이자 지원 사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNzU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2b2e484ea8917ffbedd894663ee7d29026a3795953282b9b91c90649b1f9419c"
+    },
+    {
+      "title": "2025년 상반기분 통영시 대학생 학자금 이자 지원 공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134793/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:41.572437+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134793/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "084a1e4302b36739939fbb3571d4dbee0925f378d4d8bd679e099c9c9fe4e2bf"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "104621",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104621/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NjIxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 농어촌희망재단 ｢청년창업농장학생｣ 선발 안내",
+  "list_date": "2024.12.24",
+  "collected_at": "2026-11-23T06:46:34.834528+00:00",
+  "metadata": {
+    "published": "2024.12.24",
+    "modified": "2024.12.24"
+  },
+  "html_sha256": "f7f846ea8a428480612c85efda67d80c1cad4442c2532e7e3cc5b6c60e8bce28",
+  "discovered_links": [
+    "https://www.rhof.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 농어촌희망재단 ｢청년창업농장학생｣ 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NjIxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "acf652fdef0bfffda90d66838459b51db2d6bf5596ecb162ad9ce3e7d12acd57"
+    },
+    {
+      "title": "농어촌희망재단(청년창업)-2025년 1학기 농림축산식품부 대학장학금 포스터(전체대학).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121833/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:35.834758+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121833/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0c7507be80d96c13e71e7b2452dd553f180241c222b9fa49fd4e17b09349b4d2"
+    },
+    {
+      "title": "농어촌희망재단(청년창업)-2025년 1학기 농림축산식품부(청년창업농장학금) 장학생 선발공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121834/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:37.024545+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121834/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ec33dfa5f7d544f9f5f65d70d8c2e1bd38e9b6aee25541c35cf9e8cba994972e"
+    },
+    {
+      "title": "농어촌희망재단(청년창업)-2025년 1학기 청년창업농장학금 선발안내(교직원, 학생) (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121835/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:38.108119+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121835/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "043e9185ebf1d40e1db2b2c2874550e66a0f3c89e01ccdbaa577f81ad651d216"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,185 @@
+{
+  "case_id": "107865",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107865/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3ODY1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [한국장학재단] 2025년 대통령과학장학금 사업안내 및 학생신청 홍보",
+  "list_date": "2025.03.25",
+  "collected_at": "2026-11-23T06:41:01.462523+00:00",
+  "metadata": {
+    "published": "2025.03.25",
+    "modified": "2025.03.25"
+  },
+  "html_sha256": "eeb5ed46ebc665ca20759d7d544f1826b89e179708de21d658d919417d00263a",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [한국장학재단] 2025년 대통령과학장학금 사업안내 및 학생신청 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3ODY1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "467996c1b5e182513cd0decc31efde5969c8b72daa0bfa24bd6cd4374ed32436"
+    },
+    {
+      "title": "1. 2025년 과학활동내역서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126301/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:02.462815+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126301/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "34b947ca4ab50e4c14422d4f4410a2b00314d1bdc107ef07196d3a9a221d7b1e"
+    },
+    {
+      "title": "1. 2025년 과학활동내역서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126302/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:03.544003+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126302/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1ee8d4ba6aed279799f2daae7179151ef1bcfb4814c8da41708dab5c4819d6f0"
+    },
+    {
+      "title": "2. 2025년 인재성장계획서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126303/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:04.601201+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126303/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ea930c6963fcbfb6710596c8c89fdfd2683c88677549a05db4dd89c22b6fc593"
+    },
+    {
+      "title": "2. 2025년 인재성장계획서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126304/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:05.665703+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126304/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3cb9c0967dfdb9d4ccce8e722e0dd8360c25d4fd4debae26c233ed3996870bb7"
+    },
+    {
+      "title": "3. 2025년 봉사활동기술서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126305/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:06.722138+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126305/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "57f4c53f36919907c83ff409fdad50de0495f978fa1b30da279c97da84b719fe"
+    },
+    {
+      "title": "3. 2025년 봉사활동기술서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126306/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:07.772945+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126306/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fc4d475d15cf52fd330455b1377b06bbb877ab5250cf5958518f0a1aa6daf10d"
+    },
+    {
+      "title": "4. 2025년 기타 증빙서류(과학활동, 봉사활동 증빙용).docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126307/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:08.831229+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126307/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c22f202f621ffaede872e7d1e8d46118b050150898242428b4435eb2e418478f"
+    },
+    {
+      "title": "4. 2025년 기타 증빙서류(과학활동, 봉사활동 증빙용).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126308/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:09.914226+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126308/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8f41bf861fc3d84b502fe6388655c139f6d329967f94e11a518cfa0a07d1bcae"
+    },
+    {
+      "title": "5. 대통령과학장학금 추천서(1학년 유형).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126309/download.do",
+      "kind": "attachment",
+      "id": "R0010",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:11.004331+00:00",
+      "local_path": "raw/R0010.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126309/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "93582927d0a830ef0c3bdfd6c71cda812d43580aaf52d6a434660b5baa4522be"
+    },
+    {
+      "title": "6. 대통령과학장학금 추천서(3학년 유형).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126310/download.do",
+      "kind": "attachment",
+      "id": "R0011",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:12.049830+00:00",
+      "local_path": "raw/R0011.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126310/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5a29d1aa2b091b6598e50981047354e2e6a2370e099cf771db7429f31894d1c5"
+    },
+    {
+      "title": "7. 학업성적 비보유 확인서(검정고시 합격자).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126311/download.do",
+      "kind": "attachment",
+      "id": "R0012",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:13.095743+00:00",
+      "local_path": "raw/R0012.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126311/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ea43416b5d8cbd049120470161c7c2aeba5f6f1361ba638576353b01d2a2988b"
+    },
+    {
+      "title": "2025년도 대통령과학장학금 업무처리기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126312/download.do",
+      "kind": "attachment",
+      "id": "R0013",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:14.139712+00:00",
+      "local_path": "raw/R0013.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126312/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3e7a0ee31f8e3e36f9fa37025fabf03c91eb97c21e757a8e95530de0f959f931"
+    },
+    {
+      "title": "2025년 대통령과학장학금 신규 장학생 선발 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126313/download.do",
+      "kind": "attachment",
+      "id": "R0014",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:15.999753+00:00",
+      "local_path": "raw/R0014.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126313/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "fe869f66ec032a5f6ff26b8bc5b117afd06248e7a8af1bd8ba1e8bf1c06d9c97"
+    }
+  ],
+  "complete": true
+}

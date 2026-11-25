@@ -1,0 +1,188 @@
+{
+ "case": "126192",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "in",
+   "values": [
+    "대한민국",
+    "복수국적"
+   ],
+   "subject": "본인",
+   "basis": "복수국적자 포함",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2028-02까지 학부생 자격 유지 필수",
+   "alt_set": "",
+   "question": "2028년 2월까지 학부생 자격을 유지하고 있나요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "2",
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "학년 수료기준은 재학 중인 학교 규정에 따름",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "전국 4년제 대학",
+   "alt_set": "",
+   "question": "4년제 대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "학제 5~6년 전공",
+   "alt_set": "",
+   "question": "학제가 5~6년인 전공에 재학 중인가요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "subject": "본인",
+   "basis": "5년제 2~4학년, 6년제 2~5학년",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "계절 학기 불포함",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "1학년 2학기 이수 후 ~ 3학년 2학기 이수 후 휴학 중",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "1학년 2학기 이수 후 ~ 3학년 2학기 이수 후 휴학 중",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "본인",
+   "basis": "1학년 2학기 이수 후 ~ 3학년 2학기 이수 후 휴학 중",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "제외",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "지원 시점 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "초과 학기 이수 예정자",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-29 15:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4: 복수국적자 포함 문구를 국적 값 복수국적으로 옮겼다.",
+  "fact 5: 학부생 자격은 입력에 학적 값이 없어 기타 항목으로 두고 예/아니오 질문으로 바꿨다.",
+  "fact 6: 4년제 대학 조건은 학교 종류 attr이 없어 기타 질문으로 바꿨다. 수료기준은 학교 규정에 따르므로 학년 값을 그대로 쓰고 basis에 남겼다.",
+  "fact 7: 학년 2~4(5년제)와 2~5(6년제)의 짝을 한 조건으로 표현할 수 없어 학년 2~5를 합쳐 넣었고 basis에 원문 구간을 적었다. 짝 검증은 별도로 필요하다.",
+  "fact 7: 학제 5~6년은 attr 목록에 없어 기타 질문으로 바꿨다.",
+  "fact 8과 9는 G4 그룹(any)으로 묶여 있어 alt_set을 쓰지 않았다.",
+  "fact 9: 3학년 2학기 이수 후는 이수학기 6으로 옮겼다.",
+  "fact 10: 4학년 재학생 또는 초과 학기 이수 예정자 제외는 같은 alt_set a1으로 묶었다.",
+  "fact 17: 제출처가 입력에 없어 basis를 학교 내부로 두었으나 확인이 필요하다.",
+  "G5(제출 서류)는 입력 facts에 해당 항목이 없어 조건을 만들지 않았다."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "case_id": "119643",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119643/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NjQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                교육청 연계 일본 어학연수 장학생 선발 공고 (2026년)",
+  "list_date": "2026.04.17",
+  "collected_at": "2026-11-23T06:17:22.838136+00:00",
+  "metadata": {
+    "published": "2026.04.17",
+    "modified": "2026.04.17"
+  },
+  "html_sha256": "31d10dcec8b1498d8679babb7b33ce4049bd028290e25988a0d9924d1cb780f0",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                교육청 연계 일본 어학연수 장학생 선발 공고 (2026년)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NjQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e8c386da1ea708f0280dcbd08450519ea56e3bd632c91a68ae8b2bdc4adbae6f"
+    },
+    {
+      "title": "[협조 요청] 교육청 연계 일본 어학연수 장학생 선발 공고 게시 요청 (2026년).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146029/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:23.838360+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146029/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c13f14b3dc8c625cfbdd577606490dfb40e8e8dedaa921b5c63bdf87246110e6"
+    },
+    {
+      "title": "2026년 글로벌 인재육성 일본어학연수 장학생 모집 공고문 .pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146030/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:24.921843+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146030/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "21b3099a8583e20fa25a36bf60be66adbd8e4b816baa60e0ab84d6dac56f72f5"
+    },
+    {
+      "title": "2026년 교육청 연계 글로벌 인재 육성 장학생 선발 운영 계획서.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146031/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:26.031812+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146031/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d4354bcff74d5d25f04fb18c28dab24dfd545957a896a3fd7e14a25b17ef2088"
+    },
+    {
+      "title": "장학생 모집 안내 포스터(팜플렛).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146032/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:27.140555+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146032/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7142d8ce46d8e2721a58eeec35e42af3ee5e19ac7fcb062f3a64516c099c1212"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "107312",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107312/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3MzEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 상반기 울산연구원 장학생 선발 안내",
+  "list_date": "2025.03.11",
+  "collected_at": "2026-11-23T06:42:15.555695+00:00",
+  "metadata": {
+    "published": "2025.03.11",
+    "modified": "2025.03.11"
+  },
+  "html_sha256": "dbe546e6b383e50b3445ad4b4dee3d6add933470d5d9aa35f13d818289674feb",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 상반기 울산연구원 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3MzEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "30ef562bd9fd9484fcc2b5b81a574ab3668a8eb638034fd4ad19426630161dd7"
+    },
+    {
+      "title": "울산연구원-2025년 상반기 장학생 선발 공고문  (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125475/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:16.556034+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125475/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "13ac63707afb92f40fcc6ff274b1a48d9ed84bd09224ab7dc01f04378af836dc"
+    }
+  ],
+  "complete": true
+}

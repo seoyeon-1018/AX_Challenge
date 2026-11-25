@@ -1,0 +1,29 @@
+{
+  "case_id": "114716",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114716/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NzE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                국가근로장학생 2025년 동계방학 중 \"계속근로\" 여부 조사",
+  "list_date": "2025.11.10",
+  "collected_at": "2026-11-23T06:26:58.915684+00:00",
+  "metadata": {
+    "published": "2025.11.10",
+    "modified": "2025.11.14"
+  },
+  "html_sha256": "7a024088e55fd814b4180fb4b62ad746b90a1579c642ac0d0231e2badf1c77b7",
+  "discovered_links": [
+    "https://forms.gle/EnM4TNuBAzU3nYJX6"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                국가근로장학생 2025년 동계방학 중 \"계속근로\" 여부 조사",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NzE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0ce9dab320143ce89a198f39cd4995633c81390601ae2b6fb3870a9ac2b2cead"
+    }
+  ],
+  "complete": true
+}

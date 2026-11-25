@@ -1,0 +1,655 @@
+{
+  "case_id": "munurim",
+  "config": "F",
+  "tag": "F-medium-pilot-v22",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01B7MdRwrYA4D7VEU8ZVohWQ",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 7,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "image",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "문우림 제6기 장학생 선발",
+      "quote": "[공통] 한국고등교육재단 문우림 제6기 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국고등교육재단",
+      "quote": "한국고등교육재단의 요청에 따라,",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통] 한국고등교육재단 문우림 제6기 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2년(2027년 2월~2029년 2월)",
+      "quote": "3. 기간 : 2년(2027년 2월~2029년 2월)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 10명 내외",
+      "quote": "1. 선발인원 : 10명 내외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "문우림 프로그램 교육비 및 답사비 전액 지원",
+      "quote": "문우림 프로그램 교육비 및 답사비 전액 지원",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금 연간 800만원",
+      "quote": "장학금(연간 800만원)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "교통비 지원",
+      "quote": "교통비 지원(수도권 외 거주자)",
+      "source_id": "R0003",
+      "scope": "수도권 외 거주자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "4년제 대학교 학부 2, 3학년(전공 제한 없음)",
+      "quote": "4. 지원자격 : 4년제 대학교 학부 2, 3학년(전공 제한 없음)",
+      "source_id": "R0001",
+      "scope": "학부 2·3학년",
+      "group": "G2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026년 10월 기준 1학년 2학기 이수 후~3학년 2학기 이수 후 휴학중인 자",
+      "quote": "2026년 10월 기준,1학년 2학기 이수 후~3학년 2학기 이수 후 휴학중인 자",
+      "source_id": "R0003",
+      "scope": "2026년 10월 기준 휴학자",
+      "group": "G2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학제가 5년 혹은 6년인 전공은 각각 2~4학년과 2~5학년에 재학 중인 자",
+      "quote": "학제가 5년 혹은 6년인 전공에 한하여, 각각 2~4학년과 2~5학년에 재학중인 자",
+      "source_id": "R0003",
+      "scope": "5년제·6년제 전공",
+      "group": "G2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학년 수료기준은 재학 중인 학교 기준을 따름",
+      "quote": "학년 수료기준은 재학 중인 학교 기준을 따름",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2개 학기 이상 이수",
+      "quote": "학부 2, 3학년이며 2 개 학기 이상 이수자",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "이수 학기 개수에 계절 학기는 불포함",
+      "quote": "이수 학기 개수에 계절 학기는 불포함",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "평균 학점 3.5 이상(4.5 만점 기준)",
+      "quote": "평균 학점 3.5 이상인 자(4.5 만점 기준)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적 보유자(복수국적자 지원 가능)",
+      "quote": "대한민국 국적 보유자 ※복수국적자 지원 가능",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2년간 재단 연수 프로그램에 대면 참여할 수 있는 자",
+      "quote": "2 년간 재단 연수 프로그램에 대면 참여할 수 있는 자",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "도중 어학연수, 교환학생, 군 복무 등의 사유로 프로그램 중단 불가",
+      "quote": "도중 어학연수 및 교환학생, 군 복무 등의 사유로 프로그램 중단이 불가함",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026년 11월 9일(월)~12월 11일(금) 23:59까지",
+      "quote": "5. 지원기간 : 2026년 11월 9일(월)~ 12월 11일(금)23:59까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출처 apply.kfas.or.kr 온라인 지원서 제출",
+      "quote": "(제출처) https://apply.kfas.or.kr",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "최종 제출 후 온라인 지원서 내용 수정 불가",
+      "quote": "최종 제출 후 온라인 지원서 내용 수정 불가",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "필수 제출 서류 누락 시 서류심사 미진행",
+      "quote": "필수 제출 서류 누락",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "대학 성적증명서가 공식 성적증명서가 아니면 서류심사 미진행",
+      "quote": "‘대학 성적증명서’가 공식 성적증명서가 아닌 경우",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "지원서 및 제출 자료의 허위 기재, 위·변조, 증빙 불일치, 오류 등이 확인되면 서류심사 미진행",
+      "quote": "지원서 및 모든 제출 자료(첨부 서류 포함)에 허위 기재, 위·변조, 증빙 불일치, 오류 및 기타 사실과 다른 내용이 확인된 경우",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "원본 스캔본 또는 발급처에서 다운로드한 파일만 제출 가능",
+      "quote": "원본 스캔본 또는 발급처에서 다운로드 한 파일만 제출 가능",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "캡쳐본 제출 불가",
+      "quote": "캡쳐본 제출 불가",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "편입생은 전 학교 성적증명서도 병합하여 제출",
+      "quote": "편입생의 경우, 전 학교 성적증명서도 병합하여 제출",
+      "source_id": "R0003",
+      "scope": "편입생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "온라인 지원서 1부(필수)",
+      "quote": "△온라인 지원서 1 부",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "대학교 성적증명서(최근 학기 성적 반영, 필수)",
+      "quote": "△대학교 성적증명서 (최근 학기 성적 반영)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "공인 어학 성적증명서(선택, 마감일 기준 2년 이내 성적)",
+      "quote": "△공인 어학 성적증명서 (마감일 기준 2 년 이내 성적)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천서 1부(선택)",
+      "quote": "(선택) △추천서 1 부",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천서는 지도교수가 아니어도 지원자의 학업 능력, 연구 관심, 성품 등을 잘 평가할 수 있는 분이 작성 가능",
+      "quote": "추천서는 지도교수가 아니어도 지원자의 학업 능력, 연구 관심, 성품 등을 잘",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천인은 반드시 공식 소속기관 이메일 계정 사용",
+      "quote": "반드시 공식 소속기관 이메일 계정",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천서 마감은 2026년 12월 11일(금), 온라인 지원서 마감과 함께 제출 마감",
+      "quote": "온라인 지원서 마감과 함께 추천서 제출 마감",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "서류심사 결과발표 2027년 1월 18일(월)",
+      "quote": "서류심사 결과발표 2027. 1. 18.(월)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접심사(대면) 2027년 2월 1일(월)",
+      "quote": "면접심사 (대면) 2027. 2. 1.(월)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "면접은 필수 참석이며 화상면접 전환 불가",
+      "quote": "필수 참석, 화상면접 전환 불가",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "최종합격자 발표 2027년 2월 10일(수)",
+      "quote": "최종합격자 발표 2027. 2. 10.(수)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "제6기 오리엔테이션 2027년 2월 26일(금)~27일(토)",
+      "quote": "제 6 기 오리엔테이션 2027. 2. 26.(금)~2. 27.(토)",
+      "source_id": "R0003",
+      "scope": "선발자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "고전선독 주 1회 토요일 오전 3시간 수업, 연간 24회 내외",
+      "quote": "(주 1회, 토요일 오전 3시간 수업, 연간 24회 내외)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "문의 이메일 forest.learning@kfas.or.kr",
+      "quote": "문의: 한국고등교육재단 사업추진1팀 (forest.learning@kfas.or.kr)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "전화 02-6310-7878, 평일 10:00~17:00(점심시간 12:00~13:00 제외)",
+      "quote": "문의 시간: 평일 10:00~17:00 (점심시간 12:00~13:00 제외)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "문의는 구글폼 접수 권장",
+      "quote": "https://forms.gle/Mim4Vz5azcy9J1xp9",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G2",
+      "logic": "any",
+      "scope": "학부 2·3학년",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G3",
+      "logic": "any",
+      "scope": "서류심사 미진행 사유",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 11,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "모집 공고, 온라인 지원(apply.kfas.or.kr), FAQ 등 외부 페이지를 확인해야 함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문은 장학혜택을 프로그램 교육비 전액으로만 기술하고, 첨부 모집요강은 교육비 및 답사비 전액과 수도권 외 거주자 교통비를 추가해 내용이 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "포스터는 선발 대상을 국내 4년제 대학생으로 표기해 모집요강의 대한민국 국적 보유자(복수국적자 지원 가능) 기준과 표현이 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "모집요강의 커리큘럼은 제5기 기준이며 제6기는 변동될 수 있음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "재단 내부 사정에 따라 선발 일정이 변동될 수 있음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "포스터 일부 문구와 날짜 표기는 이미지 기반이라 판독 한계가 있음"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 23163,
+        "output_tokens": 14475,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.004777
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 23163,
+    "output_tokens": 14475,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0048,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 43,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-23T10:07:02.447834+00:00"
+}

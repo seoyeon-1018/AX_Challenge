@@ -1,0 +1,51 @@
+{
+  "case_id": "125531",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125531/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (긴급-생활비)2026-2학기 (재)효림장학재단 장학생 선발 안내(공과,바이오나노,약학대학)",
+  "list_date": "2026.09.22",
+  "collected_at": "2026-11-23T06:07:41.789131+00:00",
+  "metadata": {
+    "published": "2026.09.22",
+    "modified": "2026.09.22"
+  },
+  "html_sha256": "b78de8068acfc40488857b9448a2b0b976c8a43c986e4ef2daf3514c425ee60b",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (긴급-생활비)2026-2학기 (재)효림장학재단 장학생 선발 안내(공과,바이오나노,약학대학)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "343076e5dcc2e3ff89eab55a275aab25a7b0631e52f0174cffe24bd5631ce6cb"
+    },
+    {
+      "title": "효림장학재단추천서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155800/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:42.789367+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155800/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "30860018b3143ee416695f848e6b0851baae28060717e0c4fcced48f7f53e10e"
+    },
+    {
+      "title": "효림장학재단-개인정보수집이용동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155801/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:43.828590+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155801/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "cb206ec8e7f40a9a8f6affb8837a8684ced6b2072f041e6979c930af9650e7bb"
+    }
+  ],
+  "complete": true
+}

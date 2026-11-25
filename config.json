@@ -1,0 +1,20 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "ollama_url": "http://127.0.0.1:11434",
+  "allowed_hosts": ["www.gachon.ac.kr", "gachon.ac.kr"],
+  "user_agent": "AX-Scholarship-Research/0.1",
+  "web_timeout_seconds": 30,
+  "web_interval_seconds": 1.0,
+  "model_timeout_seconds": 600,
+  "max_file_mb": 30,
+  "max_archive_mb": 100,
+  "max_pdf_pages": 30,
+  "pdf_mode": "both",
+  "pdf_text_min_chars": 80,
+  "pdf_dpi": 140,
+  "image_max_side": 1600,
+  "num_ctx": 8192,
+  "num_predict": 1800,
+  "chunk_chars": 1000,
+  "overlap_chars": 160
+}

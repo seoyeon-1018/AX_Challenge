@@ -1,0 +1,29 @@
+{
+  "case_id": "122832",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122832/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyODMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 하반기 군산시 대학생 학자금 이자 지원사업 홍보",
+  "list_date": "2026.08.06",
+  "collected_at": "2026-11-23T06:11:28.269191+00:00",
+  "metadata": {
+    "published": "2026.08.06",
+    "modified": "2026.08.06"
+  },
+  "html_sha256": "4da507c5dbd7ad9b45aad6559f5939e83343fa57f065fc8da30617e96c55463f",
+  "discovered_links": [
+    "https://www.gunsan.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 하반기 군산시 대학생 학자금 이자 지원사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyODMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7d7ac4d547fbca0e6ab11dd03e2d0ff69ba7e943bc9a3dbdef52f553ce13536e"
+    }
+  ],
+  "complete": true
+}

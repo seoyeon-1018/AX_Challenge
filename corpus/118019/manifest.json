@@ -1,0 +1,75 @@
+{
+  "case_id": "118019",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118019/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDE5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                한국건설기술인협회 예비 건설엔지니어 장학사업 안내",
+  "list_date": "2026.03.05",
+  "collected_at": "2026-11-23T06:20:48.981136+00:00",
+  "metadata": {
+    "published": "2026.03.05",
+    "modified": "2026.03.23"
+  },
+  "html_sha256": "e03cb8dad52273518325fced2ce0ff7beeb65d28ef849efb508fb0b9b641e548",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                한국건설기술인협회 예비 건설엔지니어 장학사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDE5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1165f2abeb04f27d461b310bc9e1eb027b7c5db1fb846ae149898e5b643c0111"
+    },
+    {
+      "title": "한국건설기술인협회-제출서식(대학생용) (1).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143461/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:49.981364+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143461/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5cd7e06d7a90759e4dbb623facc7c5fb27c234f50680ecc1bf9deab63952380a"
+    },
+    {
+      "title": "한국건설기술인협회-홍보 포스터 (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143462/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:51.047092+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143462/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "afc2122b7ab9c5d740368e0b37ee4408437f14e9ef9b4ca9e5f04748cb03285d"
+    },
+    {
+      "title": "한국건설기술인협회-안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143463/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:52.176298+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143463/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9e2d4967fd5cec994540358bc5978210fa556fa5dafbb0d62adde53fe2e46de3"
+    },
+    {
+      "title": "한국건설기술인협회-별표2 건설기술관련 학과 범위.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143464/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:53.296076+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143464/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "12b9659c7c59748e0427fe71a844861a5cae6aad32333e03253c9ed1f57569cc"
+    }
+  ],
+  "complete": true
+}

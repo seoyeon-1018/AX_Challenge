@@ -1,0 +1,51 @@
+{
+  "case_id": "116383",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116383/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (등록금전액)2026년 케이티그룹희망나눔재단 KT디지털인재장학금 신규 장학생 선발 안내",
+  "list_date": "2026.01.13",
+  "collected_at": "2026-11-23T06:23:47.006224+00:00",
+  "metadata": {
+    "published": "2026.01.13",
+    "modified": "2026.01.13"
+  },
+  "html_sha256": "9f184a8a918ac9985aa938fd54b50adb8c19f9c79c3e8ffe985e44024ceb4ca0",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (등록금전액)2026년 케이티그룹희망나눔재단 KT디지털인재장학금 신규 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d577c21b80e8ed37130a89e7ba3873aaf885c430507995d6374cbd18ee10df7b"
+    },
+    {
+      "title": "케이티그룹희망나눔재단(KT디지털인재장학금)-선발 포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140915/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:48.006515+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140915/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fc3d6c8c0cb3c2853010b7e4071c057b3a5df933a73b1b2dc021b96964189de6"
+    },
+    {
+      "title": "케이티그룹희망나눔재단(KT디지털인재장학금)-선발 안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140916/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:49.126611+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140916/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0a948c9d77556355e25cc3c6479b0aae28550f56e30ab30ec36557929f938c53"
+    }
+  ],
+  "complete": true
+}

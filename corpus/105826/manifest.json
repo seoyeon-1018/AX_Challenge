@@ -1,0 +1,51 @@
+{
+  "case_id": "105826",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105826/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1ODI2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 (재)제주삼다수재단 삼다수 장학생(대학생) 모집 안내",
+  "list_date": "2025.01.22",
+  "collected_at": "2026-11-23T06:45:04.164414+00:00",
+  "metadata": {
+    "published": "2025.01.22",
+    "modified": "2025.01.22"
+  },
+  "html_sha256": "f0f083568beb2755bd56f7eeb654bf7c1a73dbaca9186f4beede61169200da8d",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 (재)제주삼다수재단 삼다수 장학생(대학생) 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1ODI2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0a96315ae5fc89afc104d67cccd981717932fcadc32388b4a70c86ac57a99ec3"
+    },
+    {
+      "title": "제주특별자치도개발공사(포스터).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123508/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:05.164638+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123508/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "85d22026da90b3d75769164e93fde69340d0c93481e89f5a62e8d1a8fe078ae4"
+    },
+    {
+      "title": "제주특별자치도개발공사(선발공고문).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123509/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:06.357325+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123509/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ab14b4f0b9a3b59f49dd94e6cc3abd410cd6b9f0d2320f26b5e8e43a26cb0209"
+    }
+  ],
+  "complete": true
+}

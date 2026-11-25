@@ -1,0 +1,42 @@
+{
+  "case_id": "118318",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118318/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MzE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 1학기 국가장학금 신청자 가구원 동의 독려",
+  "list_date": "2026.03.13",
+  "collected_at": "2026-11-23T06:20:03.089993+00:00",
+  "metadata": {
+    "published": "2026.03.13",
+    "modified": "2026.03.13"
+  },
+  "html_sha256": "cbec4228d5e62d806bce7136ff89f8272a3a60204dd5d34fc6fbc0a5a5a2d3f0",
+  "discovered_links": [
+    "http://www.kosaf.go.kr",
+    "https://mo.kosaf.go.kr/apps"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 1학기 국가장학금 신청자 가구원 동의 독려",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MzE4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1bff24fe9dfee7a0150c5948841677735dd924700c9498d9f6eb9cfc789d4d02"
+    },
+    {
+      "title": "가구원 정보제공 동의 매뉴얼(홈페이지, 모바일앱).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144024/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:04.090240+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144024/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "80e9bc1b5a3f93b1d0f9126fd6e12be1ca0620ee7bc52ee25224fc281b4b6130"
+    }
+  ],
+  "complete": true
+}

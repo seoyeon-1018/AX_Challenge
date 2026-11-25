@@ -1,0 +1,75 @@
+{
+  "case_id": "119213",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119213/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5MjEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 ASEM DUO-Sweden 장학생 모집",
+  "list_date": "2026.04.07",
+  "collected_at": "2026-11-23T06:18:06.378275+00:00",
+  "metadata": {
+    "published": "2026.04.07",
+    "modified": "2026.04.07"
+  },
+  "html_sha256": "c955a089a6577cdb08c3b2724d3dd70e7859e7e496b30c924bebc2d89f8b6298",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 ASEM DUO-Sweden 장학생 모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5MjEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "49035faa08425964c950e3c16b78fc8809233c9f2f010bdc973aa50ca0f161a5"
+    },
+    {
+      "title": "[본문] 2026년 ASEM DUO-Sweden 장학생 모집 홍보 협조 요청.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145334/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:07.378472+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145334/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "23b9e88426988052b23543589601f971589a67c4f30f0417a0b444745b9dd5b5"
+    },
+    {
+      "title": "[붙임] 1. DUO-Sweden 2026 General Deion.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145335/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:08.485245+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145335/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "21913d7d5b159fcdf4a86fad35b601aee0fb2d4aab9f8c361c3d5c229801826b"
+    },
+    {
+      "title": "[붙임] 2. DUO-Sweden 2026 Application Form.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145336/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:09.567334+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145336/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "be68d8436712a96531fbce60d9a59f0fc06c1cede6ae8392ca009b8d0e95c2c6"
+    },
+    {
+      "title": "[붙임] 3. DUO-Sweden 2026 FAQ.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145337/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:10.620240+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145337/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9e3d91895cfef5bea36c349b0b3abfe9670cbf267b5231fd912bd42a16ed19cb"
+    }
+  ],
+  "complete": true
+}

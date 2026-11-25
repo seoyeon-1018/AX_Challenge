@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:40:49.907592505Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"나비 장학생\",\n      \"quote\": \"나비 장학생\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"benefit\",\n      \"raw\": \"지원 금액 : 1인 100,000원\",\n      \"quote\": \"지원 금액 : 1인 100,000원\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"특성화고등학교 재학 중인 고등학생\",\n      \"quote\": \"특성화고등학교 재학 중인 고등학생\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"자격증 3개 이상 취득자\",\n      \"quote\": \"자격증 3개 이상 취득자\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"신청 시기: 2025. 9. 1 ~ 2026. 8. 31\",\n      \"quote\": \"신청 시기: 2025. 9. 1 ~ 2026. 8. 31\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"장학생 선정심사위원회에서 선발\",\n      \"quote\": \"장학생 선정심사위원회에서 선발\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"신청서(별지3)\",\n      \"quote\": \"신청서(별지3)\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"개인정보 수집·이용·제공 및 조회 동의서(별지4)\",\n      \"quote\": \"개인정보 수집·이용·제공 및 조회 동의서(별지4)\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"주민등록초본\",\n      \"quote\": \"주민등록초본\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"재학증명서\",\n      \"quote\": \"재학증명서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"자격증 증명서\",\n      \"quote\": \"자격증 증명서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"통장 사본\",\n      \"quote\": \"통장 사본\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"자격증 취득기간: 2025. 9. 1 ~ 2026. 8. 31\",\n      \"quote\": \"자격증 취득기간: 2025. 9. 1 ~ 2026. 8. 31\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"공고일 기준 1년 이상 거래 중인 신청 학생 명의 계좌\",\n      \"quote\": \"공고일 기준 1년 이상 거래 중인 신청 학생 명의 계좌\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7530432491,
+  "load_duration": 3274751,
+  "prompt_eval_count": 2963,
+  "prompt_eval_cached_count": 1257,
+  "prompt_eval_duration": 442789000,
+  "eval_count": 1072,
+  "eval_duration": 6870013000
+}

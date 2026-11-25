@@ -1,0 +1,41 @@
+{
+  "case_id": "126180",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126180/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MTgwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                [글로벌] \"장학금 추천서\" 직인 날인 요청(교외장학금) 안내",
+  "list_date": "2026.10.16",
+  "collected_at": "2026-11-23T06:06:34.336153+00:00",
+  "metadata": {
+    "published": "2026.10.16",
+    "modified": "2026.10.20"
+  },
+  "html_sha256": "a326ea58270a56e59b030e011fc6c887316dd89c9f95f1750025bce7c4936c56",
+  "discovered_links": [
+    "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGOTIzNjAlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNnNyY2hDb2x1bW4lM0QlMjZzcmNoV3JkJTNEJTI2YmJzQ2xTZXElM0QlMjZiYnNPcGVuV3JkU2VxJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNmlzVmlld01pbmUlM0RmYWxzZSUyNnBhc3N3b3JkJTNEJTI2"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                [글로벌] \"장학금 추천서\" 직인 날인 요청(교외장학금) 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MTgwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d054a479aad4c3a8586a75411b35319266c56d77cc919caf0bd664c4a607fbbb"
+    },
+    {
+      "title": "(붙임)장학복지팀(학생서비스센터)위치.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157142/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:35.336444+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157142/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b9f232832968f213b7431402dc81d825e2b7d5c90cb15f2570a1d903d8d065d6"
+    }
+  ],
+  "complete": true
+}

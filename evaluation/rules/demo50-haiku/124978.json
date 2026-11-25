@@ -1,0 +1,235 @@
+{
+ "case": "124978",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "본인",
+   "basis": "공고일('26.9.1.) 기준 1년 전부터 계속 주소",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "본인",
+   "basis": "공고일('26.9.1.) 기준 1년 전부터 계속 주소",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대전광역시"
+   ],
+   "subject": "보호자",
+   "basis": "공고일('26.9.1.) 기준 1년 전부터 계속 주소",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.3"
+   ],
+   "subject": "해당없음",
+   "basis": "4.3 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "징계(정학 이상) 처분을 받은 적이 있나요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "형사처벌(처분)을 받았거나 사회적 물의를 일으킨 적이 있나요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "장학금을 받기 위한 허위 기재 등 사실이 밝혀진 적이 있나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "!=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "졸업유예",
+    "수료",
+    "초과학기",
+    "대학원생"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "제외",
+   "attr": "이수학점_직전",
+   "op": "<",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "교육부 비인가 학교, 원격(사이버)대학, 한국방송통신대학교 등에 재학 중인가요?"
+  },
+  {
+   "fact_index": 23,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-23 17:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 (제출처 원문 확인 필요)",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4는 자격 묶음 안내 문장이라 조건으로 만들지 않음 (G_elig all로 표현됨)",
+  "fact 6, 8의 학교(총)장 또는 단과대학장 추천은 절차·서류 성격이라 조건에서 제외함",
+  "fact 5, 6, 7, 8의 대학 소재지(대전/타지역)는 G_type 분기 구조로 이미 표현되어 있어 별도 조건을 만들지 않음",
+  "fact 9는 4.5 만점 3.5 이상과 4.3 만점 3.3 이상이 택일이므로 alt_set a1로 묶음",
+  "fact 13의 자퇴는 학적 enum에 없어 재학이 아닌 경우를 학적 != 재학으로 표현함",
+  "fact 10, 11, 12, 16은 학적 등 계산 가능한 속성이 없어 기타 is_true와 질문으로 표현함",
+  "fact 23의 마감 시각은 원문 17:00을 따랐고, 제출처 정보가 입력에 없어 basis를 학교 내부로 두었으므로 확인이 필요함",
+  "거주 기준은 공고일 '26.9.1. 기준 1년 전부터 계속 주소이며 원문 날짜 표기를 그대로 둠",
+  "G_docs 묶음은 입력 facts에 해당 문장이 없어 조건을 만들지 않음"
+ ]
+}

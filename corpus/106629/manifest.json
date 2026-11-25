@@ -1,0 +1,63 @@
+{
+  "case_id": "106629",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106629/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NjI5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (생활비)2025-1학기 (재)지헌장학재단 제23기 전기 삼원/지헌장학생(시각디자인전공) 선발 안내",
+  "list_date": "2025.02.24",
+  "collected_at": "2026-11-23T06:44:01.105722+00:00",
+  "metadata": {
+    "published": "2025.02.24",
+    "modified": "2025.02.24"
+  },
+  "html_sha256": "de3b99b7d952a7f4566265d00a396a80948e06e2c9ed0d2a0764556a31468d3a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (생활비)2025-1학기 (재)지헌장학재단 제23기 전기 삼원/지헌장학생(시각디자인전공) 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NjI5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3d8b9f0d436dc9dd373c2720f30952d642644876ba4463d671feca6f373eb8b5"
+    },
+    {
+      "title": "지헌장학재단(선발요강).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124540/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:02.105946+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124540/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c8ebbdeaf920e00d1cab2482c35ab21c46c45fb1ed27257c1beee22cbfdc2b87"
+    },
+    {
+      "title": "지헌장학재단(선발원서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124541/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:03.192878+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124541/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f62cf7b0a6123601d0231f60a20b6f286cfcc1090e96b6e1a52f11c60965f7ef"
+    },
+    {
+      "title": "지헌장학재단(포스터).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124542/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:04.252704+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124542/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d667f8551574b81c7d0589a33542ea8285423d32a0c92ad249d77954d3fbb9cd"
+    }
+  ],
+  "complete": true
+}

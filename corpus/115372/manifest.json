@@ -1,0 +1,51 @@
+{
+  "case_id": "115372",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115372/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1MzcyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 삼성드림클래스 대학생멘토 선발 안내",
+  "list_date": "2025.12.03",
+  "collected_at": "2026-11-23T06:25:49.635344+00:00",
+  "metadata": {
+    "published": "2025.12.03",
+    "modified": "2025.12.03"
+  },
+  "html_sha256": "0dad678cb5cd2d8b9077765a06e1f8741d2e0d3a8cdff28237b60a1d6a1327d8",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 삼성드림클래스 대학생멘토 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1MzcyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "b76269d734f9b5237f74c1b3b7828ca788dbfa3bba052c449840e97b609ad6f7"
+    },
+    {
+      "title": "삼성드림클래스(대학생멘토)-선발공고.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139166/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:50.635626+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139166/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d24684e01f287655ebfbd45d742eb4f4e4c83d5e1f91ed20c13f555c8f49e443"
+    },
+    {
+      "title": "삼성드림클래스(대학생멘토)-포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139167/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:51.719806+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139167/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "988afb65a863122e29f819768af6087a1adb8ba499311f0b5e5024440aa5fc34"
+    }
+  ],
+  "complete": true
+}

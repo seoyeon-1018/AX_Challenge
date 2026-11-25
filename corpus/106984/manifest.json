@@ -1,0 +1,51 @@
+{
+  "case_id": "106984",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106984/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTg0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 세계시민포럼 이주배경 장학생 신청 안내",
+  "list_date": "2025.03.05",
+  "collected_at": "2026-11-23T06:42:50.438590+00:00",
+  "metadata": {
+    "published": "2025.03.05",
+    "modified": "2025.03.05"
+  },
+  "html_sha256": "904723f31d7060d7f10f7753a3f92526d97a333349c9c6dbc1c3e8d89d8d6e9a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 세계시민포럼 이주배경 장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTg0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d5842034de722a7c329f9a642eba6ae531414f8bf5f3c10652e4384ae37c81cc"
+    },
+    {
+      "title": "세계시민포럼(장학금신청서양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125040/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:51.438879+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125040/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "caf79761cef10b9eefd2e4c1b46a6c16ecb53bae5b255d6fd15998efed94aa2f"
+    },
+    {
+      "title": "세계시민포럼(장학사업안내_2025).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125041/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:52.499719+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125041/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "945778e00749ea432243bfec299716c187b7720bb9bf4cdbe045e438b9d7ce52"
+    }
+  ],
+  "complete": true
+}

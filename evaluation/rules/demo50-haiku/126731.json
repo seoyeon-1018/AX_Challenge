@@ -1,0 +1,150 @@
+{
+ "case": "126731",
+ "source_tag": "D-medium-pilot-v22",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "추천자격(기수혜자 제외)",
+   "alt_set": "",
+   "question": "이 장학금을 이미 받은 적이 있나요?"
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "올바른 가치관과 봉사정신이 투철하고 장학금지급규정에 반하지 않는 학생",
+   "alt_set": "",
+   "question": "장학금지급규정에 반하는 사유가 없나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2027-1학기 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "2026-2학기 한국장학재단 소득분위",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "공고일 현재, 본교 이수 학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "해당없음",
+   "basis": "편입생 대상, 본교 이수 학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "성적_전체백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "해당없음",
+   "basis": "전체학기 백분율 기준, 100점 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "공고일 현재, 1365 또는 VMS 사회봉사실적 30시간 이상, 대학 재학 중에 한함",
+   "alt_set": "",
+   "question": "공고일 현재 1365 또는 VMS 사회봉사실적이 30시간 이상이고 대학 재학 중 실적인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2027-1학기 학적변동자(휴학, 자퇴 등) 신청 불가",
+   "alt_set": "",
+   "question": "2027-1학기에 휴학, 자퇴 등 학적변동이 있나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "장학증서수여식 참석 가능자, 2027.1.16. 예정",
+   "alt_set": "",
+   "question": "2027.1.16. 장학증서수여식에 참석할 수 있나요?"
+  },
+  {
+   "fact_index": 23,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-12-04"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 신청기한",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 5: 가치관·규정 준수 요건은 계산 기준이 없어 기타 확인 질문으로 둠",
+  "fact 9: 편입생 scope는 학적 조건을 따로 만들지 않고 basis에 표시해 g_sem any 묶음을 유지함",
+  "fact 11: 사회봉사 시간은 전용 attr이 없어 기타 확인 질문으로 둠",
+  "fact 12: 자퇴는 학적 enum에 없어 기타 확인 질문으로 둠",
+  "fact 13: 수여식 장소는 예정 정보라 조건에서 제외하고 참석 여부만 질문으로 둠",
+  "fact 23: 신청기한 2026.12.4.을 2026-12-04로 변환함, 제출처 정보가 없어 학교 내부로만 표시함",
+  "fact 28: 복학생 적용 기준 안내 문장이라 조건으로 만들지 않음"
+ ]
+}

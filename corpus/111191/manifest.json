@@ -1,0 +1,41 @@
+{
+  "case_id": "111191",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/111191/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMTkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (등록금 전액)2025년 하반기 용복장학회 월정김용복장학금 장학생 모집 안내",
+  "list_date": "2025.07.02",
+  "collected_at": "2026-11-23T06:32:46.562574+00:00",
+  "metadata": {
+    "published": "2025.07.02",
+    "modified": "2025.07.02"
+  },
+  "html_sha256": "516d8086bb3bb3d3de3d9b60e14767eed4ddc36a3ce195333268666c42ac1b56",
+  "discovered_links": [
+    "http://www.yongpok.org/ver01/busi/cont01_sec.html"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (등록금 전액)2025년 하반기 용복장학회 월정김용복장학금 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMTkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "41095b45c3b1243ed115727b03d07a8bc56791265a596174edf3752e109b8429"
+    },
+    {
+      "title": "용복장학회(모집안내).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131853/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:32:47.562796+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131853/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "556330b9b91d40eba6e7f94134b64e60e52cffdb4f2dcee8ff1044600371a2bc"
+    }
+  ],
+  "complete": true
+}

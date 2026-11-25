@@ -1,0 +1,571 @@
+{
+  "case_id": "118779",
+  "config": "E",
+  "tag": "E-low-eval",
+  "model": "claude-sonnet-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01MAxqXFk6TT6Xq14RktBP5Y",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 40,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2026학년도 푸른등대 삼성기부장학금 신규장학생 선발",
+      "quote": "[공통] 2026학년도 푸른등대 삼성기부장학금 신규장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국장학재단",
+      "quote": "한국장학재단 1599-2000",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] 2026학년도",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적의 국내 4년제 및 전문 대학교 재학생",
+      "quote": "대한민국 국적의 국내 4년제 및 전문 대학교 재학생",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "g_univ",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "신·편입생 제외",
+      "quote": "※신·편입생 제외",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "g_univ",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "신청 시작일 기준 잔여 정규학기가 2개 학기 이상인 자(초과학기 제외)",
+      "quote": "푸른등대 삼성기부장학금 신청 시작일 기준 잔여 정규학기가 2개 학기 이상인 자(초과학기 제외)",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "g_univ",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "전공대, 대학원대, 방송통신대, 원격대, 사이버대, 기능대, 평생교육원은 제외",
+      "quote": "전공대, 대학원대, 방송통신대, 원격대, 사이버대, 기능대, 평생교육원은 제외",
+      "source_id": "R0003",
+      "scope": "대학생",
+      "group": "g_univ",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "AI 핵심분야로 진로를 희망하는 대학생(전공 제한 없음)",
+      "quote": "① AI 핵심분야로 진로를 희망하는 대학생(전공 제한 없음)",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "g_univ",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "인재육성 프로그램에 참가 가능한 자 (2회 진행: '26년 7~8월, '27년 1~2월 중, 사정에 따라 일정 변동 가능)",
+      "quote": "② 푸른등대 삼성기부장학사업 인재육성 프로그램*에 참가 가능한 자",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "g_univ",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전 정규학기 백분위 80점 이상, 최소 12학점 이상 이수",
+      "quote": "직전 정규학기 백분위 80점 이상, 최소 12학점 이상 이수",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "g_univ",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적의 일반대학원(석사과정) 전일제 재학생(석·박사 통합과정 포함)",
+      "quote": "지원대상: 대한민국 국적의 일반대학원(석사과정) 전일제 재학생",
+      "source_id": "R0003",
+      "scope": "대학원생",
+      "group": "g_grad",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "특수대학원 및 전문대학원 제외, 신입생 제외",
+      "quote": "특수대학원 및 전문대학원 제외, 석·박사 통합과정 포함",
+      "source_id": "R0003",
+      "scope": "대학원생",
+      "group": "g_grad",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "신청 시작일 기준 잔여 정규학기 2개 학기 이상(초과학기 제외)",
+      "quote": "신입생 제외, 푸른등대 삼성기부장학금 신청 시작일 기준 잔여 정규학기가",
+      "source_id": "R0003",
+      "scope": "대학원생",
+      "group": "g_grad",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "인문·사회계열의 학과 전공자",
+      "quote": "신청자격: 인문·사회계열*의 학과 전공자",
+      "source_id": "R0003",
+      "scope": "대학원생",
+      "group": "g_grad",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전 정규학기 백분위 80점 이상, 최소 3학점 이상 이수",
+      "quote": "성적기준: 직전 정규학기 백분위 80점 이상, 최소 3학점 이상 이수",
+      "source_id": "R0003",
+      "scope": "대학원생",
+      "group": "g_grad",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "학기당 300만원(생활비 무상보조로 정액 지원)",
+      "quote": "학기당 300만원(생활비 무상보조로 정액 지원)",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "학기당 500만 원(생활비 무상보조로 정액 지원)",
+      "quote": "지원내용: 학기당 500만 원(생활비 무상보조로 정액 지원)",
+      "source_id": "R0003",
+      "scope": "대학원생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "선발 후 3년 이내, 최대 4회 지원",
+      "quote": "지원기간: 선발 후 3년 이내*, 최대 4회 지원",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "대학생 200명, 대학원생 20명",
+      "quote": "지원인원: 200명",
+      "source_id": "R0003",
+      "scope": "대학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026.4.7.(화) 18:00까지(기한 엄수)",
+      "quote": "신청기간: 2026.4.7.(화) 18:00까지(기한 엄수)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "'26. 3. 25.(수) 9시 ∼ '26. 4. 7.(화) 18시",
+      "quote": "’26. 3. 25.(수) 9시 ∼ ’26. 4. 7.(화) 18시",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "한국장학재단 누리집에서 학생 직접 온라인 신청",
+      "quote": "한국장학재단 누리집(www.kosaf.go.kr)에서 온라인 신청",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "합격자 발표: '26년 5월 말",
+      "quote": "※ 합격자 발표: '26년 5월 말",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "1차 가계소득(50점)+성적(40점)+추천서(5점)+가점(5점), 2차 자기소개서(100점)",
+      "quote": "가. 1차 심사 : 가계소득(50점) + 성적(40점) + 추천서(5점) + 가점(5점)",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "자기소개서 내 AI 분야로의 진로 계획이 포함되어 있지 않은 경우는 1차 평가 선정 대상에서 제외됨",
+      "quote": "※ 자기소개서 내 AI 분야로의 진로 계획이 포함되어 있지 않은 경우는 1차 평가 선정 대상에서 제외됨",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "1차 학업계획서(70점)+성적(30점), 2차 심층면접(95점)+가점(5점)",
+      "quote": "(1차) 학업계획서(70점) + 성적(30점), 2배수 선발",
+      "source_id": "R0003",
+      "scope": "대학원생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "창업대학생 본인, 다자녀 가정(3자녀 이상), 북향민 본인 또는 그 자녀, 다문화 가정의 자녀 가점 5점, 가점 중복 부여 없음",
+      "quote": "창업 대학생 본인, 다자녀 가정(3자녀 이상)의 자녀, 북향민 본인 또는 그 자녀, 다문화 가정의 자녀*에 해당하는 자는 가점 5점 부여",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "소속 대학에서 학과장 추천을 받은 자는 5점 부여",
+      "quote": "(추천서) 소속 대학에서 학과장 추천을 받은 자는 5점 부여",
+      "source_id": "R0003",
+      "scope": "대학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서에 AI 핵심분야 진로 목표 및 달성을 위한 노력 등 반드시 포함",
+      "quote": "※ AI 핵심분야 진로 목표 및 달성을 위한 노력 등 내용을 반드시 포함",
+      "source_id": "R0001",
+      "scope": "대학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "우대 가점 대상자(해당자에 한해): 창업 대학(원)생 본인은 사업자등록증, 법인등기부등본, 창업기업확인서 중 택1",
+      "quote": "▪사업자등록증, 법인등기부등본, 창업기업확인서(중소벤처기업부) 중 택1",
+      "source_id": "R0004",
+      "scope": "창업 대학(원)생",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "다자녀 가정의 자녀: 본인 명의, 부 또는 모의 가족관계증명서 모두 제출(총 2부), 시스템에 다자녀 정보 확인 시 생략 가능",
+      "quote": "▪가족관계증명서 - 본인 명의, 부 또는 모의 가족관계증명서를 모두 제출 (총 2부)",
+      "source_id": "R0004",
+      "scope": "다자녀 가정의 자녀",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "북향민 본인 또는 그 자녀: 북한이탈주민등록확인서, 가족관계증명서(본인 명의 1부)",
+      "quote": "▪북한이탈주민등록확인서, 가족관계증명서 - 본인 명의의 가족관계증명서 (1부)",
+      "source_id": "R0004",
+      "scope": "북향민 본인 또는 그 자녀",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "다문화 가정의 자녀: 국적취득 전 외국인등록증 또는 영주증, 취득 후 기본증명서(상세) 등, 가족관계증명서(본인 명의 1부)",
+      "quote": "▪한국 국적 취득 전: (부 또는 모) 외국인등록증 또는 영주증",
+      "source_id": "R0004",
+      "scope": "다문화 가정의 자녀",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "제출서류는 1개월 이내 발급된 서류만 유효",
+      "quote": "제출서류는 1개월 이내 발급된 서류만 유효",
+      "source_id": "R0003",
+      "scope": "우대 가점 증빙",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "우대 가점 증빙, 추천서(대학생)를 신청서 작성 시 파일 등록으로 신청 기간 내 제출, 보완 요청 시 7일 이내 제출, 미준수 시 미제출로 간주",
+      "quote": "신청서 작성 시 파일 등록을 통해 장학금 신청 기간 내 제출",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "생활비 지원유형은 타 장학금 수혜 여부와 무관하게 수혜 가능, 동일 학기 푸른등대 기부장학금과 삼성기부장학금 간 중복지원 불가",
+      "quote": "동일 학기 푸른등대 기부장학금, 푸른등대 삼성기부장학금 간 중복지원은 불가",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "한국장학재단 1599-2000, 글로벌캠퍼스 031-750-5130, 5059, 메디컬캠퍼스 032-820-4062",
+      "quote": "- 글로벌캠퍼스: 031-750-5130, 5059",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_univ",
+      "logic": "all",
+      "scope": "대학생",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_grad",
+      "logic": "all",
+      "scope": "대학원생",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "우대 가점 대상자",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 16,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "본문의 '학과정 추천'은 첨부에서 '학과장 추천'으로 표기됨"
+    },
+    {
+      "request_id": "whole",
+      "issue": "학자금 지원구간 배점표 등 세부 기준은 첨부 참고"
+    },
+    {
+      "request_id": "whole",
+      "issue": "신청기간 시작일은 본문에 없고 첨부(3.25 09시)에만 있음"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 105884,
+        "output_tokens": 4461,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.128189
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 105884,
+    "output_tokens": 4461,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.1282,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 37,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:20:52.082091+00:00"
+}

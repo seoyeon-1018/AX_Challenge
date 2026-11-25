@@ -1,0 +1,883 @@
+{
+  "case_id": "sajeong",
+  "config": "F",
+  "tag": "F-medium-pilot-v22",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01B7MdRwrYA4D7VEU8ZVohWQ",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "장학사정관(릴레이쉽) 장학금",
+      "quote": "2026-2학기 장학사정관(릴레이쉽) 장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026-2학기",
+      "quote": "2026-2학기 장학사정관(릴레이쉽) 장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통] 2026-2학기 장학사정관(릴레이쉽) 장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "가천대학교",
+      "quote": "가천대학교 총장 귀하",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "031-750-5058",
+      "quote": "문 의 : ☎031-750-5058",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2027.1.15(금) 16시까지",
+      "quote": "신청기한 : 2027.1.15(금) 16시 까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "소속학과 사무실 제출",
+      "quote": "신청장소 : 소속학과 사무실 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출서류 확인 후 붙임2 장학금 신청서와 함께 제출",
+      "quote": "다. 제출서류 확인 후, \"붙임2. 장학금 신청서\" 와 함께 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청자 및 보호자 서명 필요",
+      "quote": "신 청 자 : ㊞ 보 호 자 : ㊞",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "지도교수 및 학과장 추천 서명 필요",
+      "quote": "위 학생의 장학금 신청을 확인하고 추천합니다.",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "자퇴 시 본 장학금 반환 서약",
+      "quote": "자퇴할 경우에는 본 장학금을 반환 할 것을 서약합니다",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "학비감면 장학금으로 수업료 범위 내 지급",
+      "quote": "학비감면 장학금으로 수업료 범위 내 지급",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "재난피해자 본인 희망 시 생활비 장학금 지급 가능, 1인당 장학금의 50%만 지급",
+      "quote": "재난피해자의 경우, 본인 희망 시 생활비 장학금으로 지급 가능(단, 1인당 장학금의 50%만 지급)",
+      "source_id": "R0001",
+      "scope": "재난피해자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "긴급가사 곤란자 중 전액장학금 사유 제외자 본인 희망 시 생활비 장학금 지급 가능, 1인당 장학금의 50%만 지급",
+      "quote": "긴급가사 곤란자 중 전액장학금을 사유로 장학금 대상자에서 제외되는 경우, 본인 희망 시 생활비 장학금으로 지급 가능(단, 1인당 장학금의 50%만 지급)",
+      "source_id": "R0001",
+      "scope": "긴급가사 곤란자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "전파 400만원",
+      "quote": "전파 | 400만원",
+      "source_id": "R0002",
+      "scope": "재난피해자 전파",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "반파 200만원",
+      "quote": "반파 | 200만원",
+      "source_id": "R0002",
+      "scope": "재난피해자 반파",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "긴급가사 곤란자 1인당 200만원",
+      "quote": "긴급가사 곤란자 | 200만원",
+      "source_id": "R0002",
+      "scope": "긴급가사 곤란자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "한시적 가계경제사정 곤란자 1인당 100만원",
+      "quote": "한시적 가계경제사정 곤란자 | 100만원",
+      "source_id": "R0002",
+      "scope": "한시적 가계경제사정 곤란자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "기타 특별지원이 필요한 자 1인당 100만원",
+      "quote": "기타 특별지원이 필요한 자 | 100만원",
+      "source_id": "R0002",
+      "scope": "기타 특별지원",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "지급 1월말(예정)",
+      "quote": "5. 기타사항 : 장학금신청 기한 1월중(예정), 지급 1월말(예정)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "소요예산 20,000,000원 (약 1인당 200만원 기준 × 10명), 예산 범위 내 지급인원 변동 가능",
+      "quote": "소요예산 : 20,000,000원 (약 1인당 200만원 기준 × 10명)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "장학금 규정에 의한 지급제한자 지급 불가(재입학생, 학기초과생, 이수학점 및 성적기준 미달 등)",
+      "quote": "장학금 규정에 의한 지급제한자는 지급 불가(재입학생(재입학학기), 학기초과생, 이수학점 및 성적기준 미달 등)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "해당학기 재학생 및 등록휴학생",
+      "quote": "해당학기 재학생 및 등록휴학생에게 장학금 지급",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026학년도 특별재난지역으로 선포된 지역 피해자",
+      "quote": "2026학년도 특별재난지역으로 선포된 지역 피해자",
+      "source_id": "R0001",
+      "scope": "재난피해자",
+      "group": "G2",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "동일한 재난피해로 인한 기수혜자 제외",
+      "quote": "단, 동일한 재난피해로 인한 기수혜자는 제외",
+      "source_id": "R0002",
+      "scope": "재난피해자",
+      "group": "G2",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026-2학기에 긴급하게 가사곤란이 발생한 자(갑작스러운 가계부양자 부재로 본인 홀로 가사를 직접 책임지는 학생)",
+      "quote": "2026-2학기에 긴급하게 가사곤란이 발생한 자(갑작스러운 가계부양자 부재(사망 등)로 본인 홀로 가사를 직접 책임져야 하는 학생)",
+      "source_id": "R0001",
+      "scope": "긴급가사 곤란자",
+      "group": "G3",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026년 하반기내에 가계부양자의 실직, 폐업, 중대한 질병발생 등으로 가계 경제사정 곤란이 발생한 자",
+      "quote": "2026년 하반기내에 가계부양자의 실직, 폐업, 중대한 질병발생 등으로 가계 경제사정 곤란이 발생한 자",
+      "source_id": "R0001",
+      "scope": "한시적 가계경제사정 곤란자",
+      "group": "G4",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "기간내 재취업 및 폐업후 개업한 경우 제외",
+      "quote": "(*기간내 재취업 및 폐업후 개업한 경우 제외)",
+      "source_id": "R0001",
+      "scope": "한시적 가계경제사정 곤란자",
+      "group": "G4",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "실직·폐업 증빙서류는 2027.1.1. 이후 자료로 준비",
+      "quote": "실직, 폐업의 경우 반드시 증빙서류는 2027.1.1. 이후 자료로 준비되어야 함",
+      "source_id": "R0001",
+      "scope": "한시적 가계경제사정 곤란자",
+      "group": "G4",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "가계부양자: 다른 가족의 소득이나 지원 없이 한 사람이 유일하게 생계를 책임지는 경우",
+      "quote": "가계부양자란 다른 가족의 소득이나 지원 없이 한 사람이 유일하게 생계를 책임지는 경우",
+      "source_id": "R0001",
+      "scope": "한시적 가계경제사정 곤란자",
+      "group": "G4",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "중대한 질병: KCD 암(C00~C97), 뇌혈관질환(I60~I69), 심장질환(I20~I25)으로서 전문의 진단을 받고 입원·수술·항암치료 등 일정 수준 이상의 의료비 부담 증가로 가계곤란이 발생한 경우",
+      "quote": "“중대한 질병”이란 「한국표준질병·사인분류(KCD)」에 따른 암(C00~C97), 뇌혈관질환(I60~I69), 심장질환(I20~I25)으로서 의료기관 전문의의 진단을 받고, 입원·수술·항암치료",
+      "source_id": "R0001",
+      "scope": "한시적 가계경제사정 곤란자",
+      "group": "G4",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "신청자 수가 예산범위를 넘는 경우 백분위성적 순(1.총성적 2.직전학기성적)으로 선발",
+      "quote": "신청자 수가 예산범위를 넘는 경우, 백분위성적 순(1.총성적 2.직전학기성적)으로 선발",
+      "source_id": "R0001",
+      "scope": "한시적 가계경제사정 곤란자",
+      "group": "G4",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학교발전 위상제고 기여자(대통령상 수상자 등)",
+      "quote": "학교발전 위상제고 기여자(대통령상 수상자 등)",
+      "source_id": "R0001",
+      "scope": "학교발전 위상제고 기여자",
+      "group": "G6",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "자랑스러운 가천인상 및 가천인재상 지급 대상자 제외",
+      "quote": "단, 자랑스러운 가천인상 및 가천인재상 지급 대상자는 제외",
+      "source_id": "R0002",
+      "scope": "학교발전 위상제고 기여자",
+      "group": "G6",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "인명 구조자 및 용감한 시민상 수상자 등",
+      "quote": "인명 구조자 및 용감한 시민상 수상자 등",
+      "source_id": "R0001",
+      "scope": "인명 구조자",
+      "group": "G7",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "해당 건 장학금 기수혜자 제외",
+      "quote": "해당 건 장학금 기수혜자 제외",
+      "source_id": "R0001",
+      "scope": "인명 구조자",
+      "group": "G7",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed_other_source"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금신청서",
+      "quote": "①장학금신청서 ②피해사실확인서(시청,구청발급) ③가족관계증명서",
+      "source_id": "R0002",
+      "scope": "재난피해자",
+      "group": "G8",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "피해사실확인서(시청,구청발급)",
+      "quote": "①장학금신청서 ②피해사실확인서(시청,구청발급) ③가족관계증명서",
+      "source_id": "R0002",
+      "scope": "재난피해자",
+      "group": "G8",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "가족관계증명서",
+      "quote": "①장학금신청서 ②피해사실확인서(시청,구청발급) ③가족관계증명서",
+      "source_id": "R0002",
+      "scope": "재난피해자",
+      "group": "G8",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금신청서",
+      "quote": "①장학금신청서 ②관련 증빙가능 자료 ③가족관계증명서",
+      "source_id": "R0002",
+      "scope": "긴급가사 곤란자",
+      "group": "G9",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "관련 증빙가능 자료",
+      "quote": "①장학금신청서 ②관련 증빙가능 자료 ③가족관계증명서",
+      "source_id": "R0002",
+      "scope": "긴급가사 곤란자",
+      "group": "G9",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "가족관계증명서",
+      "quote": "①장학금신청서 ②관련 증빙가능 자료 ③가족관계증명서",
+      "source_id": "R0002",
+      "scope": "긴급가사 곤란자",
+      "group": "G9",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금신청서",
+      "quote": "①장학금신청서 ②관련 증빙가능 자료",
+      "source_id": "R0002",
+      "scope": "기타 특별지원이 필요한 자",
+      "group": "G10",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "관련 증빙가능 자료",
+      "quote": "①장학금신청서 ②관련 증빙가능 자료",
+      "source_id": "R0002",
+      "scope": "기타 특별지원이 필요한 자",
+      "group": "G10",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "건강보험 자격득실확인서",
+      "quote": "건강보험 자격득실확인서",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "택일 제출, 2027.1.1. 이후 서류만 인정",
+      "quote": "택일 제출 : 2027.1.1. 이후 서류만 인정",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "가장 최근 자격상실일이 26.7.1. 이후이며 그 후 직장가입자 자격취득 사실 없음",
+      "quote": "가장 최근의 자격상실일이 ’26.7.1. 이후이며 그 후의 직장가입자 자격취득 사실 없음",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "고용보험 피보험자격 신고사실통지서",
+      "quote": "고용보험 피보험자격 신고사실통지서",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "자격 상실 연월일이 26.7.1. 이후",
+      "quote": "자격 상실 연월일이 ’26.7.1. 이후",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "실업급여 수급 상세내역서",
+      "quote": "실업급여 수급 상세내역서",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "고용보험 수급자격 인정명세서",
+      "quote": "고용보험 수급자격 인정명세서",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "택일 제출 (비자발적 실직확인시)",
+      "quote": "택일 제출 (비자발적 실직확인시)",
+      "source_id": "R0002",
+      "scope": "근로소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "폐업사실증명원",
+      "quote": "폐업사실증명원",
+      "source_id": "R0002",
+      "scope": "사업소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "폐업일이 26.7.1. 이후",
+      "quote": "폐업일이 ’26.7.1. 이후",
+      "source_id": "R0002",
+      "scope": "사업소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "사실증명(사업자등록 사실여부)",
+      "quote": "사실증명 (사업자등록 사실여부)",
+      "source_id": "R0002",
+      "scope": "사업소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "26.1.1.부터 26.6.30.까지 사업자등록을 한 사실이 없음을 증명",
+      "quote": "증명받고자 하는 내용 상 ‘26.1.1. 부터 ’26.6.30.까지 사업자등록을 한 사실이 없음",
+      "source_id": "R0002",
+      "scope": "사업소득자",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "진단서(질병코드 및 최초진단일 포함, 병원급 이상 의료기관)",
+      "quote": "진단서 | 병원급 이상 의료기관 | 병원요청 | 질병코드 및 (최초)진단일 포함",
+      "source_id": "R0002",
+      "scope": "중대한 질병",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "진료비 납입확인서(영수증)",
+      "quote": "진료비 납입확인서 (영수증) | 진료비 100만원 이상 발생시 인정",
+      "source_id": "R0002",
+      "scope": "중대한 질병",
+      "group": "G11",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1",
+      "logic": "branch",
+      "scope": "선발유형",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G2",
+      "logic": "all",
+      "scope": "재난피해자",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G3",
+      "logic": "all",
+      "scope": "긴급가사 곤란자",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G4",
+      "logic": "all",
+      "scope": "한시적 가계경제사정 곤란자",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G5",
+      "logic": "any",
+      "scope": "기타 특별지원",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G6",
+      "logic": "all",
+      "scope": "학교발전 위상제고 기여자",
+      "parent": "G5",
+      "request_id": "whole"
+    },
+    {
+      "id": "G7",
+      "logic": "all",
+      "scope": "인명 구조자",
+      "parent": "G5",
+      "request_id": "whole"
+    },
+    {
+      "id": "G8",
+      "logic": "list",
+      "scope": "재난피해자 제출서류",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G9",
+      "logic": "list",
+      "scope": "긴급가사 곤란자 제출서류",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G10",
+      "logic": "list",
+      "scope": "기타 특별지원 제출서류",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G11",
+      "logic": "list",
+      "scope": "한시적 가계경제사정 곤란자 증빙서류",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 11,
+    "facts_in_groups": 35,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "신청기한 관련: R0001은 2027.1.15(금) 16시로 명시하고, R0002는 장학금신청 기한을 1월중(예정)으로 적어 두 자료 표현이 다르므로 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "재난피해 전파·반파의 판정 기준은 자료에 없어 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "기수혜자 제외 범위가 본문은 해당 건, 시행안은 동일한 재난피해로 되어 있어 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "소요예산 20,000,000원과 지급인원 10명, 예산 범위 내 지급인원 변동 가능 문구는 예정 사항임"
+    },
+    {
+      "request_id": "whole",
+      "issue": "한시적 가계경제사정 곤란자 증빙서류 표는 HWP 변환 텍스트로 열 구분이 불명확할 수 있어 원본 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "노티스 URL의 외부 페이지 및 첨부 HWP 원본을 확인해야 함"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 8328,
+        "output_tokens": 17210,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.004719
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 8328,
+    "output_tokens": 17210,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0047,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 58,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-23T10:07:02.829225+00:00"
+}

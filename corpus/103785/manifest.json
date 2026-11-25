@@ -1,0 +1,51 @@
+{
+  "case_id": "103785",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103785/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 삼성드림클래스 대학생 멘토 선발 안내",
+  "list_date": "2024.11.29",
+  "collected_at": "2026-11-23T06:47:53.593911+00:00",
+  "metadata": {
+    "published": "2024.11.29",
+    "modified": "2024.11.29"
+  },
+  "html_sha256": "c93e81bd255b26d51c76dd5716594d50a4d392c1c871e928e627760a54ef23b5",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 삼성드림클래스 대학생 멘토 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e554f0f04dad6f2d5d61c59ca1aa87fdffe24759f763b1d18b0ea0586cbef5bd"
+    },
+    {
+      "title": "[포스터] 2025년 삼성드림클래스 대학생멘토 선발 공고.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120374/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:54.594210+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120374/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "87aa2a16a9b03dbea49a08d9d5013c6d8318e3a6f5226009284dea8d18e37a2c"
+    },
+    {
+      "title": "[공고문] 2025년 삼성드림클래스 대학생멘토 선발 공고.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120375/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:55.688054+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120375/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1d058cba82313be798c2aa0ac85d0fd46796430cfb19b438a5846951dfd62893"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "121259",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121259/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMjU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                [메디컬] 국가근로장학생 2026년 하계방학 중 계속근로 여부 조사",
+  "list_date": "2026.06.15",
+  "collected_at": "2026-11-23T06:14:16.340669+00:00",
+  "metadata": {
+    "published": "2026.06.15",
+    "modified": "2026.06.16"
+  },
+  "html_sha256": "4fa31143308070cc21d698b823b2f86b8514fff555813ad16bdaff69feed4d34",
+  "discovered_links": [
+    "https://myip.kr/PlDei",
+    "https://naver.me/5ECRs3k3"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                [메디컬] 국가근로장학생 2026년 하계방학 중 계속근로 여부 조사",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMjU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9185242842ef50e333bd66fa7dc0af1a477a8f9a483f246159dc0ba7b63a200d"
+    }
+  ],
+  "complete": true
+}

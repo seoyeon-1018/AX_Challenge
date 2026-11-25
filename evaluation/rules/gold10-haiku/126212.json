@@ -1,0 +1,224 @@
+{
+ "case": "126212",
+ "source_tag": "GOLD",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "나이",
+   "op": "<",
+   "values": [
+    "30"
+   ],
+   "subject": "본인",
+   "basis": "만 나이",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 1,
+   "kind": "자격",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026년 2학기 한국장학재단 국가장학금 신청",
+   "alt_set": "",
+   "question": "2026년 2학기 한국장학재단 국가장학금을 신청했나요?"
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "최종"
+   ],
+   "subject": "본인",
+   "basis": "최종학년",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "최종-1"
+   ],
+   "subject": "본인",
+   "basis": "최종학년 직전학년",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전 학기 이수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 3년 이상 계속 주민등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "본인",
+   "basis": "거창군 소재 중학교 또는 고등학교를 3년 동안 재학하고 졸업",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "가족",
+   "basis": "부모·조부모·외조부모·배우자 중 1명 이상, 공고일 기준 3년 이상 계속 주민등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "자퇴 또는 퇴학 등으로 학업 중지",
+   "alt_set": "",
+   "question": "자퇴 또는 퇴학 등의 사유로 학업을 중지했나요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "장학금 수혜 후 본인 부담 등록금 1만 원 미만",
+   "alt_set": "",
+   "question": "장학금 수혜 등으로 본인 부담 등록금이 1만 원 미만인가요?"
+  },
+  {
+   "fact_index": 10,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "부정한 방법으로 지원받거나 착오로 지급받음",
+   "alt_set": "",
+   "question": "부정한 방법으로 등록금 지원을 받거나 착오로 지급받은 적이 있나요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "사회적 물의 야기 등 수혜자로서 부적절하다고 판단됨",
+   "alt_set": "",
+   "question": "사회적 물의를 야기하는 등 수혜자로서 적절하지 않다고 판단될 사유가 있나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "「거창군 학교법인 한국승강기대학 및 재학생 지원조례」에 따른 지원",
+   "alt_set": "",
+   "question": "「거창군 학교법인 한국승강기대학 및 재학생 지원조례」에 따라 지원받고 있나요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "외국대학·사이버대학 학생",
+   "alt_set": "",
+   "question": "외국대학 또는 사이버대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 15,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "대학원 학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-16 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4: 원문 raw는 2.5점이나 quote는 2.5학점으로 되어 있어 평점 기준으로 적용함",
+  "fact 12: 환수 지원금이 있으면 전액 반환 후 신청 가능하다는 절차 안내이므로 조건으로 만들지 않음",
+  "fact 11: 수혜자로서 적절성 판단은 주관적 기준이라 학생이 직접 판단할 수 없어 참고용 조건으로만 둠",
+  "fact 16: 접수 주체(학교 내부/재단·기관)가 원문에 명확하지 않아 학교 내부로 두었으며 확인이 필요함",
+  "fact 2의 최종학년 및 최종학년 직전학년은 학년 조건을 두 개로 나누고 같은 alt_set으로 묶음",
+  "fact 14의 긍정 조건(국가장학금 지원 대학 재학생)은 학적·캠퍼스로 표현할 값이 없어 제외 조건만 반영함",
+  "fact 5, 7의 공고일 날짜는 입력에 없어 basis에 기준만 적고 날짜를 추측하지 않음"
+ ]
+}

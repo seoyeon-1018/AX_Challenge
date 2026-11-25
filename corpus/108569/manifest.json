@@ -1,0 +1,75 @@
+{
+  "case_id": "108569",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108569/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 한미 첨단분야 청년교류 지원사업 예비 장학생 선발공고",
+  "list_date": "2025.04.14",
+  "collected_at": "2026-11-23T06:37:03.111203+00:00",
+  "metadata": {
+    "published": "2025.04.14",
+    "modified": "2025.04.14"
+  },
+  "html_sha256": "a80c5a7f8ebec868ae29107ee40c6c0276d56cb81023307a2e35b89312adc168",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 한미 첨단분야 청년교류 지원사업 예비 장학생 선발공고",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "06ef5a15da2132f6137f1b0e8cba55821efc7a4ba3bf1fab1ca76f6bd5c7eda6"
+    },
+    {
+      "title": "2025년도 한미 첨단분야 청년교류 지원사업 예비장학생 선발 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127519/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:04.111521+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127519/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "46f4a01fcb8b026da7c185bd4972338db8a076a067201b2f44f892037eafb123"
+    },
+    {
+      "title": "붙임. (대학양식) 추천학생 리스트.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127520/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:05.361705+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127520/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "1e41e334beb6aa34c330d36467dbb973eca3fd6ac15bc45e8f359f50a4d25f53"
+    },
+    {
+      "title": "2025년도 한미 첨단분야 청년교류 지원사업 예비장학생_웹포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127521/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:06.414250+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127521/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "526fb77be0c1390b09faf1e7093048c0902aca5c99d7d78afe6b1d9583f34c12"
+    },
+    {
+      "title": "2025년도 한미 첨단분야 청년교류 지원사업 예비장학생_포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127522/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:07.463684+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127522/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "00f32a8c5d46974c362b44a0bf3cd86d127562647ee9cf7c71338518565da96f"
+    }
+  ],
+  "complete": true
+}

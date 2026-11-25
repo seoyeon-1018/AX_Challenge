@@ -1,0 +1,51 @@
+{
+  "case_id": "104945",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104945/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0OTQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                2024-2학기 국가근로장학생 추가 모집 안내[~1.12.(일) 까지]",
+  "list_date": "2025.01.08",
+  "collected_at": "2026-11-23T06:45:49.500120+00:00",
+  "metadata": {
+    "published": "2025.01.08",
+    "modified": "2025.01.08"
+  },
+  "html_sha256": "0152ece43502593573b0a2da56f75f4991be8f8dc2ea39bdb19c17734cc5fbeb",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                2024-2학기 국가근로장학생 추가 모집 안내[~1.12.(일) 까지]",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0OTQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a9ed6c6d1a3d3e4479575f6634006822916574a1f23089ae2040269fb3e4a0f4"
+    },
+    {
+      "title": "24-2학기 국가근로장학생 추가 모집 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/122245/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:50.500418+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/122245/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7bc52130f66771f0b1939f7b8f5fc5730402252c261013872f3eca60fb13974a"
+    },
+    {
+      "title": "장학생 신청 서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/122246/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:51.582326+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/122246/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1fabbe0cf324ce5cab9798b34fbb28393bc451f6eb5e4220816a271a97f1215f"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "123831",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123831/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 하반기 (재)달서인재육성장학재단 장학생 선발 안내",
+  "list_date": "2026.08.26",
+  "collected_at": "2026-11-23T06:10:02.844358+00:00",
+  "metadata": {
+    "published": "2026.08.26",
+    "modified": "2026.08.26"
+  },
+  "html_sha256": "62b3ade842136bcaa22d7d451880ee534a34cd9c026907cff1e654fb09d7180c",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 하반기 (재)달서인재육성장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c3360afc33f8213414d9dc5f8ff47795b2f88039f5061c6db3b12129d1ba30e2"
+    },
+    {
+      "title": "대구광역시달서구2026-2달서인재육성장학재단-신청서식.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153612/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:10:03.844681+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153612/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "bf28c2958d28e140511beb5b1873b440ec16de98ccd1b95f965b02d13b08a6b9"
+    },
+    {
+      "title": "대구광역시달서구2026-2달서인재육성장학재단-공고문2.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153613/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:10:04.911318+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153613/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "535b0f9f799c424ca8f0cf1f69f986b8f00127705c57314e906a4cdf8bc634e6"
+    }
+  ],
+  "complete": true
+}

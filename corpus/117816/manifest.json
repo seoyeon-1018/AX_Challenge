@@ -1,0 +1,53 @@
+{
+  "case_id": "117816",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/117816/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3ODE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 교내장학금 2차 신청 기간 안내(가천가족, 보훈 및 새터민 등)",
+  "list_date": "2026.03.03",
+  "collected_at": "2026-11-23T06:21:10.154344+00:00",
+  "metadata": {
+    "published": "2026.03.03",
+    "modified": "2026.03.03"
+  },
+  "html_sha256": "9c4788729a8a3e8d8d37b2b0b1537acc446f8eab61f3ec978f0521ada7abac4f",
+  "discovered_links": [
+    "https://www.gachon.ac.kr/kor/1147/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc5JTJGNjY1ODclMkZhcnRjbFZpZXcuZG8lM0Y%3D"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 교내장학금 2차 신청 기간 안내(가천가족, 보훈 및 새터민 등)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3ODE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3b2ac8b615da02916b75ca5010614b8400578f97736d9e4bbd7b95633fb6a61b"
+    },
+    {
+      "title": "[붙임1]장학금 신청자격 및 지급 기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143260/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:21:11.154589+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143260/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "400d6822eedaa3536aabaace01c32779d61f03d8da190e1bf516903a9668d18c"
+    },
+    {
+      "title": "[붙임2]교내장학금 신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143261/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:21:12.253309+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143261/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a6f31be03fa3ad46614f58166c9b3534dc66613340fd03d13f280ae7df1425b4"
+    }
+  ],
+  "complete": true
+}

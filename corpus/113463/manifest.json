@@ -1,0 +1,66 @@
+{
+  "case_id": "113463",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113463/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNDYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                2025-2학기 국가근로장학생 2차 추가 모집 안내[~09.30.(화) 09:00 까지]",
+  "list_date": "2025.09.26",
+  "collected_at": "2026-11-23T06:28:35.187771+00:00",
+  "metadata": {
+    "published": "2025.09.26",
+    "modified": "2025.09.26"
+  },
+  "html_sha256": "54b8c931bf8c6695cfc8d750faac44fb8dc53a04b67f0e224c89f03d1d9e1b4d",
+  "discovered_links": [
+    "https://link24.kr/44yEmwK",
+    "https://naver.me/517RCAyf"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                2025-2학기 국가근로장학생 2차 추가 모집 안내[~09.30.(화) 09:00 까지]",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNDYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3117a09781e14d38657f3a30c70057108cd503d01ae71254b5987de6cd0f6757"
+    },
+    {
+      "title": "25-2학기 국가근로장학생 2차 추가모집 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135983/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:36.188001+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135983/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "45943fbd8e498ec6a8eb75c9c94130663004af11cead9d417e214323b5788b8e"
+    },
+    {
+      "title": "가천대학교 메디컬캠퍼스 국가근로장학생 행정 프로세스.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135984/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:37.261182+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135984/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ecf10d194941b5d47d306daf0d47f5afaba3e7c68df98e501669808c5c735853"
+    },
+    {
+      "title": "2025년 2학기 국가근로장학금 사전교육 자료_근로장학생용.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135985/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:38.319284+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135985/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0b98951f8ee43d4de43a1b1bfcb3cc60f9fc80f5b885557861ed17ff8faa0e0b"
+    }
+  ],
+  "complete": true
+}

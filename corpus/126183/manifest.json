@@ -1,0 +1,123 @@
+{
+  "case_id": "126183",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126183/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MTgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (전액장학+생활비중 선택)2027년도 한국지도자육성장학재단 장학생 선발 안내",
+  "list_date": "2026.10.16",
+  "collected_at": "2026-11-23T06:06:40.642764+00:00",
+  "metadata": {
+    "published": "2026.10.16",
+    "modified": "2026.10.16"
+  },
+  "html_sha256": "2ed0acc5fcf0ee82ba3d3a5067eb08a5373c4c960dbbcf83b4b364d1c11d3d90",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (전액장학+생활비중 선택)2027년도 한국지도자육성장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MTgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3875d0acbe3c38241aea9570d238382339239d85e76344a69b7838d661acc4dd"
+    },
+    {
+      "title": "2027년도장학생추천안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156966/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:41.643096+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156966/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "bb35e8577ee525570e1ef584fbf29afb2bc21d4ffa8d2d03c963663c2f8a64b8"
+    },
+    {
+      "title": "1.2027년도_서류양식(지원서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156967/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:42.776298+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156967/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9cacf66dfcc27231efdd2e79f92f605cc1a5ecf390178baf98e262ac70ba24fe"
+    },
+    {
+      "title": "2.2027년도_서류양식(추천서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156968/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:43.829363+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156968/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "201dbe7de0ff859bda027f9a353381a715702c1b424c5358451f0019d4b59d9b"
+    },
+    {
+      "title": "3.2027년도_서류양식(자기소개서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156969/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:44.885855+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156969/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "88b6d9e9e7071810dd68d32bab3b22c961d2859a488afa4984e259a3473056cf"
+    },
+    {
+      "title": "4.2027년도_개인정보활용동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156970/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:45.938889+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156970/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1555729ae3a9aad88035930c9e2e59a20dc0e36c80f1ca1d8ece503c979385f2"
+    },
+    {
+      "title": "5.2027년도_장학생의무사항참여동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156971/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:46.986884+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156971/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "54b57c979ca88d087a3f013354eff0472f8f892df8144420f44a7c1b61e54c02"
+    },
+    {
+      "title": "장학생선발관련FAQ.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156972/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:48.049083+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156972/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "559e7d32362fd93b543014175209fe3866811dfd191e86d14241eccd2070517e"
+    },
+    {
+      "title": "일반장학생선발포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156973/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:49.105435+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156973/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b86ed6c0fcf20d977938a23782e7d8d243d690656d516e89f7c294f3e8f15a7d"
+    }
+  ],
+  "complete": true
+}

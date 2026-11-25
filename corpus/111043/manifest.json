@@ -1,0 +1,41 @@
+{
+  "case_id": "111043",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/111043/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMDQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (한국장학재단) 2025-2학기 학자금 대출 안내 및 업무처리기준 배포",
+  "list_date": "2025.06.30",
+  "collected_at": "2026-11-23T06:32:55.279683+00:00",
+  "metadata": {
+    "published": "2025.06.30",
+    "modified": "2025.08.25"
+  },
+  "html_sha256": "4c957cc0c04c2b2514b8e2d23f58b870f67508d6da2b03eaf75cac62e5967995",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (한국장학재단) 2025-2학기 학자금 대출 안내 및 업무처리기준 배포",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTExMDQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "165d04746b250738e71d2836894312e6ba5e05228c874e3847760fa10a426ac5"
+    },
+    {
+      "title": "붙임 1. 2025학년도 2학기 학자금대출 업무처리기준_대학(원).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131805/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:32:56.279929+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131805/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9e9330b98819acefe0c2d60744de42aa3ea2af6aa023387018bd099c95e2c19a"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "105805",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105805/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1ODA1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 상반기 인천시 대학(원)생 학자금대출 이자지원 홍보",
+  "list_date": "2025.01.22",
+  "collected_at": "2026-11-23T06:45:10.773686+00:00",
+  "metadata": {
+    "published": "2025.01.22",
+    "modified": "2025.01.22"
+  },
+  "html_sha256": "1d19dc494e797677dad5bcdf8a61c020e4255b00746617627e7e59b7832f6f0f",
+  "discovered_links": [
+    "https://www.incheon.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 상반기 인천시 대학(원)생 학자금대출 이자지원 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1ODA1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "b26f147131cd94333f32f0e137d86b8858c914a230a2ef48f2e9713ec230492d"
+    }
+  ],
+  "complete": true
+}

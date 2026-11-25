@@ -1,0 +1,41 @@
+{
+  "case_id": "112347",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112347/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMzQ3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 하반기 군산시 대학생 학자금 이자 지원사업 홍보",
+  "list_date": "2025.08.20",
+  "collected_at": "2026-11-23T06:30:56.818285+00:00",
+  "metadata": {
+    "published": "2025.08.20",
+    "modified": "2025.08.20"
+  },
+  "html_sha256": "4b30c75d13cfb02a2be79e3b0bf0dce4032b0cce7e48804bc917221756fce21a",
+  "discovered_links": [
+    "https://www.gunsan.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 하반기 군산시 대학생 학자금 이자 지원사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMzQ3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6085a9f6d615cb6e6bf41d89175f8786707b389d447be228098e7ed98d8d9fce"
+    },
+    {
+      "title": "[공고]2025년 하반기 군산시 대학생 학자금 이자지원.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134073/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:57.818589+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134073/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "010b9e4c8e95171f3d64604a404f640e2d2ffac6ce3909f2701af6231af80549"
+    }
+  ],
+  "complete": true
+}

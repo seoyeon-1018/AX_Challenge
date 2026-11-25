@@ -1,0 +1,39 @@
+{
+  "case_id": "117079",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/117079/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3MDc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (긴급-생활비)2026학년도 (재)하림장학재단 하림장학생 선발 안내",
+  "list_date": "2026.02.03",
+  "collected_at": "2026-11-23T06:22:27.150484+00:00",
+  "metadata": {
+    "published": "2026.02.03",
+    "modified": "2026.02.03"
+  },
+  "html_sha256": "5ddc8a722d66cac38cc811cdc4b668a2d69d429bbdfce1f38c212bdce8dfcfc0",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (긴급-생활비)2026학년도 (재)하림장학재단 하림장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3MDc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "11767653d806d2d6510a0565e9899c6790d157991001c5505511380f91a7a531"
+    },
+    {
+      "title": "하림장학재단-신규 장학생 신청서 및 구비서류_2026년.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141854/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:28.150695+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141854/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "dc04c068abe1d9e3d594a3bcb21f34f22fb43f19cc4b47c2001e974926b67fb9"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "120543",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120543/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNTQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 거창군 지역출신 대학생 등록금 지원사업 안내",
+  "list_date": "2026.05.18",
+  "collected_at": "2026-11-23T06:15:51.868585+00:00",
+  "metadata": {
+    "published": "2026.05.18",
+    "modified": "2026.05.18"
+  },
+  "html_sha256": "0db54346c534d0e2dccaaadea907075f2012c468d93d863b80ff0b903319805f",
+  "discovered_links": [
+    "https://www.gcdream.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 거창군 지역출신 대학생 등록금 지원사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNTQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f0cdf1e17c8f6f4cd8e499710f06aa1e76a494eff2eb9e1d724875a5aac3bfba"
+    },
+    {
+      "title": "거창군(지역출신대학생등록금지원사업)-홍보자료.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147722/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:52.868865+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147722/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c266f094cfafcf3e628e7c5a7242651d4270c50c449ce60cf1da7fa79ca427aa"
+    },
+    {
+      "title": "거창군(지역출신대학생등록금지원사업)-공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147723/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:53.957711+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147723/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ede01ae37464b05d45a1bde79a26c9a6dc4d8e1679f7fb01829d5e83d186ca69"
+    }
+  ],
+  "complete": true
+}

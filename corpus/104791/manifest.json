@@ -1,0 +1,39 @@
+{
+  "case_id": "104791",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104791/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (등록금전액)2025-1학기 (재)해성문화재단 장학생 선발 안내",
+  "list_date": "2025.01.02",
+  "collected_at": "2026-11-23T06:46:10.131401+00:00",
+  "metadata": {
+    "published": "2025.01.02",
+    "modified": "2025.01.02"
+  },
+  "html_sha256": "74024d77ab07f6d9336608d7d1795e58882d32f1ca2e17fd4e1426828372b811",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (등록금전액)2025-1학기 (재)해성문화재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7c010d22607f37a5bbd77e389cc01f3c9c0229207e8083df1ae23c1bdf42321f"
+    },
+    {
+      "title": "해성문화재단(개인정보 동의서 및 서약서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/122045/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:11.131708+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/122045/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1bb7c12d8049039197921df20a638d7c9cf908e42fdb8495dc1bf6a5bcab344e"
+    }
+  ],
+  "complete": true
+}

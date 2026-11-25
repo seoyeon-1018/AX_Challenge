@@ -1,0 +1,63 @@
+{
+  "case_id": "120669",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120669/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 산학협동재단 장학생 선발 안내(신입생-디딤돌 학비보조, 외국인 근로자 자녀 학비감면)",
+  "list_date": "2026.05.21",
+  "collected_at": "2026-11-23T06:15:20.249949+00:00",
+  "metadata": {
+    "published": "2026.05.21",
+    "modified": "2026.05.21"
+  },
+  "html_sha256": "2bbf63759988fbcfceafdd7b9753872a5d23790a2d7c188f7d6a507a5d62afa4",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 산학협동재단 장학생 선발 안내(신입생-디딤돌 학비보조, 외국인 근로자 자녀 학비감면)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a2c7d95f634d90a42ec3b25f79c5f5f0f2e7bf51255bcebfcbd27d46ea1a9a2f"
+    },
+    {
+      "title": "산학협동재단-국내 외국인 근로자 자녀 장학금 지원사업 시행 세부계획(안).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148021/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:21.250193+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148021/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "42ab70ed4736c28757886115f6e3d0222be4d3421f5207239f8b3deb69544c38"
+    },
+    {
+      "title": "산학협동재단-디딤돌 장학금 지원사업 시행 세부계획(안).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148022/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:22.406673+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148022/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "62c4858bcc8313b8f208a57b93c747d2f1abe06b7c34435a25c420f9952e414a"
+    },
+    {
+      "title": "산학협동재단-신청서류(작성서식모음).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148023/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:23.601062+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148023/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "733b3f09d58997f1d5a3d31f39b7b7fbecc1a70630e5aa0c950eed3cd96e020e"
+    }
+  ],
+  "complete": true
+}

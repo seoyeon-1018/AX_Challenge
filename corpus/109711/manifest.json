@@ -1,0 +1,41 @@
+{
+  "case_id": "109711",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109711/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NzExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                2025-1학기 국가근로장학생 4차 추가 모집 안내[~5.16.(금) 09:00 까지]",
+  "list_date": "2025.05.14",
+  "collected_at": "2026-11-23T06:35:09.398094+00:00",
+  "metadata": {
+    "published": "2025.05.14",
+    "modified": "2025.05.14"
+  },
+  "html_sha256": "f4361844058f52c58b309253b8d4beeb90fce4f819344ede59af36bd0e3a7c44",
+  "discovered_links": [
+    "https://naver.me/xVGOISU8"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                2025-1학기 국가근로장학생 4차 추가 모집 안내[~5.16.(금) 09:00 까지]",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NzExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f2b6a666128f90814c1553a6df2634680ee55637f4069c10d0bc9e6372b09462"
+    },
+    {
+      "title": "25-1학기 4차 추가모집 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129209/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:10.398337+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129209/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "d26182461b24814d1a0c483d484e80c908dd1e22fd6fd4b0d6b03bd0baf3ae19"
+    }
+  ],
+  "complete": true
+}

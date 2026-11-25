@@ -1,0 +1,41 @@
+{
+  "case_id": "121153",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121153/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [홍보]2026년 롯데장학재단 신격호 롯데 취업준비생 장학사업 장학생 모집 안내",
+  "list_date": "2026.06.10",
+  "collected_at": "2026-11-23T06:14:33.990138+00:00",
+  "metadata": {
+    "published": "2026.06.10",
+    "modified": "2026.06.10"
+  },
+  "html_sha256": "a3d047394dd9b9284e901e005242228ad6cd6af987c3804702e0e6a7cc287032",
+  "discovered_links": [
+    "https://naver.me/FM9q7BZj"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [홍보]2026년 롯데장학재단 신격호 롯데 취업준비생 장학사업 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ee662289fac9b109ea2051cf356b7e94cda68bc1a534766a5e302a328df8330a"
+    },
+    {
+      "title": "[롯데장학재단] (공문)2026년 신격호 롯데 취업준비생 장학사업 모집 홍보 요청.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149102/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:34.990415+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149102/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "79d185a689ee0b9092cca2781e80cb3d6d62d9c72feab49089dbd8588a8eb514"
+    }
+  ],
+  "complete": true
+}

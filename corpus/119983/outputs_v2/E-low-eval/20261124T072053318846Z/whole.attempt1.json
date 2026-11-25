@@ -1,0 +1,35 @@
+{
+  "id": "msg_011ChMLS7aSAkZQpgw1bmzJ6",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "{\"facts\":[{\"field\":\"scholarship_name\",\"raw\":\"2026-1학기 중소기업취업연계(희망사다리1유향) 장학금 신규 장학생 선발 기준\",\"quote\":\"2026-1학기 중소기업취업연계(희망사다리1유향) 장학금 신규 장학생 선발 기준\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"target_term\",\"raw\":\"2026-1학기\",\"quote\":\"2026-1학기 중소기업취업연계(희망사다리1유향) 장학금\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"campus\",\"raw\":\"[공통]\",\"quote\":\"[공통]\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"대한민국 국적자\",\"quote\":\"대한민국 국적자로 선발 학기 기준으로 3학년 이상 학생\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g_root\"},{\"field\":\"eligibility\",\"raw\":\"선발 학기 기준으로 3학년 이상 학생\",\"quote\":\"대한민국 국적자로 선발 학기 기준으로 3학년 이상 학생\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g_grade\"},{\"field\":\"eligibility\",\"raw\":\"단, 조기취업형 계약학과 학생은 1학년에 한해 최대 2회까지 지원 가능\",\"quote\":\"※ 단, 조기취업형 계약학과 학생은 1학년에 한해 최대 2회까지 지원 가능\",\"source_id\":\"R0001\",\"scope\":\"조기취업형 계약학과 학생\",\"group\":\"g_grade\"},{\"field\":\"eligibility\",\"raw\":\"직전학기 12학점 이상 및 백분위 70점 이상\",\"quote\":\"직전학기 12학점 이상 및 백분위 70점 이상\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g_root\"},{\"field\":\"eligibility\",\"raw\":\"편입생 첫학기의 경우 성적 및 이수학점 기준 미적용\",\"quote\":\"6) 편입생 첫학기의 경우 성적 및 이수학점 기준 미적용\",\"source_id\":\"R0002\",\"scope\":\"취업지원형 편입생 첫학기\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"등록금 : 학기당 등록금 전액\",\"quote\":\"등록금 : 학기당 등록금 전액\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"취창업장학금 : 학기당 200만원\",\"quote\":\"취창업장학금 : 학기당 200만원\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"창업지원형 : 학업성적 + 창업준비계획 + 자체기준 + 저소득층 우대(가산점)\",\"quote\":\"창업지원형 : 학업성적 + 창업준비계획 + 자체기준 + 저소득층 우대(가산점)\",\"source_id\":\"R0001\",\"scope\":\"창업지원형\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"취업지원형 : 학업성적 + 취업준비계획 + 자체기준 + 저소득층 우대(가산점)\",\"quote\":\"취업지원형 : 학업성적 + 취업준비계획 + 자체기준 + 저소득층 우대(가산점)\",\"source_id\":\"R0001\",\"scope\":\"취업지원형\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"동점자는 ① 백분위 점수 ② 백분위 ③ 이수학점 기준으로 순위 산정\",\"quote\":\"5) 동점자는 ① 백분위 점수 ② 백분위 ③ 이수학점 기준으로 순위 산정\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"학업성적 배점 50점, 취업·창업 의지 배점 50점(준비계획 20점, 대학 자체기준 30점), 저소득층 우대 가산점 10점\",\"quote\":\"백분위점수 | 배점(50점) | 창업지원형 | 배점(50점) | 가산점(10점)\",\"source_id\":\"R0002\",\"scope\":\"창업지원형\",\"group\":\"\"},{\"field\":\"preferences\",\"raw\":\"저소득층 우대 가산점은 필수로 반영하되 세부사항(평가기준 등)은 대학 자체기준 마련\",\"quote\":\"4) 저소득층 우대 가산점은 필수로 반영하되 세부사항(평가기준 등)은 대학 자체기준 마련\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"preferences\",\"raw\":\"기초생활수급자(생계급여·의료급여수급자) 10점, 차상위계층(주거급여·교육급여수급자 등) 5점\",\"quote\":\"기초생활수급자 | 생계급여수급자 | 10점\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"창업강의 이수자 성적증명서(1강좌당 3점) 15점, 수상실적 5점, 사업자등록증(본인이 대표일 경우) 10점\",\"quote\":\"창업강의 이수자 | 성적증명서(1강좌당 3점) | 15\",\"source_id\":\"R0002\",\"scope\":\"창업지원형\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"취업 준비계획: 취업활동 연관성 및 타당성 10점, 지원금 사용의 적합성(생활비성X) 5점, 계획서 충실성 및 성실도 5점\",\"quote\":\"1 | 취업활동 연관성 및 타당성 | 10점\",\"source_id\":\"R0002\",\"scope\":\"취업지원형\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"대학 자체기준 30점: 현장실습(장기 10점, 단기 5점, 최대 각 1회), 취업교과목 2개 이상 10점·1개 5점, 비교과 2회 이상 10점·1회 5점\",\"quote\":\"현장실습 참여 여부 | 장기현장실습 | 10점 | 현장실습은 최대 각 1회 인정\",\"source_id\":\"R0002\",\"scope\":\"취업지원형\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"비교과 프로그램 참여 이력 산정 기간은 2024.12 ~ 2025.11 한정\",\"quote\":\"가) 비교과 프로그램 참여 이력 산정 기간은 2024.12 ~ 2025.11 한정\",\"source_id\":\"R0002\",\"scope\":\"취업지원형\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"진로·취업교과목, 현장실습은 수강이 아닌 이수(학점부여가 완료된 상태)로 반영\",\"quote\":\"나) 진로·취업교과목, 현장실습은 수강이 아닌 이수(학점부여가 완료된 상태)로 반영\",\"source_id\":\"R0002\",\"scope\":\"취업지원형\",\"group\":\"\"},{\"field\":\"other\",\"raw\":\"사업 취지를 고려하여 소득 수준은 대학 별도기준으로 사용 불가(저소득층 우대 불가)\",\"quote\":\"1) 사업 취지를 고려하여 소득 수준은 대학 별도기준으로 사용 불가(저소득층 우대 불가)\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"장학생 선발 후 선발 개별 문자 통보 후 장학금 지급\",\"quote\":\"장학생 선발 후 선발 개별 문자 통보 후 장학금 지급\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"}],\"groups\":[{\"id\":\"g_root\",\"logic\":\"all\",\"scope\":\"전체\",\"parent\":\"\"},{\"id\":\"g_grade\",\"logic\":\"any\",\"scope\":\"전체\",\"parent\":\"g_root\"}],\"issues\":[\"신청기간, 제출서류, 신청방법이 제공된 자료에 없음\",\"선발기준 표가 평면화되어 일부 배점 구조가 불명확함\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 6125,
+    "output_tokens": 2712,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": null,
+    "service_tier": "batch",
+    "speed": "standard"
+  }
+}

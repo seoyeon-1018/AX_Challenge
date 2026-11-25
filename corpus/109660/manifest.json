@@ -1,0 +1,51 @@
+{
+  "case_id": "109660",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109660/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NjYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                DB김준기문화재단 '제11회 DB 글로벌 자산배분(GAPS) 투자대회' 개최 안내",
+  "list_date": "2025.05.13",
+  "collected_at": "2026-11-23T06:35:15.536510+00:00",
+  "metadata": {
+    "published": "2025.05.13",
+    "modified": "2025.05.13"
+  },
+  "html_sha256": "bc207d8e250f70d23f4a6eb307afca116ff8b2f4181b34dab452d2d0f6c598e1",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                DB김준기문화재단 '제11회 DB 글로벌 자산배분(GAPS) 투자대회' 개최 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NjYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6daaed925e8d32ac19ece21404435f5ee6555e5ad81fdda36a1ab9f9eb47bf2f"
+    },
+    {
+      "title": "DB김준기문화재단(GAPS)-대회소개 텍스트 자료.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129069/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:16.536799+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129069/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "68f98c7fe6e561638f31c0196ac5105a46d0d24ae98b11b1f964e279772ec953"
+    },
+    {
+      "title": "DB김준기문화재단(GAPS)-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129070/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:17.582535+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129070/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "179e5c81e49f652a7e2ea1cbfa51d816e04f380d1951fa73546b3f2309801d22"
+    }
+  ],
+  "complete": true
+}

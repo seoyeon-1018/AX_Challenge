@@ -1,0 +1,29 @@
+{
+  "case_id": "103990",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103990/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 재일한국인본국투자협회 재일동포 장학생 모집 안내",
+  "list_date": "2024.12.05",
+  "collected_at": "2026-11-23T06:47:12.628855+00:00",
+  "metadata": {
+    "published": "2024.12.05",
+    "modified": "2024.12.05"
+  },
+  "html_sha256": "126dba0bb6da9297801a3bf302f9c4f62844a35b65b04a6ee2d7aa4976e8f449",
+  "discovered_links": [
+    "https://www.kjdream.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 재일한국인본국투자협회 재일동포 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTkwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "90db27894e0ad9e10e45cf24072e51b724bf44ff724149688d3b5fc39b96c6aa"
+    }
+  ],
+  "complete": true
+}

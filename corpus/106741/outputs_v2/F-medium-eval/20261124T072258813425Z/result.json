@@ -1,0 +1,431 @@
+{
+  "case_id": "106741",
+  "config": "F",
+  "tag": "F-medium-eval",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01SNPXi2amviD3mXbDopBJR3",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 30,
+      "images": 0
+    },
+    {
+      "source_id": "R0005",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 28,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2025년 다문화 탈북학생 멘토링 장학금 신청 안내",
+      "quote": "2025년 다문화 탈북학생 멘토링 장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국장학재단",
+      "quote": "한국장학재단 홈페이지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2025년 3월 ~ 2026년 2월",
+      "quote": "2025년 3월 ~ 2026년 2월",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "eligibility",
+      "raw": "가천대 재학생(휴학생, 휴학 예정자 불가)",
+      "quote": "가. 가천대 재학생(휴학생, 휴학 예정자 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전학기 성적 C0 이상인자",
+      "quote": "나. 직전학기 성적 C0 이상인자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "8학기 이내 재학생(초과학기생 불가, 5년제일 경우 10학기 이내)",
+      "quote": "다. 8학기 이내 재학생(초과학기생 불가, 5년제일 경우 10학기 이내)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "소속대학이 다문화탈북학생멘토링장학금에 참여하는 학생",
+      "quote": "소속대학이 다문화탈북학생멘토링장학금에 참여하는 학생",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "application_period",
+      "raw": "2025. 3. 1.(토) ~3. 5. (수) 17:30까지 (기한 엄수)",
+      "quote": "1. 신청기간: 2025. 3. 1.(토) ~3. 5. (수) 17:30까지 (기한 엄수)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr - 인재육성- 다문화탈북학생 멘토링 신청 신청서 작성(아래 파일 참조) 후 업로드",
+      "quote": "신청방법: 한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr - 인재육성- 다문화탈북학생 멘토링 신청 신청서 작성(아래 파일 참조) 후 업로드",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청서 미제출시 선발 제외",
+      "quote": "신청서 미제출시 선발 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청 후 PC를 통해 최종 신청 내역을 확인하시기 바랍니다",
+      "quote": "신청 후 PC를 통해 최종 신청",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원: 31명",
+      "quote": "4. 선발인원: 31명",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "합격발표: 2025. 3. 10. (월) 이후 장학 공지란 확인 (탈락 시 개별 연락 취하지 않음)",
+      "quote": "5. 합격발표: 2025. 3. 10. (월) 이후 장학 공지란 확인 (탈락 시 개별 연락 취하지 않음)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "다문화교육 이수자 또는 교직이수자, 농어촌(원거리) 지원자 우선 선발 (단, 신청 자격에 부합하는 기준 하에 우선 선발)",
+      "quote": "6. 우선선발 기준: 다문화교육 이수자 또는 교직이수자, 농어촌(원거리) 지원자 우선 선발 (단, 신청 자격에 부합하는 기준 하에 우선 선발)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "근로장학금 지급 도시: 시간당 14,000원",
+      "quote": "도시: 시간당 14,000원",
+      "source_id": "R0001",
+      "scope": "도시",
+      "group": "g2",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "농어촌: 18,000원",
+      "quote": "농어촌: 18,000원",
+      "source_id": "R0001",
+      "scope": "농어촌",
+      "group": "g2",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "신청자 전원 작성(본인서명 필수)",
+      "quote": "※신청자 전원 작성(본인서명 필수)",
+      "source_id": "R0002",
+      "scope": "A형",
+      "group": "g3",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "기관협의 완료 시 활동기관명, 주소, 기관사업자등록번호(필수)",
+      "quote": "※ 기관협의 완료 시 활동기관명, 주소, 기관사업자등록번호(필수)",
+      "source_id": "R0003",
+      "scope": "B형",
+      "group": "g3",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "다문화·탈북학생멘토링 활동계획서 (B유형)",
+      "quote": "다문화·탈북학생멘토링 활동계획서 (B유형)",
+      "source_id": "R0003",
+      "scope": "B형",
+      "group": "g3",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서(필수)",
+      "quote": "자기소개서(필수)",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "(지도) 교수추천서는 의무가 아니며 소속 대학(원)에서 요구 시 첨부",
+      "quote": "※ (지도) 교수추천서는 의무가 아니며 소속 대학(원)에서 요구 시 첨부",
+      "source_id": "R0005",
+      "scope": "선택",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "가천ESG센터 (내선5782)",
+      "quote": "문의사항: 가천ESG센터 (내선5782)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "다문화탈북학생멘토링장학금 신청 매뉴얼 관련 문의 : 1599 - 2290",
+      "quote": "다문화탈북학생멘토링장학금 신청 매뉴얼 관련 문의 : 1599 - 2290",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "other",
+      "raw": "근로지 수요조사, 업무스케줄 등록, 교육동영상 시청 등의 출근부 작성을 위한 활동은 3월 이후 가능합니다",
+      "quote": "출근부 작성을 위한 활동은 3월 이후 가능합니다",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g2",
+      "logic": "branch",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g3",
+      "logic": "branch",
+      "scope": "A형 및 B형",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 9,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "한국장학재단 및 가천대 공지의 외부 페이지를 직접 확인해야 신청 세부 절차를 검증할 수 있음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "B형 신청서 본문에 2024년도 표기가 있어 2025년 서식과 불일치 가능성이 있음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 서식(hwp)은 원본 내용이 제공되지 않아 세부 항목을 확인하지 못함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "교수추천서 요구 여부는 소속 대학(원)에 따라 달라 학교 확인이 필요함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "근로장학금 금액과 지급 기준은 외부 자료와 대조할 수 없음"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 100363,
+        "output_tokens": 11339,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.039265
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 100363,
+    "output_tokens": 11339,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0393,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 24,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:22:58.816916+00:00"
+}

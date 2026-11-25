@@ -1,0 +1,153 @@
+{
+ "case": "116206",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "공과",
+    "바이오나노",
+    "반도체",
+    "IT융합대학"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학예정"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "현장실습 또는 인턴 예정자인가요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "직전 학기 성적",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "학기 계속 등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "직전 학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "in",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "subject": "본인",
+   "basis": "국가장학금지급대상자 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "<=",
+   "values": [
+    "36만원"
+   ],
+   "subject": "가족",
+   "basis": "부모합산, 회사부담금 포함",
+   "alt_set": "",
+   "question": "가정의 총 월 건강보험료가 36만원 이하인가요? (부모합산, 회사부담금 포함)"
+  },
+  {
+   "fact_index": 17,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-01-16"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 / 단과대학 추천",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 6: 원문에 평점 만점 기준이 없어 basis를 직전 학기 성적으로만 적고 만점은 추측하지 않음",
+  "fact 7: '학기 계속 등록자'를 학적 재학으로 해석함",
+  "fact 5: 현장실습/인턴 예정은 학적 값이 없어 기타 항목의 예/아니오 질문으로 표현함",
+  "fact 9: '0분위~6분위'를 소득구간 0~6으로 옮김",
+  "fact 17: 마감 기준은 단과대학 추천에 한함으로 basis에 제출처를 함께 적음",
+  "groups의 g2(logic: list)는 연결된 facts가 없어 조건으로 만들지 않음"
+ ]
+}

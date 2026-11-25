@@ -1,0 +1,163 @@
+{
+ "case": "126488",
+ "source_tag": "F-medium-pilot-v22",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위"
+   ],
+   "subject": "본인",
+   "basis": "「국민기초생활 보장법」에 따른 기초생활수급자 및 차상위 계층",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "C"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기 성적 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "통영시"
+   ],
+   "subject": "본인",
+   "basis": "관내 고등학교 졸업자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "통영시"
+   ],
+   "subject": "본인",
+   "basis": "6년 이상, 공고일 현재 주민등록 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "통영시 관내 학교 재학 기간",
+   "alt_set": "",
+   "question": "통영시 관내 학교를 6년 이상 다녔나요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "통영시 저소득 대학생 장학금 수혜 횟수",
+   "alt_set": "",
+   "question": "통영시 저소득 대학생 장학금을 4회 이상 받았나요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026년도 통영시 성적우수 장학금 수혜",
+   "alt_set": "a1",
+   "question": "2026년도 통영시 성적우수 장학금을 받았나요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026년도 통영시 지역대학생 장학금 수혜",
+   "alt_set": "a1",
+   "question": "2026년도 통영시 지역대학생 장학금을 받았나요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026년도 통영시 인재육성장학금 수혜",
+   "alt_set": "a1",
+   "question": "2026년도 통영시 인재육성장학금을 받았나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "등록금이 아닌 생활비 성격의 장학금 수혜",
+   "alt_set": "",
+   "question": "등록금이 아닌 생활비 성격의 장학금을 받고 있나요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "대학원생",
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "대학원생 및 휴학생 제외",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-23"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 7의 '기초생활수급자 및 차상위 계층'은 두 범주 중 하나에 해당하면 되는 것으로 보고 in 조건으로 처리했다.",
+  "fact 8의 평점 만점 기준과 '평균' 기준(직전/전체)이 원문에 없어 직전평점으로 두고 만점은 적지 않았다.",
+  "fact 9의 거주지 기준일(공고일)은 원문에 날짜가 없어 basis에 '공고일 현재'만 적었다.",
+  "fact 10은 fact 9의 재학 기간과 내용이 겹치므로 기타 항목(is_true)으로 따로 두었다.",
+  "fact 12의 세 장학금은 수혜자 제외 기준이므로 alt_set a1로 묶어 하나라도 받았으면 제외되도록 했다.",
+  "fact 17은 지원서 신청기간의 마감일만 있고 시각과 시작일(2026-11-02)은 원문에 시각이 없어 마감 값에 날짜만 넣었다. 제출처가 원문에 없어 basis '학교 내부'는 확인이 필요하다.",
+  "groups의 g2, g3는 조건에 연결된 fact가 없어 사용하지 않았다."
+ ]
+}

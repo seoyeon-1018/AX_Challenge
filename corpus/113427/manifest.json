@@ -1,0 +1,65 @@
+{
+  "case_id": "113427",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113427/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNDI3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                제11회 (재)연수큰재장학재단 장학생 선발 안내",
+  "list_date": "2025.09.25",
+  "collected_at": "2026-11-23T06:28:46.156836+00:00",
+  "metadata": {
+    "published": "2025.09.25",
+    "modified": "2025.09.25"
+  },
+  "html_sha256": "f2c52d71a18d92e23c68242c67178480c335aea69c8502d7347721028be99242",
+  "discovered_links": [
+    "https://ysjaedan.imweb.me/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                제11회 (재)연수큰재장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNDI3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f9a181c5f556584ca99264d72c092baa05552f2bdbf89e4420f9257ed274fb06"
+    },
+    {
+      "title": "연수구(2025-2연수큰재장학재단)-포스터 시안.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135910/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:47.157139+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135910/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d63936fedc02387d85d63ba4b439c94bd35cda97d2d34f59a440762fe7c779d9"
+    },
+    {
+      "title": "연수구(2025-2연수큰재장학재단)-제출서류 서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135911/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:48.386660+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135911/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "390ca755a9afdb0c0e9f442024b522e420957293310d2077cdbefdff6469f1cd"
+    },
+    {
+      "title": "연수구(2025-2연수큰재장학재단)-선발계획 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135912/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:49.443033+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135912/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "785336171385ad263c2b6df2c2ac3d9e0a4ebbe379298f4e473faf665d1c84da"
+    }
+  ],
+  "complete": true
+}

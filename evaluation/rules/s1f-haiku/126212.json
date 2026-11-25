@@ -1,0 +1,411 @@
+{
+ "case": "126212",
+ "source_tag": "F-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "나이",
+   "op": "<",
+   "values": [
+    "30"
+   ],
+   "subject": "본인",
+   "basis": "1996년 10월 15일 이후 출생자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026년 2학기 한국장학재단 국가장학금 신청",
+   "alt_set": "",
+   "question": "2026년 2학기 한국장학재단 국가장학금을 신청했나요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "한국장학재단 국가장학금 지원 대학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "최종",
+    "최종-1"
+   ],
+   "subject": "본인",
+   "basis": "최종 학년, 최종 학년 직전 학년",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "=",
+   "values": [
+    "6"
+   ],
+   "subject": "본인",
+   "basis": "6년제 학제",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "5",
+    "6"
+   ],
+   "subject": "본인",
+   "basis": "6년제 5·6학년",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "=",
+   "values": [
+    "5"
+   ],
+   "subject": "본인",
+   "basis": "5년제 학제",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "4",
+    "5"
+   ],
+   "subject": "본인",
+   "basis": "5년제 4·5학년",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "4년제 학제",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "3",
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "4년제 3·4학년",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "=",
+   "values": [
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "3년제 학제",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "2",
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "3년제 2·3학년",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "2년제 학제",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "1",
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "2년제 1·2학년",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전 학기 이수학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 현재 3년 이상 계속 주민등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "본인",
+   "basis": "거창군 소재 중학교 또는 고등학교를 3년 동안 재학하고 졸업",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "본인",
+   "basis": "재학 기간 중 거창군 주소",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "가족",
+   "basis": "3년 이상 계속 주민등록, 가족 범위: 부모, 조부모, 외조부모, 배우자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "거창군"
+   ],
+   "subject": "가족",
+   "basis": "등록금 지원을 받는 동안 주민등록 유지",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 25,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-16 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "제출처 원문 미확인",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 51,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "자퇴 또는 퇴학 등으로 학업 중지",
+   "alt_set": "",
+   "question": "자퇴 또는 퇴학 등의 사유로 학업을 중지했나요?"
+  },
+  {
+   "fact_index": 52,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "장학금 수혜 후 본인 부담 등록금 1만 원 미만",
+   "alt_set": "",
+   "question": "장학금 수혜 등으로 본인 부담 등록금이 1만 원 미만인가요?"
+  },
+  {
+   "fact_index": 53,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "전액 장학금 수혜로 본인부담 등록금 없음",
+   "alt_set": "",
+   "question": "전액 장학금 수혜 등으로 본인부담 등록금이 발생하지 않나요?"
+  },
+  {
+   "fact_index": 54,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "부정한 방법 지원 또는 착오 지급",
+   "alt_set": "",
+   "question": "부정한 방법으로 등록금 지원을 받았거나 착오로 지급받은 적이 있나요?"
+  },
+  {
+   "fact_index": 55,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "사회적 물의 등 수혜자로서 부적절",
+   "alt_set": "",
+   "question": "사회적 물의를 야기하는 등 수혜자로서 적절하지 않다고 판단될 사유가 있나요?"
+  },
+  {
+   "fact_index": 56,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "환수 대상 지원금 있음(전액 반환 후 신청 가능)",
+   "alt_set": "",
+   "question": "환수해야 할 지원금이 있나요?"
+  },
+  {
+   "fact_index": 57,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "거창군 학교법인 한국승강기대학 및 재학생 지원조례에 따른 지원",
+   "alt_set": "",
+   "question": "거창군 학교법인 한국승강기대학 및 재학생 지원조례에 따라 지원을 받고 있나요?"
+  },
+  {
+   "fact_index": 58,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "대학원 학생 제외",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 58,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "외국대학 또는 사이버대학 학생 제외",
+   "alt_set": "a1",
+   "question": "외국대학 또는 사이버대학에 재학 중인가요?"
+  }
+ ],
+ "notes": [
+  "fact 12 복학생 휴학 직전 학기 성적 적용은 조건이 아닌 성적 산정 규칙이라 notes에만 둠",
+  "fact 13 소수점 첫째 자리 이하 절사는 성적 산정 방식이라 조건으로 만들지 않음",
+  "fact 14 ①과 ② 모두 충족은 group g_res의 결합 설명이라 별도 조건을 만들지 않음",
+  "fact 18 가족 중 대학생이라는 부분은 가족 학적 정보가 입력에 없어 거주 조건만 반영함",
+  "fact 25 신청 시작일(2026-10-16)은 마감이 아니므로 마감 조건에는 종료일 2026-11-16 18:00만 사용함, 제출처는 원문에 없어 확인 필요",
+  "fact 26 점심시간 안내는 조건이 아니라 notes에만 둠",
+  "fact 56 전액 반환 후 신청 가능이므로 환수 대상 제외는 반환 전까지 적용됨",
+  "fact 8, 9 학제 조건은 attr 목록에 없어 기타로 표현함, 학제와 학년 쌍은 alt_set으로 구분함",
+  "fact 15, 16 학생 거주 요건은 group g_stu(any)에 따라 둘 중 하나만 충족하면 되므로 alt_set은 비움",
+  "fact 4 나이 조건은 원문의 출생일 기준을 basis에 그대로 적음"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "123972",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123972/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzOTcyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 하반기 익산시 대학생 학자금 대출이자 지원 홍보",
+  "list_date": "2026.08.31",
+  "collected_at": "2026-11-23T06:09:19.437965+00:00",
+  "metadata": {
+    "published": "2026.08.31",
+    "modified": "2026.08.31"
+  },
+  "html_sha256": "0bd5874e5b5f1def635ff2631dd58ed9081c6f7e89033147fc57846eeb9c9d80",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 하반기 익산시 대학생 학자금 대출이자 지원 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzOTcyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "901cbbc8954d1bec63361ca6d166d334453ff7e795703fdcc0dc1fc7648e5a84"
+    }
+  ],
+  "complete": true
+}

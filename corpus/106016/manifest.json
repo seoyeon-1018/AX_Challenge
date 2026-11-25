@@ -1,0 +1,39 @@
+{
+  "case_id": "106016",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106016/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (등록금전액)2025년 케이티그룹희망나눔재단 KT디지털인재장학금 신규 장학생 선발 안내",
+  "list_date": "2025.02.04",
+  "collected_at": "2026-11-23T06:44:44.288163+00:00",
+  "metadata": {
+    "published": "2025.02.04",
+    "modified": "2025.02.04"
+  },
+  "html_sha256": "a250916c08be4ffb29e4f6ea4d9c049e1073b994722a0673c7c1fe6124cc95bb",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (등록금전액)2025년 케이티그룹희망나눔재단 KT디지털인재장학금 신규 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "de468db443774cde378928e4b506ca45909434e32b1d6b10e1fe7fba4bf17fdf"
+    },
+    {
+      "title": "케이티그룹희망나눔재단(KT디지털인재장학금)-선발안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123696/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:45.288460+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123696/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "736643eafeb7da578dfa607a05ad8534866660cd9491693cc722a16a8374faa9"
+    }
+  ],
+  "complete": true
+}

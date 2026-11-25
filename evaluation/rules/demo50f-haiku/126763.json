@@ -1,0 +1,209 @@
+{
+ "case": "126763",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "전국체육대회(전국동계체육대회)에서 3위 이내 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "전국규모대회 개인종목에서 2회 이상 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "전국규모대회 단체종목에서 1회 이상 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "국제경기대회에서 입상한 실적이 있나요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "국가대표(청소년대표) 선수로 선발되어 국제경기대회에 참가한 실적이 있나요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "국가대표(청소년대표) 후보선수로 선발되어 국제경기대회에 참가한 실적이 있나요?"
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "가계곤란"
+   ],
+   "subject": "해당없음",
+   "basis": "선수 활동 유지에 도움이 필요하다고 인정(체육회 판단)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "특정종목에서 기량이 월등하여 양성이 필요하다고 인정받았나요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "중학생 시절 전국소년체육대회(전국동계체육대회)에서 3위 이내 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "중학교·고등학교·대학교 재학기간 중 동일 부문에서 2회 이상 수상한 적이 있나요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a2",
+   "question": "감사기관의 감사·조사 또는 수사기관의 수사 중인가요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a2",
+   "question": "형사사건으로 기소 중인가요?"
+  },
+  {
+   "fact_index": 15,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "장학규칙 제9조에 따른 장학생의 의무를 다하지 않고 등록지를 변경했나요?"
+  },
+  {
+   "fact_index": 16,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "개인적인 사유로 선수 활동을 그만두었나요?"
+  },
+  {
+   "fact_index": 17,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "체육회 또는 회원종목단체 스포츠공정위원회 규정에 의한 징계처분 대상인가요?"
+  },
+  {
+   "fact_index": 29,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-12 12:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 / 본교 학생복지팀 제출",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 30,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-13 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 5 실적 인정 기간(2025.11.01.~2026.10.31.)은 학생 정보로 계산할 수 있는 attr이 없어 조건으로 만들지 않음. 실적 인정 기간 안에 입상했는지는 확인이 필요함.",
+  "fact 18 '체육회장이 필요하다고 인정될 때'는 판단 기준이 없는 재량 조항이라 계산 가능한 조건이 아님.",
+  "fact 12는 scope가 중학생이므로 학생의 중학교 시절 실적으로 물어봄.",
+  "fact 10 가계곤란 인정은 체육회 판단이므로 학생에게 확인할 수 없는 항목이 포함됨.",
+  "fact 30 접수기간은 제출처가 원문에 없어 basis를 비움. 시작일 2026-11-03은 마감 조건이 아니므로 제외함.",
+  "g_ben(학교급별 지급금액)과 g_docs(제출 서류)는 입력 facts에 해당 항목이 없어 처리하지 않음."
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "112011",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112011/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMDExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2027 스위스 정부초청 장학생 선발 안내",
+  "list_date": "2025.08.07",
+  "collected_at": "2026-11-23T06:31:36.665097+00:00",
+  "metadata": {
+    "published": "2025.08.07",
+    "modified": "2025.08.07"
+  },
+  "html_sha256": "0b4d588c79693878f0e75a55b48137b5ef676d73fcb43cb9e39720cee55ca7bb",
+  "discovered_links": [
+    "https://www.go.eskas.ch",
+    "https://www.sbfi.admin.ch/scholarships_eng"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2027 스위스 정부초청 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyMDExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "052eaa961989235b42e57398d628b2d8636e473da9788169baef527e71e403e3"
+    },
+    {
+      "title": "2026-2027 스위스 정부초청 장학 프로그램 소개.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/133338/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:31:37.665322+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/133338/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "77c080067118fab57e05075a2626c541a16f4fe62fa64da7212531ebf812f784"
+    }
+  ],
+  "complete": true
+}

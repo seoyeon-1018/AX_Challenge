@@ -1,0 +1,65 @@
+{
+  "case_id": "122994",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122994/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyOTk0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2026학년도 2학기 국가근로장학생(일반 교내·외) 희망근로지 신청 안내",
+  "list_date": "2026.08.07",
+  "collected_at": "2026-11-23T06:11:17.979997+00:00",
+  "metadata": {
+    "published": "2026.08.07",
+    "modified": "2026.09.06"
+  },
+  "html_sha256": "8ca54f4652bec99ff87e9b4ef53afea5a3e62ccf132894b29a67082a88b888f3",
+  "discovered_links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSddO7wQoXxuMcmkMRPxa3kzyQkFrQAGHdYcgLvR5cKLnThBsg/viewform?usp=dialog"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2026학년도 2학기 국가근로장학생(일반 교내·외) 희망근로지 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyOTk0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a3a7710a485737ddd937594066c53d1fc322fccc7e45f9ca3291494c4d08d215"
+    },
+    {
+      "title": "붙임12026-2학기국가근로장학생희망근로지신청매뉴얼_홈페이지.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152424/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:11:18.980309+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152424/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f2bee63b301fa21ae68086b0d6e3cd1335e1783490097f1d5d4f7cc9fb87db81"
+    },
+    {
+      "title": "붙임22026-2학기국가근로장학생희망근로지신청매뉴얼_모바일.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152425/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:11:20.139499+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152425/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "583df43c2dbb1849b6379060500db986e1ef6dfada9b9d1b27df5a97a999b54e"
+    },
+    {
+      "title": "붙임32026-2학기국가근로장학생자체선발기준_가천대학교.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/152426/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:11:21.326714+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/152426/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f4ad0379f050acfe87fdd43bc4b202477fe000a3311eff537e654145db400ef1"
+    }
+  ],
+  "complete": true
+}

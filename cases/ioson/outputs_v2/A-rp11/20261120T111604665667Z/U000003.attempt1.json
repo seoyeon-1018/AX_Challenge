@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:16:30.400454154Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"사회봉사활동 자기소개서\",\n      \"quote\": \"사회봉사활동 자기소개서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"이오순장학재단\",\n      \"quote\": \"이오순장학재단\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"target_term\",\n      \"raw\": \"2027-1학기\",\n      \"quote\": \"2027-1학기\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"campus\",\n      \"raw\": \"[공통]\",\n      \"quote\": \"[공통]\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"학과(전공) : 학번 : 성명 :\",\n      \"quote\": \"학과(전공) : 학번 : 성명 :\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"사회봉사활동 실천 사례(구체적으로 기재 및 증명서류 별첨)\",\n      \"quote\": \"사회봉사활동 실천 사례(구체적으로 기재 및 증명서류 별첨)\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"recommendation\",\n      \"raw\": \"필요 없음\",\n      \"quote\": \"필요 없음\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3457618123,
+  "load_duration": 428931,
+  "prompt_eval_count": 1983,
+  "prompt_eval_cached_count": 1270,
+  "prompt_eval_duration": 107771000,
+  "eval_count": 496,
+  "eval_duration": 3255189000
+}

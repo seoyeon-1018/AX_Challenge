@@ -1,0 +1,39 @@
+{
+  "case_id": "104766",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104766/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzY2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도(제58차) 제1학기 함경북도장학회 장학생 모집 안내",
+  "list_date": "2024.12.31",
+  "collected_at": "2026-11-23T06:46:16.217944+00:00",
+  "metadata": {
+    "published": "2024.12.31",
+    "modified": "2024.12.31"
+  },
+  "html_sha256": "b19883a832a5c2c9e7e9cce1c131b844d0fe5f393ce4300b1dd6110b0a4b4838",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도(제58차) 제1학기 함경북도장학회 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NzY2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d5fda0cd29d78d2c4c5f5a89f8d0586a8a56e662777d0e346b2635b8a90e10b7"
+    },
+    {
+      "title": "함경북도장학회.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/122014/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:17.218226+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/122014/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5ca8258ec0c32b94b7022773218079e73487f9776c0ea7aafbb223f9210bdd6a"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,142 @@
+{
+ "case": "118779",
+ "source_tag": "GOLD",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 0,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 1,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "국내 4년제 및 전문대학교 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "잔여학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "신청 시작일 기준 잔여 정규학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 2,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "not_in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "잔여학기 산정 시 초과학기 제외",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "AI 핵심분야로 진로를 희망하는 대학생인가요?"
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "푸른등대 삼성기부장학사업 인재육성 프로그램에 참가 가능한가요? (2회: '26년 7~8월, '27년 1~2월 중)"
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "본인",
+   "basis": "직전 정규학기, 100점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전 정규학기 최소 이수학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "편입생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-04-07 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 1: '국내 4년제 및 전문대학교' 중 학제(2~6)로 표현할 수 없고 학적 재학으로만 옮겼다. 4년제와 전문대 구분은 입력에 없어 추가하지 않았다.",
+  "fact 2: 신청 시작일 기준 잔여학기 2개 이상과 초과학기 제외는 별도 조건으로 나눴다.",
+  "fact 3: '전공 제한 없음'은 조건이 아니라 범위 설명이므로 조건으로 만들지 않았다.",
+  "fact 4: 프로그램 참가 시기(2회)는 질문 문장에 포함했고 조건으로는 만들지 않았다.",
+  "fact 8: 마감의 basis(학교 내부/재단·기관/합격 후 절차)와 제출처는 입력에 없어 비워 두었다. 마감 op는 신청일이 마감 이하인지로 '<='를 썼다."
+ ]
+}

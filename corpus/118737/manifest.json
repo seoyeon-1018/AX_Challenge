@@ -1,0 +1,51 @@
+{
+  "case_id": "118737",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118737/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4NzM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 상반기 (재)춘천시민장학재단 봄내장학생 선발 안내",
+  "list_date": "2026.03.25",
+  "collected_at": "2026-11-23T06:19:05.121921+00:00",
+  "metadata": {
+    "published": "2026.03.25",
+    "modified": "2026.03.25"
+  },
+  "html_sha256": "1badcb2c55ac2ff9252960faa191a8b59a5d03563ff16885268c4502c9c80fba",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 상반기 (재)춘천시민장학재단 봄내장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4NzM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "b27d30081a479e9c11efb7578068d57e4bdcf8dc7e9494680a29099bbb990ddf"
+    },
+    {
+      "title": "춘천시민장학복지재단(봄내장학생)-자주 묻는 질문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144700/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:06.122167+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144700/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a6b803565cde5293f3b5e64a0df908afcf838137844ef664bdf4bc58ae4bb9e4"
+    },
+    {
+      "title": "춘천시민장학복지재단(봄내장학생)-선발공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144701/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:07.174437+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144701/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "edd69465c5e8e4d418952020c259b126817f1ca27b47af05e1b68f3f32624e18"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "110929",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110929/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwOTI5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                한국지역난방공사와 함께하는 교육봉사 연계형 장학사업 2025 '재능 Dream 희망 장학금' 안내",
+  "list_date": "2025.06.24",
+  "collected_at": "2026-11-23T06:33:24.557153+00:00",
+  "metadata": {
+    "published": "2025.06.24",
+    "modified": "2025.06.24"
+  },
+  "html_sha256": "40380f2b5c9e63d5393ec85e764e484b835577823227b94d62dff67461e54448",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                한국지역난방공사와 함께하는 교육봉사 연계형 장학사업 2025 '재능 Dream 희망 장학금' 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwOTI5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4e2cf9485e27f9224dcc4772f8b90b3cd13df7945c07170feecec5eeb0a4ae29"
+    },
+    {
+      "title": "굿네이버스-지원양식.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131411/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:25.557383+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131411/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "a8f16597315ecd5c152d131653094be7e0e4640e90a583d727a7930220ed384c"
+    },
+    {
+      "title": "굿네이버스-포스터 (1).png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/131412/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:33:26.661016+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/131412/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "10a6293a4b8557209e1daf3654a0d90879d3b975afc6c7c214c1449a03c2aac1"
+    }
+  ],
+  "complete": true
+}

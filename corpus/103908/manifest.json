@@ -1,0 +1,51 @@
+{
+  "case_id": "103908",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103908/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2025년 삼성드림클래스 대학생멘토 선발 안내",
+  "list_date": "2024.12.03",
+  "collected_at": "2026-11-23T06:47:33.881295+00:00",
+  "metadata": {
+    "published": "2024.12.03",
+    "modified": "2024.12.03"
+  },
+  "html_sha256": "3c5087e31ebc6b62ef00378b45b74766d7dc7f91a062691cab5b346b57e47511",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2025년 삼성드림클래스 대학생멘토 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3c19c66c0496d3c688a6c7fbec5e1063b0e0f475e7d685cad8cb22f277cfc1f7"
+    },
+    {
+      "title": "삼성드림클래스(대학생멘토)-[포스터] 2025년 삼성드림클래스 대학생멘토 선발 공고.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120955/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:34.881588+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120955/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "87aa2a16a9b03dbea49a08d9d5013c6d8318e3a6f5226009284dea8d18e37a2c"
+    },
+    {
+      "title": "삼성드림클래스(대학생멘토)-[공고문] 2025년 삼성드림클래스 대학생멘토 선발 공고.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120956/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:35.987453+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120956/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4252b850ab57bc23cceda7a2cef353d2a4ec400bea7632169031e024ef72abda"
+    }
+  ],
+  "complete": true
+}

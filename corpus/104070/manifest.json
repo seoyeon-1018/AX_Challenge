@@ -1,0 +1,27 @@
+{
+  "case_id": "104070",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104070/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0MDcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2024-2학기 국가장학금 2유형 장학생 선발기준",
+  "list_date": "2024.12.09",
+  "collected_at": "2026-11-23T06:47:08.840314+00:00",
+  "metadata": {
+    "published": "2024.12.09",
+    "modified": "2024.12.09"
+  },
+  "html_sha256": "1daa0c9defc303614d1c053e28cfcf56ba87e504280f036a1b4d41b8de6c526c",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2024-2학기 국가장학금 2유형 장학생 선발기준",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0MDcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "703b0399c4f3bc56915ab5b9dee2d008996d97baec1649cbbdb08e770d957d97"
+    }
+  ],
+  "complete": true
+}

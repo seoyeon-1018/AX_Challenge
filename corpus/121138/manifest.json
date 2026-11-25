@@ -1,0 +1,54 @@
+{
+  "case_id": "121138",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121138/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTM4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026 멕시코 정부초청 장학생 선발 안내",
+  "list_date": "2026.06.10",
+  "collected_at": "2026-11-23T06:14:38.902731+00:00",
+  "metadata": {
+    "published": "2026.06.10",
+    "modified": "2026.06.10"
+  },
+  "html_sha256": "d0405c8b692eedb8e4fb12fefeeb1d496429daa599045c83dcb1e342f61cb40d",
+  "discovered_links": [
+    "https://sigca.sre.gob.mx",
+    "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785?state=published"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026 멕시코 정부초청 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMTM4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1fbb6e7b02b798e942f509552e060477540de2c059b536eeac3c3bd87a7ae98c"
+    },
+    {
+      "title": "2026 멕시코 정부초청 장학생 모집요강(영문).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149072/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:39.903023+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149072/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "12608565ea3477b9193fd105ae64133d460df8496cba1a03eb711cbd2615c1ae"
+    },
+    {
+      "title": "[본문] 2026 멕시코 정부초청 장학생 선발 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149073/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:41.119760+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149073/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "8edaf7710c84dc550a1361a1d38282fbaa83fe53533654dba301e5f6337593e5"
+    }
+  ],
+  "complete": true
+}

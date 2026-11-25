@@ -1,0 +1,27 @@
+{
+  "case_id": "110680",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110680/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwNjgwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 저소득층(지역사랑) 장학금 지급 안내",
+  "list_date": "2025.06.13",
+  "collected_at": "2026-11-23T06:34:17.586686+00:00",
+  "metadata": {
+    "published": "2025.06.13",
+    "modified": "2025.06.20"
+  },
+  "html_sha256": "760953e1cdfd9c1120c7143e74292819e91dde5b8a7da34349e49395224c3212",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 저소득층(지역사랑) 장학금 지급 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwNjgwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e89973b88fd7f219b9b584acab91a273b6b56bc753734e53c26c9c7bb45354f7"
+    }
+  ],
+  "complete": true
+}

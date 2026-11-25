@@ -1,0 +1,53 @@
+{
+  "case_id": "125899",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125899/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODk5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2027년 아산사회복지재단 북한이탈청소년장학생 선발 안내",
+  "list_date": "2026.10.06",
+  "collected_at": "2026-11-23T06:07:08.695653+00:00",
+  "metadata": {
+    "published": "2026.10.06",
+    "modified": "2026.10.06"
+  },
+  "html_sha256": "f5315da963d0c5c787bdcb3a83604169dd1124ab8460c25f564de728ed4afe73",
+  "discovered_links": [
+    "https://welfare.asanfoundation.or.kr/welfare/main.do"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2027년 아산사회복지재단 북한이탈청소년장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODk5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d7d0ba5fcc283faab4be17a198aee5c2cd8b861c102c86f7c86cb9c774f2cbfc"
+    },
+    {
+      "title": "아산사회복지재단2027북한이탈청소년장학생-2027년북한이탈청소년장학생선발안내포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156401/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:09.695944+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156401/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "16b08288cd32bede056aa80757881d5ae1a2810ca034eb8e1dd02ae15077e98f"
+    },
+    {
+      "title": "아산사회복지재단2027북한이탈청소년장학생-2027년아산북한이탈청소년장학생선발안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156402/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:10.797750+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156402/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ffe6595ce6c5b4795b8e44a6dae40a9560e17751641dbf04f76867fa1471e609"
+    }
+  ],
+  "complete": true
+}

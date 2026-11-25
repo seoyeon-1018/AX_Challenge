@@ -1,0 +1,53 @@
+{
+  "case_id": "126358",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126358/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MzU4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026학년도 2학기 푸른등대 기부장학사업 신규장학생(2차) 선발 (홍보)",
+  "list_date": "2026.10.23",
+  "collected_at": "2026-11-23T06:06:20.735099+00:00",
+  "metadata": {
+    "published": "2026.10.23",
+    "modified": "2026.10.23"
+  },
+  "html_sha256": "055e584fb08f93e1390028bc4657ab9c0b56edfd6d1c91fc83e27ffdd6911359",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026학년도 2학기 푸른등대 기부장학사업 신규장학생(2차) 선발 (홍보)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MzU4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e9a4b0ec71d138314843e02cb5e7d9ee0fd56310c6b77ac1b326162aa4883dd2"
+    },
+    {
+      "title": "붙임1_2026년 2학기 푸른등대 기부장학금(2차) 신청 홍보 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157393/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:21.735393+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157393/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "105207af4df21fdb7c2e23241d14da419f217a6f10915cb58ffe529f97e6f821"
+    },
+    {
+      "title": "붙임2_2026년 2학기 푸른등대 기부장학금(2차) 사업계획서 및 업무처리기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157394/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:22.905909+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157394/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "032859f51daad026f72700bab9d1e9521a0a37e96325deda7f61f3d407c9d6ba"
+    }
+  ],
+  "complete": true
+}

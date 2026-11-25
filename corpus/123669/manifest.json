@@ -1,0 +1,29 @@
+{
+  "case_id": "123669",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123669/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzNjY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 외국인 장학금 추가 신청",
+  "list_date": "2026.08.20",
+  "collected_at": "2026-11-23T06:10:34.894499+00:00",
+  "metadata": {
+    "published": "2026.08.20",
+    "modified": "2026.08.20"
+  },
+  "html_sha256": "c5d42b768687f3abfd8e96d8972255e09d6733e245b7777ccb35f8cc49e220d9",
+  "discovered_links": [
+    "https://wind.gachon.ac.kr/ko/program/all/view/7052"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 외국인 장학금 추가 신청",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzNjY5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "7679ce3a927dc9f24c921f2b34cddf2050782d44e3bf1b9a4b9b8436c4ecaf2c"
+    }
+  ],
+  "complete": true
+}

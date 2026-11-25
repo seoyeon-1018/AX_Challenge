@@ -1,0 +1,844 @@
+{
+  "case_id": "tongyeong",
+  "config": "A",
+  "tag": "A",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "mode": "chunk",
+  "prompt_version": "v2.0-20261120",
+  "status": "awaiting_human_review",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "[공통] 2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+      "quote": "[공통] 2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "통영시",
+      "quote": "통영시",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "1인당 상한액 100만 원(선발결과에 따라 지원인원 및 지원금액은 조정될 수 있음)",
+      "quote": "1인당 상한액 100만 원(선발결과에 따라 지원인원 및 지원금액은 조정될 수 있음)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "가.「국민기초생활 보장법」에 따른 기초생활수급자 및 차상위 계층 대학생으로,\n나. 학업성적 평균 C학점 이상(2026년 1학기 성적 기준)을 취득하고,\n다. 관내 고등학교 졸업자로, 공고일 현재 주민등록상 6년 이상 통영시에 주소를 두고,\n통영시 관내 학교를 6년 이상 다닌 자",
+      "quote": "가.「국민기초생활 보장법」에 따른 기초생활수급자 및 차상위 계층 대학생으로,\n나. 학업성적 평균 C학점 이상(2026년 1학기 성적 기준)을 취득하고,\n다. 관내 고등학교 졸업자로, 공고일 현재 주민등록상 6년 이상 통영시에 주소를 두고,\n통영시 관내 학교를 6년 이상 다닌 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "제외대상 첨부참조",
+      "quote": "제외대상 첨부참조",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026. 11. 2.(월) ~ 11. 23.(월)",
+      "quote": "2026. 11. 2.(월) ~ 11. 23.(월)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "방문(업무시간(월~금, 09:00~18:00)중에만 신청 가능)또는 우편(등기우편을 원칙으로 하며, 신청 마감일 소인 분까지 인정) 접수",
+      "quote": "방문(업무시간(월~금, 09:00~18:00)중에만 신청 가능)또는 우편(등기우편을 원칙으로 하며, 신청 마감일 소인 분까지 인정) 접수",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "기타 세부내용은 첨부 참조",
+      "quote": "기타 세부내용은 첨부 참조",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000001",
+      "model_source_id": "R0001",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "scholarship_name",
+      "raw": "2026년도 통영시 저소득 대학생 장학금",
+      "quote": "2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "통영시",
+      "quote": "통영시 공고 제2026-2020호",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026년 1학기",
+      "quote": "2026년 1학기 성적 기준",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "통영시 관내 학교",
+      "quote": "통영시 관내 학교를 6년 이상 다닌 자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "국민기초생활 보장법에 따른 기초생활수급자 및 차상위 계층 대학생, 학업성적 평균 C학점 이상(2026년 1학기 성적 기준), 관내 고등학교 졸업자, 공고일 현재 주민등록상 6년 이상 통영시에 주소를 두고",
+      "quote": "가.「국민기초생활 보장법」에 따른 기초생활수급자 및 차상위 계층 대학생으로, 나. 학업성적 평균 C학점 이상(2026년 1학기 성적 기준)을 취득하고, 다. 관내 고등학교 졸업자로, 공고일 현재 주민등록상 6년 이상 통영시에 주소를 두고, 통영시 관내 학교를 6년 이상 다닌 자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "통영시 저소득 대학생 장학금 4회 이상 수혜자, 2026년도 통영시 성적우수 장학금, 지역대학생 장학금, 인재육성장학금 수혜자, 등록금이 아닌 생활비 성격의 장학금 수혜자, 대학원생, 휴학생",
+      "quote": "- 통영시 저소득 대학생 장학금 4회 이상 수혜자\n- 2026년도 통영시 성적우수 장학금, 지역대학생 장학금, 인재육성장학금 수혜자\n- 등록금이 아닌 생활비 성격의 장학금 수혜자 \n- 대학원생, 휴학생",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "1인당 상한액 100만 원",
+      "quote": "지원금액: 1인당 상한액 100만 원",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026. 11. 2.(월)~11. 23.(월)",
+      "quote": "신청기간: 2026. 11. 2.(월)~11. 23.(월)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "방문 또는 우편 신청",
+      "quote": "신청방법: 방문 또는 우편 신청",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금 지급신청서 (개인정보수집‧이용동의서 포함)",
+      "quote": "제 출 서 류\n① 장학금 지급신청서\n   (개인정보수집‧이용동의서 포함)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "2026. 11. 23.(월)",
+      "quote": "신청 마감일 소인 분까지 인정",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "통영시 평생교육과 평생학습팀",
+      "quote": "방문 및 우편물 제출처: 통영시 평생교육과 평생학습팀",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "방문: 업무시간(월~금, 09:00~18:00)중에만 신청 가능",
+      "quote": "1)방 문: 업무시간(월~금, 09:00~18:00)중에만 신청 가능",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "우편: 등기우편을 원칙으로 하며, 신청 마감일 소인 분까지 인정",
+      "quote": "2)우 편: 등기우편을 원칙으로 하며, 신청 마감일 소인 분까지 인정",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "제출처: 통영시 평생교육과 평생학습팀 [경남 통영시 무전3길 29(무전동), 평생교육과(통영시립도서관 4층) 우편번호 53035]",
+      "quote": "제출처: 통영시 평생교육과 평생학습팀\n             [경남 통영시 무전3길 29(무전동), 평생교육과(통영시립도서관 4층) 우편번호 53035]",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000002",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "scholarship_name",
+      "raw": "2026년도 통영시 저소득 대학생 장학금",
+      "quote": "2026년도 통영시 저소득 대학생 장학금",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "통영시 평생교육과 평생학습팀",
+      "quote": "통영시 평생교육과 평생학습팀",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026년 1학기",
+      "quote": "2026년 1학기",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "경남 통영시",
+      "quote": "경남 통영시",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "② 기초생활수급자 또는 차상위계층 증명서, ④ 성적증명서(2026년 1학기 성적, 평균 C학점 이상), ⑤ 생활기록부(통영시 관내학교 6년 이상 재학 사실 확인용), ⑥ 주민등록초본(전체 주소이력 표시), ⑦ 통장사본",
+      "quote": "② 기초생활수급자 또는 차상위계층 증명서, ④ 성적증명서(2026년 1학기 성적(평균 C학점 이상)), ⑤ 생활기록부(통영시 관내학교 6년 이상 재학 사실 확인용(초·중·고 생활기록부 중, 통영시 관내학교를 6년 이상 다닌 사실만 확인 가능하면 됨)), ⑥ 주민등록초본(전체 주소이력 표시), ⑦ 통장사본",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "application_method",
+      "raw": "통영시 평생교육과 평생학습팀(경남 통영시 무전3길 29(무전동), 평생교육과(통영시립도서관 4층) 우편번호 53035)에 서류 제출",
+      "quote": "통영시 평생교육과 평생학습팀(경남 통영시 무전3길 29(무전동), 평생교육과(통영시립도서관 4층) 우편번호 53035)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "required_documents",
+      "raw": "① 장학금 지급신청서(개인정보수집‧이용동의서 포함), ② 기초생활수급자 또는 차상위계층 증명서, ③ 재학증명서, ④ 성적증명서, ⑤ 생활기록부, ⑥ 주민등록초본, ⑦ 통장사본",
+      "quote": "① 장학금 지급신청서\n   (개인정보수집‧이용동의서 포함)\n② 기초생활수급자 또는 차상위계층 증명서\n③ 재학증명서\n④ 성적증명서\n⑤ 생활기록부\n⑥ 주민등록초본\n⑦ 통장사본",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "※ 모든 서류는 공고일 이후 발급분 제출",
+      "quote": "※ 모든 서류는 공고일 이후 발급분 제출",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "지급시기: 2026년 12월 일괄 지급, 지급방법: 제출한 학생 본인 또는 보호자의 통장 계좌로 입금",
+      "quote": "가. 지급시기: 2026년 12월 일괄 지급\n    나. 지급방법: 제출한 학생 본인 또는 보호자의 통장 계좌로 입금",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "공고일 이후",
+      "quote": "공고일 이후",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "공고일 이후",
+      "quote": "공고일 이후",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선정자는 개별통보 예정",
+      "quote": "선정자는 개별통보 예정",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "통영시 평생교육과 평생학습팀(☎650-2622)",
+      "quote": "통영시 평생교육과 평생학습팀(☎650-2622)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "본인 확인을 위한 정보를 부정확하게 작성하거나 제출서류를 잘못 제출하여 발생하는 불이익에 대한 모든 책임은 본인에게 있음, 제출된 일체의 서류(증빙 자료 포함)는 반환하지 않음",
+      "quote": "가. 본인 확인을 위한 정보를 부정확하게 작성하거나 제출서류를 잘못 제출하여 발생하는 불이익에 대한 모든 책임은 본인에게 있음\n    나. 제출된 일체의 서류(증빙 자료 포함)는 반환하지 않음",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000003",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "scholarship_name",
+      "raw": "통영시 저소득 대학생 장학금",
+      "quote": "통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "통영시",
+      "quote": "통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026년",
+      "quote": "2026년",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통] 2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed_other_source"
+    },
+    {
+      "field": "eligibility",
+      "raw": "저소득층",
+      "quote": "통영시 저소득 대학생 장학금 지원 대상자 선정 및 지급",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "고등교육기관 졸업 시까지",
+      "quote": "고유식별정보의 보유 및 이용기간\n | 동의일로부터 고등교육기관 졸업 시까지",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "성명, 생년월일, 주소, 휴대전화번호",
+      "quote": "수집하는 고유식별정보 항목 \n | 성명, 생년월일, 주소, 휴대전화번호",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "개인정보보호법 제24조",
+      "quote": "관련근거\n | 개인정보보호법 제24조",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "동의일로부터 고등교육기관 졸업 시까지",
+      "quote": "고유식별정보의 보유 및 이용기간\n | 동의일로부터 고등교육기관 졸업 시까지",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "졸업 이후에도 민원처리, 법령상 의무이행을 위하여 보유·이용할 수 있음",
+      "quote": "졸업 이후에도 민원처리, 법령상 의무이행을 위하여 보유·이용할 수 있음",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "동의를 거부할 경우 원활한 장학금 심사를 할 수 없어 장학금지원 신청‧선정‧지급에 제한을 받을 수 있습니다.",
+      "quote": "※ 위의 개인정보 수집·이용에 대한 동의를 거부할 권리가 있습니다.\n     그러나 동의를 거부할 경우 원활한 장학금을 심사를 할 수 없어 장학금지원 신청‧선정‧지급에 제한을 받을 수 있습니다.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "동의를 거부할 경우 원활한 장학금 심사를 할 수 없어 장학금지원 신청‧선정‧지급에 제한을 받을 수 있습니다.",
+      "quote": "※ 위의 고유식별정보 처리에 대한 동의를 거부할 권리가 있습니다.\n     그러나 동의를 거부할 경우 원활한 장학금 심사를 할 수 없어 장학금지원 신청‧선정‧지급에 제한을 받을 수 있습니다.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "개인정보 제공자가 동의한 내용외의 다른 목적으로 활용하지 않으며, 제공된 개인정보의 이용을 거부하고자 할 때에는 개인정보 관리책임자를 통해 열람, 정정, 삭제를 요구할 수 있습니다.",
+      "quote": "통영시장 귀하 \n  ※ 개인정보 제공자가 동의한 내용외의 다른 목적으로 활용하지 않으며, 제공된 개인정보의 이용을 거부하고자 할 때에는 개인정보 관리책임자를 통해 열람, 정정, 삭제를 요구할 수 있습니다.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "서명 또는 인",
+      "quote": "본인(신청자)  성명                     (서명 또는 인)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026년 11월 일",
+      "quote": "2026년     11월      일",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "통영시장 귀하",
+      "quote": "통영시장 귀하",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "동의",
+      "quote": "☞ 위와 같이 개인정보를 수집·이용하는데 동의하십니까?        동의",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "미동의",
+      "quote": "☞ 위와 같이 개인정보를 수집·이용하는데 동의하십니까?        동의\n | \n | \n | 미동의",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "동의",
+      "quote": "☞ 위와 같이 고유식별정보를 처리하는데 동의하십니까?        동의",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "미동의",
+      "quote": "☞ 위와 같이 고유식별정보를 처리하는데 동의하십니까?        동의\n | \n | \n | 미동의",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "U000005",
+      "model_source_id": "R0002",
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [],
+  "relation_check": {
+    "groups": 0,
+    "facts_in_groups": 0,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [],
+  "dropped": [
+    {
+      "reason": "filler",
+      "fact": {
+        "field": "recommendation",
+        "raw": "없음",
+        "quote": "없음",
+        "source_id": "R0002",
+        "scope": "전체",
+        "group": "",
+        "group_logic": "single",
+        "request_id": "U000003",
+        "model_source_id": "R0002"
+      }
+    },
+    {
+      "reason": "filler",
+      "fact": {
+        "field": "prerequisite",
+        "raw": "없음",
+        "quote": "없음",
+        "source_id": "R0002",
+        "scope": "전체",
+        "group": "",
+        "group_logic": "single",
+        "request_id": "U000003",
+        "model_source_id": "R0002"
+      }
+    }
+  ],
+  "failures": [
+    {
+      "request_id": "U000004",
+      "error": "ValueError: incomplete: length"
+    }
+  ],
+  "requests": [
+    {
+      "request_id": "U000001",
+      "attempt": 1,
+      "seconds": 6.49,
+      "stop_reason": "stop",
+      "usage": {
+        "input_tokens": 2311,
+        "output_tokens": 992
+      },
+      "cost_usd": 0.0
+    },
+    {
+      "request_id": "U000002",
+      "attempt": 1,
+      "seconds": 11.01,
+      "stop_reason": "stop",
+      "usage": {
+        "input_tokens": 2623,
+        "output_tokens": 1681
+      },
+      "cost_usd": 0.0
+    },
+    {
+      "request_id": "U000003",
+      "attempt": 1,
+      "seconds": 11.47,
+      "stop_reason": "stop",
+      "usage": {
+        "input_tokens": 2604,
+        "output_tokens": 1749
+      },
+      "cost_usd": 0.0
+    },
+    {
+      "request_id": "U000004",
+      "attempt": 1,
+      "seconds": 15.71,
+      "stop_reason": "length",
+      "usage": {
+        "input_tokens": 2565,
+        "output_tokens": 2400
+      },
+      "cost_usd": 0.0,
+      "error": "ValueError: incomplete: length"
+    },
+    {
+      "request_id": "U000004",
+      "attempt": 2,
+      "seconds": 31.88,
+      "stop_reason": "length",
+      "usage": {
+        "input_tokens": 2565,
+        "output_tokens": 4800
+      },
+      "cost_usd": 0.0,
+      "error": "ValueError: incomplete: length"
+    },
+    {
+      "request_id": "U000005",
+      "attempt": 1,
+      "seconds": 11.91,
+      "stop_reason": "stop",
+      "usage": {
+        "input_tokens": 2408,
+        "output_tokens": 1806
+      },
+      "cost_usd": 0.0
+    }
+  ],
+  "totals": {
+    "requests": 5,
+    "failed_requests": 1,
+    "notice_failed": true,
+    "seconds": 88.5,
+    "input_tokens": 15076,
+    "output_tokens": 13428,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0,
+    "retries": 1,
+    "facts": 57,
+    "dropped": 2
+  },
+  "finished_at": "2026-11-20T11:04:33.901901+00:00"
+}

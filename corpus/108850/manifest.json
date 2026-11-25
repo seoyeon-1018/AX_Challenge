@@ -1,0 +1,53 @@
+{
+  "case_id": "108850",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108850/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4ODUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 우양재단 장학생 모집 안내",
+  "list_date": "2025.04.18",
+  "collected_at": "2026-11-23T06:36:21.216178+00:00",
+  "metadata": {
+    "published": "2025.04.18",
+    "modified": "2025.04.18"
+  },
+  "html_sha256": "c1f73a6c5c418e47905b98cc68eb491c4840f18e40956b2416481814559b070c",
+  "discovered_links": [
+    "https://www.wooyang.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 우양재단 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4ODUwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f2d68698a9c878f6feb5de7ea9bba26e14abd42a872ec21aa50b3832cd5ff2ab"
+    },
+    {
+      "title": "우양재단(청년밥상장학금) -장학생 모집 관련 공문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127935/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:22.216487+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127935/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "1b499cd3890ef1dffabcecd5e718ad716fc637fdea3ee5b0d37b082164166799"
+    },
+    {
+      "title": "우양재단(청년밥상장학금)-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127936/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:23.329772+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127936/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "586a74b50562f42b9633c8acdc0c7796d66e1cff9d922418350cffb6161ee427"
+    }
+  ],
+  "complete": true
+}

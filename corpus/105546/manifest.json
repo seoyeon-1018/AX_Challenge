@@ -1,0 +1,29 @@
+{
+  "case_id": "105546",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105546/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NTQ2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 상반기 제주도민 학자금 대출이자 지원사업 홍보",
+  "list_date": "2025.01.14",
+  "collected_at": "2026-11-23T06:45:43.267777+00:00",
+  "metadata": {
+    "published": "2025.01.14",
+    "modified": "2025.01.14"
+  },
+  "html_sha256": "5b4fd17139a233719ed62d0c28366b3459708abd37963e300c39805edfda0f13",
+  "discovered_links": [
+    "https://www.gov.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 상반기 제주도민 학자금 대출이자 지원사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NTQ2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4604b70cc2673bc2c1242d2232e3c71275e49e5d1ddaa28b6213e6a644278821"
+    }
+  ],
+  "complete": true
+}

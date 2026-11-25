@@ -1,0 +1,35 @@
+{
+  "id": "msg_011ChNuMrpQNGEiH2U84gPL1",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "{\"facts\":[{\"field\":\"scholarship_name\",\"raw\":\"2027 독일 정부초청(DAAD) 섬머코스 장학생\",\"quote\":\"2027 독일 정부초청(DAAD) 섬머코스 장학생 선발 안내\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"organization\",\"raw\":\"주한독일고등교육진흥원(DAAD)\",\"quote\":\"주한독일고등교육진흥원(☎ 02-324-0655, info@daad-korea.org)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"target_term\",\"raw\":\"2027년 6월 - 9월 사이 수혜\",\"quote\":\"일반적으로 4주(2027년 6월 - 9월 사이)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"학부 및 대학원생 대상\",\"quote\":\"학부 및 대학원생을 대상으로 하는 2027 독일 정부초청(DAAD) 섬머코스 장학생 선발\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"eligibility\",\"raw\":\"B1 이상의 독일어 실력 보유\",\"quote\":\"B1 이상의 독일어 실력을 보유한 학사 및 석사과정 학생\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"eligibility\",\"raw\":\"전공 불문\",\"quote\":\"전공 불문, 장학금 수혜 시점에 학사 2학년 이상을 마쳐야 하며 대학에 등록되어 있어야 함\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"eligibility\",\"raw\":\"장학금 수혜 시점에 학사 2학년 이상을 마쳐야 함\",\"quote\":\"장학금 수혜 시점에 학사 2학년 이상을 마쳐야 하며\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"eligibility\",\"raw\":\"수혜 시점에 대학 등록되어 있어야 함\",\"quote\":\"대학에 등록되어 있어야 함\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"g1\"},{\"field\":\"application_period\",\"raw\":\"지원마감 2026년 10월 30일(연 1회)\",\"quote\":\"지원마감 : 2026년 10월 30일(연 1회)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_method\",\"raw\":\"온라인 지원\",\"quote\":\"지원방법 : 온라인 지원\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"어학 강좌 수강료, 숙소, 일회성 용돈(475 유로), 여행경비(1,735 유로), 건강보험, 상해보험 및 개인배상책임보험 지원 등\",\"quote\":\"어학 강좌 수강료, 숙소, 일회성 용돈(475 유로), 여행경비(1,735 유로), 건강보험, 상해보험 및 개인배상책임보험 지원 등\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"other\",\"raw\":\"수혜기간 일반적으로 4주\",\"quote\":\"수혜기간 : 일반적으로 4주(2027년 6월 - 9월 사이)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"contact\",\"raw\":\"주한독일고등교육진흥원 02-324-0655, info@daad-korea.org, www.daad-korea.org\",\"quote\":\"문의처 : 주한독일고등교육진흥원(☎ 02-324-0655, info@daad-korea.org)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"학사 및 석사과정 학생\",\"quote\":\"지원자격: 학사 및 석사과정 학생 (전공 불문, 장학금 수혜 시점에 학사 2 학년 이상을 마쳐야 하며 대학에 등록되어 있어야 함)\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"g2\"},{\"field\":\"eligibility\",\"raw\":\"B1 이상의 독일어 성적\",\"quote\":\"B1 이상의 독일어 성적\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"g2\"},{\"field\":\"application_period\",\"raw\":\"지원마감 2026년 10월 30일 (연 1회)\",\"quote\":\"지원마감: 2026 년 10 월 30 일 (연 1 회)\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_method\",\"raw\":\"지원방법 온라인\",\"quote\":\"지원방법: 온라인\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"어학 강좌 수강료, 숙소, 일회성 용돈(475 유로), 여행경비(1,735 유로), 건강보험, 상해보험 및 개인배상책임보험 지원 등\",\"quote\":\"장학금 내역: 어학 강좌 수강료, 숙소, 일회성 용돈 (475 유로), 여행경비 (1,735 유로), 건강보험, 상해보험 및 개인배상책임보험 지원 등\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"contact\",\"raw\":\"Home www.daad-korea.org, 이메일 info@daad-korea.org, 전화 02-324-0655\",\"quote\":\"Home: http://www.daad-korea.org\",\"source_id\":\"R0002\",\"scope\":\"전체\",\"group\":\"\"}],\"groups\":[{\"id\":\"g1\",\"logic\":\"all\",\"scope\":\"전체\",\"parent\":\"\"},{\"id\":\"g2\",\"logic\":\"all\",\"scope\":\"전체\",\"parent\":\"\"}],\"issues\":[\"본문과 첨부 PDF의 자격 문구가 표현만 다르고 같은 내용이므로 g1과 g2로 나누어 기록함. 첨부 PDF의 B1 독일어 조건은 '성적'으로 표기되어 있어 본문의 '실력 보유'와 표현이 다름.\",\"공고문 원문(독일어/영어)과 세부 사항은 홈페이지(www.daad-korea.org)에서 확인해야 함.\",\"첨부 PDF의 '학사 2 학년' 표기는 본문의 '학사 2학년'과 같은 의미로 판단함.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 6655,
+    "output_tokens": 2166,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": null,
+    "service_tier": "batch",
+    "speed": "standard"
+  }
+}

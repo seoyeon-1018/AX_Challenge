@@ -1,0 +1,63 @@
+{
+  "case_id": "118779",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118779/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4Nzc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026학년도 푸른등대 삼성기부장학금 신규장학생 선발 안내",
+  "list_date": "2026.03.26",
+  "collected_at": "2026-11-23T06:19:00.241230+00:00",
+  "metadata": {
+    "published": "2026.03.26",
+    "modified": "2026.03.26"
+  },
+  "html_sha256": "e131eaf5f46db7b70e489544f345bb4b123d27f18da540d304f1495a86d638ea",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026학년도 푸른등대 삼성기부장학금 신규장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4Nzc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c2a9d892aabcaccb1d7dd05eaf1a2035add02eae7a123100072f66345476928f"
+    },
+    {
+      "title": "2026년 푸른등대 삼성기부장학금 선발 요약표.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144747/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:01.241483+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144747/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "659f87514283ce124d6cbd8048c6a81b2aefb42e61cdf2e4a414bd51da01f37c"
+    },
+    {
+      "title": "사업계획 및 업무처리기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144748/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:02.302454+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144748/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "29482489476d8cd45150b60feeacc6f4076f1ca5f2f91daebd776a1cee3b129e"
+    },
+    {
+      "title": "우대 가점 서류 안내 및 추천서(대학생) 양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144749/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:03.746231+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144749/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1ec40e585be7ffec65760158141b81f47db8e540a3e8ee900af6c1f77e20897d"
+    }
+  ],
+  "complete": true
+}

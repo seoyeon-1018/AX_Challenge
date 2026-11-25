@@ -1,0 +1,41 @@
+{
+  "case_id": "122057",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122057/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMDU3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2027-2028 독일정부초청장학생(DAAD) 선발 안내",
+  "list_date": "2026.07.09",
+  "collected_at": "2026-11-23T06:13:06.355631+00:00",
+  "metadata": {
+    "published": "2026.07.09",
+    "modified": "2026.07.09"
+  },
+  "html_sha256": "d84fafeb6f84cb6af807624e4faae21e2e838c439e7a6dc31cd6371bb4c48cdc",
+  "discovered_links": [
+    "https://www.daad-korea.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2027-2028 독일정부초청장학생(DAAD) 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMDU3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ef28f0ea89c56f1c68b100f3c3b11298f60e29be39423c3db9b057206688e674"
+    },
+    {
+      "title": "2027-28 DAAD 장학생 선발 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150734/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:07.355944+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150734/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "49296d9828343ddef82b1e0a70eeb442957abf2e9c11ae42474b8c8a7f476273"
+    }
+  ],
+  "complete": true
+}

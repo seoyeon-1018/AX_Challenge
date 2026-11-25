@@ -1,0 +1,651 @@
+{
+ "case": "125417",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-07"
+   ],
+   "subject": "해당없음",
+   "basis": "제출처 원문 미확인",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "공고일 현재 주민등록 주소지 1년 이상",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 현재 주민등록 주소지 1년 이상(시민의 자녀인 경우)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "중·고등학교 및 대학(교) 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "이번 2026-2학기 등록금 자부담금이 없나요(전액 면제자)?"
+  },
+  {
+   "fact_index": 8,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "직전학기(2026년 상반기) 본 재단 장학생이었나요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "해당없음",
+   "basis": "정규학기 초과등록",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "26년 2학기 납부금(등록금)을 전액 면제받았나요?"
+  },
+  {
+   "fact_index": 10,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "학점은행제·시간제 등 성적 비교 산출 곤란",
+   "alt_set": "",
+   "question": "학점은행제 또는 시간제 등이라 성적 비교 산출이 곤란한가요?"
+  },
+  {
+   "fact_index": 42,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "1.04"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 등급(낮을수록 우수), 고교학점제, 성적우수장학금",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 42,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "2.81"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 등급, 고교학점제, 성적우수 외 장학금(저소득·특기 제외)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 43,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "한부모"
+   ],
+   "subject": "본인",
+   "basis": "본인 또는 자녀(손)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 44,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "관내 1년 이상, 신청대상 고·대",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 46,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "보호자",
+   "basis": "공고일 현재 이·통·반장으로 2년 이상 재직",
+   "alt_set": "",
+   "question": "보호자가 공고일 현재 이·통·반장으로 2년 이상 재직 중인가요?"
+  },
+  {
+   "fact_index": 47,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "5.0"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 등급 기준, 예체능 제외",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 47,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "대학, 직전학기 이수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 47,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "대학, 평균 B(3.0) 이상, 만점 미기재",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 49,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "시정유공 포상 후 1년 미경과",
+   "alt_set": "a1",
+   "question": "시정유공자로 시장 또는 강원도지사, 중앙부처 장의 포상을 받은 후 1년이 지나지 않았나요?"
+  },
+  {
+   "fact_index": 49,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "시정유공 포상 후 1년 미경과",
+   "alt_set": "a1",
+   "question": "자녀가 시정유공자로 시장 또는 강원도지사, 중앙부처 장의 포상을 받은 후 1년이 지나지 않았나요?"
+  },
+  {
+   "fact_index": 50,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "시·도청 또는 중앙부처 내부직원으로서 시정유공 포상을 받았나요?"
+  },
+  {
+   "fact_index": 52,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "혈동2리",
+    "팔미3리",
+    "증2리"
+   ],
+   "subject": "본인",
+   "basis": "환경공원 주변 거주",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 52,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "혈동2리",
+    "팔미3리",
+    "증2리"
+   ],
+   "subject": "가족",
+   "basis": "환경공원 주변 거주(자녀)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 54,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "4.0"
+   ],
+   "subject": "해당없음",
+   "basis": "대학, 12학점 이상 이수, 평균 A 이상",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 54,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "2.0"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 등급, 전 과목(예체능 제외)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 56,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "1",
+    "2"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 56,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "1.04"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 등급, 전 과목(예체능·교양 제외)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 57,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "3"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 57,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "2.00"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 등급, 전 과목(예체능·교양 제외)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 58,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "4.0"
+   ],
+   "subject": "해당없음",
+   "basis": "대학, 4.5 만점, 12학점 이상 이수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 59,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.7"
+   ],
+   "subject": "해당없음",
+   "basis": "대학, 4.3 만점, 12학점 이상 이수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 60,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "2.81"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 1·2학년 등급, 그 외 장학금(저소득·특기 제외), 전 과목(예체능·교양 제외)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 61,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": "<=",
+   "values": [
+    "5.00"
+   ],
+   "subject": "해당없음",
+   "basis": "고등학교 3학년 등급, 그 외 장학금, 전 과목(예체능·교양 제외)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 62,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "대학, 4.5 만점, 12학점 이상 이수, 그 외 장학금",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 63,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.7"
+   ],
+   "subject": "해당없음",
+   "basis": "대학, 4.3 만점, 12학점 이상 이수, 그 외 장학금",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 64,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "공고일로부터 1년 이내 입상",
+   "alt_set": "a1",
+   "question": "공고일로부터 1년 이내에 광역시·도 단위 대회 1위 또는 국제·전국대회 3위 이상에 입상했나요?"
+  },
+  {
+   "fact_index": 69,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "공고일 현재 3개월(90일) 이상~1년(365일) 미만, 주소이전",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 70,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "관내 3개월 이상 1년 미만, 신청대상 대학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 71,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "주소이전 장학금, 직전학기 이수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 71,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "주소이전 장학금, 평균 B(3.0) 이상, 만점 미기재",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 73,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "원격대학 장학금, 관내 1년 이상, 신청대상 대학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 74,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "원격대학 장학금, 직전학기 이수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 74,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "원격대학 장학금, 평균 B(3.0) 이상, 만점 미기재",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 75,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "관내 고등학교 재학생, 학교장 추천",
+   "alt_set": "",
+   "question": "전(前)학기 또는 전년도에 비해 성적이 향상되어 학교장이 추천했나요?"
+  },
+  {
+   "fact_index": 77,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 주민등록 주소지 3년 이상",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 77,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "관내 고등학교 졸업생(예정자)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 78,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "관내 3년 이상, 신청대상 고·대",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 79,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 주민등록 주소지 1년 이상",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 79,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "춘천시"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 기준 주민등록 주소지 1년 이상(시민의 자녀인 경우)",
+   "alt_set": "a1",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4: 접수 시작일 2026-09-28은 마감 조건이 아니므로 제외, 마감일만 조건화함. 제출처는 원문에 없어 basis를 미확인으로 둠.",
+  "fact 6: 주소이전 장학생·세인트존스대학교 장학생은 공통기준 예외라는 적용 범위 설명이므로 조건으로 만들지 않음.",
+  "fact 7과 fact 9의 전액 면제 제외는 같은 내용이 중복 표기되어 두 번 반영함.",
+  "fact 8: 저소득유형 예외는 해당 장학금 유형 범위 설명이라 조건에 넣지 않음.",
+  "fact 36: 직전학기 성적 기준이라는 기준 설명만 있고 구체 값이 없어 조건화하지 않음.",
+  "fact 37: 편입생의 전적대 성적 기준 판단 방법 설명이라 조건화하지 않음.",
+  "fact 38: 군 복무 등으로 1년 전 학점 인정 여부 안내라 조건화하지 않음.",
+  "fact 39·40: 신입생의 중학교·수능·고교 내신 환산 기준으로 성적 척도가 달라 평점 조건으로 바꿀 수 없어 제외함.",
+  "fact 47: 고등학교 등급 기준과 대학 이수학점·평점 기준이 '또는' 구조인데 attr 간 OR을 표현할 수 없어 세 조건으로 나누었으므로 고·대 구분 확인이 필요함.",
+  "fact 51·53: 평가비율(성적 40%, 생활수준 50%, 봉사 10%)은 선발 배점이므로 조건이 아니라 notes에 둠.",
+  "fact 56·57: 고등학교 범위 하한(1.00)은 등급의 최소값이라 상한만 조건화함.",
+  "fact 58·59·62·63: 4.5·4.3 만점 상한(4.5, 4.3)은 최대 점수라 하한만 조건화함.",
+  "fact 65·66·67: 신청대상 학제 및 특기 중학생 실적·단체전 추천은 학제 조건으로 바꾸기 어렵거나 선발 방식 안내라 제외함.",
+  "fact 70: fact 69와 같은 거주 기준의 중복 표기라 주소이전 조건은 fact 69 기준으로 충분함(중복 반영됨).",
+  "fact 72: 원격대학 재학생 자격은 대학 유형 구분이 학생 정보 attr에 없어 조건화하지 않음.",
+  "fact 76: 성적향상 여부 세부 판단은 학교 자체 기준이라 조건화하지 않음.",
+  "fact 80: 최소 봉사시간은 봉사 실적 attr이 없어 조건화하지 않음."
+ ]
+}

@@ -1,0 +1,471 @@
+{
+  "case_id": "125845",
+  "config": "F",
+  "tag": "F-medium-demo",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01JA1oQooHNmjmPJcsh5cqkT",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "(재)효림장학재단 장학생 추가 선발",
+      "quote": "(재)효림장학재단 장학생 추가 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "(재)효림장학재단",
+      "quote": "(재)효림장학재단의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026-2학기",
+      "quote": "2026-2학기 장학생 추가 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통] (긴급-생활비)2026-2학기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "한국장학재단 소득분위 6분위 이내 승인자 (2026-2학기 기준)",
+      "quote": "한국장학재단 소득분위 6분위 이내 승인자 (2026-2학기 기준)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "본교 전체 평균평점이 3.8이상인 자",
+      "quote": "본교 전체 평균평점이 3.8이상인 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026-2학기 재학생으로서 아래 소속전공분야에 해당하는 자",
+      "quote": "2026-2학기 재학생으로서 아래 소속전공분야에 해당하는 자",
+      "source_id": "R0001",
+      "scope": "소속전공",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "화공생명공학전공, 바이오나노학과, 식품생명공학과, 생명과학과, 화학화, 약학과, 바이오로직스학과",
+      "quote": "*화공생명공학전공, 바이오나노학과, 식품생명공학과, 생명과학과, 화학화, 약학과, 바이오로직스학과",
+      "source_id": "R0001",
+      "scope": "소속전공",
+      "group": "g_major",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "언행이 타의 모범이 되는 학생",
+      "quote": "언행이 타의 모범이 되는 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026-2학기 복학생의 경우 직전학기 소득분위, 성적증명 가능",
+      "quote": "2026-2학기 복학생의 경우 직전학기 소득분위, 성적증명 가능",
+      "source_id": "R0001",
+      "scope": "복학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "자랑스러운 가천인상 수상자, 가천인재상 가산점 부여(증빙서류 제출자에 한함)",
+      "quote": "자랑스러운 가천인상 수상자, 가천인재상 가산점 부여(증빙서류 제출자에 한함)",
+      "source_id": "R0001",
+      "scope": "가천인상 수상자, 가천인재상 대상자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "공고일 기준, 2026-2학기 본교 및 한국장학재단을 제외한 타 재단/기관 장학금 수혜자 제외",
+      "quote": "공고일 기준, 2026-2학기 본교 및 한국장학재단을 제외한 타 재단/기관 장학금 수혜자 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "(생활비-학비보조) 100만원",
+      "quote": "장학금액 : (생활비-학비보조) 100만원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "(학과장 또는 학부장)장학생 추천서 1부",
+      "quote": "(학과장 또는 학부장)장학생 추천서",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "개인정보수집 및 활용 동의서 1부",
+      "quote": "개인정보수집 및 활용 동의서 각 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "전학년 성적증명서(2026-1학기 포함) 1부",
+      "quote": "전학년 성적증명서(2026-1학기 포함)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "학적부 1부",
+      "quote": "학적부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "주민등록등본 1부",
+      "quote": "주민등록등본 각 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "2026-2학기 한국장학재단 학자금지원구간통지서",
+      "quote": "2026-2학기 한국장학재단 학자금지원구간통지서",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "사진 1매",
+      "quote": "사진 1매(사진파일포함→제출처 bumsan2@gachon.ac.kr)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "기타 증빙서류",
+      "quote": "기타 증빙서류",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출서류 미제출 미비자(사진포함) 심사제외",
+      "quote": "아래서류 미제출 미비자(사진포함) 심사제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "원본서류 제출 원칙",
+      "quote": "원본서류 제출 원칙",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026.10.6(화).12시까지",
+      "quote": "5. 신청 기한 및 방법 : 2026.10.6(화).12시까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "장학복지팀 또는 학생복지팀에 직접 제출, 메일제출 불가",
+      "quote": "장학복지팀 또는 학생복지팀에 직접 제출(메일제출 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "사진파일 제출 메일 제목은 효림장학재단/학과/성명으로 명기",
+      "quote": "→ 사진파일 제출 메일제목 : 효림장학재단/학과/성명으로 명기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "2명(기 신청자를 제외한 별도 선발)",
+      "quote": "4. 선발인원 : 2명(기 신청자를 제외한 별도 선발)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "성적60%(전체학기 백분율*0.6)+소득분위40%(분위별 1점차)+가산점 3점",
+      "quote": "선발기준 : 성적60%(전체학기 백분율*0.6)+소득분위40%(분위별 1점차)+가산점 3점",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_major",
+      "logic": "any",
+      "scope": "소속전공",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 12,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "신청자격 1)~4)가 모두 충족되어야 하는지 원문에 명시되어 있지 않아 all로 묶었다. 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "신청 기한 2026.10.6(화) 12시가 학교 제출처 기한인지 재단 기준인지 원문만으로 구분되지 않는다. 외부 공지 페이지 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "직접 제출 및 메일제출 불가 안내와 사진파일 메일 제출 안내가 서로 충돌한다. 외부 공지 페이지 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "전공 목록의 화화 표기(화학화)가 원문 그대로이며 화학과 표기 여부를 확인해야 한다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "복학생 안내의 가능 문구가 소득분위와 성적증명 중 무엇을 허용하는지 의미가 불명확하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "선발기준의 전체학기 백분율*0.6 산식의 세부 계산 방법은 원문에 자세히 나와 있지 않다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "추천서와 개인정보수집 동의서는 첨부 양식(R0002, R0003)을 함께 확인해야 한다."
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 5663,
+        "output_tokens": 10672,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.002951
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 5663,
+    "output_tokens": 10672,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.003,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 28,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:07:47.719392+00:00"
+}

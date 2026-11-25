@@ -1,0 +1,90 @@
+{
+ "case": "126060",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "in",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "선발 학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "1"
+   ],
+   "subject": "본인",
+   "basis": "조기취업형 계약학과 학생에 한함, 최대 2회 지원",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "조기취업형 계약학과 학생에 한함",
+   "alt_set": "",
+   "question": "조기취업형 계약학과 학생인가요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "70"
+   ],
+   "subject": "본인",
+   "basis": "100점 기준",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 5: 최대 2회 지원은 지원 횟수 조건이라 조건 목록으로 계산할 수 없어 basis에만 적었다.",
+  "fact 5: 조기취업형 계약학과 여부는 학과 목록으로 확정할 수 없어 기타 질문으로 바꿨다.",
+  "fact 7: 편입생 첫학기는 성적 및 이수학점 기준을 적용하지 않는 예외 규칙이므로 별도 조건으로 만들지 않았다. 학적 또는 이수학기 값으로 판단할 수 있는 근거가 원문에 없다.",
+  "G1a(any)와 G1b(any)의 묶음 관계는 입력 group으로 표현되어 있어 조건별 alt_set을 두지 않았다."
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "case_id": "119944",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119944/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5OTQ0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                KICS 한국통신학회 장학금 지원 대상자 선발 지원자 모집 안내(ICT 관련 학과)",
+  "list_date": "2026.04.28",
+  "collected_at": "2026-11-23T06:16:46.106374+00:00",
+  "metadata": {
+    "published": "2026.04.28",
+    "modified": "2026.04.28"
+  },
+  "html_sha256": "1fff659af9ff38a095e200c4b085fec81a82c23b16a8f311d9f07ede53400bcd",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                KICS 한국통신학회 장학금 지원 대상자 선발 지원자 모집 안내(ICT 관련 학과)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5OTQ0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4dc19d2eea6a3f76f2f5bd7208041955517a93b6134cfb77949093e165c2e70f"
+    },
+    {
+      "title": "한국통신학회-제출서류] 이름_소속_장학금신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146610/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:47.106610+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146610/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "07ff2172525ca4c6de08c7cdefb2eb42dbb26dd7e5ea84111e34a64d0795ce85"
+    },
+    {
+      "title": "한국통신학회-홍보포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146611/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:48.167474+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146611/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d5347274e92f6e30546ce2c1a4b80aae5fb30ad6b695ce1f2bbd88b05084d47a"
+    },
+    {
+      "title": "한국통신학회-선발 안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146612/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:49.249139+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146612/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0fbf6fd3cd677c2b3fe36ae3a1db14b0038b1db50c5af8a26bdd547c80f3ccdf"
+    }
+  ],
+  "complete": true
+}

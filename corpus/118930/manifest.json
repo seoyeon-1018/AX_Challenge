@@ -1,0 +1,51 @@
+{
+  "case_id": "118930",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118930/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4OTMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 사단법인 유쾌한반란 카카오뱅크 스칼라십 장학생 모집 안내",
+  "list_date": "2026.04.01",
+  "collected_at": "2026-11-23T06:18:30.858281+00:00",
+  "metadata": {
+    "published": "2026.04.01",
+    "modified": "2026.04.01"
+  },
+  "html_sha256": "f4558a1d5f32a02656ffb4eb4baf3adb143a5f763904309f1914caeca2c7b4c9",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 사단법인 유쾌한반란 카카오뱅크 스칼라십 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4OTMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f4b09c05bca8834aec54b821d591f251130abe3aca90e692f7023a272eb0d914"
+    },
+    {
+      "title": "유쾌한반란(카카오뱅크스칼라십장학생)-메인포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144983/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:31.858521+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144983/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0ae4dfcea1888573c5aff6653760bb966b13c779785e848107ac11e73fdcdc00"
+    },
+    {
+      "title": "유쾌한반란(카카오뱅크스칼라십장학생)-모집공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144984/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:33.060286+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144984/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0bec1c1bd0a2c157d954bfd07a41f662c7c0d6fd41621bce62c5e9a25213534e"
+    }
+  ],
+  "complete": true
+}

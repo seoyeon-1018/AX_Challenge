@@ -1,0 +1,173 @@
+{
+ "case": "123983",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "마감",
+   "attr": "마감",
+   "op": ">=",
+   "values": [
+    "2026-09-01 09:00"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-30 24:00"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "다자녀"
+   ],
+   "subject": "가족",
+   "basis": "셋째부터",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "나이",
+   "op": "<",
+   "values": [
+    "30"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "미혼인가요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "성남시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상 계속, 공고일 2026-09-01 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "성남시"
+   ],
+   "subject": "보호자",
+   "basis": "1명 이상, 1년 이상 계속, 공고일 2026-09-01 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "성남시"
+   ],
+   "subject": "본인",
+   "basis": "직전 주소, 1년 이상 계속(학업을 위해 대학 소재지 인근에 주민등록한 학생에 한함)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "직전학기 이수학점, 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "해당없음",
+   "basis": "100점 만점 기준 80점(B학점) 이상, 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 13,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "편입생"
+   ],
+   "subject": "해당없음",
+   "basis": "첫 학기에 한해 성적기준 미적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "국가장학금 지원 대학에 재학 중인가요?"
+  }
+ ],
+ "notes": [
+  "fact 4: 신청기간 시작(09:00)과 마감(24:00)을 각각 비교 조건으로 나눔. 제출처가 원문에 없어 basis는 비워 둠.",
+  "fact 4: 원문 마감 시각 24:00을 그대로 적음.",
+  "fact 7: '아래의 기준을 모두 충족하는 대학생'은 묶음 머리글이라 조건으로 만들지 않음. 묶음 관계는 groups로 표현됨.",
+  "fact 8: '대학생'은 대상 범위 설명이라 학적 조건을 만들지 않음. 성남시 거주는 fact 9에서 처리해 중복 생성하지 않음.",
+  "fact 9: 학생 본인과 보호자(1명 이상) 각각에 거주지 조건을 나눔. 보호자 조건의 '1명 이상'은 basis에 적음.",
+  "fact 10: 학업 목적 인근 거주 학생에게만 적용되는 예외 경로라 본인 거주지 조건과 충돌할 수 있음. group G1a(any)로 처리 필요.",
+  "fact 11: '지급일까지 자격 유지'는 신청 시점에 계산할 수 없는 유지 의무라 조건으로 만들지 않음.",
+  "fact 12: 재학생 범위는 group G1b와 scope로 표현되어 학적 조건을 따로 만들지 않음.",
+  "fact 13: '재입학생'은 학적 목록에 없어 values에서 제외함. '첫 학기'를 나타내는 이수학기 값은 원문에 없어 만들지 않음.",
+  "fact 14: 국가장학금 지원 대학 여부는 학교 정보로 계산할 수 없어 기타 질문으로 둠."
+ ]
+}

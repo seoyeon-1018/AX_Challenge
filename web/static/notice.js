@@ -1,0 +1,146 @@
+// 공고 상세 페이지: notice.html?id=<공지 번호>
+// 지원 자격·제출 서류처럼 학생이 판단하거나 해야 하는 항목은 체크박스로 보여 준다.
+//  - 입력한 정보로 충족이 확인되는 항목은 자동으로 체크한다 ("자동 체크").
+//  - 사용자가 직접 바꾼 체크는 이 브라우저에 저장되고, 자동 체크보다 우선한다.
+const box = document.getElementById("content");
+const id = new URLSearchParams(location.search).get("id");
+const NEEDS_INPUT = ["입력 필요: ", "입력하면 확인: "];
+
+// 항목 문장 앞에 이름표(합친 섹션의 원래 항목)와 적용 대상을 붙인다
+function factText(it) {
+  return el("span", {},
+    it.tag ? el("span", { class: "tag label" }, it.tag) : "",
+    it.scope ? el("span", { class: "scope" }, `[${it.scope}]`) : "",
+    it.text);
+}
+
+function list(items) {
+  return el("ul", {}, items.map(t => el("li", {}, t)));
+}
+
+// 입력한 정보가 있으면 이 공고에 대한 판정을 위에 보여 준다
+function verdictPanel(r) {
+  const chip = { "추천": ["ok", "지원 가능"], "확인 필요": ["warn", "조건 확인 필요"], "제외": ["bad", "조건 불충족"] }[r.status]
+    || ["bad", r.status];
+  const panel = el("section", { class: "panel verdict" },
+    el("h2", {}, "내 정보로 본 결과 ", el("span", { class: `chip ${chip[0]}` }, chip[1])));
+  // 제외가 아닌데 reasons가 있으면: 특정 대상에만 걸리는 조건이라 엔진이 보류한 것
+  if (r.reasons.length)
+    panel.append(el("h3", {}, r.status === "제외" ? "맞지 않는 조건" : "해당 대상이면 맞지 않는 조건 (대상인지 확인하세요)"),
+      list(r.reasons));
+  const inputs = r.open.filter(q => NEEDS_INPUT.some(p => q.startsWith(p)));
+  const asks = r.open.filter(q => !inputs.includes(q));
+  if (inputs.length) panel.append(el("h3", {}, "더 입력하면 확인할 수 있는 정보"),
+    list(inputs.map(q => q.replace("입력 필요: ", ""))));
+  if (asks.length) panel.append(el("h3", {}, "직접 확인할 조건"), list(asks));
+  if (r.cautions.length) panel.append(el("h3", {}, "해당하면 지원할 수 없는 조건"), list(r.cautions));
+  if (!r.reasons.length && !r.open.length && !r.cautions.length)
+    panel.append(el("p", { class: "sub" }, "입력한 정보로 확인한 조건을 모두 충족합니다. 아래 서류와 신청 방법을 확인하세요."));
+  return panel;
+}
+
+// 체크리스트 한 섹션
+function checkSection(s, saved, onChange) {
+  const counter = el("span", { class: "progress" });
+  const ul = el("ul", { class: "checklist" });
+  const boxes = [];
+  for (const it of s.items) {
+    const key = `${it.field}:${textKey(it.text)}`;   // 원래 필드 기준: 섹션을 합쳐도 기록 유지
+    const manual = key in saved;
+    const checked = manual ? saved[key] : it.auto === "T";
+    const cb = el("input", { type: "checkbox", checked });
+    const tags = el("span", { class: "tags" });
+    const paint = () => {
+      tags.replaceChildren();
+      if (!(key in saved) && it.auto === "T") tags.append(el("span", { class: "tag ok" }, "자동 체크"));
+      if (it.auto === "F") tags.append(el("span", { class: "tag bad" }, "내 정보와 맞지 않음"));
+    };
+    cb.addEventListener("change", () => {
+      saved[key] = cb.checked;
+      paint();
+      onChange();
+    });
+    paint();
+    const body = el("div", { class: "item-body" },
+      factText(it), tags);
+    if (it.asks && it.asks.length) body.append(el("div", { class: "asks" }, "확인할 것: " + it.asks.join(" / ")));
+    ul.append(el("li", { class: it.auto === "F" ? "unmet" : "" }, el("label", {}, cb, body)));
+    boxes.push(cb);
+  }
+  const update = () => {
+    const n = boxes.filter(b => b.checked).length;
+    counter.textContent = `${n} / ${boxes.length}`;
+    counter.classList.toggle("done", n === boxes.length);
+  };
+  update();
+  const section = el("section", { class: "panel facts" },
+    el("div", { class: "facts-head" }, el("h2", {}, s.label), counter),
+    el("p", { class: "sub" }, s.hint), ul);
+  return { section, update };
+}
+
+async function main() {
+  if (!id) {
+    box.replaceChildren(el("section", { class: "panel" }, el("div", { class: "empty" }, "공고 번호가 없습니다.")));
+    return;
+  }
+  const input = loadInput();
+  const withInput = hasAnyValue(input);
+  let d;
+  try {
+    d = await api(`/api/notices/${encodeURIComponent(id)}`, withInput ? { input } : undefined);
+  } catch (e) {
+    box.replaceChildren(el("section", { class: "panel" }, el("div", { class: "empty" }, "공고를 찾지 못했습니다.")));
+    return;
+  }
+  document.title = `${d.title} · ScholarFit`;
+
+  const meta = el("div", { class: "meta" },
+    el("span", {}, "마감 ", el("strong", {}, fmtDeadline(d.deadline))),
+    d.deadline ? el("span", { class: "chip dday" }, dday(d.deadline, d.today)) : "",
+    d.posted ? el("span", {}, `게시 ${d.posted}`) : "",
+    el("a", { href: d.url, target: "_blank", rel: "noopener" }, "원문 공지 보기 ↗"));
+  const head = el("section", { class: "panel detail" }, el("h1", {}, d.title));
+  if (d.name) head.append(el("p", { class: "sub" }, d.name));
+  head.append(meta);
+  if (d.info && d.info.length)
+    head.append(el("dl", { class: "info" }, d.info.flatMap(x => [el("dt", {}, x.label), el("dd", {}, x.text)])));
+
+  const parts = [head];
+  if (d.verdict && d.open) parts.push(verdictPanel(d.verdict));
+
+  const saved = storeGet(CHECK_KEY(d.id)) || {};
+  const updaters = [];
+  const persist = () => {
+    storeSet(CHECK_KEY(d.id), saved);
+    updaters.forEach(u => u());
+  };
+  const checkSections = d.sections.filter(s => s.check);
+  if (checkSections.length) {
+    const resetBtn = el("button", { type: "button" }, "내 체크 지우기");
+    resetBtn.addEventListener("click", () => {
+      if (!confirm("이 공고에서 직접 바꾼 체크를 모두 지울까요? 자동 체크는 다시 적용됩니다.")) return;
+      storeDel(CHECK_KEY(d.id));
+      location.reload();
+    });
+    const note = withInput
+      ? el("span", {}, "입력한 정보로 확인되는 항목은 자동으로 체크했습니다. 체크는 이 브라우저에 저장됩니다.")
+      : el("span", {}, el("a", { href: "index.html" }, "내 정보를 입력"),
+        "하면 확인되는 항목을 자동으로 체크합니다. 체크는 이 브라우저에 저장됩니다.");
+    parts.push(el("div", { class: "check-note" }, note, resetBtn));
+  }
+  for (const s of d.sections) {
+    if (s.check) {
+      const { section, update } = checkSection(s, saved, persist);
+      updaters.push(update);
+      parts.push(section);
+    } else {
+      parts.push(el("section", { class: "panel facts" }, el("h2", {}, s.label),
+        el("ul", {}, s.items.map(it => el("li", {}, factText(it))))));
+    }
+  }
+  parts.push(el("p", { class: "note" }, "공고 내용은 원문에서 자동으로 뽑은 것입니다. 지원 전 반드시 원문 공지를 확인하세요."));
+  box.replaceChildren(...parts);
+}
+
+main();

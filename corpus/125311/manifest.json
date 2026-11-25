@@ -1,0 +1,42 @@
+{
+  "case_id": "125311",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125311/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MzExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 고속도로 장학생 선발 안내",
+  "list_date": "2026.09.15",
+  "collected_at": "2026-11-23T06:08:02.589182+00:00",
+  "metadata": {
+    "published": "2026.09.15",
+    "modified": "2026.09.15"
+  },
+  "html_sha256": "c92b0288e5df5517f97f916c1a23d267d77f1633ba55ea1f3b13dad09d079455",
+  "discovered_links": [
+    "https://www.ex.co.kr",
+    "https://www.hsf.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 고속도로 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MzExJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "51e80ef7965d06d785ac004fca7fa69bd15cc7a3548499987927f27ec9e13094"
+    },
+    {
+      "title": "2026년고속도로장학생선발안내문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155280/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:03.589479+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155280/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "636edab60a9d9775dbce3b6f4196ae0aa4166a8df7cbf49521e6cd77f29ce950"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,75 @@
+{
+  "case_id": "109027",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109027/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MDI3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2025학년도 하이트진로 장학생 선발 안내(요식업주의 자녀)",
+  "list_date": "2025.04.24",
+  "collected_at": "2026-11-23T06:36:11.184516+00:00",
+  "metadata": {
+    "published": "2025.04.24",
+    "modified": "2025.04.24"
+  },
+  "html_sha256": "db9b537465e6e788a8a029f0d204950bbd70324f05629d8f48ebcd6d6c4aa4a4",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2025학년도 하이트진로 장학생 선발 안내(요식업주의 자녀)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MDI3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "029c2b0e949323b4685179bb7279cc3ca92394e2fd6f2cfac94a1a1e05d75a98"
+    },
+    {
+      "title": "하이트진로홀딩스(안내문)__2025학년도 하이트진로홀딩스 장학생 선발.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128183/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:12.184750+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128183/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "aa5992acd8ee51b4b4988cec57e30478c8cfec69ab9de279bad7e2f73c5733bc"
+    },
+    {
+      "title": "하이트진로홀딩스(포스터)_2025학년도 하이트진로홀딩스 장학생 선발.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128184/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:13.327681+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128184/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6960c45b62275f3c40043746f80e0f351aaa1a47b792c0f322ad42b70e191132"
+    },
+    {
+      "title": "하이트진로홀딩스(동의서)__개인정보 수집이용제공.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128185/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:14.426481+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128185/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4677e8d7569ed80821ccdac07d441e914587b3090255838cb8d47ade0c056d0f"
+    },
+    {
+      "title": "하이트진로홀딩스(신청서)__2025학년도 하이트진로홀딩스 장학생 선발.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128186/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:15.490222+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128186/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "644d7fe339211594eb8ff4cbbb7d8306cccc7d8af25582a11665dee20e2272cb"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "108516",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108516/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 파란사다리 참여자 모집 안내(한국장학재단_인재육성/주관:삼육대학교)",
+  "list_date": "2025.04.11",
+  "collected_at": "2026-11-23T06:37:39.446387+00:00",
+  "metadata": {
+    "published": "2025.04.11",
+    "modified": "2025.04.11"
+  },
+  "html_sha256": "c811d2067a29fa05cbe72886a02d3ab47d5b9ffdb9e4b94cbbd7b35a0ce2c734",
+  "discovered_links": [
+    "https://www.syu.ac.kr/5cnr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 파란사다리 참여자 모집 안내(한국장학재단_인재육성/주관:삼육대학교)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4NTE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "450c888164955e33f374134ad6f616d28c0fc2bddc7fc021dd5e4607f7eb5751"
+    },
+    {
+      "title": "붙임1. 2025년 파란사다리 1유형 포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127441/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:40.446676+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127441/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e6894253d3ef4799b06ca258c55eaa3e2ecc8dacd2c94007731c7fa361be508d"
+    },
+    {
+      "title": "붙임2. 2025년 파란사다리 1유형 참가신청서 및 서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127442/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:41.662243+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127442/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6ea3454ef93da2eed6b977aa51c2537f727f54bae9d1d6101a9c8dce09376ea6"
+    },
+    {
+      "title": "2025년 파란사다리 1유형 사업 홍보 협조 요청.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/127443/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:42.717629+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/127443/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c0bd6072ad3a8d18389f836a5fded9d4c293d2be800a34ec8b2a70a4d00a05be"
+    }
+  ],
+  "complete": true
+}

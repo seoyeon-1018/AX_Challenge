@@ -1,0 +1,41 @@
+{
+  "case_id": "125187",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125187/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MTg3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 경주시장학회 장학생 선발 계획 안내",
+  "list_date": "2026.09.11",
+  "collected_at": "2026-11-23T06:08:24.094913+00:00",
+  "metadata": {
+    "published": "2026.09.11",
+    "modified": "2026.09.11"
+  },
+  "html_sha256": "2dbe69dd31f3480cd1c7dbf7e382fb7709198bb3986316646a07ed5863a077eb",
+  "discovered_links": [
+    "https://gjjhh.or.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 경주시장학회 장학생 선발 계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MTg3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8485ea754b12e8e85d461b953076918c50bb4f7c351de8b1b88173de84438e94"
+    },
+    {
+      "title": "경주시장학회-선발계획공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155088/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:25.095193+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155088/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "8f5709a54f199c8837dc1d52da1358e529e7dad729b77eb81a8a8c9a99271e92"
+    }
+  ],
+  "complete": true
+}

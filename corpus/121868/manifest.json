@@ -1,0 +1,89 @@
+{
+  "case_id": "121868",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121868/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxODY4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 제주평생교육장학진흥원 미래이음장학금 장학생 추가모집 계획 안내",
+  "list_date": "2026.07.03",
+  "collected_at": "2026-11-23T06:13:17.011734+00:00",
+  "metadata": {
+    "published": "2026.07.03",
+    "modified": "2026.07.03"
+  },
+  "html_sha256": "c5c65e52b281028276a3b5564a037318275a7d8fd6e2794b9d799cc521cb9ef2",
+  "discovered_links": [
+    "https://jiles.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 제주평생교육장학진흥원 미래이음장학금 장학생 추가모집 계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxODY4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9d4742682fc3ec93ffd7668f627ba87a188f670bb02408882f5d8cba685d2a6f"
+    },
+    {
+      "title": "제주평생교육장학진흥원(미래이음장학금)-2026년 미래이음 장학금 신청 제출(구비) 서류-재공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150364/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:18.012030+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150364/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "296ae769eaf3b4538da057ffa9ce19a4ceab8757fb6bd650759eff81e1590dc6"
+    },
+    {
+      "title": "제주평생교육장학진흥원(미래이음장학금)-개인정보 제공 동의서-재공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150365/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:19.110371+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150365/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1cb675fab6ddf29eb99709a80605f6797d8c0c28cc5ab0ebe633bc6829d06fa2"
+    },
+    {
+      "title": "제주평생교육장학진흥원(미래이음장학금)-선발 계획 재공고-2026.07.01.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150366/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:20.162150+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150366/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c1c1b78d7662ec75678b3ed3844254ed2c5e87cb5cdf446e487c291419b3a19e"
+    },
+    {
+      "title": "제주평생교육장학진흥원(미래이음장학금)-성적등급 및 평점평균 환산기준표-재공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150367/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:21.270446+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150367/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "45c719d347d8afce0cc793d291a5eb18ceec00e1ab93f40c587906a9836f9cc5"
+    },
+    {
+      "title": "제주평생교육장학진흥원(미래이음장학금)-임대차계약 묵시적 갱신 관련 안내-재공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150368/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:13:22.346132+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150368/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5317165f7e999f23e5403389b1e6c386863e4d9faed13e4193169c02e96ff91b"
+    }
+  ],
+  "complete": true
+}

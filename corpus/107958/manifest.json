@@ -1,0 +1,41 @@
+{
+  "case_id": "107958",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107958/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3OTU4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2025-1학기 교내 및 교외 국가근로장학생 추가(2차) 모집·선발",
+  "list_date": "2025.03.26",
+  "collected_at": "2026-11-23T06:40:37.952226+00:00",
+  "metadata": {
+    "published": "2025.03.26",
+    "modified": "2025.03.31"
+  },
+  "html_sha256": "7c33de0e62cdd93ae6f33b06947719f9611ffb79ee9114e45195117bdab7f301",
+  "discovered_links": [
+    "https://forms.gle/DdQxbfeegcQXd6Gz8"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2025-1학기 교내 및 교외 국가근로장학생 추가(2차) 모집·선발",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3OTU4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9da2a8c362c334457889a916db854364cb412df3b77168db76ddf4f97dedc46b"
+    },
+    {
+      "title": "★2025-1 근로지별 모집 인원 현황(2차).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126667/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:40:38.952503+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126667/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "87d1ae500dba6ed8dfecd3f5127b90a7add8eca6f2c9ad13d943d1a67c80577b"
+    }
+  ],
+  "complete": true
+}

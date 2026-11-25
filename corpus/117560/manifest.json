@@ -1,0 +1,39 @@
+{
+  "case_id": "117560",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/117560/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3NTYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (등록금전액)2026-1학기 (재)본솔김종한장학재단 신규장학생 선발 안내",
+  "list_date": "2026.02.24",
+  "collected_at": "2026-11-23T06:21:53.293882+00:00",
+  "metadata": {
+    "published": "2026.02.24",
+    "modified": "2026.02.24"
+  },
+  "html_sha256": "27e64475553c4493393548beff1f443ad42329563ca06151a49076795b033cfd",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (등록금전액)2026-1학기 (재)본솔김종한장학재단 신규장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3NTYwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4cdbb13fa1c5291db5f1d4a2992b3888ab8fd7dcce397d458404f35995995fd1"
+    },
+    {
+      "title": "본솔김종한장학재단-제출양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/142765/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:21:54.294121+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/142765/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2c9f48f901dddf469f2e314fa946157408c9be6b351a676c67febe3a3706da9f"
+    }
+  ],
+  "complete": true
+}

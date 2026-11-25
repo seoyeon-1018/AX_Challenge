@@ -1,0 +1,39 @@
+{
+  "case_id": "113798",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113798/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNzk4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 2학기 국가근로장학금 추가신청 안내(1, 2차 미 신청자)",
+  "list_date": "2025.10.15",
+  "collected_at": "2026-11-23T06:28:17.765989+00:00",
+  "metadata": {
+    "published": "2025.10.15",
+    "modified": "2025.10.15"
+  },
+  "html_sha256": "1700901634f29f667cddbadaec473a51bde343ddb94283214fd5d4fbf08f33bc",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 2학기 국가근로장학금 추가신청 안내(1, 2차 미 신청자)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNzk4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "366d779bfb92b63d7443212aabd48af318730f32c2e72214308b9046d88d8d99"
+    },
+    {
+      "title": "붙임1. 2025년 2학기 국가근로장학금 일반유형(추가) 학생신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136510/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:18.766288+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136510/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "fc883469acbeeab52b249e511ff4389a5112821ca51f2f0b02d03199b9214fcb"
+    }
+  ],
+  "complete": true
+}

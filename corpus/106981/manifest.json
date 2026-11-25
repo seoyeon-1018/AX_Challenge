@@ -1,0 +1,53 @@
+{
+  "case_id": "106981",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106981/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTgxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025학년도「우아한 사장님 자녀 장학금 지원」대학생 장학생 모집 안내",
+  "list_date": "2025.03.05",
+  "collected_at": "2026-11-23T06:42:53.893400+00:00",
+  "metadata": {
+    "published": "2025.03.05",
+    "modified": "2025.03.05"
+  },
+  "html_sha256": "9c899f2b8df212012a2ba1eaf11d93a516ee242faa8a4f7399f5f23756ef3f4d",
+  "discovered_links": [
+    "https://bit.ly/4aXYFCO"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025학년도「우아한 사장님 자녀 장학금 지원」대학생 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTgxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d33a1ccfa349423d1239fcf379cc131741b7573d987abd5da169225e099d1bf1"
+    },
+    {
+      "title": "점프(우아한사장님 자녀장학금)-공고문(최종).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125034/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:54.893689+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125034/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "347c95a4f125504afc004d2d08200176be5fdbe4e2372f191a1a91055b729f7e"
+    },
+    {
+      "title": "점프(우아한사장님 자녀장학금)-포스터_a2.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125035/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:56.093661+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125035/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e56bc46c6a405d240cd09ad897e423b230d0f193f5c6abda4fd9200aad652c26"
+    }
+  ],
+  "complete": true
+}

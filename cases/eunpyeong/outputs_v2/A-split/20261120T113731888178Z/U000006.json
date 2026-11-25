@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:38:13.162928755Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"2026년 1학기 성적 포함 전체 학년 성적 제출\",\n      \"quote\": \"2026년 1학기 성적 포함 전체 학년 성적 제출\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"휴학생은 직전 학기 성적이 포함된 성적\",\n      \"quote\": \"휴학생은 직전 학기 성적이 포함된 성적\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"성적증명서\",\n      \"quote\": \"성적증명서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"휴학증명서\",\n      \"quote\": \"휴학증명서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"한국장학재단 학자금 지원구간 통지서\",\n      \"quote\": \"한국장학재단 학자금 지원구간 통지서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"등록금 납부 입증 서류\",\n      \"quote\": \"등록금 납부 입증 서류\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"2026년 2학기 등록금 납부 확인서 또는 영수증\",\n      \"quote\": \"2026년 2학기 등록금 납부 확인서 또는 영수증\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"2026년 2학기 총 등록금 액수 확인 가능한 자료\",\n      \"quote\": \"2026년 2학기 총 등록금 액수 확인 가능한 자료\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"2026년 2학기 대상 타 기관 등록금성 장학금 수혜 증명서\",\n      \"quote\": \"2026년 2학기 대상 타 기관 등록금성 장학금 수혜 증명서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"가점 대상 서류\",\n      \"quote\": \"가점 대상 서류\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"통장 사본\",\n      \"quote\": \"통장 사본\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"공고일 기준 1년 이상 거래 중인 신청 학생\",\n      \"quote\": \"공고일 기준 1년 이상 거래 중인 신청 학생\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 6127132565,
+  "load_duration": 489710,
+  "prompt_eval_count": 2198,
+  "prompt_eval_cached_count": 1270,
+  "prompt_eval_duration": 133919999,
+  "eval_count": 946,
+  "eval_duration": 5892937000
+}

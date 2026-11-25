@@ -1,0 +1,41 @@
+{
+  "case_id": "114739",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114739/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NzM5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 하반기 「북한이탈주민 지원 장학생 선발」 추가모집 선발 안내",
+  "list_date": "2025.11.10",
+  "collected_at": "2026-11-23T06:26:56.378287+00:00",
+  "metadata": {
+    "published": "2025.11.10",
+    "modified": "2025.11.10"
+  },
+  "html_sha256": "742673e125d128688ff383598eb239cebaae297c1d6e430fd8673f6267ee9473",
+  "discovered_links": [
+    "https://www.itle.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 하반기 「북한이탈주민 지원 장학생 선발」 추가모집 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NzM5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "35f0f2212981cc7bb2c067aad31187c66355b402df6267659886364511c063be"
+    },
+    {
+      "title": "인천인재평생교육진흥원(2025-2북한이탈주민 지원(재공고).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137953/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:26:57.378521+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137953/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ae76faad0337058614f14000584f1e66d961c5265ea22747142dd5b7f4eaae1a"
+    }
+  ],
+  "complete": true
+}

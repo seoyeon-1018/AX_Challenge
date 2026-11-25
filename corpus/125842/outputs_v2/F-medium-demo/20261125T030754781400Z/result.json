@@ -1,0 +1,459 @@
+{
+  "case_id": "125842",
+  "config": "F",
+  "tag": "F-medium-demo",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01JA1oQooHNmjmPJcsh5cqkT",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "image",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 3,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2027년도 대산장학생",
+      "quote": "「2027년도 대산장학생」",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "대산농촌재단",
+      "quote": "대산농촌재단의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2027년도",
+      "quote": "「2027년도 대산장학생」",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "공지제목: [공통] 2027년도 대산농촌재단 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "졸업 후 농업계에 종사하며 농업리더(영농, 농업연구, 유통 등 농업관련 분야진출)로 성장하겠다는 투철한 의지와 실천 계획을 세운 학생",
+      "quote": "졸업 후 농업계에 종사하며 농업리더(영농, 농업연구, 유통 등 농업관련 분야진출)로",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "국내 4년제 대학 2학년 2학기 이상 재학생",
+      "quote": "국내 4년제 대학 2학년 2학기 이상 재학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전학기까지 누계 평균 평점 3.5 이상(4.5 만점 기준)인 학생",
+      "quote": "직전학기까지 누계 평균 평점 3.5 이상(4.5 만점 기준)인 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "영농기반이 있는 영농희망자, 농학계열 재학생 우대",
+      "quote": "※ 영농기반이 있는 영농희망자, 농학계열 재학생 우대",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "5명 내외",
+      "quote": "1. 선발인원 : 5명 내외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "등록금 전액(4학기 범위 내에서 졸업 시까지)",
+      "quote": "등록금 전액(4학기 범위 내에서 졸업 시까지)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "농업리더양성 프로그램(농업 선진지 연수 및 농업 CEO 멘토링)",
+      "quote": "농업리더양성 프로그램(농업 선진지 연수 및 농업 CEO 멘토링)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "농업농촌 현장 연수(최대 4회)",
+      "quote": "농업농촌 현장 연수(최대 4회)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "unverifiable"
+    },
+    {
+      "field": "selection",
+      "raw": "1단계: 서류심사",
+      "quote": "1단계: 서류심사",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "2단계: 면접심사",
+      "quote": "2단계: 면접심사",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "11.27.(금) 예정. 서류심사 통과자에 한해 일정 개별통보",
+      "quote": "※ 11.27.(금) 예정. 서류심사 통과자에 한해 일정 개별통보",
+      "source_id": "R0003",
+      "scope": "서류심사 통과자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026. 11. 11.(수)",
+      "quote": "제출기한 2026. 11. 11.(수)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출방법: 이메일",
+      "quote": "제출방법: 이메일",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출처: dsa@dsa.or.kr",
+      "quote": "제출처: dsa@dsa.or.kr",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "지원서식[소정양식]은 대산농촌재단 홈페이지(www.dsa.or.kr)에서 내려 받아 작성",
+      "quote": "※ 지원서식[소정양식]은 대산농촌재단 홈페이지(www.dsa.or.kr)에서 내려 받아 작성",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "대산농업리더장학생 지원서 [소정양식]",
+      "quote": "대산농업리더장학생 지원서 … [소정양식]",
+      "source_id": "R0003",
+      "scope": "1차 제출",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "재학증명서",
+      "quote": "재학증명서",
+      "source_id": "R0003",
+      "scope": "2차 제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서",
+      "quote": "성적증명서",
+      "source_id": "R0003",
+      "scope": "2차 제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "가족관계증명서",
+      "quote": "가족관계증명서",
+      "source_id": "R0003",
+      "scope": "2차 제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "영농현황 자료(본인 또는 보호자)",
+      "quote": "영농현황 자료(본인 또는 보호자)",
+      "source_id": "R0003",
+      "scope": "영농 해당자에 한함",
+      "group": "g3",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "영농교육 수료증명서(본인)",
+      "quote": "영농교육 수료증명서(본인)",
+      "source_id": "R0003",
+      "scope": "영농 해당자에 한함",
+      "group": "g3",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "접수된 서류와 증빙자료는 반환하지 않습니다",
+      "quote": "접수된 서류와 증빙자료는 반환하지 않습니다.",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "차세대 농업인재 양성사업 담당(Tel: 02.922.1600)",
+      "quote": "문의: 차세대 농업인재 양성사업 담당(Tel: 02.922.1600)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g2",
+      "logic": "list",
+      "scope": "2차 제출서류(면접 시 제출, 서류전형 합격자에 한함)",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g3",
+      "logic": "list",
+      "scope": "영농 해당자에 한함",
+      "parent": "g2",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 8,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "선발인원이 R0001에는 5명 내외, R0003에는 5명으로 다르게 적혀 있다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0003의 평점 3.3이상(4.3 만점 기준)은 적용 대상과 의미가 불명확하여 fact로 만들지 않았다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0003 선발요강 제목이 2023년도 대산장학생으로 되어 있어 본문의 2027년도와 다르다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "지원내용 프로그램 명칭이 R0001은 농업리더양성 프로그램(농업 CEO 멘토링), R0003은 차세대 농업인재 양성프로그램(농업 전문가 멘토링), R0002는 차세대 농업인재 양성 프로그램으로 서로 다르다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0002 포스터의 농업농촌 현장 연수(최대 4회)는 본문과 요강에 없어 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "재단 홈페이지(www.dsa.or.kr)의 최신 선발요강과 소정양식을 외부에서 확인해야 한다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "R0002 포스터 하단 등 일부 이미지 문구는 작은 글씨라 정확한 판독에 한계가 있다."
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 11880,
+        "output_tokens": 10988,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.003341
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 11880,
+    "output_tokens": 10988,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0033,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 27,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:07:54.783771+00:00"
+}

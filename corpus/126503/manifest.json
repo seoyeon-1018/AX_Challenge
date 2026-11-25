@@ -1,0 +1,63 @@
+{
+  "case_id": "126503",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126503/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NTAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2026년 동계방학 집중근로 프로그램 희망근로지 신청 안내",
+  "list_date": "2026.10.29",
+  "collected_at": "2026-11-23T06:06:07.536377+00:00",
+  "metadata": {
+    "published": "2026.10.29",
+    "modified": "2026.11.05"
+  },
+  "html_sha256": "770d55b196d4c4e01e45f8d7c55bbb52b9d3a21cd0b2e1d587de35c6e6edbf1f",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2026년 동계방학 집중근로 프로그램 희망근로지 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2NTAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6aa10bce82e4e9487f49eeaa4e391f3ebf4eb3ffb2271d85a44a8e3e860dc908"
+    },
+    {
+      "title": "(붙임1) 2026년 동계방학 집중근로 근로장학생 사전 선정기준(안).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157690/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:08.536676+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157690/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "df547d2e368199801f269d283040af2ff540296e7ba2e691d9464e6686c2ddc1"
+    },
+    {
+      "title": "(붙임2-1) 2026년 동계방학 집중근로 희망근로지 신청 매뉴얼(홈페이지).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157691/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:09.664286+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157691/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7feaa8fadef9ae297c0b23e24cd44ff6b15e8a14c6a6c1aa2ca01b3639d69f37"
+    },
+    {
+      "title": "(붙임2-2) 2026년 동계방학 집중근로 희망근로지 신청 매뉴얼(모바일).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157692/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:10.929619+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157692/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0ad3b6bcb579f6b1bb65e878463d6e93fbe95b5b465f4af1a99baabf59c52e93"
+    }
+  ],
+  "complete": true
+}

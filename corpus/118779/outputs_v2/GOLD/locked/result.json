@@ -1,0 +1,95 @@
+{
+ "case_id": "118779",
+ "tag": "GOLD",
+ "facts": [
+  {
+   "field": "eligibility",
+   "raw": "대한민국 국적",
+   "quote": "대한민국 국적의 국내 4년제 및 전문 대학교 재학생",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E1",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "국내 4년제 및 전문 대학교 재학생",
+   "quote": "대한민국 국적의 국내 4년제 및 전문 대학교 재학생",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E2",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "신청 시작일 기준 잔여 정규학기 2개 학기 이상 (초과학기 제외)",
+   "quote": "잔여 정규학기가 2개 학기 이상인 자(초과학기 제외)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E3",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "AI 핵심분야로 진로를 희망하는 대학생 (전공 제한 없음)",
+   "quote": "AI 핵심분야로 진로를 희망하는 대학생(전공 제한 없음)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E4",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "푸른등대 삼성기부장학사업 인재육성 프로그램 참가 가능자 (2회: '26년 7~8월, '27년 1~2월 중)",
+   "quote": "푸른등대 삼성기부장학사업 인재육성 프로그램*에 참가 가능한 자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E5",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "직전 정규학기 백분위 80점 이상",
+   "quote": "직전 정규학기 백분위 80점 이상",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E6",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "최소 12학점 이상 이수 (직전 정규학기)",
+   "quote": "최소 12학점 이상 이수",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E7",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "신·편입생 제외",
+   "quote": "신·편입생 제외",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X1",
+   "tier": "1"
+  },
+  {
+   "field": "application_period",
+   "raw": "신청기간 2026.4.7(화) 18:00까지 (기한 엄수)",
+   "quote": "2026.4.7.(화) 18:00까지(기한 엄수)",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D1",
+   "tier": "1"
+  }
+ ],
+ "groups": [
+  {
+   "id": "G1",
+   "logic": "all",
+   "parent": "",
+   "scope": ""
+  }
+ ]
+}

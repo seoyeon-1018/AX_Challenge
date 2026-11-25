@@ -1,0 +1,39 @@
+{
+  "case_id": "114271",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114271/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MjcxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 주거안정장학금 관련 우선지원 및 지급 제외 기준 안내",
+  "list_date": "2025.10.28",
+  "collected_at": "2026-11-23T06:27:37.980518+00:00",
+  "metadata": {
+    "published": "2025.10.28",
+    "modified": "2025.10.28"
+  },
+  "html_sha256": "9de11e61d90b59ccede2900f807aeea67881229e6d4ac18c43a22273f61dc28c",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 주거안정장학금 관련 우선지원 및 지급 제외 기준 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0MjcxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f67fc32a688e76c5a41956cc5fe6975e18df88fee986cb9bf868a7e5c00b1437"
+    },
+    {
+      "title": "붙임_2025년도 주거안정장학금 시행계획 학생 FAQ.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137170/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:38.980815+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137170/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f2d8d455ea9853461207d78399f84b45d6ade0d2f4545ba00dc3d8bba25457ab"
+    }
+  ],
+  "complete": true
+}

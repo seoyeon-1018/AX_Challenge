@@ -1,0 +1,63 @@
+{
+  "case_id": "118188",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118188/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MTg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 (재)광진복지재단 미래도약 장학지원 사업 시행 안내(광진구 거주)",
+  "list_date": "2026.03.10",
+  "collected_at": "2026-11-23T06:20:12.827231+00:00",
+  "metadata": {
+    "published": "2026.03.10",
+    "modified": "2026.03.10"
+  },
+  "html_sha256": "18e6a98c3ec426975ee47f2c6fe91e3802d7fb37bf4e2fd8a5f010d002c8d669",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 (재)광진복지재단 미래도약 장학지원 사업 시행 안내(광진구 거주)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MTg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f39ca8d61001aad738d9029ee7e965c62079cb57f3c0c20e41a7e63757b14b32"
+    },
+    {
+      "title": "광진복지재단-사업 안내사항 2026.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143761/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:13.827449+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143761/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7663710bad344354cc5ead1d24f3acc1b7274f495787c07c262382019384e052"
+    },
+    {
+      "title": "광진복지재단-지원신청 양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143762/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:14.910047+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143762/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "25391ef20463f7ab3f83d0014c00a21a73bfaa28a95acf006193f98869512fe8"
+    },
+    {
+      "title": "광진복지재단-홍보포스터_미래도약장학지원사업.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143763/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:15.996984+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143763/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "bdd14658a126834ae48f150a195bb534b097c9ed7783ac3272e9c6627e237259"
+    }
+  ],
+  "complete": true
+}

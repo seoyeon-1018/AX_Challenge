@@ -1,0 +1,51 @@
+{
+  "case_id": "120124",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120124/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwMTI0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 화성시인재육성재단 「꿈드림 장학금」 안내",
+  "list_date": "2026.05.06",
+  "collected_at": "2026-11-23T06:16:17.688669+00:00",
+  "metadata": {
+    "published": "2026.05.06",
+    "modified": "2026.05.06"
+  },
+  "html_sha256": "443a02e7cc7dcacf899b9c5cf017a20f644ac59992204131472b043fb17f00b9",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 화성시인재육성재단 「꿈드림 장학금」 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwMTI0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "10db2c8ae16f14161ca879616739875e54bf5f31e145e98d45301f315f94b7c8"
+    },
+    {
+      "title": "화성시인재육성재단(꿈드림장학금)-선발 공고 (2).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146993/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:18.688926+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146993/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "09b934c49d4b6b481f91c9657ad5a8d5c6fb8f8311e6ac6c2a8ebab6c979ac28"
+    },
+    {
+      "title": "화성시인재육성재단(꿈드림장학금)-모집 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146994/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:19.876712+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146994/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "dbd969cbacfc3a1decd10c9fdb94efca42707cb2acde30cf1f069653ee09d58b"
+    }
+  ],
+  "complete": true
+}

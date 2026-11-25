@@ -1,0 +1,164 @@
+{
+ "case": "125899",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "북한이탈"
+   ],
+   "subject": "해당없음",
+   "basis": "정부기관 보호결정을 받은 경우",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "2",
+    "3",
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "2027년 신규학기 진학 예정 학년 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2027년 신규학기 기준",
+   "alt_set": "",
+   "question": "2027년 신규학기에 타 기관(민간재단, 기업체) 장학금 수혜 대상이 아닌가요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "재단이 지정한 국내 4년제 일반대학",
+   "alt_set": "",
+   "question": "재단이 지정한 국내 4년제 일반대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-26"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 35,
+   "kind": "제외",
+   "attr": "성적_전체평점",
+   "op": "<",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 36,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "제적, 정학 등 징계 처분을 받았나요?"
+  },
+  {
+   "fact_index": 37,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 37,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "질병 등으로 학업을 중단했나요?"
+  },
+  {
+   "fact_index": 38,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "타 기관(민간재단, 기업체) 장학금 수혜를 받고 있나요?"
+  },
+  {
+   "fact_index": 39,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "재단 장학사업의 취지 및 장학금 지급규정에 위배된 행위를 했나요?"
+  }
+ ],
+ "notes": [
+  "fact 8은 g_all 묶음이 모두 충족되어야 한다는 안내 문장이라 별도 조건을 만들지 않았다.",
+  "fact 4의 재학 조건과 학년 조건은 2027년 신규학기 진학 예정 기준으로 해석했다.",
+  "fact 5와 fact 38은 같은 내용을 자격과 제외로 각각 적었다.",
+  "fact 6의 학제(4년제)는 attr 목록에 없어 기타로 처리했다. 2027년 1학기 학년 조건은 fact 4와 중복이라 생략했다.",
+  "fact 12의 접수 마감은 종료일만 조건으로 적었고, 제출처가 원문에 없어 basis를 비웠다.",
+  "fact 35의 '기준 학점 3.0'은 원문 그대로 3.0(4.5 만점) 기준으로 적었다.",
+  "fact 37의 '질병 등으로 학업을 중단'은 학적으로 표현되지 않아 기타 질문을 추가하고 휴학과 alt_set a1으로 묶었다.",
+  "서류 그룹(g_docs, g_income)과 신청 안내 문장은 조건이 아니므로 생성하지 않았다."
+ ]
+}

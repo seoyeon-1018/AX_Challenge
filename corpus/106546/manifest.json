@@ -1,0 +1,65 @@
+{
+  "case_id": "106546",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106546/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTQ2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 (재)플라톤 아카데미 인문 지혜 장학생 판플러스(PAN+) 모집 안내",
+  "list_date": "2025.02.20",
+  "collected_at": "2026-11-23T06:44:14.787419+00:00",
+  "metadata": {
+    "published": "2025.02.20",
+    "modified": "2025.02.20"
+  },
+  "html_sha256": "f92a26a82510f5e6703926e5e6d27fd74ab12dd3aaaca2824800619d858b6c3b",
+  "discovered_links": [
+    "https://www.platonacademy.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 (재)플라톤 아카데미 인문 지혜 장학생 판플러스(PAN+) 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTQ2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "914624bf4f138633db130887c288faa73bfbf4d9aae66acba58ed38ee326b6e2"
+    },
+    {
+      "title": "플라톤 아카데미-지원서 양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124425/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:15.787719+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124425/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3629a5d182986e7eb906ca6105e4ddb3c3c94e0829df880d23b33d0193b5656e"
+    },
+    {
+      "title": "플라톤 아카데미-추천서 양식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124426/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:16.837675+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124426/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0b15d87a0eca4d129761c5cdb580e26aa823a7f916dd7815c33126cc7122e2e5"
+    },
+    {
+      "title": "플라톤 아카데미-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124427/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:17.904666+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124427/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "07a6a72be319f61c9af76490caff50b65c9d6c468aa6fd810fc79090a9cabbf9"
+    }
+  ],
+  "complete": true
+}

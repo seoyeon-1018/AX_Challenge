@@ -1,0 +1,43 @@
+{
+  "case_id": "116907",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116907/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2OTA3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                『인천공항 가치점프』 6기 대학생 교육봉사자 모집 안내",
+  "list_date": "2026.01.28",
+  "collected_at": "2026-11-23T06:22:49.220539+00:00",
+  "metadata": {
+    "published": "2026.01.28",
+    "modified": "2026.01.28"
+  },
+  "html_sha256": "c55101084474fe6209e08a30de2c96a36f6b02401091fa3136068b0c06db2bae",
+  "discovered_links": [
+    "http://www.value-jump.org/",
+    "https://www.instagram.com/icn_valuejump",
+    "https://www.value-jump.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                『인천공항 가치점프』 6기 대학생 교육봉사자 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2OTA3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a2d35ec3282384e9815bd81b89433e545b70853d5eeceef2471fda77ee3d4932"
+    },
+    {
+      "title": "점프(인천공항 가치점프)-공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141658/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:50.220783+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141658/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b0b3ce9be5fefbf5239a40ac48b48dab482abda26f98ac455778c3e24d815355"
+    }
+  ],
+  "complete": true
+}

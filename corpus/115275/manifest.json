@@ -1,0 +1,27 @@
+{
+  "case_id": "115275",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115275/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1Mjc1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                25-2 동계방학 \"국가근로장학생\" 근로시간 조정 알림(교내근로지만 해당, 집중휴무일)",
+  "list_date": "2025.12.01",
+  "collected_at": "2026-11-23T06:26:02.701579+00:00",
+  "metadata": {
+    "published": "2025.12.01",
+    "modified": "2026.01.26"
+  },
+  "html_sha256": "5fdc43c129cdfd136070e3eea793981345f875d3260b2c13d9f76a880d343aaa",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                25-2 동계방학 \"국가근로장학생\" 근로시간 조정 알림(교내근로지만 해당, 집중휴무일)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1Mjc1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "fbdb54f888c1679f5077dfcb2ae95d655d8d778e8cdcf774036c980030b1c2f2"
+    }
+  ],
+  "complete": true
+}

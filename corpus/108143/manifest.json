@@ -1,0 +1,41 @@
+{
+  "case_id": "108143",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108143/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4MTQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 경기도 학자금대출 장기연체자 신용회복 지원 홍보",
+  "list_date": "2025.04.02",
+  "collected_at": "2026-11-23T06:37:55.007714+00:00",
+  "metadata": {
+    "published": "2025.04.02",
+    "modified": "2025.04.02"
+  },
+  "html_sha256": "1c971dea7456b86b7be0400281e837c15c87adbeebe227dcbdb5c1d1aa632420",
+  "discovered_links": [
+    "https://gg24.gg.go.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 경기도 학자금대출 장기연체자 신용회복 지원 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4MTQzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8f73c5383c38176aac32e870e69e2b5300cb0851365f2e225d07871853a453c8"
+    },
+    {
+      "title": "2025년 경기도 학자금대출 장기연체자 신용회복 지원사업 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126805/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:56.007999+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126805/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "78f1267dd0b39c58940b40c33eaef2e400c6a7ead1f2c8f5b3ac6500f2ea7a01"
+    }
+  ],
+  "complete": true
+}

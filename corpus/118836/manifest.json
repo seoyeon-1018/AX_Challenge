@@ -1,0 +1,41 @@
+{
+  "case_id": "118836",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118836/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4ODM2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 우양재단 기명ㆍ기타 장학생 모집 안내",
+  "list_date": "2026.03.27",
+  "collected_at": "2026-11-23T06:18:42.887379+00:00",
+  "metadata": {
+    "published": "2026.03.27",
+    "modified": "2026.03.27"
+  },
+  "html_sha256": "17f57acc5d6437e5620267adad39f72011a9dc0e0a153c190806637df0255519",
+  "discovered_links": [
+    "https://www.wooyang.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 우양재단 기명ㆍ기타 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4ODM2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ec858c6dc649c337847e1ae8aeebf1e5545c9d01e33852a0e38bfb0ff51fc11d"
+    },
+    {
+      "title": "우양재단(기명,기타 장학생)-홍보 포스터 (1).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144833/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:43.887627+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144833/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "8ff89bfeb0164f802e9623aecef8d5b2f2e014a5b82c0f2b0320570cc5c7ff17"
+    }
+  ],
+  "complete": true
+}

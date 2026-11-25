@@ -1,0 +1,51 @@
+{
+  "case_id": "118059",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118059/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (생활비)2026년도 월곡주얼리산업진흥재단 『월곡장학생』 모집 안내",
+  "list_date": "2026.03.06",
+  "collected_at": "2026-11-23T06:20:37.390216+00:00",
+  "metadata": {
+    "published": "2026.03.06",
+    "modified": "2026.03.06"
+  },
+  "html_sha256": "1da6f6b3397ca94c996e138940fdc75a014d33b0b040f75b6fbe9fdfa9ef5cd9",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (생활비)2026년도 월곡주얼리산업진흥재단 『월곡장학생』 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MDU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c8135f2feae6954109a82b80c4796f28399c002137c032de1b70a68067653e6e"
+    },
+    {
+      "title": "월곡주얼리산업진흥재단(선발안내 및 지원서류).docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143558/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:38.390423+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143558/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a53f7fd837b5dfeb6e02dc848e74bc6741b87c8f8c7f99b16eb0382ad8ac616f"
+    },
+    {
+      "title": "월곡주얼리산업진흥재단(포스터).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143559/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:39.452156+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143559/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "32e6da671dabaa2915cc32a0ef4564d5d2842c854dfa127052f8d4f4e50e658a"
+    }
+  ],
+  "complete": true
+}

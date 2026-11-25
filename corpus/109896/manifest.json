@@ -1,0 +1,42 @@
+{
+  "case_id": "109896",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109896/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5ODk2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 국가장학금 1차 신청 안내(장학금액 인상)",
+  "list_date": "2025.05.20",
+  "collected_at": "2026-11-23T06:34:49.041483+00:00",
+  "metadata": {
+    "published": "2025.05.20",
+    "modified": "2025.05.26"
+  },
+  "html_sha256": "72980b4231b77feb42da6ca89dcc12fa4ecb5b538a29a47a3b4a82a55397b926",
+  "discovered_links": [
+    "https://mo.kosaf.go.kr/apps",
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 국가장학금 1차 신청 안내(장학금액 인상)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5ODk2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "fa1c3778b867f5ee84627c9ccdeca8d042d80401d17afb9a5061afd358d002ff"
+    },
+    {
+      "title": "붙임. 25년 2학기 1차 국가장학금 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129625/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:50.041826+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129625/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "53c6db6742f19c3b40a98852f22ae6a8f051e8f53e05158e8e16c537a3f723c8"
+    }
+  ],
+  "complete": true
+}

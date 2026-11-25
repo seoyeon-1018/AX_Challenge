@@ -1,0 +1,39 @@
+{
+  "case_id": "125232",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125232/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MjMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026학년도 인송문화재단 장학생 선발 안내",
+  "list_date": "2026.09.14",
+  "collected_at": "2026-11-23T06:08:10.719708+00:00",
+  "metadata": {
+    "published": "2026.09.14",
+    "modified": "2026.10.21"
+  },
+  "html_sha256": "bca2cf426b5c081f1832568a18947481d97c42f066eef8a0d745310567e258d8",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026학년도 인송문화재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MjMyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6818de23380fa15f8b84e12eda4b8d3ae5a783f9f5e326a15fd31d1a042c6b90"
+    },
+    {
+      "title": "인송문화재단-선발안내및지원서_2026_2.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155194/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:11.719965+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155194/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9bf3da6ea280e9ac4f83f941448679ff7d4d4869ec65d90ae21178c371dd15e0"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "112951",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112951/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyOTUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 중소기업 취업연계 장학사업(희망사다리 I유형) 신규장학생 신청 안내",
+  "list_date": "2025.09.08",
+  "collected_at": "2026-11-23T06:29:16.576728+00:00",
+  "metadata": {
+    "published": "2025.09.08",
+    "modified": "2025.09.08"
+  },
+  "html_sha256": "c6e22ce592de802d32d9cde838444a32ed33976c56270f90bfa2a5adf5a00a4a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 중소기업 취업연계 장학사업(희망사다리 I유형) 신규장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyOTUxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "661a4ea9817ef334abc7171b02c011ea4bc33a06f4164898bc91899c25e656e2"
+    },
+    {
+      "title": "2025년 2학기 신규장학생 학생신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135063/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:17.576964+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135063/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7762ad0fa572ea926563716440d7795d265dabfcd8111e7797c6eb000606a2f3"
+    }
+  ],
+  "complete": true
+}

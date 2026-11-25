@@ -1,0 +1,63 @@
+{
+  "case_id": "112467",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112467/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNDY3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (생활비)2025-2학기 (재)삼원장학재단 제23기 후기 삼원장학생 선발 안내(시각디자인전공)",
+  "list_date": "2025.08.26",
+  "collected_at": "2026-11-23T06:30:39.994179+00:00",
+  "metadata": {
+    "published": "2025.08.26",
+    "modified": "2025.08.26"
+  },
+  "html_sha256": "8121fd48ac79b52344f209fd5f1113b86617c120fe25b5fedee944b45ba3f4d6",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (생활비)2025-2학기 (재)삼원장학재단 제23기 후기 삼원장학생 선발 안내(시각디자인전공)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNDY3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8f194ccb14a083e0e6b962af2ad05bc48b5b1ff47aa33a63b1b5c949b99ec748"
+    },
+    {
+      "title": "삼원장학재단(2025-2포스터_250808.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134294/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:40.994500+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134294/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "023d07f8b923ddf7e5dd14714cac29d513f2eb6bae720b41808a2b8e11f803fe"
+    },
+    {
+      "title": "삼원장학재단(2025-2선발원서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134295/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:42.097352+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134295/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ebdc49baef960c62ccc9c3c77bf7a3bb993a87902265d153a02c58902d403e7f"
+    },
+    {
+      "title": "삼원장학재단(2025-2선발요강(제23기 후기) (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134296/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:43.141788+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134296/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e693a3aa5edcc4a0d68677718f2e84c5eeebcbfc32d69641417f9bbbb2004606"
+    }
+  ],
+  "complete": true
+}

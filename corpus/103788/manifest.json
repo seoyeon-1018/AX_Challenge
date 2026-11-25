@@ -1,0 +1,111 @@
+{
+  "case_id": "103788",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103788/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (전액장학+생활비)2025년도 한국지도자육성장학재단 장학생 선발 안내",
+  "list_date": "2024.11.29",
+  "collected_at": "2026-11-23T06:47:38.762887+00:00",
+  "metadata": {
+    "published": "2024.11.29",
+    "modified": "2024.12.31"
+  },
+  "html_sha256": "09a7bc4c9a52e01deac8d6f60c626440c14ed2d07fd3dac37943208c0f777244",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (전액장학+생활비)2025년도 한국지도자육성장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzg4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e6cc6601aa800758bc67e71d6f6df7eb10e3e3b92aaf02e29b218c20e9a42292"
+    },
+    {
+      "title": "한국지도자육성장학재단-장학생+의무사항+참여+동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120382/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:39.763186+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120382/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d07f6a5c6f502ba20ac3a89d0244f1af872e23b908b3bf25d080e6b1aae7aad1"
+    },
+    {
+      "title": "한국지도자육성장학재단-개인정보활용동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120383/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:41.282213+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120383/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7bd7ef6a9552cb2084a2028dc215b72de6d9b0194c45d8318b8265465031c37a"
+    },
+    {
+      "title": "한국지도자육성장학재단-자기소개서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120384/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:42.326393+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120384/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a37a92e0a7d3fd8a1b0a26da8af493ce2b24bfdfd47fa490dde06fb2faeb9bbf"
+    },
+    {
+      "title": "한국지도자육성장학재단-추천서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120385/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:43.387739+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120385/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "931f34deb0c8d64b24abeda558074c2611a26f6d0da914e3579fb9b72a4ca217"
+    },
+    {
+      "title": "한국지도자육성장학재단-지원서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120386/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:44.429028+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120386/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "799c7ecff8c2b5039cef07ffb81c72459380acf0a6b92126d81f28a864c042e5"
+    },
+    {
+      "title": "한국지도자육성장학재단-자주하는+질문+목록.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120387/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:45.468201+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120387/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3cb32003e6a769e9f815571864247dc6af96331088a09107602406cba82ab371"
+    },
+    {
+      "title": "한국지도자육성장학재단-추천안내문(수정).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120388/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:46.524522+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120388/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "6b3d1338c7082096b883be8b63f2feb5f5259472f33aad76cb16f8c06b6a53de"
+    }
+  ],
+  "complete": true
+}

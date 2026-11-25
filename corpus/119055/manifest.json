@@ -1,0 +1,54 @@
+{
+  "case_id": "119055",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119055/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5MDU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 우수학생 국가장학사업(인문100년, 예술체육비전) 서류제출 안내",
+  "list_date": "2026.04.06",
+  "collected_at": "2026-11-23T06:18:11.990476+00:00",
+  "metadata": {
+    "published": "2026.04.06",
+    "modified": "2026.04.06"
+  },
+  "html_sha256": "79f9a6dea43cb96b496a288a716f261d25fa445df3dd9b18d03d4560f204fb14",
+  "discovered_links": [
+    "https://www.gachon.ac.kr",
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 우수학생 국가장학사업(인문100년, 예술체육비전) 서류제출 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5MDU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9088dd5252fd98955fc3bc6842cf1c137eecc0457ff076ea9718f10102be50d6"
+    },
+    {
+      "title": "2026년 국가우수(인문100년) 신규장학생 선발기준(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145249/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:12.990705+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145249/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "45b722260c64401774afd2a76dcaf1269aad8661928e645f7630b60a44a2b721"
+    },
+    {
+      "title": "2026년 국가우수(예술체육비전) 신규장학생 선발기준(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145250/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:14.079261+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145250/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5636a011299f4e97494f56f3fcffb94b8bae9979f67862026b40cc08151c8820"
+    }
+  ],
+  "complete": true
+}

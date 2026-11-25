@@ -1,0 +1,53 @@
+{
+  "case_id": "119412",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119412/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 고 의인 천소룡기념 장학금 안내(생활비성)",
+  "list_date": "2026.04.13",
+  "collected_at": "2026-11-23T06:17:50.434077+00:00",
+  "metadata": {
+    "published": "2026.04.13",
+    "modified": "2026.04.13"
+  },
+  "html_sha256": "42c56878e45b73417890c701d62d4fec24609aeb43d6d0cb1f86a9541f8f13d7",
+  "discovered_links": [
+    "http://www.gachonnews.com/news/articleView.html?idxno=5596"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 고 의인 천소룡기념 장학금 안내(생활비성)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a036b0c105d63257f6ec49829004db44004add4b74aa3b5f45303902b2938eb1"
+    },
+    {
+      "title": "2026-1학기 천소룡기념 장학금 시행(안) 및 심사기준표.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145662/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:51.434266+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145662/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "de7b9e31bceb630319f1fcfa56ce59b6584620639e658aa32afc827f914a222b"
+    },
+    {
+      "title": "교내장학금 신청서(고의인천소룡장학금).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145663/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:52.524016+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145663/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "41d0ba58056522d36ec72fa11d615c3d74757270db6ebd90d18259c1d40972b6"
+    }
+  ],
+  "complete": true
+}

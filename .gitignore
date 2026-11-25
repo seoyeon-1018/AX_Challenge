@@ -1,0 +1,27 @@
+# 각자 만드는 환경
+.venv/
+__pycache__/
+*.pyc
+
+# 용량이 크거나 다시 받을 수 있는 것
+models/
+corpus/*/raw/
+cases/*/outputs/
+evaluation/gold_sources/
+logs/
+conversions/
+
+# 실행에 필요 없는 것
+pipeline_v0.py
+pipeline_v1.py
+*.pdf
+
+# 비밀 정보 (키는 ~/.config/scholarfit/ 에 두고 절대 올리지 않음)
+.env
+*anthropic_key*
+
+# md는 필요한 것만
+*.md
+!/README.md
+!web/README.md
+!evaluation/INPUT_ITEMS.md

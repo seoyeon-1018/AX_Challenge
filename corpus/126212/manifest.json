@@ -1,0 +1,65 @@
+{
+  "case_id": "126212",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/126212/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MjEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 거창군 지역출신 대학생 등록금 지원사업 안내",
+  "list_date": "2026.10.19",
+  "collected_at": "2026-11-23T06:06:29.725743+00:00",
+  "metadata": {
+    "published": "2026.10.19",
+    "modified": "2026.10.19"
+  },
+  "html_sha256": "8741b5f9e8df35ca3e56fed084b732d4c1e7698aefbf1ee86cd8313434761764",
+  "discovered_links": [
+    "https://www.gcdream.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 거창군 지역출신 대학생 등록금 지원사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI2MjEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6326a4d29d4737955b380bcdbccd0bc63d1f2de9a27c2ff9585d81b01a71d099"
+    },
+    {
+      "title": "거창군(2026-2지역출신대학생등록금지원사업)-신청서서식.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157058/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:30.726041+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157058/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0ce38d14dd2c6a8ab9552416d1da8b59ceb5d20f579fd90f7bc99e01d91c99b4"
+    },
+    {
+      "title": "거창군(2026-2지역출신대학생등록금지원사업)-공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157059/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:31.786055+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157059/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "50a3367e2baebf1042cb79026c1d621b05d256156b70c083b73cf9eae1eb4469"
+    },
+    {
+      "title": "거창군(2026-2지역출신대학생등록금지원사업)-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/157060/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:06:32.911184+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/157060/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b681347d6e40723bee0e4d07af1e713d6d58a182d87b4466af5262a05652a4eb"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,601 @@
+{
+  "case_id": "106743",
+  "config": "D",
+  "tag": "D-medium-eval",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01CwAv78CpQNxwyXfJGL1NbQ",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 109,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2025 대학생 청소년 교육지원 장학금",
+      "quote": "2025 대학생 청소년 교육지원 장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국장학재단",
+      "quote": "한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "글로벌",
+      "quote": "[글로벌] 2025 대학생 청소년 교육지원 장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2025학년도",
+      "quote": "2025학년도 대학생 청소년교육지원장학금 사업 참가신청서 (A형)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2025. 3. 1. (토) ~ 3. 5. (수) 17:30까지 (기한 엄수)",
+      "quote": "신청기간: 2025. 3. 1. (토) ~ 3. 5. (수) 17:30까지 (기한 엄수)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "가천대 재학생",
+      "quote": "가천대 재학생(휴학생, 휴학예정자 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "휴학생, 휴학예정자 불가",
+      "quote": "휴학생, 휴학예정자 불가",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전 학기 성적 C0 이상인 자",
+      "quote": "직전 학기 성적 C0 이상인 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "성적기준 C0(70점/100점 만점) 이상 충족; 다만 소속대학 승인 하에 특별추천활동자로 선정되면 성적기준 미달이라도 참여 가능",
+      "quote": "다만, 소속대학의승인하에특별추천활동자로선정된다면\n성적기준이미달이라도참여가능합니다.",
+      "source_id": "R0004",
+      "scope": "특별추천활동자",
+      "group": "g_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "8학기 이내 재학생",
+      "quote": "8학기 이내 재학생( 초과학기생 불가, 5년제일 경우 10학기 이내)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_sem",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "5년제일 경우 10학기 이내",
+      "quote": "5년제일 경우 10학기 이내",
+      "source_id": "R0001",
+      "scope": "5년제",
+      "group": "g_sem",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "초과학기생 불가",
+      "quote": "초과학기생 불가",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "휴학생, 대학원생, 조기취업자, 산업체 위탁생, 시간제 등록생, 평생교육시설 등록생은 신청 불가능",
+      "quote": "※ 휴학생, 대학원생, 조기취업자, 산업체위탁생,\n시간제등록생, 평생교육시설등록생은신청불가능합니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "지원 제외 대상: 대한민국 국적으로 외국대학에 재학 중인 대학생; 휴학생, 졸업생, 자퇴생, 대학원생, 조기취업자, 산업체 위탁생, 시간제 등록생, 평생교육시설 등록생",
+      "quote": "대한민국 국적으로 외국대학에 재학 중인 대학생",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "대학생 근로장학사업(근로장학금, 대학생 청소년교육지원장학금, 다문화·탈북학생 멘토링 장학금) 간 중복참여 불가",
+      "quote": "13. (중복참여 금지) 대학생 근로장학사업(근로장학금, 대학생 청소년교육지원장학금, 다문화·탈북학생 멘토링 장학금) 간 중복참여가 불가함을 확인하였습니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "other",
+      "raw": "A형:대학발굴형, B형:멘토발굴형",
+      "quote": "(A형:대학발굴형, B형:멘토발굴형)",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "g_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "A형 참가자는 대부분 성남시 부근의 지역아동센터에서 멘토링 진행 예정",
+      "quote": "A형 참가자는 대부분 성남시 부근의 지역아동센터에서 멘토링 진행 예정입니다.",
+      "source_id": "R0002",
+      "scope": "A형",
+      "group": "g_type",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "한국장학재단 홈페이지(또는 어플) www.kosaf.go.kr - 인재육성 - 대학생 청소년 교육지원 장학금 신청 후 신청서 작성하여 업로드 (신청서 미제출시 선발에서 제외)",
+      "quote": "한국장학재단 홈페이지 (또는 어플다운) www.kosaf.go.kr -인재육성 - 대학생 청소년 교육지원 장학금 신청- 아래 파일 신청서 작성 후 업로드 (신청서 미제출시 선발에서 제외함)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "참가신청서(A형) 신청자 전원 작성, 본인서명 필수, 한국장학재단 온라인신청 시 jpg, pdf 파일로 업로드",
+      "quote": "※신청자 전원 작성(본인서명 필수)하여 한국장학재단 온라인신청 시 파일 업로드 하여야 함(jpg, pdf파일)",
+      "source_id": "R0002",
+      "scope": "A형",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "참가신청서(B형) 신청자 전원 작성(본인서명 필수)",
+      "quote": "※ 신청자 전원 작성(본인서명 필수)",
+      "source_id": "R0003",
+      "scope": "B형",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "B형: 기관협의 완료 시 활동기관명, 주소, 기관사업자등록번호 필수 기재",
+      "quote": "※ 기관협의 완료 시 활동기관명, 주소, 기관사업자등록번호(필수)",
+      "source_id": "R0003",
+      "scope": "B형",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "별첨1 활동계획서(B유형), 활동기관 책임자 직인",
+      "quote": "대학생 청소년교육지원장학금 사업 활동계획서 (B유형)",
+      "source_id": "R0003",
+      "scope": "B형",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "별첨2 기관등록 신청서: 활동기관이 신규참여기관이면 작성 필요(기존 참여기관이면 불필요)",
+      "quote": "신규참여기관이면 O (별첨2 작성 필요)",
+      "source_id": "R0003",
+      "scope": "B형-신규참여기관",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "활동기관은 전국 초·중·고교(특수학교 포함), 지역아동센터, 학교 밖 청소년지원센터, VMS·1365 등록시설, 청소년방과후아카데미 운영시설, 한국장학재단(기숙사, 지역센터)로 제한",
+      "quote": "* 전국 초․중․고교(특수학교 포함), 지역아동센터, 학교 밖 청소년지원센터 VMS․1365(정부인증포털) 등록시설, 청소년방과후아카데미 운영시설(한국청소년활동진흥원 인증), 한국장학재단(기숙사, 지역센터)로 제한함",
+      "source_id": "R0003",
+      "scope": "B형",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "활동 내용은 초·중·고교생 대상 학습지도·진로상담 등 멘토링으로 제한, 근로기관 업무보조(단순노무) 불인정",
+      "quote": "활동 내용은 초․중․고교생을 직접 대상으로 하는 학습지도․진로상담 등의 멘토링 활동으로 제한하며 근로기관 업무보조(단순노무) 등의 활동은 인정되지 않습니다.",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개 및 지원동기 최소 200자, 최대 500자 이내 입력",
+      "quote": "( )자기소개및지원동기를 최소200자, 최대500자이내로 입력합니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "본인 명의 계좌 등록 필요, 신청기간 종료 후 입금계좌 변경 불가",
+      "quote": "※ 반드시본인명의의계좌필요하며, 오기입시재입력필요",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 30명",
+      "quote": "선발인원: 30명",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "합격발표 2025. 3. 10. (월) 이후 장학 공지란 확인 (탈락 시 개별 연락 없음)",
+      "quote": "합격발표: 2025. 3. 10. (월) 이후 장학 공지란 확인( 탈락 시 개별 연락 취하지 않음)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "근로장학금 지급 (시간당 12,430원)",
+      "quote": "지원사항: 근로장학금 지급( 시간당 12,430원)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "최대 활동 가능 시간 1일 8시간, 주 20시간(학기 중), 40시간(방학 중), 학기당 최대 640시간; 대학이 한도 내 제한 가능",
+      "quote": "1일8시간, 주20시간(학기중), 40시간(방학중), 학기당최대640시간이며",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "활동 인정 기준 30분 단위, 미만 시간은 인정 불가",
+      "quote": "ex) 활동 인정 기준은 30분이며, 월별 총 활동시간이 63시간 35분이면 5분은 인정 불가",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금 지급일자는 대학마다 상이 (출근부 입력, 대학제출, 출근부 마감 후 지급)",
+      "quote": "장학금지급일자는대학마다상이하므로정확한장학금지급일자는\n소속대학에문의해주시기바랍니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "prerequisite",
+      "raw": "온라인 사전교육은 2025. 3. 1.(토)부터 수강 가능, 이전 수강 시 전년도 수강으로 인정되어 2025년도 출근부 입력 불가",
+      "quote": "※ 25년도 참여 멘토는 2025. 3. 1.(토)부터 온라인 사전교육 수강 가능",
+      "source_id": "R0004",
+      "scope": "선발 멘토",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "prerequisite",
+      "raw": "온라인 사전교육 6차시 모두 이수해야 출근부 작성 가능",
+      "quote": "※ 사전교육은6회에걸쳐이루어지며, 6차시까지모두이수하여야출근부작성이가능",
+      "source_id": "R0004",
+      "scope": "선발 멘토",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "prerequisite",
+      "raw": "멘토 서약서 미확인 시 출근부 입력 불가",
+      "quote": "※ 멘토서약서미확인시출근부입력이불가합니다.",
+      "source_id": "R0004",
+      "scope": "선발 멘토",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "활동 도중 휴학 등 학적변동 시 당일까지만 인정, 이후 활동은 장학금 환수 대상",
+      "quote": "휴학 및 학적변동 이후 활동할 경우,\n장학금 환수대상임을 유의 바랍니다.",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "contact",
+      "raw": "가천ESG센터 (내선5782)",
+      "quote": "문의사항: 가천ESG센터 (내선5782)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_grade",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_sem",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_type",
+      "logic": "branch",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 5,
+    "facts_in_groups": 16,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "신청서 양식 직전학기 성적란에 '(신입생, 편입생, 재입학생 제외)' 표기가 있으나 본문 성적 기준에 대한 예외인지 명시되지 않음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문 항목 번호 6이 누락됨"
+    },
+    {
+      "request_id": "whole",
+      "issue": "성적 기준 미달 특별추천활동자 참여 가능 여부는 재단 매뉴얼 FAQ 내용으로 가천대 공지 본문에는 없음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "신청은 한국장학재단 홈페이지(www.kosaf.go.kr) 외부 페이지에서 진행"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 184185,
+        "output_tokens": 6480,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.43317
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 184185,
+    "output_tokens": 6480,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.4332,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 38,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:16:56.408432+00:00"
+}

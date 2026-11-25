@@ -1,0 +1,41 @@
+{
+  "case_id": "122106",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122106/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMTA2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                [글로벌] 2026-1학기 하계방학 일반(교내, 교외) 국가근로장학생 추가모집(3차)",
+  "list_date": "2026.07.10",
+  "collected_at": "2026-11-23T06:12:55.332944+00:00",
+  "metadata": {
+    "published": "2026.07.10",
+    "modified": "2026.07.10"
+  },
+  "html_sha256": "82d70123d1f8bc199a0ee83d4bc1a9c17cb785ef725d0cb4998c99c445ec2c1b",
+  "discovered_links": [
+    "https://forms.gle/6dYnDJ4SMcLRBF6T9"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                [글로벌] 2026-1학기 하계방학 일반(교내, 교외) 국가근로장학생 추가모집(3차)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMTA2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2dd0ed88ad9064d0cff24cf1d32815742c3d18b45b00fe0f3ce1e51af026993d"
+    },
+    {
+      "title": "26-1 하계방학 일반근로(교내, 교외) 추가모집(3차) 인원 현황.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/150869/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:56.333318+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/150869/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "de61ba05d1916144bcd8ada58296d70d1b8dad492ee0e504c84eb4b951bcdf74"
+    }
+  ],
+  "complete": true
+}

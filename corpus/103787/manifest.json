@@ -1,0 +1,75 @@
+{
+  "case_id": "103787",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103787/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzg3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2024년 서울장학재단 장학생 수기 공모전 개최 안내",
+  "list_date": "2024.11.29",
+  "collected_at": "2026-11-23T06:47:47.940408+00:00",
+  "metadata": {
+    "published": "2024.11.29",
+    "modified": "2024.11.29"
+  },
+  "html_sha256": "8dac5ef5b8e09c3602000f8b066b01eca22c8353ac85a3fa4e59cfea295a1982",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2024년 서울장학재단 장학생 수기 공모전 개최 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzNzg3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "103de17b258413c991ecfd9d1d4203c65fa81f3f4888c1c4fd15c62cb8873f07"
+    },
+    {
+      "title": "수기공모전-개인정보 수집·이용 및 제공에 관한 동의서1.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120378/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:48.940701+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120378/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9be867ad79b8341e06f45a630908699a60ac4bbc798d16193731688ffe4abe0a"
+    },
+    {
+      "title": "수기공모전-수기 공모전 포스터 (1).jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120379/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:50.002961+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120379/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a16304c3b79273c7c68db3cd7a2921767ff47edfc859db98a63d3648bcce37d4"
+    },
+    {
+      "title": "수기공모전-작성 양식.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120380/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:51.155840+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120380/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "375a4f89bdcacb00a4476ca9c6adb946867ef23f9d924958f473cc2f8b157e4d"
+    },
+    {
+      "title": "수기공모전-작성 양식1.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/120381/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:52.196004+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/120381/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a764acd37d8a6597ea21ae3e736a6c299cd66f81fe20c90590872145d3e7ee9e"
+    }
+  ],
+  "complete": true
+}

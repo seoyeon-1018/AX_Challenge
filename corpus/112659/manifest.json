@@ -1,0 +1,27 @@
+{
+  "case_id": "112659",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112659/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNjU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [경기동부보훈지청] 2025년도 2학기 보훈(가족)장학 홍보",
+  "list_date": "2025.09.01",
+  "collected_at": "2026-11-23T06:30:01.232231+00:00",
+  "metadata": {
+    "published": "2025.09.01",
+    "modified": "2025.09.01"
+  },
+  "html_sha256": "98b71621cace9b9ba183a4e1db4b3e0f972ad3ebc53c612fc238166f15122011",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [경기동부보훈지청] 2025년도 2학기 보훈(가족)장학 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNjU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "29a9ef1e9f4b34fcd12722d3cc4f332801ce726d58163f5bf3305cbc8eeeaffe"
+    }
+  ],
+  "complete": true
+}

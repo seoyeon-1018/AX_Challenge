@@ -1,0 +1,39 @@
+{
+  "case_id": "116974",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116974/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2OTc0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (긴급-자격변경)2026학년도 (재)삼송장학회 장학생 추가 선발 안내",
+  "list_date": "2026.01.30",
+  "collected_at": "2026-11-23T06:22:37.933631+00:00",
+  "metadata": {
+    "published": "2026.01.30",
+    "modified": "2026.01.30"
+  },
+  "html_sha256": "150a287148f9c5100d64661dbea593ddb6558770dd66c0e86a43039059b58330",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (긴급-자격변경)2026학년도 (재)삼송장학회 장학생 추가 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2OTc0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0714247b532f7da1b0a0ae768253c85ffe2c077a0cdfef2d57e06526170bb7b0"
+    },
+    {
+      "title": "삼송장학회-요강 및 양식.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141739/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:38.933876+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141739/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "bcbce8782d53f75ab12e65d5bd5de2a79e41fe128f7a4230c8ee784fb77bbd14"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "112464",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112464/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNDY0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 광산구 (재)광산장학회 장학생 선발공고 안내",
+  "list_date": "2025.08.26",
+  "collected_at": "2026-11-23T06:30:44.567584+00:00",
+  "metadata": {
+    "published": "2025.08.26",
+    "modified": "2025.08.26"
+  },
+  "html_sha256": "0652b5f76b5a3f55b35dc0125d91931578d000012c34109dcd370c95bb62f3e5",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 광산구 (재)광산장학회 장학생 선발공고 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNDY0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0769050b33f76571b485a49cf4361eb555c81184d28d1fbf440d2fd0fcdbc269"
+    },
+    {
+      "title": "광산구(광산장학회)-선발계획 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134290/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:45.567816+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134290/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4ddac898fb9ca77048857e31fb0076da13761a206e5f6b2c3c62207cbcefd773"
+    },
+    {
+      "title": "광산구(광산장학회)-서류서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134291/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:30:46.708058+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134291/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a1ab3841b0167159e7616e9d23ff230fc8ce934ef78401f0228310934027db39"
+    }
+  ],
+  "complete": true
+}

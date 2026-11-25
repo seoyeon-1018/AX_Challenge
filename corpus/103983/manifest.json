@@ -1,0 +1,137 @@
+{
+  "case_id": "103983",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/103983/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2026 헝가리 정부초청 장학생 선발 안내(수정)",
+  "list_date": "2024.12.05",
+  "collected_at": "2026-11-23T06:47:18.632447+00:00",
+  "metadata": {
+    "published": "2024.12.05",
+    "modified": "2024.12.05"
+  },
+  "html_sha256": "6947684184d198e49799ca17c2e323824186871de2136a89770e0ca28d31bb27",
+  "discovered_links": [
+    "https://apply.stipendiumhungaricum.hu"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2026 헝가리 정부초청 장학생 선발 안내(수정)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTAzOTgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "26fad8084b6e8549cb4fb90a46b20d07c63d80e28757e1f02c070f4ebf8a4e80"
+    },
+    {
+      "title": "(붙임 1) 2025-2026 헝가리 정부초청 장학생 모집요강(수정).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121095/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:19.632750+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121095/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7d82d1505a877443769f05139472b3f6c2769ab2f662c5c3a6dd68908b33c98b"
+    },
+    {
+      "title": "(붙임 2) Application Guide (1).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121096/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:20.800378+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121096/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "2ab17e6b45e960eaa9a6a7a73e7ce30086827246a793308308cedbda76a8ff5a"
+    },
+    {
+      "title": "(붙임 3) BA_MA_OTM_Call_for_Applications 2025-2026.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121097/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:22.146390+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121097/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "0705bcf65a9a3cac2e63fef26adfb71ff7649a4244f42fa07a95fb3a87f30f69"
+    },
+    {
+      "title": "(붙임 4) PhD_Call_for_Applications_2025-2026.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121098/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:23.460337+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121098/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "db1fb208aa881cc8de0df5883df0db1949ae701ed43a4c45e65f5508287900f5"
+    },
+    {
+      "title": "[본문] 2025-2026 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내(수정).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121099/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:24.786245+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121099/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "03a424e50d84301ace41a143382c4b446a42f6e53a5544725800e4a75d369918"
+    },
+    {
+      "title": "(서식 1) 헝가리 정부초청 장학생 후보자 지원서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121100/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:25.843244+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121100/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "title": "(서식 1) 헝가리 정부초청 장학생 후보자 지원서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121101/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:26.880804+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121101/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "title": "(서식 2) 2025-2026 헝가리 정부초청 장학생 지원자 명단.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121102/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:27.920608+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121102/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "title": "(서식 3) 개인정보 수집, 이용 및 제3자 제공동의서.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121103/download.do",
+      "kind": "attachment",
+      "id": "R0010",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:47:28.957132+00:00",
+      "local_path": "raw/R0010.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121103/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,379 @@
+{
+  "case_id": "125413",
+  "config": "D",
+  "tag": "D-medium-demo",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01596wRNA6rkLv2UxRcVknia",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "외국인 유학생 다자녀장학금",
+      "quote": "2026-2학기 외국인 유학생 다자녀장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026-2학기",
+      "quote": "2026-2학기 외국인 유학생 다자녀장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] 2026-2학기 외국인 유학생 다자녀장학금 신청 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "재학 중인 외국인 유학생",
+      "quote": "재학 중인 외국인 유학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "자녀 3명 이상인 다자녀가구의 구성원",
+      "quote": "자녀 3명 이상인 다자녀가구의 구성원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2025년 현재 OECD 기준 하위중소득국(Lower Middle Income Countries) 이하 국가 국적자 (붙임2 참조)",
+      "quote": "2025년 현재 OECD 기준 하위중소득국(Lower Middle Income Countries) 이하 국가 국적자 (븥임2 참조)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전학기 평점평균 2.5이상 및 취득학점 12학점 이상",
+      "quote": "직전학기 평점평균 2.5이상 및 취득학점 12학점 이상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1a",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "첫학기는 직전학기 성적·학점 기준 미적용",
+      "quote": "첫학기 미적용",
+      "source_id": "R0001",
+      "scope": "첫학기",
+      "group": "g1a",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "졸업학기는 취득학점 9학점 기준",
+      "quote": "졸업학기 9학점",
+      "source_id": "R0001",
+      "scope": "졸업학기",
+      "group": "g1a",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "붙임2 OECD DAC List of ODA Recipients (2025 flows 기준): 최빈개도국(LDC), 저소득국(LDC 아님, 1인당 GNI <= $1 135 in 2022), 하위중소득국(LDC 아님, 1인당 GNI $1 136 - $4 465 in 2022), 상위중소득국 구분 목록",
+      "quote": "LOWER MIDDLE INCOME COUNTRIES\nAND TERRITORIES WHICH ARE NOT LDCs",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "1인당 100,000원",
+      "quote": "장학금액: 1인당 100,000원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "단, 등록금 범위 내 지급(예. 100% 장학금 감면 시 수령 불가)",
+      "quote": "단, 등록금 범위 내 지급(예. 100% 장학금 감면 시 수령 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "최초 1회 신청 시 매학기 등록금 범위 내 고지서 감면",
+      "quote": "최초 1회 신청 시 매학기 등록금 범위 내 고지서 감면",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "~ 2026. 10. 9.(금)",
+      "quote": "신청기간: ~ 2026. 10. 9.(금)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "신청서 1부(붙임1)",
+      "quote": "신청서 1부(붙임1)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "국가별 가족관계를 증명할 수 있는 공적인 서류(공증 불요)",
+      "quote": "국가별 가족관계를 증명할 수 있는 공적인 서류(공증 불요)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "본인명의 한국 통장사본",
+      "quote": "본인명의 한국 통장사본",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "방문제출(글로벌센터 731호 국제교류처)",
+      "quote": "제출처: 방문제출(글로벌센터 731호 국제교류처)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청서에 성명 기재 및 서명",
+      "quote": "(서명)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "미얀마 지진피해 장학금 등 기타 외국인 가사곤란 장학금과 중복 지급 불가",
+      "quote": "미얀마 지진피해 장학금 등 기타 외국인 가사곤란 장학금과 중복 지급 불가",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "허위 서류 제출 시 환수 조치",
+      "quote": "허위 서류 제출 시 환수 조치",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g1a",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g1",
+      "request_id": "whole"
+    },
+    {
+      "id": "g2",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 9,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "본문의 '븥임2'는 '붙임2'의 오기로 보임"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문은 '하위중소득국 이하'라고 했으나 붙임2 목록의 최빈개도국(LDC) 열에 Tuvalu(UM)가, 상위중소득국 열에 고소득(H) 표시 국가가 포함되어 있어 해당 국가의 자격 여부가 불분명함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문은 '2025년 현재 OECD 기준'이라 했으나 붙임2 소득 구분은 2022년 GNI 기준(2025 flows 보고용)임"
+    },
+    {
+      "request_id": "whole",
+      "issue": "졸업학기 '9학점'이 취득학점 기준만 완화하는 것인지 명확하지 않음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문은 '자녀 3명 이상'이라 했으나 신청서는 '본인포함 형제 수'로 기재하게 되어 있음"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 8338,
+        "output_tokens": 3513,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.051806
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 8338,
+    "output_tokens": 3513,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0518,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 21,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:08:20.614094+00:00"
+}

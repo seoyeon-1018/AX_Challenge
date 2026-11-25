@@ -1,0 +1,41 @@
+{
+  "case_id": "125365",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125365/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MzY1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2027 독일 정부초청(DAAD) 섬머코스 장학생 선발 안내",
+  "list_date": "2026.09.16",
+  "collected_at": "2026-11-23T06:08:00.034840+00:00",
+  "metadata": {
+    "published": "2026.09.16",
+    "modified": "2026.09.16"
+  },
+  "html_sha256": "6ac393d40d25e30192a96c7d153034005b0ddbee9571464f7b9310d6c2d410fc",
+  "discovered_links": [
+    "https://www.daad-korea.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2027 독일 정부초청(DAAD) 섬머코스 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1MzY1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "125c4483731308d464ac50f8e3ec50957cf1cc394590c15ea4ce025941941268"
+    },
+    {
+      "title": "2027독일정부초청DAAD섬머코스장학생선발안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155402/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:08:01.035129+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155402/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5d0867f8eabc7ef6d42faa2493d45a504c82a1b9472f5f96a57b9648ee4ee572"
+    }
+  ],
+  "complete": true
+}

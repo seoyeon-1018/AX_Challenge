@@ -1,0 +1,27 @@
+{
+  "case_id": "122793",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122793/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2026-1학기 학자금 중복지원 해소 안내",
+  "list_date": "2026.08.05",
+  "collected_at": "2026-11-23T06:11:32.066118+00:00",
+  "metadata": {
+    "published": "2026.08.05",
+    "modified": "2026.08.05"
+  },
+  "html_sha256": "084e95b14bd5b0e69fd0b58c791ac12b33d832a14ae0804f3a073bc5c7788975",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2026-1학기 학자금 중복지원 해소 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8a95ab06d32cb60bae3b9b6bbe9f554119b7d63d438bde67f33ab2c2e25db694"
+    }
+  ],
+  "complete": true
+}

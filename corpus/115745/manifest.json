@@ -1,0 +1,39 @@
+{
+  "case_id": "115745",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115745/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NzQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 상반기 굿패밀리장학생 모집 안내",
+  "list_date": "2025.12.16",
+  "collected_at": "2026-11-23T06:25:10.849963+00:00",
+  "metadata": {
+    "published": "2025.12.16",
+    "modified": "2025.12.16"
+  },
+  "html_sha256": "abd79369727d79027b1f34341042b4c23244286da8700b9ba3d363a871abe87b",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 상반기 굿패밀리장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NzQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "682514f2aa8ae349757c8086f2661b4a290243117da4b7696bb8fcfc51cec3d7"
+    },
+    {
+      "title": "굿패밀리복지재단-모집공고문-25.11.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139804/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:11.850269+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139804/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ae5f2720d8269e1ea5d4d96a595f848a8b48d974baee406e3282bace15ac6ce9"
+    }
+  ],
+  "complete": true
+}

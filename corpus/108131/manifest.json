@@ -1,0 +1,135 @@
+{
+  "case_id": "108131",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108131/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4MTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                2025년 공중보건장학사업 신규 장학생 모집 안내(의대, 간호대)",
+  "list_date": "2025.04.01",
+  "collected_at": "2026-11-23T06:37:57.460044+00:00",
+  "metadata": {
+    "published": "2025.04.01",
+    "modified": "2025.04.01"
+  },
+  "html_sha256": "3038ae0f7fe2aaeb631c6703c6bc6e2d027b59fc181a85eefade134f7c0c8541",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                2025년 공중보건장학사업 신규 장학생 모집 안내(의대, 간호대)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4MTMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "0b17ec17ca1a5748b8178633a95e77acfdf37c6e83775f5e7fde6240e4bd90b7"
+    },
+    {
+      "title": "1. 2025년 공중보건장학생 선발 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126787/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:58.460361+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126787/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "2acfd89cca6648f9947a838579e2fa1c13102a194d6300b534f04bd8979cadce"
+    },
+    {
+      "title": "2. 공중보건장학생 모집 포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126788/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:37:59.666657+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126788/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "cece5778613c6a56ff3f461636f7aedbd8e5a71e6ef30e9ea71c6987c36469c1"
+    },
+    {
+      "title": "3. 공중보건장학생 카드뉴스.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126789/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:00.737013+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126789/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b9952fc506f8d4c03b65eab77d2255024f00a873d3cd4017ac80fead64c6a7fa"
+    },
+    {
+      "title": "4. 공중보건장학생 카드뉴스.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126790/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:01.887378+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126790/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "aad466dc1d329230f396584a159108c7403aead6582e176f4e3733625d79a3ed"
+    },
+    {
+      "title": "5. 공중보건장학생 카드뉴스.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126791/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:03.267135+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126791/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fdad38f22e69589b5915ad153a763d14140135468b9617475066c58b1904c333"
+    },
+    {
+      "title": "6. 공중보건장학생 카드뉴스.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126792/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:04.419202+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126792/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7b02e9e24210c89f2ddb892499972f401b4b4231403114126ef85b9f75d7718c"
+    },
+    {
+      "title": "7. 공중보건장학생 카드뉴스.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126793/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:05.546305+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126793/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "84090d9c99a79efb04515156f6e2a3ec0cb4b77129c6bee53495c43f3eb198d7"
+    },
+    {
+      "title": "8. 공중보건장학생 카드뉴스.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126794/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:06.746849+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126794/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ce6a2a20397efcee7be4d9137715c354a06571bc6ccc573b986efa4518f102ec"
+    },
+    {
+      "title": "9. 공중보건장학생 카드뉴스.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/126795/download.do",
+      "kind": "attachment",
+      "id": "R0010",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:38:07.861012+00:00",
+      "local_path": "raw/R0010.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/126795/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "02b7ca642dc45f1f27394f18b71304aaa29860ed8ee34c1713d4ec6b651579a4"
+    }
+  ],
+  "complete": true
+}

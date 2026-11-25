@@ -1,0 +1,39 @@
+{
+  "case_id": "113356",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113356/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMzU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 하반기 울산연구원 장학생 선발 안내",
+  "list_date": "2025.09.23",
+  "collected_at": "2026-11-23T06:28:56.319810+00:00",
+  "metadata": {
+    "published": "2025.09.23",
+    "modified": "2025.09.23"
+  },
+  "html_sha256": "6c076ae858c8dc94983cbb47e78ba4bd6b8d77486431e29c57688c3cbf2d5a1d",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 하반기 울산연구원 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzMzU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "63a6396a5684080ad9c1d0537df29ecf1aa98202c089d060fba612517524ca1c"
+    },
+    {
+      "title": "울산연구원-2025년 하반기 장학생 선발계획 공고문 (1).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/135761/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:57.320066+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/135761/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f353d5a8f0569ffe91b61a88071d6a96d3b1f18162e79264365ab4eb66fbc7b2"
+    }
+  ],
+  "complete": true
+}

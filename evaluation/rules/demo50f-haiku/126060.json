@@ -1,0 +1,92 @@
+{
+ "case": "126060",
+ "source_tag": "F-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "선발 학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "1"
+   ],
+   "subject": "본인",
+   "basis": "조기취업형 계약학과 학생에 한함, 최대 2회까지 지원 가능",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "70"
+   ],
+   "subject": "본인",
+   "basis": "백분위 70점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "편입생"
+   ],
+   "subject": "본인",
+   "basis": "취업지원형 편입생 첫학기, 성적 및 이수학점 기준 미적용",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 3·4·6의 국적·학년·학점·백분위 조건은 g0(all)·g4(any) 묶음 관계에 따라 적용됨",
+  "fact 5는 g2(any)의 대안으로, 조기취업형 계약학과 학생에 한해 1학년 지원을 허용하는 예외이며 최대 2회 지원 한도는 조건으로 만들지 않음",
+  "fact 7은 성적·이수학점 기준 미적용 예외이므로 학적 편입생 첫학기 대안으로 표현하고, 첫학기 여부는 학생 확인이 필요함",
+  "groups의 g3(branch, 창업지원형·취업지원형)은 입력에 해당 fact가 없어 조건으로 만들지 않음"
+ ]
+}

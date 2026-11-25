@@ -1,0 +1,39 @@
+{
+  "case_id": "106589",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106589/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTg5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 학자금대출 기등록자 특별 승인 신청 안내",
+  "list_date": "2025.02.21",
+  "collected_at": "2026-11-23T06:44:07.040239+00:00",
+  "metadata": {
+    "published": "2025.02.21",
+    "modified": "2025.03.11"
+  },
+  "html_sha256": "600d053b349511761e672bc48775a732e44cb1108642b9e770211050025e2cfc",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 학자금대출 기등록자 특별 승인 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2NTg5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "9917e60fd7067dbfc4afea1f804727ecd699e0804fc360abd4e8cac7a647f04f"
+    },
+    {
+      "title": "(양식)2025-1학기 학자금대출 재학생 기등록자 특별승인 추천 요청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125440/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:08.040533+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125440/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "912a3c27b5925aea92ba8f9b59ba68c864acf45b716f25494fcec2efe992e237"
+    }
+  ],
+  "complete": true
+}

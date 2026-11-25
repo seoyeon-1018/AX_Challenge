@@ -1,0 +1,29 @@
+{
+  "case_id": "121440",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121440/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNDQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 장학사정관(국가장학금 2유형 대응) 장학금 지급 안내",
+  "list_date": "2026.06.22",
+  "collected_at": "2026-11-23T06:14:10.430533+00:00",
+  "metadata": {
+    "published": "2026.06.22",
+    "modified": "2026.06.22"
+  },
+  "html_sha256": "fc083e51d3266970f4794210bf9c5014f1d912f7ec85545033f193649081660f",
+  "discovered_links": [
+    "https://url.kr/b1qvxd"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 장학사정관(국가장학금 2유형 대응) 장학금 지급 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNDQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "4a172f2ce4ab56e18c01d2d77becebe5add922d30cb17b96a6eb1236bb97e3ab"
+    }
+  ],
+  "complete": true
+}

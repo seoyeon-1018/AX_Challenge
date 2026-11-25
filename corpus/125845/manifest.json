@@ -1,0 +1,51 @@
+{
+  "case_id": "125845",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125845/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (긴급-생활비)2026-2학기 (재)효림장학재단 장학생 추가 선발 안내(화공생명, 바이오, 식품생명, 생명과학, 화학, 약학, 바이오로직스학과)",
+  "list_date": "2026.10.02",
+  "collected_at": "2026-11-23T06:07:12.240297+00:00",
+  "metadata": {
+    "published": "2026.10.02",
+    "modified": "2026.10.02"
+  },
+  "html_sha256": "add6ac50fcfa0498d55bb93ba24d92eac6ed9927e431a8b19e5a53eaa139792b",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (긴급-생활비)2026-2학기 (재)효림장학재단 장학생 추가 선발 안내(화공생명, 바이오, 식품생명, 생명과학, 화학, 약학, 바이오로직스학과)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1ODQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ce79464b4acadf4e03a9a045bd945496b531fd9100de3f649edbdd51d8ccbcb4"
+    },
+    {
+      "title": "효림장학재단추천서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156322/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:13.240522+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156322/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "30860018b3143ee416695f848e6b0851baae28060717e0c4fcced48f7f53e10e"
+    },
+    {
+      "title": "효림장학재단-개인정보수집이용동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/156323/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:14.278814+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/156323/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "cb206ec8e7f40a9a8f6affb8837a8684ced6b2072f041e6979c930af9650e7bb"
+    }
+  ],
+  "complete": true
+}

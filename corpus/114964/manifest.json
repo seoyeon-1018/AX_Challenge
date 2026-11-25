@@ -1,0 +1,30 @@
+{
+  "case_id": "114964",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114964/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0OTY0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 국가장학금 1유형 신청일정 및 신청매뉴얼 안내",
+  "list_date": "2025.11.17",
+  "collected_at": "2026-11-23T06:26:39.316295+00:00",
+  "metadata": {
+    "published": "2025.11.17",
+    "modified": "2025.11.17"
+  },
+  "html_sha256": "2f612d4fa653f5691de1be1dd7a1b707c4caef03d1eb5f7d3cc22dac4a2817a4",
+  "discovered_links": [
+    "https://mo.kosaf.go.kr/apps",
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 국가장학금 1유형 신청일정 및 신청매뉴얼 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0OTY0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ad6e88dc34b88506238b572bd6d9c4ce94758a6ec931009ec364dc19142157fd"
+    }
+  ],
+  "complete": true
+}

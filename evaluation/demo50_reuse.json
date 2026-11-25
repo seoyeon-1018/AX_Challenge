@@ -1,0 +1,56 @@
+{
+ "127125": [
+  "cases",
+  "sajeong",
+  "D-medium-pilot-v22",
+  "F-medium-pilot-v22"
+ ],
+ "127108": [
+  "corpus",
+  "127108",
+  "D-medium-trial",
+  "F-medium-trial"
+ ],
+ "126962": [
+  "cases",
+  "munurim",
+  "D-medium-pilot-v22",
+  "F-medium-pilot-v22"
+ ],
+ "126768": [
+  "cases",
+  "body",
+  "D-medium-pilot-v22",
+  "F-medium-pilot-v22"
+ ],
+ "126731": [
+  "cases",
+  "ioson",
+  "D-medium-pilot-v22",
+  "F-medium-pilot-v22"
+ ],
+ "126488": [
+  "cases",
+  "tongyeong",
+  "D-medium-pilot-v22",
+  "F-medium-pilot-v22"
+ ],
+ "126212": [
+  "corpus",
+  "126212",
+  "D-medium-eval",
+  "F-medium-eval"
+ ],
+ "125984": [
+  "cases",
+  "eunpyeong",
+  "D-medium-pilot-v22",
+  "F-medium-pilot-v22"
+ ],
+ "123857": [
+  "corpus",
+  "123857",
+  "D-medium-eval",
+  "F-medium-eval"
+ ]
+}

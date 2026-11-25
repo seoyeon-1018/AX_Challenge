@@ -1,0 +1,27 @@
+{
+  "case_id": "109412",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109412/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                RE:2025년 케이티그룹희망나눔재단 'KT랜선야학 인천지역 대학생 멘토 선발' 신청자 선발 결과 안내",
+  "list_date": "2025.05.07",
+  "collected_at": "2026-11-23T06:35:30.061928+00:00",
+  "metadata": {
+    "published": "2025.05.07",
+    "modified": "2025.05.07"
+  },
+  "html_sha256": "89b938b8584b1209d98a15866d55343af59534bf61907d598962b8e80ec3278e",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                RE:2025년 케이티그룹희망나눔재단 'KT랜선야학 인천지역 대학생 멘토 선발' 신청자 선발 결과 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "02a866c383a41e37b962d907b29e59747e14584efc0a91b4cffa7544f6ff4b46"
+    }
+  ],
+  "complete": true
+}

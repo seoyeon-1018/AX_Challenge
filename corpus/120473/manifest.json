@@ -1,0 +1,51 @@
+{
+  "case_id": "120473",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120473/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNDczJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 화성시인재육성재단 「해외유학 장학금」장학생 모집",
+  "list_date": "2026.05.14",
+  "collected_at": "2026-11-23T06:15:55.397960+00:00",
+  "metadata": {
+    "published": "2026.05.14",
+    "modified": "2026.05.14"
+  },
+  "html_sha256": "28ee06c396f57b72df189776662b6f0efb25ef2af2e4eb4f0541607bc0e37d0a",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 화성시인재육성재단 「해외유학 장학금」장학생 모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNDczJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "b2664d1a43b353b20ce4a9246a2ab3da07ab5f1795facb3e67ed8af7c9529f96"
+    },
+    {
+      "title": "해외유학장학금 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147567/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:56.398263+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147567/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b281697742f9eb8edef2828553819ab6afaa862c38bb63c48e80e4513c8d0a0b"
+    },
+    {
+      "title": "2026년 해외유학 장학금 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147568/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:57.540098+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147568/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "580bc855c1a263d203fc15597bfe93169486c93ce9bbcce2e5d01c991e2cd7b9"
+    }
+  ],
+  "complete": true
+}

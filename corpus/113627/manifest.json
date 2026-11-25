@@ -1,0 +1,29 @@
+{
+  "case_id": "113627",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113627/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNjI3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                25-2학기 국가근로(장애학생 도우미[대필 지원]) 모집",
+  "list_date": "2025.10.01",
+  "collected_at": "2026-11-23T06:28:27.730818+00:00",
+  "metadata": {
+    "published": "2025.10.01",
+    "modified": "2025.10.01"
+  },
+  "html_sha256": "1430585a40e07c32d99666074387bdebae25680be1dd3f509d4e8d19cb2992e9",
+  "discovered_links": [
+    "https://forms.gle/ajATNhE1uMRgSxmw5"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                25-2학기 국가근로(장애학생 도우미[대필 지원]) 모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzNjI3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f2d9c2ec4b68f70921c137c04b426508985ba7a78d0eef12715c6952ddf6086c"
+    }
+  ],
+  "complete": true
+}

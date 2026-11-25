@@ -1,0 +1,27 @@
+{
+  "case_id": "122595",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122595/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNTk1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 하반기 울산광역시 대학(원)생 학자금대출 이자지원사업 홍보",
+  "list_date": "2026.07.30",
+  "collected_at": "2026-11-23T06:11:46.723005+00:00",
+  "metadata": {
+    "published": "2026.07.30",
+    "modified": "2026.07.30"
+  },
+  "html_sha256": "aea5ba88a9fd5b0085ca8e362827ee8a394ba2abfa7be2527f2a33b8e4c4d666",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 하반기 울산광역시 대학(원)생 학자금대출 이자지원사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNTk1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "cf179f547cf100a89bd5f8e06c3c1017cad74ccaf750300ec59a70d93a4aa13f"
+    }
+  ],
+  "complete": true
+}

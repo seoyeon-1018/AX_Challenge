@@ -1,0 +1,63 @@
+{
+  "case_id": "118385",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118385/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4Mzg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (긴급, 3/16 까지) (재공고)2026학년도 새얼문화재단 장학생 신청 안내",
+  "list_date": "2026.03.16",
+  "collected_at": "2026-11-23T06:19:52.526944+00:00",
+  "metadata": {
+    "published": "2026.03.16",
+    "modified": "2026.03.16"
+  },
+  "html_sha256": "a472c2098648c66dc643251c6e8d633ce5f49a19276f80c965e5be21c497bf35",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (긴급, 3/16 까지) (재공고)2026학년도 새얼문화재단 장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4Mzg1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "613bb86a7dfb71cbd8b69b1041b15f1664252ff2b3ec22b2e231bc21c01e40e4"
+    },
+    {
+      "title": "1. 장학금 지급 원서.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144171/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:53.527184+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144171/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "bec739f3ae4732a442df05a82532421dbd3c00aa8ed75c823f3a26f8e9f63812"
+    },
+    {
+      "title": "2. 장학생 추천서(학과장).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144172/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:54.590838+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144172/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c7b4cfbc626f68b002c1c826569be5bfaaf1d2d8a2f2f8d1b29f5f3df9b7390e"
+    },
+    {
+      "title": "3. 장학생 선발 안내 및 건강보험료 소득판정기준표.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144173/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:19:55.627412+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144173/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "40b108d40aa38c185df68b19c79000fa7a5f03c71c0c1f87d58d02179967f1ee"
+    }
+  ],
+  "complete": true
+}

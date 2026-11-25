@@ -1,0 +1,65 @@
+{
+  "case_id": "120763",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120763/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 우양재단 청년밥상 장학(사회진출 격려 청년식비 장학금) 모집 안내(2027년 2월 졸업예정자)",
+  "list_date": "2026.05.27",
+  "collected_at": "2026-11-23T06:14:58.575423+00:00",
+  "metadata": {
+    "published": "2026.05.27",
+    "modified": "2026.05.27"
+  },
+  "html_sha256": "94739cad7e5ba2ada4be054ab0c6e78141c0c308ee66d2ff56c00b98eff7afde",
+  "discovered_links": [
+    "https://link24.kr/DPW0Q5z"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 우양재단 청년밥상 장학(사회진출 격려 청년식비 장학금) 모집 안내(2027년 2월 졸업예정자)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "be2e85e28f1590406a09710d4fbc9d386aee2f389eca5b2295de2c55226d1a1e"
+    },
+    {
+      "title": "우양재단(청년밥상장학)-신청서(서식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148198/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:59.575715+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148198/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ba0c41e6073b4bf1fc029e8dc9f429e1f635507cb566e9f575b822afb5a72d48"
+    },
+    {
+      "title": "우양재단(청년밥상장학)-홍보 포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148199/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:00.623765+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148199/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d946384f450758b8488250868325677cc28e7bc612c5ee3a6118151ad09a3f8c"
+    },
+    {
+      "title": "우양재단(청년밥상장학)-협조 공문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148200/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:01.893137+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148200/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c1288a46989476c5fcb3c772c0a67d0c46c8a14ea890e61cbac66bbf74e8cf0a"
+    }
+  ],
+  "complete": true
+}

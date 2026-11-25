@@ -1,0 +1,51 @@
+{
+  "case_id": "116879",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116879/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2ODc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 2차 한국장학재단 주거안정장학금 신청 안내",
+  "list_date": "2026.01.28",
+  "collected_at": "2026-11-23T06:23:12.775196+00:00",
+  "metadata": {
+    "published": "2026.01.28",
+    "modified": "2026.01.28"
+  },
+  "html_sha256": "3a23f8e815b189c02b22b94aa5042b5a4729b96c8dd996c22f88364249098778",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 2차 한국장학재단 주거안정장학금 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2ODc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e533a2ac1a293f0dc259c37553a2c5a7eb5b7c55e2f3f7a83d5659a2512193ff"
+    },
+    {
+      "title": "(모바일)주거안정장학금 장학생 통합신청 매뉴얼(2차).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141629/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:13.775477+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141629/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "dff8d264468e0f985d71e0096ec21adc2498640096b2380ebb404082e582e4e5"
+    },
+    {
+      "title": "(홈페이지)주거안정장학금 장학생 통합신청 매뉴얼(2차).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141630/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:14.998001+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141630/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "081ad881440d8ec568644cac2737db24511ae037683dfbc30a8df66a7de259d8"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "110368",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110368/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwMzY4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 장학사정관(국가장학금 2유형 대응) 장학금 지급 안내",
+  "list_date": "2025.06.02",
+  "collected_at": "2026-11-23T06:34:27.052120+00:00",
+  "metadata": {
+    "published": "2025.06.02",
+    "modified": "2025.06.02"
+  },
+  "html_sha256": "6c9ae3d96551ee3cc449a44468e2164edcd7e01b31e38a0bb251f87adfa1cb0d",
+  "discovered_links": [
+    "https://url.kr/b1qvxd"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 장학사정관(국가장학금 2유형 대응) 장학금 지급 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwMzY4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "bff79e6b934b1d3db2aed3efd20acde2fadf95f1b83579c6d54248bbb04a93f1"
+    }
+  ],
+  "complete": true
+}

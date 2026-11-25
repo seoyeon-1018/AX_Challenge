@@ -1,0 +1,39 @@
+{
+  "case_id": "115792",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115792/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NzkyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비-학비보조)2026-1학기 (재)이오순장학재단 장학생 선발 안내",
+  "list_date": "2025.12.17",
+  "collected_at": "2026-11-23T06:25:01.747864+00:00",
+  "metadata": {
+    "published": "2025.12.17",
+    "modified": "2025.12.17"
+  },
+  "html_sha256": "5a1606e3f667b4643cbf934049fa2015cd71b0770a633ee60c1cc64b4fbadb56",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비-학비보조)2026-1학기 (재)이오순장학재단 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NzkyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d4107475961ece2875a41eee5b97f85b48b56bd5561c32d499d4cf0b52e347c1"
+    },
+    {
+      "title": "이오순장학재단(추천서).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139897/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:25:02.748156+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139897/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "ee3cbe1e0bd14ff5d68e12a7aabff9c6c05fa79140856a5b353a49fdf5e1ae28"
+    }
+  ],
+  "complete": true
+}

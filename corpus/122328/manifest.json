@@ -1,0 +1,39 @@
+{
+  "case_id": "122328",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122328/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMzI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [공통] 26- 1 하계방학 \"국가근로장학생\" 근로시간 조정 알림(교내근로지만 해당, 집중휴무일)",
+  "list_date": "2026.07.16",
+  "collected_at": "2026-11-23T06:12:25.056065+00:00",
+  "metadata": {
+    "published": "2026.07.16",
+    "modified": "2026.07.16"
+  },
+  "html_sha256": "c9bc5579151c80d45946c08a704bc51adeb62643ad2ac057ef7be37323059465",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [공통] 26- 1 하계방학 \"국가근로장학생\" 근로시간 조정 알림(교내근로지만 해당, 집중휴무일)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMzI4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "034aaed944babab0c4976c01a960c230ae835854e2709d01ab18240d00ce5fbc"
+    },
+    {
+      "title": "국가근로 시간변경 사유서(양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151304/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:26.056338+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151304/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a3e2978ba2b28505955411fb01711f15830824c419953fafae5586cd13258d31"
+    }
+  ],
+  "complete": true
+}

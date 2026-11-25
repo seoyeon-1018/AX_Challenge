@@ -1,0 +1,104 @@
+{
+ "case_id": "116206",
+ "tag": "GOLD",
+ "facts": [
+  {
+   "field": "eligibility",
+   "raw": "공과, 바이오나노, 반도체, IT융합대학 소속 학생",
+   "quote": "공과, 바이오나노, 반도체, IT융합대학 소속 학생",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E1",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "직전 학기 성적 3.5 이상",
+   "quote": "직전 학기 성적이 3.5 이상",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E2",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "학기 계속 등록자",
+   "quote": "학기 계속 등록자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E3",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "국가장학금 지급대상자 중 0~6분위",
+   "quote": "국가장학금지급대상자 중 0분위~6분위에 속한 학생",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E4",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "가정의 총 월 건강보험료 36만원 이하 (부모 합산, 회사부담금 포함)",
+   "quote": "가정의 총 월 건강보험료가 36만원을 넘지 않는 학생 (부모합산, 회사부담금 포함)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E5",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "직전 학기 휴학자 제외",
+   "quote": "직전 학기 휴학자 제외",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X1",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "초과학기 등록학생 제외",
+   "quote": "초과학기 등록학생",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X2",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "휴학 예정자 제외",
+   "quote": "휴학/현장실습/인턴 예정자 제외",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X3",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "현장실습/인턴 예정자 제외",
+   "quote": "휴학/현장실습/인턴 예정자 제외",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X4",
+   "tier": "2"
+  },
+  {
+   "field": "internal_deadline",
+   "raw": "2026.1.16(금)까지 단과대학 추천 (학교 내부 마감)",
+   "quote": "2026.1.16.(금)까지 단과대학 추천에 한함",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D1",
+   "tier": "1"
+  }
+ ],
+ "groups": [
+  {
+   "id": "G1",
+   "logic": "all",
+   "parent": "",
+   "scope": ""
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:07:22.078967988Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"나비 장학생\",\n      \"quote\": \"나비 장학생\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"benefit\",\n      \"raw\": \"1인 100,000원\",\n      \"quote\": \"1인 100,000원\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"특성화고등학교 재학 중인 고등학생\",\n      \"quote\": \"특성화고등학교 재학 중인 고등학생\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"자격증 3개 이상 취득자(취득기간: 2025. 9. 1 ~ 2026. 8. 31)\",\n      \"quote\": \"자격증 3개 이상 취득자(취득기간: 2025. 9. 1 ~ 2026. 8. 31)\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"신청서(별지3) - 신청인은 학생 본인 기재\",\n      \"quote\": \"신청서(별지3) - 신청인은 학생 본인 기재\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"개인정보 수집·이용·제공 및 조회 동의서(별지4) - 신청인 학생 본인 서명 필수\",\n      \"quote\": \"개인정보 수집·이용·제공 및 조회 동의서(별지4) - 신청인 학생 본인 서명 필수\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"주민등록초본 - 최근 2년 이상 주소 변동 이력 포함 - 주민번호 뒷자리 비공개 필수\",\n      \"quote\": \"주민등록초본 - 최근 2년 이상 주소 변동 이력 포함 - 주민번호 뒷자리 비공개 필수\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"재학증명서 - 2026년 2학기 기준\",\n      \"quote\": \"재학증명서 - 2026년 2학기 기준\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"자격증 증명서 - 자격증취득시기 기간확인 - 공고일 기준 1년 이상 거래 중인 신청학생 명의 계좌\",\n      \"quote\": \"자격증 증명서 - 자격증취득시기 기간확인 - 공고일 기준 1년 이상 거래 중인 신청학생 명의 계좌\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"통장 사본 ※ 보호자계좌 증빙제출시, 가족관계증명서 및 주민등록등본상 세대주 관계 필수 표기\",\n      \"quote\": \"통장 사본 ※ 보호자계좌 증빙제출시, 가족관계증명서 및 주민등록등본상 세대주 관계 필수 표기\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"exclusions\",\n      \"raw\": \"학점은행제, 사이버(원격)대학, 방송통신대학은 신청대상에서 제외\",\n      \"quote\": \"학점은행제, 사이버(원격)대학, 방송통신대학은 신청대상에서 제외\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"기초생활수급자의 경우 학교 또는 한국장학재단에서 지급되는 장학금을\",\n      \"quote\": \"기초생활수급자의 경우 학교 또는 한국장학재단에서 지급되는 장학금을\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 8059699763,
+  "load_duration": 555915,
+  "prompt_eval_count": 2404,
+  "prompt_eval_cached_count": 1270,
+  "prompt_eval_duration": 167603000,
+  "eval_count": 1203,
+  "eval_duration": 7632630000
+}

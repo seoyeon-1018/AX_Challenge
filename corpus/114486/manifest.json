@@ -1,0 +1,89 @@
+{
+  "case_id": "114486",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114486/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NDg2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 우양재단 동행 장학생 모집 안내",
+  "list_date": "2025.11.03",
+  "collected_at": "2026-11-23T06:27:18.264875+00:00",
+  "metadata": {
+    "published": "2025.11.03",
+    "modified": "2025.11.03"
+  },
+  "html_sha256": "87dd4de1592b26b4890280950b99194e330db7e991095d723d50046757203429",
+  "discovered_links": [
+    "https://www.wooyang.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 우양재단 동행 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NDg2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c968527ce3510477ad086695258b38d58a2ee1355ee3e7eb6468274eecb5d388"
+    },
+    {
+      "title": "우양재단(동행장학생)-안내공문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137545/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:19.265163+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137545/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ef4d927526d873ed413a9b2adc2b74c959ea527b80ca657092f4f4901b97ebef"
+    },
+    {
+      "title": "우양재단(동행장학생)-개인[신용]정보 수집·이용·제공 및 조회 동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137546/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:20.378057+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137546/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "65b27fed98f09dcb5f12639ae557da2201e98f9fa8b8c30b992d270b7e9085d3"
+    },
+    {
+      "title": "우양재단(동행장학생)-홍보 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137547/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:21.428045+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137547/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c4da768d01b386752ea43805da93346aa7ca329da1b361b8c0f53312ee4ec253"
+    },
+    {
+      "title": "우양재단(동행장학생)-(긴급경제적 지원) 신청서 (3).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137548/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:22.616198+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137548/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "02c0e38f9d18268cd3b8a20500962dbac7791c89e56f8abd7079b7146c0b4db3"
+    },
+    {
+      "title": "우양재단(동행장학생)-(치료비 지원) 신청서 (2).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137549/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:23.678054+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137549/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c4f28572e5ff8e3d4d090dd1283499794a7df1244a85005c2792728d8e6fc038"
+    }
+  ],
+  "complete": true
+}

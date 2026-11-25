@@ -1,0 +1,51 @@
+{
+  "case_id": "108976",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/108976/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4OTc2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 강원랜드 멘토링 신규 장학생 모집 안내",
+  "list_date": "2025.04.23",
+  "collected_at": "2026-11-23T06:36:16.887906+00:00",
+  "metadata": {
+    "published": "2025.04.23",
+    "modified": "2025.04.23"
+  },
+  "html_sha256": "c9cf6b28d3b33ff8dab24beb08946b174bf8d509a29a91e2fb88eb9123fabd70",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 강원랜드 멘토링 신규 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA4OTc2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d29a74a5e1fb2166c81c0b1e5c31504978db7ab5e43fce0ffce7e1d80cd846fe"
+    },
+    {
+      "title": "점프(강원랜드 멘토링장학생)-모집 안내문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128108/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:17.888195+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128108/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "8a4e1eebbe9d04195a982b2d48a1f97224ae8bb4a367fa698036bfb8f5fcb8b3"
+    },
+    {
+      "title": "점프(강원랜드 멘토링장학생)-홍보 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128109/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:36:18.995882+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128109/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "66c50b6e374f4b33c363c2aede879d5d1402e62061772f53babb8c5724376031"
+    }
+  ],
+  "complete": true
+}

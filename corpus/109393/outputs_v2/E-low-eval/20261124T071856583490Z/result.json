@@ -1,0 +1,508 @@
+{
+  "case_id": "109393",
+  "config": "E",
+  "tag": "E-low-eval",
+  "model": "claude-sonnet-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01MAxqXFk6TT6Xq14RktBP5Y",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 10,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2025년 한미 첨단분야 청년교류 지원사업 예비 장학생",
+      "quote": "2025년 한미 첨단분야 청년교류 지원사업 예비 장학생 선발공고 안내(기간연장)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국산업기술진흥원의 요청, 산업통상자원부",
+      "quote": "한국산업기술진흥원의 요청에 따라 2025년 한미 첨단분야 청년교류 지원사업 예비장학생을 아래와 같이 모집합니다.",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026 봄학기부터 두 학기 이상 미국 대학교로 파견",
+      "quote": "2026 봄학기부터 두 학기 이상 미국 대학교로 파견을 희망하는",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적이며, 4년제 국내 정규대학에 재학 중인 학부생으로 이공계열 전공자 (복수, 부전공 등이 이공계이며 해당 전공으로 파견가는 경우도 가능)",
+      "quote": "대한민국 국적이며, 4년제 국내 정규대학에 재학 중인 학부생으로 이공계열 전공자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "quote_not_found"
+    },
+    {
+      "field": "eligibility",
+      "raw": "본교에서 美대학으로 교환학생 파견 자격 취득이 가능한 자 (2026-봄학기~2026-가을학기 본교 재학 등록, 韓-美 대학 간 교류협정 체결, 파견교 정규학기 이수 및 학기당 전공과목(첨단산업분야) 1개 이상 이수 및 본교 학점인정 가능)",
+      "quote": "본교에서 美대학으로 교환학생 파견 자격 취득이 가능한 자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "성적기준 : 총 평점이 3.00/4.5 만점(2.87/4.3 만점) 이상인 자. 2025년 1학기 종합평점을 포함하여 해당 기준 이상을 유지해야 함",
+      "quote": "성적기준 : 총 평점이 3.00/4.5 만점(2.87/4.3 만점) 이상인 자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "어학기준 : TOEFL, TOEIC, IELTS, TOEIC-S/OPIC 등 공인영어성적 소지자 (최저 점수 제한은 없으나, 서류 심사에 반영)",
+      "quote": "어학기준 : TOEFL, TOEIC, IELTS, TOEIC-S/OPIC 등 공인영어성적 소지자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "인문, 상경계 등 이공계 학적의 학부생이 아닌 경우",
+      "quote": "인문, 상경계 등 이공계 학적의 학부생이 아닌 경우",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "대학원생, 외국인(이중국적, 외국 국적 등)",
+      "quote": "대학원생, 외국인(이중국적, 외국 국적 등)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "현재 해외 대학에 이미 파견되어 수학 중인 자",
+      "quote": "현재 해외 대학에 이미 파견되어 수학 중인 자",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "해외여행에 결격사유가 있는 사람 등",
+      "quote": "해외여행에 결격사유가 있는 사람 등",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "한국장학재단 소득구간 8구간 이하 가점: 3구간 이하 15점, 4~5구간 10점, 6~8구간 5점",
+      "quote": "한국장학재단 소득구간에 따라 가점 차등 부여(단, 8구간 이내 까지만 가점부여)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "첨단산업 유관학과 해당시 가점 5점 부여(가점 반영 여부는 심사위원회에서 결정)",
+      "quote": "첨단산업 유관학과 해당시 가점 5점 부여(가점 반영 여부는 심사위원회에서 결정)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금 24,120천원(약 $1.8만), 정규 두 학기 이상, 10개월 이상 체류",
+      "quote": "장학금 24,120천원(약 $1.8만), 정규 두 학기 이상, 10개월 이상 체류",
+      "source_id": "R0002",
+      "scope": "최종 장학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "각 학기 시작 전 해당 학기 장학금 전액 지급 예정. 1월 학기 시작, 11~12월 중 지급 / 9월 학기 시작, 7~8월 중 지급",
+      "quote": "각 학기 시작 전 해당 학기 장학금 전액 지급 예정",
+      "source_id": "R0002",
+      "scope": "최종 장학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "첨단산업 체험프로그램 참여 지원 (프로그램 참여 필수)",
+      "quote": "첨단산업 체험프로그램 참여 지원",
+      "source_id": "R0002",
+      "scope": "최종 장학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2025. 3. 31.(월) ~ 5. 9.(금)",
+      "quote": "(접수기간) 2025. 3. 31.(월) ~ 5. 9.(금)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "학생→대학 국제부서 추천→한국산업기술진흥원 공문 및 이메일 접수; 우편 또는 방문으로는 접수 받지 않으며, 마감 기한 이내에 이메일 및 추천공문이 모두 도착한 서류에 한하여 접수",
+      "quote": "우편 또는 방문으로는 접수 받지 않으며, 마감 기한 이내에 이메일 및 추천공문이 \n모두 도착한 서류에 한하여 접수",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "제출서류 대학 국제교류지원팀 이메일 송부",
+      "quote": "제출서류 대학 국제교류지원팀 이메일 송부",
+      "source_id": "R0001",
+      "scope": "본교",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "최종 접수 후 지원자에게 별도 코드를 부여하여 시스템에 지원 정보 입력 요청 예정(~5.13.)",
+      "quote": "최종 접수자에 한해 별도 코드를 부여하여 시스템에 \n접수 정보 입력 요청할 예정(~5.13)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "지원서 및 연구·수학계획서",
+      "quote": "① 지원서 및 연구·수학계획서",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "d1",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "서약서 및 개인정보 수집·이용·제공 동의서",
+      "quote": "② 서약서 및 개인정보 수집·이용·제공 동의서",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "d1",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서: 전 학년 누계 평점평균 100점 환산 성적증명서(국문), 문서확인번호·학교 직인·학기 및 전체 성적 표기된 정식 발급 서류만 인정; 조회용/열람용/페이지 캡처 제출 시 미인정",
+      "quote": "소속대학의 전 학년 누계 평점평균 100점 환산 성적증명\n서(국문)로 발급 필수",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "d1",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "외국어 시험 성적표: 공인외국어성적증명서만 인정(TOEFL, TOEIC, IELTS 등), 다른 시험 성적표가 있을 경우 유리한 성적 1건만 제출",
+      "quote": "공인외국어성적증명서만 인정(TOEFL, TOEIC, IELTS 등)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "d1",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "가점확인서(해당시): 붙임 양식 제출해야만 가점 반영(서류 접수 기간 내 미제출 시 반영 불가); 한국장학재단 소득분위 통지서(2025년 1학기 기준, 본인 명의, 발급번호·지원구간·기관 직인 필수, 2024년 2학기 휴학인 경우 휴학 직전학기 기준)",
+      "quote": "해당 시 붙임 양식의 가점확인서를 제출해야만 가점 반영",
+      "source_id": "R0002",
+      "scope": "가점 신청자",
+      "group": "d1",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "①~④ 필수 서류 미제출 지원자의 경우 심사 제외",
+      "quote": "※ ①~④ 필수 서류 미체출 지원자의 경우 심사 제외",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "모든 서류는 공고 마감일 기준 최근 3개월 이내 발급분에 한하며, 주민등록번호 뒷자리 비공개 출력 제출",
+      "quote": "모든 서류는 공고 마감일 기준 최근 3개월 이내 발급분에 한하며, 주민등록번호 뒷자리 \n비공개 출력 제출",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "수학·연구계획서 4페이지 이내로 작성 (자기소개, 수학계획, 첨단산업 조사과제 수행 계획, 향후 진로계획)",
+      "quote": "수학·연구계획서 * 4페이지 이내로 작성",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발규모 40명 내외 (지원 상황에 따라 변동 가능)",
+      "quote": "선발규모 : 40명 내외",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "서류심사 5.16, 면접심사 5.23, 합격자 발표 6.5",
+      "quote": "서류심사 ’25.5.16(금)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "본교 교환학생 선발에 불합격하거나, 미국 外 타국 파견 또는 이공계 外 전공 파견 시 장학생 자격 박탈; 대학 사정으로 파견 불가 시에도 박탈(유예, 학기 변경 불가)",
+      "quote": "해당 학기 본교 교환학생 선발에 불합격하거나, 미국 外 타국으로 파견 또는",
+      "source_id": "R0002",
+      "scope": "최종 장학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "prerequisite",
+      "raw": "예비 장학생으로 선발된 자는 본교의 美 파견 교환학생 모집 공고에 신청하여 교환학생 자격을 획득해야 함",
+      "quote": "예비 장학생으로 선발된 자는 본교의 美 파견 \n교환학생 모집 공고에 신청하여 교환학생 자격을 획득해야 함",
+      "source_id": "R0002",
+      "scope": "최종 장학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "국제교류지원팀: mal06095@gachon.ac.kr; 한국산업기술진흥원: 02-6009-3225, naye9822@kiat.or.kr/threesseul@kiat.or.kr",
+      "quote": "국제교류지원팀: mal06095@gachon.ac.kr",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "d1",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 2,
+    "facts_in_groups": 9,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "본교 교환학생 선발 일정 및 모집 공고는 별도 확인 필요"
+    },
+    {
+      "request_id": "whole",
+      "issue": "본문 지원기간(5.9)과 서류 접수 시 대학 내부 마감일은 별도로 명시되지 않음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "서식 예시(생년월일, 학년 등)는 작성 예시라 제외"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 36251,
+        "output_tokens": 4458,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.058541
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 36251,
+    "output_tokens": 4458,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0585,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 33,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:18:56.609659+00:00"
+}

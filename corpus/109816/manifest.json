@@ -1,0 +1,75 @@
+{
+  "case_id": "109816",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109816/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5ODE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                25년 국가근로 하계방학 집중근로 프로그램 학생 희망근로지 신청",
+  "list_date": "2025.05.16",
+  "collected_at": "2026-11-23T06:34:51.892409+00:00",
+  "metadata": {
+    "published": "2025.05.16",
+    "modified": "2025.11.19"
+  },
+  "html_sha256": "8e37fd2f490d6888a3966add6a3b713946ae85966103ec544759196d59802c19",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                25년 국가근로 하계방학 집중근로 프로그램 학생 희망근로지 신청",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5ODE2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ff7873000656345d4805b06efeeb7abfaeff8c3803ec337da27af6970f1caff7"
+    },
+    {
+      "title": "붙임1-1. 2025년 하계방학 집중근로 프로그램 희망근로지 신청 매뉴얼(학생용_모바일).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129381/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:52.892732+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129381/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b68e14cde39e065b17016b7e49a022b35c822ccd457577f0ce7ad3f24b495d75"
+    },
+    {
+      "title": "붙임1-2. 2025년 하계방학 집중근로 프로그램 희망근로지 신청 매뉴얼(학생용_PC).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129382/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:54.184450+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129382/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "35b640d2ef298d99a052c52da6f76eaa6d71954ca3b2597ca59ea6e3ae2a669e"
+    },
+    {
+      "title": "붙임2. 2025년 하계방학 집중근로 프로그램 근로장학생 사전 선정기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129383/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:55.533780+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129383/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "cad710d512a57fdab4902e522b9bab42de0b3382b9e967435aebec26a389ef55"
+    },
+    {
+      "title": "붙임3. 2025년 하계방학 집중근로 프로그램 참여 대학.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129384/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:56.609969+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129384/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3968256a398a8b9d57a33cb6fa497f484a172cf1277711617145ff00fc985c90"
+    }
+  ],
+  "complete": true
+}

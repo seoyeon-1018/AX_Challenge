@@ -1,0 +1,584 @@
+{
+ "case": "123856",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-30"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-23"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 21,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "연수구"
+   ],
+   "subject": "본인",
+   "basis": "공고일로부터 12개월 전부터 공고일 현재까지 계속",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 22,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "연수구"
+   ],
+   "subject": "가족",
+   "basis": "공고일로부터 12개월 전부터 공고일 현재까지 계속(부·모 또는 보호자)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "직전학기~공고일 현재",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 28,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "초과학기",
+    "졸업유예"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 29,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위",
+    "장애"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 29,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "공고일 현재 가구원수 기준 기준중위소득 100% 이하 가정",
+   "alt_set": "a1",
+   "question": "공고일 현재 가구원수 기준 기준중위소득 100% 이하 가정의 자녀인가요?"
+  },
+  {
+   "fact_index": 30,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "1",
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "고등학생 1,2학년 (5등급제)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 30,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "<=",
+   "values": [
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기 평균석차 등급, 등급표기 가능 과목 해당",
+   "alt_set": "",
+   "question": "2026년 1학기 성적이 평균석차 3등급 이내인가요? (등급표기 가능 과목 해당)"
+  },
+  {
+   "fact_index": 31,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "고등학생 3학년 (9등급제)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 31,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "<=",
+   "values": [
+    "5"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기 평균석차 등급, 9등급제, 등급표기 가능 과목 해당",
+   "alt_set": "",
+   "question": "2026년 1학기 성적이 평균석차 5등급 이내인가요? (등급표기 가능 과목 해당)"
+  },
+  {
+   "fact_index": 32,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점, 2026년 1학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 33,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 53,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "공고일 기준 최근 1년 이내 해당분야 전국·국제대회 개인분야 5위 이내",
+   "alt_set": "a1",
+   "question": "공고일 기준 최근 1년 이내 해당분야 전국대회 또는 국제대회에서 개인분야 5위 이내 성적을 얻었나요?"
+  },
+  {
+   "fact_index": 53,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "공고일 기준 최근 1년 이내 시·도 단위 이상 대회 개인분야 3위 이내",
+   "alt_set": "a1",
+   "question": "공고일 기준 최근 1년 이내 시·도 단위 이상 대회에서 개인분야 3위 이내 성적을 얻었나요?"
+  },
+  {
+   "fact_index": 65,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "공고일 기준 최근 1년 이내 전국·국제대회 단체분야 5위 이내",
+   "alt_set": "a1",
+   "question": "공고일 기준 최근 1년 이내 해당분야 전국대회 또는 국제대회에서 단체분야 5위 이내 성적을 얻었나요?"
+  },
+  {
+   "fact_index": 65,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "공고일 기준 최근 1년 이내 시·도 단위 이상 대회 단체분야 3위 이내",
+   "alt_set": "a1",
+   "question": "공고일 기준 최근 1년 이내 시·도 단위 이상 대회에서 단체분야 3위 이내 성적을 얻었나요?"
+  },
+  {
+   "fact_index": 66,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "초·중·고등학교 또는 지자체 산하기관 소속 단체",
+   "alt_set": "",
+   "question": "초·중·고등학교 또는 지자체 산하기관 소속 단체인가요? (사설단체 불가)"
+  },
+  {
+   "fact_index": 67,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "단체에 특기_개인 분야로 신청한 학생이 포함되어 있나요?"
+  },
+  {
+   "fact_index": 68,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "단체 총 인원 대비 3분의 1 이상이 연수구 거주",
+   "alt_set": "",
+   "question": "단체 총 인원의 3분의 1 이상이 연수구 거주자인가요?"
+  },
+  {
+   "fact_index": 75,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "특성화고등학생 2학년",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 75,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "<=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기 평균석차 등급, 등급표기 가능 과목 해당",
+   "alt_set": "",
+   "question": "2026년 1학기 성적이 평균석차 2등급 이내인가요? (등급표기 가능 과목 해당)"
+  },
+  {
+   "fact_index": 76,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "특성화고 졸업 후 취업 진로 희망, 학교장 추천",
+   "alt_set": "",
+   "question": "특성화고등학교 졸업 이후 전공을 살려 취업 진로를 희망하나요?"
+  },
+  {
+   "fact_index": 83,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "4.2"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점, 2026년 1학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 84,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기, 최소 12학점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 85,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 96,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "고등학교 3학년 재학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 96,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026. 9월 전국연합학력평가 전체 상위 10% 이내",
+   "alt_set": "",
+   "question": "2026. 9월 실시한 전국연합학력평가 성적이 전체 상위 10% 범위 이내인가요?"
+  },
+  {
+   "fact_index": 97,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "본인",
+   "basis": "2026. 9월 전국연합학력평가, 백분위 표시 모든 과목 산술평균",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 98,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2027년도 1학기 대학 진학 예정",
+   "alt_set": "",
+   "question": "2027년도 1학기에 대학에 진학해서 학업을 계속하려나요?"
+  },
+  {
+   "fact_index": 99,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "멘토링·봉사·장학생 교류 분기별 1회 이상 참여",
+   "alt_set": "",
+   "question": "멘토링, 봉사활동, 장학생 교류 등에 분기별 1회 이상 성실히 참여할 의지가 있나요?"
+  },
+  {
+   "fact_index": 113,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점, 2026년 1학기 (4.3 만점일 경우 환산 제출)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 113,
+   "kind": "자격",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "연수큰재(다년간) 기존 선발자",
+   "alt_set": "",
+   "question": "연수큰재(다년간) 장학생 기존 선발자인가요?"
+  },
+  {
+   "fact_index": 114,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "연수구"
+   ],
+   "subject": "본인",
+   "basis": "공고일 기준 12개월 전부터 공고일까지 계속",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 114,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "연수구"
+   ],
+   "subject": "보호자",
+   "basis": "공고일 기준 12개월 전부터 공고일까지 계속(부·모 또는 보호자)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 120,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "B"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기 평균 성취도, 중·고등학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 121,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 121,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점, 2026년 1학기 전과목 평균",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 123,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "1가구 자녀 3명 이상",
+   "alt_set": "",
+   "question": "1가구에 자녀가 3명 이상인가요?"
+  },
+  {
+   "fact_index": 124,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "중학교 이상 학교(대학원 제외) 재학",
+   "alt_set": "",
+   "question": "가구 자녀 중 2명 이상이 중학교 이상 학교(대학원 제외)에 재학 중인가요?"
+  },
+  {
+   "fact_index": 125,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "1가구 1인만 지원",
+   "alt_set": "",
+   "question": "같은 가구의 다른 자녀가 이미 이 장학금에 지원했나요?"
+  },
+  {
+   "fact_index": 126,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "특수학교장 추천, 중학과정 이상 모범학생",
+   "alt_set": "",
+   "question": "특수학교장의 추천을 받은 중학과정 이상 모범학생인가요?"
+  },
+  {
+   "fact_index": 128,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "순직군경 또는 순직공무원의 자녀",
+   "alt_set": "",
+   "question": "「국가유공자 등 예우 및 지원에 관한 법률」에 따른 순직군경 또는 순직공무원의 자녀인가요?"
+  },
+  {
+   "fact_index": 129,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "보호 종료 후 5년 이내 또는 보호기간 연장 중",
+   "alt_set": "",
+   "question": "「아동복지법」에 따른 아동복지시설 또는 가정위탁 보호가 종료된 후 5년이 지나지 않았거나 보호기간이 연장되어 보호 중인가요?"
+  },
+  {
+   "fact_index": 130,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "대학 입학 예정 고3 또는 대학 재학",
+   "alt_set": "",
+   "question": "대학 입학을 예정하고 있는 고등학교 3학년이거나 대학에 재학 중인가요?"
+  }
+ ],
+ "notes": [
+  "fact 6: 2026.9월 전국연합학력평가 성적 발표 후 접수라는 접수 절차 안내라 조건이 아님",
+  "fact 4와 5: 마감이 분야별로 달라 연수큰재 고등학생 분야는 fact 5 기준으로 적용",
+  "fact 23: 초·중등교육법·고등교육법 해당 학교 여부는 계산 가능한 학생 속성이 없어 조건화하지 않음 (재학 여부는 fact 24로 처리)",
+  "fact 26, 27: 평생교육법 설립 학교, 경제자유구역 외국교육기관은 학교 유형 속성이 없어 조건화하지 않음",
+  "fact 28: 국외유학생은 학적 목록에 없어 조건화하지 않음",
+  "fact 54: 단체분야 추천 1명 제한은 선발 방식 설명이라 조건 아님",
+  "fact 55, 56, 57: 전국대회·국제대회·5위 순위 정의 설명이라 조건 아님",
+  "fact 58: 문화예술 민간 대회 적합성 인정 절차 안내라 조건 아님",
+  "fact 84: 4.3점 만점 환산 제출은 제출 방법 안내라 조건 아님",
+  "fact 119: 상위 자격유형 안내 문장이라 조건 아님 (세부 유형은 fact 123~130으로 처리)",
+  "fact 127: 학교당 1명 추천은 선발 배정 안내라 조건 아님"
+ ]
+}

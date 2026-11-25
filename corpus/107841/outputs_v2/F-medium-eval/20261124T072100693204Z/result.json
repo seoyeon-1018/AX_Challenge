@@ -1,0 +1,463 @@
+{
+  "case_id": "107841",
+  "config": "F",
+  "tag": "F-medium-eval",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01SNPXi2amviD3mXbDopBJR3",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "image",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2025-1학기 국가장학금 관련 계절학기 성적 포함 신청 안내(2차)",
+      "quote": "공지제목: [공통] 2025-1학기 국가장학금 관련 계절학기 성적 포함 신청 안내(2차)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "한국장학재단",
+      "quote": "처리 후 한국장학재단 국가장학금 지급 조건에 모두 부합하여 지급 대상자가 되는 경우",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2025-1학기 국가장학금 신청자 중 성적 및 취득학점 미달 사유로 탈락된 학생",
+      "quote": "※ 2025-1학기 국가장학금 신청자 중 성적 및 취득학점 미달 사유로 탈락된 학생들만 해당합니다.",
+      "source_id": "R0001",
+      "scope": "2025-1학기",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2025-1학기 국가장학금이 성적 미달 사유로 탈락한 학생 중 계절학기 성적을 합산할 시 성적 조건을 충족하는 자",
+      "quote": "2025-1학기 국가장학금이 성적 미달 사유로 탈락한 학생 중 계절학기 성적을 합산할 시 성적 조건을 충족하는 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전학기 12학점 이상 (취득학점 기준)",
+      "quote": "이수학점: 직전학기 12학점 이상",
+      "source_id": "R0001",
+      "scope": "직전학기 취득학점",
+      "group": "G2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "졸업학기 또는 초과학기는 이수학점 기준 적용 제외",
+      "quote": "졸업학기 or 초과학기 이수학점기준 적용 제외",
+      "source_id": "R0001",
+      "scope": "졸업학기 또는 초과학기",
+      "group": "G2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "백분위 점수 80점 이상",
+      "quote": "백분위 점수 80점 이상",
+      "source_id": "R0001",
+      "scope": "일반",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "기초 및 차상위계층 70점 이상",
+      "quote": "기초 및 차상위계층 70점 이상",
+      "source_id": "R0001",
+      "scope": "기초 및 차상위계층",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학자금지원 1~3구간 70점, 경고제 2회까지 적용",
+      "quote": "학자금지원 1~3구간 70점 경고제 2회까지 적용",
+      "source_id": "R0001",
+      "scope": "학자금지원 1~3구간",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "F학점 및 이수 후 포기과목 포함 산출",
+      "quote": "F학점 및 이수 후 포기과목 포함 산출",
+      "source_id": "R0001",
+      "scope": "백분위 성적",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "계절학기 성적포함 시 전체 성적 반영, 일부 반영 불가",
+      "quote": "계절학기 성적포함 시 전체 성적 반영(일부 반영 불가)",
+      "source_id": "R0001",
+      "scope": "계절학기 성적 포함 시",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "가장 최근 산출된 성적 + 그 직후 계절학기 성적",
+      "quote": "가장 최근 산출된 성적 + 그 직후 계절학기 성적",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "2학기 성적 = 2학기 정규학기 성적 + 해당 학년도 동계 계절학기 성적",
+      "quote": "예1) 2학기 성적 = 2학기 정규학기 성적 + 해당 학년도 동계 계절학기 성적",
+      "source_id": "R0001",
+      "scope": "2학기 성적",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "1학기 성적 = 1학기 정규학기 성적 + 해당 학년도 하계 계절학기 성적",
+      "quote": "예2) 1학기 성적 = 1학기 정규학기 성적 + 해당 학년도 하계 계절학기 성적",
+      "source_id": "R0001",
+      "scope": "1학기 성적",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "계절학기 성적을 포함해야만 국가장학금 성적조건을 충족하는 경우 신청 필요",
+      "quote": "신청 필요: 계절학기 성적을 포함해야만 국가장학금 성적조건을 충족하는 경우",
+      "source_id": "R0001",
+      "scope": "계절학기 포함 필요 대상",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "계절학기 성적을 포함하지 않아도 국가장학금 성적조건을 충족하는 경우 신청 불필요",
+      "quote": "신청 불필요: 계절학기 성적을 포함하지 않아도 국가장학금 성적조건을 충족하는 경우",
+      "source_id": "R0001",
+      "scope": "계절학기 미포함 충족 대상",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2025.03.24(월) ~ 04.25.(금) 17:00",
+      "quote": "신청기간: 2025.03.24(월) ~ 04.25.(금) 17:00",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "가천대 홈페이지 로그인 후 포털시스템-학사행정시스템-장학관리-장학재단계절학기성적합산 메뉴에서 신청",
+      "quote": "가천대 홈페이지 로그인 - 포털시스템-학사행정시스템-장학관리-장학재단계절학기성적합산 메뉴",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청 선택 체크박스 클릭",
+      "quote": "신청 선택 체크박스를 클릭",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "unverifiable"
+    },
+    {
+      "field": "application_method",
+      "raw": "저장버튼 클릭",
+      "quote": "저장버튼을 클릭",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "unverifiable"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청취소는 삭제버튼 클릭",
+      "quote": "신청취소는 삭제버튼을 클릭",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "unverifiable"
+    },
+    {
+      "field": "selection",
+      "raw": "신청기간 종료 후 대상자에 한해 4월 말 일괄 처리 예정",
+      "quote": "신청기간 종료 후 대상자에 한하여 4월 말 일괄 처리 예정",
+      "source_id": "R0001",
+      "scope": "신청 대상자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "처리 후 국가장학금 지급 조건에 모두 부합하는 대상자는 학기 종료 전까지 순차적으로 지급 예정",
+      "quote": "처리 후 한국장학재단 국가장학금 지급 조건에 모두 부합하여 지급 대상자가 되는 경우, 학기 종료 전까지 순차적으로 장학금 지급 예정",
+      "source_id": "R0001",
+      "scope": "지급 대상자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "계절학기 성적 포함 후 조건에 부합하더라도 다른 사유로 거절되면 국가장학금 수혜 불가",
+      "quote": "계절학기 성적을 포함하여 국가장학금 수혜 조건에 부합하더라도, 다른 사유로 인하여 거절 되는 경우 국가장학금 수혜 불가능",
+      "source_id": "R0001",
+      "scope": "다른 사유로 거절된 경우",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "학자금지원구간, 이중수혜, 수혜 횟수 초과 등으로 인한 거절",
+      "quote": "학자금지원구간, 이중수혜, 수혜 횟수 초과 등으로 인한 거절",
+      "source_id": "R0001",
+      "scope": "거절 사유 예시",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "추후 국가장학금 2유형 선발 시 계절학기 합산 성적 미반영, 원 성적으로 선발",
+      "quote": "추후 국가장학금 2유형 선발 시에는 계절학기 합산 성적이 반영되지 않음(원 성적 반영하여 선발)",
+      "source_id": "R0001",
+      "scope": "국가장학금 2유형 선발",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "글로벌캠퍼스 031-750-5130, 메디컬캠퍼스 032-820-4062",
+      "quote": "글로벌캠퍼스: 031-750-5130 / 메디컬캠퍼스: 032-820-4062",
+      "source_id": "R0001",
+      "scope": "글로벌캠퍼스·메디컬캠퍼스",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1",
+      "logic": "all",
+      "scope": "국가장학금 성적조건",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G2",
+      "logic": "any",
+      "scope": "이수학점",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G3",
+      "logic": "any",
+      "scope": "백분위 성적",
+      "parent": "G1",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 5,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "외부 페이지(https://www.gachon.ac.kr/bbs/kor/478/107841/artclView.do)에서 본문 및 첨부 내용을 추가로 확인해야 함"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 이미지 화면의 예시와 안내는 2020-1학기, 2019학년도 기준이며 본문의 2025-1학기 안내와 다른 부분이 있음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 이미지에는 이수학점 기준에 P/F성적 포함 문구가 있으나 본문에는 해당 문구가 없어 자료끼리 내용이 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 이미지의 백분위 산출 문구는 삭제 및 포기한 과목 포함이고 본문은 F학점 및 이수 후 포기과목 포함이라 표현이 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 이미지의 글로벌캠퍼스 연락처는 031-750-5130/5059로 본문(031-750-5130)과 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 이미지의 메뉴명은 장학재단계절학기성적합산신청으로 본문 메뉴명(장학재단계절학기성적합산)과 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "첨부 이미지의 입력순서 번호(❶❷❸) 표기가 흐려 일부 읽기 어려움"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 6511,
+        "output_tokens": 14793,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.004024
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 6511,
+    "output_tokens": 14793,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.004,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 28,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:21:00.696077+00:00"
+}

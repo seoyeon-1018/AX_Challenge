@@ -1,0 +1,39 @@
+{
+  "case_id": "119983",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119983/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5OTgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 중소기업취업연계(희망사다리1유향) 장학금  신규 장학생 선발 기준",
+  "list_date": "2026.04.29",
+  "collected_at": "2026-11-23T06:16:32.798249+00:00",
+  "metadata": {
+    "published": "2026.04.29",
+    "modified": "2026.04.30"
+  },
+  "html_sha256": "c7e52af12754f53b58756c99a8deb5f3a6904755a6ab4f211ab70f44c39607f4",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 중소기업취업연계(희망사다리1유향) 장학금  신규 장학생 선발 기준",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5OTgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "424178b98849dfaa03e56db93e137a14a82b5662231867a9f3d2dbcb734469af"
+    },
+    {
+      "title": "2026-1학기 희망사다리 장학금 신규장학생 선발기준.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146721/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:33.798538+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146721/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "c4b4f947be4b31f6c2b40d25afbe07500cd7a2ca5825d9c96e49c6c1307e6db1"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "110561",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110561/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwNTYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 부마민주항쟁기념재단 장학생 모집 안내",
+  "list_date": "2025.06.10",
+  "collected_at": "2026-11-23T06:34:23.571377+00:00",
+  "metadata": {
+    "published": "2025.06.10",
+    "modified": "2025.06.10"
+  },
+  "html_sha256": "ba14611c33e9c7982634b7359801e95ded40cba9786a67cc7e7d598ea6d22e7b",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 부마민주항쟁기념재단 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwNTYxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "8c4b872ccd415b9d187dbe86cd0dd73521912a06e7c36a76e0e3925a6c6e29e6"
+    },
+    {
+      "title": "부마민주항쟁기념재단-공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/130551/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:24.571602+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/130551/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "04852beb55b1ce61f31ee5dee1d867ecabdedc0828a9ed80a80de0b61e966966"
+    },
+    {
+      "title": "부마민주항쟁기념재단-웹포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/130552/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:25.628536+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/130552/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4da6302b58a6f603ebd1b3c4c63835d6818df86cf5acc72a27e0dce6bfbc9986"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "113808",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/113808/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzODA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 (재)인천인재평생교육진흥원 하반기 장학생 선발 안내",
+  "list_date": "2025.10.15",
+  "collected_at": "2026-11-23T06:28:07.292488+00:00",
+  "metadata": {
+    "published": "2025.10.15",
+    "modified": "2025.10.15"
+  },
+  "html_sha256": "8caba1cb8fdedbafad7a8c18044a71d43e29dcb8efaeed23d8fc3f6eb8040fd7",
+  "discovered_links": [
+    "https://www.itle.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 (재)인천인재평생교육진흥원 하반기 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEzODA4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ac06f09413ec56023f82e389254154dda8ae515489b06c8362ff609c8c6261e0"
+    },
+    {
+      "title": "1. 25년 하반기_재외동포 자녀지원(재공고).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136523/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:08.292782+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136523/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b0de5bd2efbef9d6dba021d67ca52a05a4c1a7f03584fe2d34c217b00310c66f"
+    },
+    {
+      "title": "2. 25년 하반기_북한이탈주민(재공고).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136524/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:09.404320+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136524/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "392fde348629558e72a00507b3c48d056f307c734065a4948b85846fb27fdb77"
+    },
+    {
+      "title": "3. 25년 하반기_SK행복(재공고).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136525/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:10.540366+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136525/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "c4e19e06b8805d900b26c21a6153ab1e9690f67b5c8acf5a94c50887056999eb"
+    },
+    {
+      "title": "4. 25년 하반기_iHUG 인천도시공사(재공고).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/136526/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:28:11.677359+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/136526/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7042e84b732731c7e0c55e80b0dd6822a7d68cd8eb0ab929581a9caf3e2ff45d"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "104630",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104630/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NjMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                제29회 (재)부산진구장학회 일반장학생 선발계획 안내",
+  "list_date": "2024.12.24",
+  "collected_at": "2026-11-23T06:46:32.414781+00:00",
+  "metadata": {
+    "published": "2024.12.24",
+    "modified": "2024.12.24"
+  },
+  "html_sha256": "f89208f9dfccd944ef57944998a66369ad7c85033e5cfc3f19885f93c177a4ad",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                제29회 (재)부산진구장학회 일반장학생 선발계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NjMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "03cb4e12cde5490569818aa74714dc19751863fc0f4401add08fd4770e8750a2"
+    },
+    {
+      "title": "부산진구(부산진구장학회)-선발계획공고.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121855/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:33.415099+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121855/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f6b7b3e4aea6918a658defea1d3e514eabfe0ccbae4840a32e289a1458a9cb95"
+    }
+  ],
+  "complete": true
+}

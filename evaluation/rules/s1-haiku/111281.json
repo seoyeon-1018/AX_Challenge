@@ -1,0 +1,143 @@
+{
+ "case": "111281",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "본인",
+   "basis": "한국장학재단 소득분위 증명 가능",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2025-2학기 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 평균 80점 이상, 100점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "일반대학·전문대학 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 평균 80점 이상, 100점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "대학원 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "85"
+   ],
+   "subject": "본인",
+   "basis": "직전학기 평균 85점 이상, 100점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2025.8.30 예정 장학증서 전달식",
+   "alt_set": "",
+   "question": "2025.8.30 예정 장학증서 전달식에 참석 가능한가요?"
+  },
+  {
+   "fact_index": 25,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-07-24"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관, 재단 추천 접수",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 26,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-07-18 12:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 소속 학과를 통해 단과대학에서 추천",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 4(추천대상: 1)~3) 모두 충족)는 g_elig 묶음(all)으로 표현되므로 별도 조건을 만들지 않았다.",
+  "fact 7의 '일반대학·전문대학' 학교 종류는 계산 가능한 attr이 없어 학적 재학 조건으로만 반영했다.",
+  "fact 27(소요시일 안내)은 조건이 아닌 안내 문장이므로 제외했다.",
+  "fact 6과 fact 7은 g_grade(any) 묶음으로 처리되므로 두 조건이 같은 기준을 중복 표현한다.",
+  "fact 8은 g_grade_branch(branch)로 학부생과 분기되며 대학원생 기준(85점)을 적용했다."
+ ]
+}

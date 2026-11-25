@@ -1,0 +1,479 @@
+{
+  "case_id": "ioson",
+  "config": "D",
+  "tag": "D-medium-pilot-v22",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01E8sP6e7SinX8QTg8K9nQ1N",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2027-1학기 이오순장학재단 장학생 선발 (생활비-학비보조)",
+      "quote": "'2027-1학기 이오순장학재단 장학생 선발'",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "(재)이오순장학재단",
+      "quote": "2027-1학기 (재)이오순장학재단 장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2027-1학기",
+      "quote": "(생활비-학비보조)2027-1학기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] (생활비-학비보조)2027-1학기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "기수혜자 제외",
+      "quote": "추천자격(기수혜자 제외)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "올바른 가치관과 봉사정신이 투철한 학생으로서 장학금지급규정에 반하지 않는자",
+      "quote": "올바른 가치관과 봉사정신이 투철한 학생으로서 장학금지급규정에 반하지 않는자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "주요 사회봉사활동자 우대",
+      "quote": "주요 사회봉사활동자 우대",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2027-1학기 재학생으로서 2026-2학기 한국장학재단 소득분위 4분위 이내",
+      "quote": "2027-1학기 재학생으로서 2026-2학기 한국장학재단 소득분위 4분위 이내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "공고일 현재, 본교 4개학기 이상 이수자",
+      "quote": "공고일 현재, 본교 4개학기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_sem",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "편입생은 2개학기 이상 이수자",
+      "quote": "(편입생 2개학기) 이상 이수자",
+      "source_id": "R0001",
+      "scope": "편입생",
+      "group": "g_sem",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "전체학기 백분율 90점 이상",
+      "quote": "전체학기 백분율 90점 이상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "공고일 현재, 1365 또는 VMS 사회봉사실적 30시간 이상 자(대학 재학중에 한함)",
+      "quote": "공고일 현재, 1365 또는 VMS 사회봉사실적 30시간 이상 자(대학 재학중에 한함)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "2027-1학기 학적변동자(휴학, 자퇴 등) 신청 불가",
+      "quote": "2027-1학기 학적변동자(휴학, 자퇴 등) 신청 불가",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "장학증서수여식 참석가능자(2027.1.16. 이오순재단사무실 / 용인 처인구 모현읍 일원(예정))",
+      "quote": "장학증서수여식 참석가능자(2027.1.16. 이오순재단사무실 / 용인 처인구 모현읍 일원(예정))",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학증서수여식 불참 시 장학생 선발이 취소될 수 있음",
+      "quote": "장학증서수여식 불참 시 장학생 선발이 취소될 수 있음",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "2027-1학기 휴학, 자퇴 시 수혜장학금을 반환하여야 함",
+      "quote": "2027-1학기 휴학, 자퇴 시 수혜장학금을 반환하여야 함",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "(생활비-학비보조) 200만원/인(2027-1학기 개강 후 지급)",
+      "quote": "(생활비-학비보조) 200만원/인(2027-1학기 개강 후 지급)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "추천인원: 학과/전공당 1명 이내(학교선발 3명)",
+      "quote": "학과/전공당 1명 이내(학교선발 3명)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "서류 미비, 미제출시 심사제외",
+      "quote": "서류 미비, 미제출시 심사제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "사회봉사활동 자소서: 첨부서식(1365 또는 VMS 사회봉사실적 및 관련 증빙 포함)",
+      "quote": "사회봉사활동 자소서 : 첨부서식(1365 또는 VMS 사회봉사실적 및 관련 증빙 포함)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서(2026-1학기 포함 전체학기), 재학증명서 각 1부",
+      "quote": "성적증명서(2026-1학기 포함 전체학기), 재학증명서 각 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "한국장학재단 학자금지원구간 통지서(2026-1학기) 1부",
+      "quote": "한국장학재단 학자금지원구간 통지서(2026-1학기) 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "본인명의의 통장사본 1부",
+      "quote": "본인명의의 통장사본 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "신청기한: 2026.12.4.(금)까지",
+      "quote": "신청기한 : 2026.12.4.(금)까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "소속 학과를 통해 해당 단과대학을 경유하여 제출",
+      "quote": "소속 학과를 통해 해당 단과대학을 경유하여 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "학과 및 단과대학 경유 소요시일을 감안하여 사전 요청 바람",
+      "quote": "(학과 및 단과대학 경유 소요시일을 감안하여 사전 요청 바람)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "글로벌캠퍼스 소속 학생 추천시 해당 단과대학에서 장학복지팀에 제출",
+      "quote": "글로벌캠퍼스 소속 학생 추천시 해당 단과대학에서 장학복지팀에 제출",
+      "source_id": "R0001",
+      "scope": "글로벌캠퍼스",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "메디컬캠퍼스 소속 학생 추천시 해당 단과대학에서 학생복지팀에 제출",
+      "quote": "메디컬캠퍼스 소속 학생 추천시 해당 단과대학에서 학생복지팀에 제출",
+      "source_id": "R0001",
+      "scope": "메디컬캠퍼스",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026-2학기 복학생은 이전학기 일반기준 적용",
+      "quote": "2026-2학기 복학생은 이전학기 일반기준 적용",
+      "source_id": "R0001",
+      "scope": "2026-2학기 복학생",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발기준: 성적30%(백분율*0.3) + 소득분위20%(복지,1~4분위 구간별 1점차) + 사회봉사 50%(시행 시간 및 주요사례 중심)",
+      "quote": "선발기준 : 성적30%(백분율*0.3) + 소득분위20%(복지,1~4분위 구간별 1점차) + 사회봉사 50%(시행 시간 및 주요사례 중심)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "동점시 성적(전체학기, 직전학기순), 소득분위 순으로 선발",
+      "quote": "동점시 성적(전체학기, 직전학기순), 소득분위 순으로 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_sem",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 3,
+    "facts_in_groups": 12,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "추천자격은 2026-2학기 소득분위 기준인데 제출서류는 2026-1학기 학자금지원구간 통지서로 기재되어 학기가 서로 다름"
+    },
+    {
+      "request_id": "whole",
+      "issue": "'2026-2학기 복학생은 이전학기 일반기준 적용'이 어느 기준(소득분위·성적 등)에 적용되는지 불명확함"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 5014,
+        "output_tokens": 4795,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.057978
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 5014,
+    "output_tokens": 4795,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.058,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 31,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-23T10:06:53.252741+00:00"
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "110605",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110605/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwNjA1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 교내장학금 신청 기간 안내",
+  "list_date": "2025.06.12",
+  "collected_at": "2026-11-23T06:34:19.016853+00:00",
+  "metadata": {
+    "published": "2025.06.12",
+    "modified": "2025.06.12"
+  },
+  "html_sha256": "f5f077c3b5ac3024676c0b837e53dda9675b8fc1cb35c8928c8fed81a1bf93e3",
+  "discovered_links": [
+    "https://www.gachon.ac.kr/kor/1147/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc5JTJGNjY1ODclMkZhcnRjbFZpZXcuZG8lM0Y%3D"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 교내장학금 신청 기간 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwNjA1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "72be3234b81a4316a8c7e334c3faa5c24079982dc01d7572d49cd1e8c40c4bd8"
+    },
+    {
+      "title": "[붙임1]장학금 신청자격 및 지급 기준.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/130631/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:20.017135+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/130631/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "5aee5af36f1561b9cae4cbb9c4b665eab145b7f23c18c1f97804c755cf979b02"
+    },
+    {
+      "title": "[붙임1]장학금 신청자격 및 지급 기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/130632/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:21.117644+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/130632/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b8055d2c7986a1e969fcd80dad3216de16be15bc68de1c23e46a9d6a5afdd182"
+    },
+    {
+      "title": "[붙임2]교내장학금 신청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/130633/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:22.188940+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/130633/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "75dd087d499b4caf5dfdf3d0196f2aa1ec6daeb328223084fad7227779927f8a"
+    }
+  ],
+  "complete": true
+}

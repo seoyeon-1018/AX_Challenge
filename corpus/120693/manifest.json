@@ -1,0 +1,39 @@
+{
+  "case_id": "120693",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120693/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                북한배경대학생 어학교육지원 장학사업 안내",
+  "list_date": "2026.05.22",
+  "collected_at": "2026-11-23T06:15:14.145002+00:00",
+  "metadata": {
+    "published": "2026.05.22",
+    "modified": "2026.05.22"
+  },
+  "html_sha256": "27b46319bd0b88c2e7c1d6da245e92b36f404599e46b6390e0260d36963de7e0",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                북한배경대학생 어학교육지원 장학사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "939deb5b0efa4ce3bfbd658c5057441b8c8842ef7b765bb3a2ede865f714d1a6"
+    },
+    {
+      "title": "국제민주주의허브-포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148059/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:15.145199+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148059/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7edd2ae5cf2d1b2112413c2af8fe874799fc62bba6dc46fc0c2c597be7221962"
+    }
+  ],
+  "complete": true
+}

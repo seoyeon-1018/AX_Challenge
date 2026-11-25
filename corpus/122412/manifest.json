@@ -1,0 +1,87 @@
+{
+  "case_id": "122412",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122412/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 한미 첨단분야 청년교류 지원사업 제6기 장학생 선발 안내",
+  "list_date": "2026.07.27",
+  "collected_at": "2026-11-23T06:12:06.786302+00:00",
+  "metadata": {
+    "published": "2026.07.27",
+    "modified": "2026.07.28"
+  },
+  "html_sha256": "728106a8ef63ab1ca6c94615df7e3cb19cc66fb07c01a8d87d000cd566a6030f",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 한미 첨단분야 청년교류 지원사업 제6기 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyNDEyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "862c4c14b0344fbc736f26e81788cff2dbb7827162aa286d9cfe7599d0bc14d9"
+    },
+    {
+      "title": "[붙임1] 2026년 한미 첨단분야 청년교류 지원사업 제6기 장학생 선발 공고문.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151540/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:07.786595+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151540/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0a5070b4a6678ebba144d2490f4bc8e9a16a6e716a247d018e0b7019bc50ba49"
+    },
+    {
+      "title": "[붙임1] 붙임. (대학양식) 추천학생 리스트.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151541/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:08.904860+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151541/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "959aa735ca0877398ca061adf9e61f5db4e4a5745c7f2fb5138e80fd94550b13"
+    },
+    {
+      "title": "[붙임1] 참고. 한미 첨단분야 청년교류 지원사업 FAQ.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151542/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:09.956489+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151542/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fa2d11c2fce4fa204e778f95de82722ded12e935b5cb47f6985d355296f656db"
+    },
+    {
+      "title": "[붙임2] (웹포스터) 2026년도 한미첨단분야청년교류지원사업 제6기 장학생 선발.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151543/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:11.017680+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151543/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e8e222894b63c94c4b4cde0ebe766a51a3a90fb57c497f7c8cdb3aeda63f0957"
+    },
+    {
+      "title": "[붙임2] (포스터) 2026년도 한미첨단분야청년교류지원사업 제6기 장학생 선발.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151544/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:12.311608+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151544/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "bf4cb79351874cde4422b279c06b35a1487777dd1f4447b1442f5cd8a50a3292"
+    }
+  ],
+  "complete": true
+}

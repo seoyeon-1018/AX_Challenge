@@ -1,0 +1,561 @@
+{
+  "case_id": "125269",
+  "config": "D",
+  "tag": "D-medium-demo",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01596wRNA6rkLv2UxRcVknia",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0004",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    },
+    {
+      "source_id": "R0005",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2027학년도 (재)미래인재육성재단 신규장학생 (생활비)",
+      "quote": "(생활비)2027학년도 (재)미래인재육성재단 신규장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "(재)미래인재육성재단",
+      "quote": "(재)미래인재육성재단의 요청에 따라 2027학년도 신규장학생 추천을 아래와 같이 안내하오니",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2027학년도",
+      "quote": "2027학년도 신규장학생 추천",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통]",
+      "quote": "[공통] (생활비)2027학년도 (재)미래인재육성재단 신규장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "추천인원: 학교 추천 2명",
+      "quote": "추천인원 : 학교 추천 2명",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "중복수혜 가능",
+      "quote": "장학금 지급액 등 지원사항(중복수혜 가능)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "학기당 350만원 정액지원 (생활비성 학업장려금)",
+      "quote": "학기당 350만원 정액지원 (생활비성 학업장려금)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "선발시부터 6개 학기만 지원",
+      "quote": "선발시부터 6개 학기만 지원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생캠프 및 간담회 개최(필수참석)",
+      "quote": "장학생 상호교류와 친목 지원 : 장학생캠프 및 간담회 개최(필수참석)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "휴학 후 복학시에도 장학금 계속 지원",
+      "quote": "휴학 후 복학시에도 장학금 계속 지원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "편입으로 학적이 변동되어도 장학금 계속 지원(편입대학으로 변경)",
+      "quote": "편입으로 학적이 변동되어도 장학금 계속 지원(편입대학으로 변경)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금은 학교계좌로 송금하여 장학생에게 지급",
+      "quote": "장학금은 학교계좌로 송금하여 장학생에게 지급",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "우선선발: 예체능, 과학 기술 등 특정 분야의 재능을 증명할 수 있는 공인성적이나 수상경력이 있는 학생",
+      "quote": "우선선발 : 예체능, 과학 기술 등 특정 분야의 재능을 증명할 수 있는 공인성적이나 수상경력이 있는 학생",
+      "source_id": "R0001",
+      "scope": "우선선발-재능",
+      "group": "g_pref_talent",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "개인 수상자(장관상, 시/도 자치단체장 이상) 및 자랑스런가천인상에 한함",
+      "quote": "※ 개인 수상자(장관상, 시/도 자치단체장 이상) 및 자랑스런가천인상에 한함",
+      "source_id": "R0001",
+      "scope": "우선선발-수상",
+      "group": "g_pref_talent",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "또는 바른인성과 봉사 정신을 바탕으로 공동체 발전에 기여한 학생(관련증빙 서류 제출자에 한함)",
+      "quote": "또는 바른인성과 봉사 정신을 바탕으로 공동체 발전에 기여한 학생(관련증빙 서류 제출자에 한함)",
+      "source_id": "R0001",
+      "scope": "우선선발-인성봉사",
+      "group": "g_pref",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학업성적이 백분위 90/100점(전체학기) 이상",
+      "quote": "학업성적이 백분위 90/100점(전체학기) 이상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2027학년도 2학년 1학기 진학(복학포함) 예정자",
+      "quote": "2027학년도 2학년 1학기 진학(복학포함) 예정자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "동점자 처리기준: 성적 우수자(전체학기 → 직전학기)",
+      "quote": "동점자 처리기준 : 성적 우수자(전체학기 → 직전학기)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "신청기한: 2026.9.22.(화) 12:00 까지",
+      "quote": "신청기한 : 2026.9.22.(화) 12:00 까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "글로벌캠퍼스 소속 학생은 장학복지팀, 메디컬캠퍼스 소속 학생은 학생복지팀에 직접 제출",
+      "quote": "글로벌캠퍼스 소속 학생은 장학복지팀, 메디컬캠퍼스 소속 학생은 학생복지팀에 직접 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "학교장 추천서 1부 (재단서식)",
+      "quote": "학교장 추천서",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학생 신청서 1부 (재단서식)",
+      "quote": "장학생 신청서",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 1부 (재단서식)",
+      "quote": "자기소개서, 개인정보 수집 동의서 각 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "개인정보 수집 동의서 1부 (재단서식)",
+      "quote": "개인정보 수집 동의서 각 1부",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "'학교장 추천서'의 날인은 장학복지팀에서 시행",
+      "quote": "'학교장 추천서'의 날인은 장학복지팀에서 시행",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적증명서 1부(백분위 점수 기재)",
+      "quote": "성적증명서 1부(백분위 점수 기재)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "자기소개서 관련 또는 기타 수상실적 등 증빙서류(사본 제출 가능) → 해당자",
+      "quote": "자기소개서 관련 또는 기타 수상실적 등 증빙서류(사본 제출 가능) → 해당자",
+      "source_id": "R0001",
+      "scope": "해당자",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발기준: 성적80%(백분율*0.8) + 자기소개서 20%",
+      "quote": "선발기준 : 성적80%(백분율*0.8) + 자기소개서 20%",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "가산점(3점): 자랑스러운 가천인상, 장관상 등",
+      "quote": "가산점(3점) : 자랑스러운 가천인상, 장관상 등",
+      "source_id": "R0001",
+      "scope": "가산점 대상자",
+      "group": "g_bonus",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "증빙서류 미제출시 인정 불가, 상장 사본 제출 가능",
+      "quote": "(증빙서류 미제출시 인정 불가, 상장 사본 제출 가능)",
+      "source_id": "R0001",
+      "scope": "가산점 대상자",
+      "group": "g_bonus",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 항목: 자기소개 (300자 이내)",
+      "quote": "자기소개 (300자 이내)",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "전공 선택이유 및 기여, 리더 경험 강점, 장학금 기대 도움, 향후 기여 각 항목 500자 이내",
+      "quote": "전공 선택이유 및 전공분야에서 어떤 기여를 할 것인가를 구체적으로 서술하여 주십시오. (500자 이내)",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "주요 수상(대외활동), 봉사활동(시간기재), 기부활동 서술 (관련 증빙자료 첨부요망)",
+      "quote": "주요 수상(대외활동), 봉사활동(시간기재), 기부(금전, 재능)활동 등 서술 (관련 증빙자료 첨부요망)",
+      "source_id": "R0004",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "장학생 신청서에 신청자 날인 또는 서명",
+      "quote": "신청자 (인 또는 서명)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "개인정보 수집∙이용 동의서 서명; 동의가 없을 경우 관련 업무 진행이 불가능할 수 있음",
+      "quote": "다만, 동의가 없을 경우 이와 관련된 업무 진행이 불가능할 수 있음을 알려드립니다.",
+      "source_id": "R0005",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_pref",
+      "logic": "any",
+      "scope": "우선선발",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_pref_talent",
+      "logic": "all",
+      "scope": "우선선발-재능",
+      "parent": "g_pref",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_bonus",
+      "logic": "all",
+      "scope": "가산점 대상자",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 5,
+    "facts_in_groups": 13,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "신청기한(2026.9.22. 12:00)이 학교 제출 기한인지 재단 마감인지 명시되지 않음"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 6908,
+        "output_tokens": 5303,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.066846
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 6908,
+    "output_tokens": 5303,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0668,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 35,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:08:19.928015+00:00"
+}

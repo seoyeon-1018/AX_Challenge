@@ -1,0 +1,53 @@
+{
+  "case_id": "119753",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119753/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NzUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 충남평생교육인재육성진흥원 재능키움 장학사업 안내",
+  "list_date": "2026.04.21",
+  "collected_at": "2026-11-23T06:17:13.013161+00:00",
+  "metadata": {
+    "published": "2026.04.21",
+    "modified": "2026.04.21"
+  },
+  "html_sha256": "6492cf333e23b4a4cefa14ee691aa543ce4c97ffed77d72ac2b54e7224831d7e",
+  "discovered_links": [
+    "https://www.clehrd.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 충남평생교육인재육성진흥원 재능키움 장학사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NzUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a9c8c79caf5a3b8c450656f377d610ffdb9464f73e1ad708cb6245d3d8b63462"
+    },
+    {
+      "title": "충남평생교육인재육성진흥원-카드뉴스.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146286/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:14.013451+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146286/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "218dd4d832931dfdecfb83ed2e823f4e6d9d22eeaf22c1caaaaa91c5dd164e8c"
+    },
+    {
+      "title": "충남평생교육인재육성진흥원-웹포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146287/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:16.530198+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146287/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9862e27097c458de23fce2cc0654a4f977df0de8a72fd39ddbadff8cd5d0a1b3"
+    }
+  ],
+  "complete": true
+}

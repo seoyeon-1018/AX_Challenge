@@ -1,0 +1,137 @@
+{
+  "case_id": "119283",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119283/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5MjgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 대통령과학장학금 사업안내 및 학생신청 홍보",
+  "list_date": "2026.04.09",
+  "collected_at": "2026-11-23T06:17:53.881872+00:00",
+  "metadata": {
+    "published": "2026.04.09",
+    "modified": "2026.04.09"
+  },
+  "html_sha256": "5b24ea3df73243e2ee0144102266809c6a72cff8ca4417975133556c9cff71be",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 대통령과학장학금 사업안내 및 학생신청 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5MjgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ea9ba59e738386ad826bf13cb0b090c5b14bd0e18637c7682f1872652669b211"
+    },
+    {
+      "title": "1. 2026년 과학활동내역서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145410/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:54.882063+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145410/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2f95b46e78f63c5ed27d8f249ae824ad16a5502c6535a58f3c3932d2c32122c6"
+    },
+    {
+      "title": "2. 2026년 인재성장계획서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145411/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:56.124293+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145411/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "38197886868f8cfab3b981041bb826ad98d5f83c5b81ca0f0381706364e9cd5d"
+    },
+    {
+      "title": "3. 2026년 봉사활동기술서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145412/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:57.182130+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145412/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fbeb0c7fb9f10099cfd64454eb2380ac62b4424c58f09c0362c396faf9268972"
+    },
+    {
+      "title": "4. 2026년 기타 증빙서류(과학활동, 봉사활동 증빙용).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145413/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:58.347626+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145413/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7e29c5bcebf9598208cb9b6b6f69716cb32ab95f6598519aa6c9e4d272ee146c"
+    },
+    {
+      "title": "5. 대통령과학장학금 추천서(1학년 유형).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145414/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:59.776753+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145414/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9cd5efc3f03c9629d8951e6f843a25072118e6d0bb482ea9d71be0411710cb60"
+    },
+    {
+      "title": "6. 대통령과학장학금 추천서(3학년 유형).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145415/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:00.818074+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145415/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "4d85bbc83549444951b197d1475240283a02ef2a65cc920e46750d46477b70e6"
+    },
+    {
+      "title": "7. 학업성적 비보유 확인서(검정고시 합격자).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145416/download.do",
+      "kind": "attachment",
+      "id": "R0008",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:01.862117+00:00",
+      "local_path": "raw/R0008.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145416/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "713a4e4c3d29353d174549ca8b15763842580eeca56acc5da863f7db22463b34"
+    },
+    {
+      "title": "2026년 대통령과학장학금 신규 장학생 선발 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145417/download.do",
+      "kind": "attachment",
+      "id": "R0009",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:02.905100+00:00",
+      "local_path": "raw/R0009.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145417/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "651dfb4a001d33c175bf01f187154a64c6cf7bbecf7dd2c04550ed5cb0a619a4"
+    },
+    {
+      "title": "2026년 대통령과학장학금 업무처리기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/145418/download.do",
+      "kind": "attachment",
+      "id": "R0010",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:04.014396+00:00",
+      "local_path": "raw/R0010.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/145418/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f45c97819943696d3059cee4e658bfeb60ac89c98ab42b2d18a931b7950482cd"
+    }
+  ],
+  "complete": true
+}

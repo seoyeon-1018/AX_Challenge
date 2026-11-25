@@ -1,0 +1,39 @@
+{
+  "case_id": "117431",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/117431/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3NDMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-1학기 학자금대출 기등록자 특별 승인 신청 안내",
+  "list_date": "2026.02.23",
+  "collected_at": "2026-11-23T06:22:12.072286+00:00",
+  "metadata": {
+    "published": "2026.02.23",
+    "modified": "2026.03.03"
+  },
+  "html_sha256": "8cd620e5ee9da12b8cf255263aa181d46d7e949dd70c3441fc1e1cd497ad4810",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-1학기 학자금대출 기등록자 특별 승인 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3NDMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "92e02ff61adad0655ad71c84801bc028a17236c1fed3fd8a6baa295ba527d2da"
+    },
+    {
+      "title": "(양식)2026-1학기 학자금대출 재학생 기등록자 특별승인 추천 요청서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/142561/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:13.072540+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/142561/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fd70aa42d843f6c3ea07a734599601388e78ef96eaf2b768b6873a1f8af69b2d"
+    }
+  ],
+  "complete": true
+}

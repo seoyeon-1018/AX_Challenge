@@ -1,0 +1,39 @@
+{
+  "case_id": "106955",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106955/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 고졸 후학습자 장학금(희망사다리Ⅱ유형) 신규장학생 신청 안내",
+  "list_date": "2025.03.05",
+  "collected_at": "2026-11-23T06:43:07.727845+00:00",
+  "metadata": {
+    "published": "2025.03.05",
+    "modified": "2025.03.05"
+  },
+  "html_sha256": "373c91bbfc6e04e885ea1119da74499a724c2cc71918d7bb954924b5cdafd838",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 고졸 후학습자 장학금(희망사다리Ⅱ유형) 신규장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5373becf27f7a1865223916e4c25537bf93d4d4b9eb926ee9002fc202711771b"
+    },
+    {
+      "title": "붙임3. 2025년 고졸 후학습자 장학사업 업무처리기준(안).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124993/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:08.728142+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124993/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "69acc7dad4cb5c32b82430175b294ad24ed477323efa3ce39b892cc76b8d613b"
+    }
+  ],
+  "complete": true
+}

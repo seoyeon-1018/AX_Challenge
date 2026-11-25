@@ -1,0 +1,53 @@
+{
+  "case_id": "125659",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125659/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NjU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 하반기 대전청년내일재단 인재육성 성취 장학생 선발 연장 안내",
+  "list_date": "2026.09.28",
+  "collected_at": "2026-11-23T06:07:34.876057+00:00",
+  "metadata": {
+    "published": "2026.09.28",
+    "modified": "2026.09.28"
+  },
+  "html_sha256": "0d5a33182a951f100fa5136290ad77973e995abf9c5ac996b7302ee99096dcc9",
+  "discovered_links": [
+    "https://daejeonyouthportal.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 하반기 대전청년내일재단 인재육성 성취 장학생 선발 연장 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NjU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "b92d0d22a6d6589f2fa7aa7559bbb2e9cfd30ac03209997409ad79e7bf85476d"
+    },
+    {
+      "title": "대전청년내일재단2026-2연장-포스터510-580.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155975/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:35.876356+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155975/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7b0d6094ac14356c6ed9d1e2e5238173a1908f2c666519b9073bf0783467963f"
+    },
+    {
+      "title": "대전청년내일재단2026-2연장-선발계획연장공고.hwpx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155976/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:36.925598+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155976/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3ba1586d40c40ebd24d5175ef58edcb00f8adc2bc158f5e1dc8343b8d05c47aa"
+    }
+  ],
+  "complete": true
+}

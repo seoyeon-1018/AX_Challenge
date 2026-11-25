@@ -1,0 +1,41 @@
+{
+  "case_id": "105545",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/105545/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NTQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 상반기 경기도 대학생 학자금 대출이자 지원' 사업 홍보",
+  "list_date": "2025.01.14",
+  "collected_at": "2026-11-23T06:45:44.603387+00:00",
+  "metadata": {
+    "published": "2025.01.14",
+    "modified": "2025.01.14"
+  },
+  "html_sha256": "3b29f471a5037ebf71eb0f4ba089f386781dceb054da3fd17626350025900c72",
+  "discovered_links": [
+    "https://gg24.gg.go.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 상반기 경기도 대학생 학자금 대출이자 지원' 사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA1NTQ1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "edaebd6783bb3bd47a9baba265889e0c3a331e384cfec7ba623f16d4b704c073"
+    },
+    {
+      "title": "2025년 상반기 대학생 학자금 대출이자 지원 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123003/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:45:45.603612+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123003/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9f20004cccaf2c1a7b7018872687d6a1c84017f53950845feb50feb330bc59ca"
+    }
+  ],
+  "complete": true
+}

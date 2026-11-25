@@ -1,0 +1,89 @@
+{
+  "case_id": "122224",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/122224/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMjI0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 충남평생교육인재육성진흥원 재능키움 장학사업(2차) 안내",
+  "list_date": "2026.07.14",
+  "collected_at": "2026-11-23T06:12:29.816702+00:00",
+  "metadata": {
+    "published": "2026.07.14",
+    "modified": "2026.07.14"
+  },
+  "html_sha256": "acdcc6c1a1e3133cd0db00be3c188aa5e8283e4a3da01b4a71b3ef597b9eddfb",
+  "discovered_links": [
+    "https://www.clehrd.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 충남평생교육인재육성진흥원 재능키움 장학사업(2차) 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIyMjI0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3f1f328ab7089c893150b5e1249b2b830b81790fdbf62a183d37769abe8126d1"
+    },
+    {
+      "title": "붙임2. 카드뉴스 (1).png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151025/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:30.816938+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151025/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d8dbdc731df627aaf961da7c63b8bab7a8f96ac90b89bf8a9b1fc86308120d7f"
+    },
+    {
+      "title": "붙임2. 카드뉴스 (2).png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151026/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:32.029635+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151026/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "24afc8b106ed4dedf879745d8cc9199e13d8faf7cbb2a400d8e0fea133b7747a"
+    },
+    {
+      "title": "붙임2. 카드뉴스 (3).png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151027/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:33.166424+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151027/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b88fc736470ad81dbc0b2ca8ae392251cc996fa4a0212fef756bfdb189ecc431"
+    },
+    {
+      "title": "붙임2. 카드뉴스 (4).png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151028/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:34.367517+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151028/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "7e0a7b8293c7a19e54f5870d252e4e43678bd0a79c89f3c848c619ff2555792c"
+    },
+    {
+      "title": "웹포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/151029/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:12:35.486328+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/151029/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2cdfe7b8f1f9db20c5ddf15bef388e67713633101813b00f108bce6c1ec19193"
+    }
+  ],
+  "complete": true
+}

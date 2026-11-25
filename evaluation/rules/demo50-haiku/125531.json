@@ -1,0 +1,124 @@
+{
+ "case": "125531",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "6"
+   ],
+   "subject": "본인",
+   "basis": "한국장학재단 승인, 2026-2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.8"
+   ],
+   "subject": "본인",
+   "basis": "만점 기준 원문 미표기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.8"
+   ],
+   "subject": "본인",
+   "basis": "만점 기준 원문 미표기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2026-2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "in",
+   "values": [
+    "2",
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "2026-2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "화공생명공학전공",
+    "바이오나노학과",
+    "식품생명공학과",
+    "생명과학과",
+    "화학화",
+    "약학과",
+    "바이오로직스학과"
+   ],
+   "subject": "본인",
+   "basis": "아래 소속전공분야 목록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "정성 평가 조건",
+   "alt_set": "",
+   "question": "언행이 타의 모범이 되는 학생인가요?"
+  },
+  {
+   "fact_index": 24,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-10-01"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부, 제출처 원문 미표기",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 5는 2026-2학기 복학생에게 직전학기 소득분위와 성적증명을 쓸 수 있다는 제출 기준 안내라서 조건으로 만들지 않았다.",
+  "fact 8의 '화학화'는 원문 표기 그대로 두었다. 오타 가능성이 있어 확인이 필요하다.",
+  "fact 24의 신청 기한은 2026-10-01이며 제출처는 원문에 없어 basis에 적지 않았다.",
+  "fact 6의 평점 만점 기준은 원문에 없어 basis에 명시하지 않았다.",
+  "fact 9는 정성적 기준이라 계산할 수 없어 예/아니오 질문으로 바꾸었다."
+ ]
+}

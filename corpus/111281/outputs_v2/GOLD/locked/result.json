@@ -1,0 +1,68 @@
+{
+ "case_id": "111281",
+ "tag": "GOLD",
+ "facts": [
+  {
+   "field": "eligibility",
+   "raw": "학자금 지원구간 8구간 이하 (한국장학재단 소득분위 증명 가능자)",
+   "quote": "학자금 지원구간 8구간 이하(한국장학재단 소득분위 증명 가능한자)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E1",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "2025-2학기 재학 중인 자",
+   "quote": "2025-2학기 재학 중인 자로",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E2",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "직전학기 성적 평균 80점 이상",
+   "quote": "직전학기 성적이 평균 80점 이상인 자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E3",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "장학증서 전달식 참석 가능자 (2025.8.30 예정)",
+   "quote": "장학증서 전달식 참석 가능자(2025.8.30일 예정)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E4",
+   "tier": "2"
+  },
+  {
+   "field": "internal_deadline",
+   "raw": "2025.7.18(금) 12:00까지 단과대학 추천 서류만 유효",
+   "quote": "2025.7.18(금).12:00까지 소속 학과를 통하여 단과대학에서 추천한 서류만 유효",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D1",
+   "tier": "1"
+  },
+  {
+   "field": "application_period",
+   "raw": "재단 추천·접수 7.4(금)~7.24(목)",
+   "quote": "7.4(금) ~ 7.24(목) 추천, 접수",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D2",
+   "tier": "2"
+  }
+ ],
+ "groups": [
+  {
+   "id": "G1",
+   "logic": "all",
+   "parent": "",
+   "scope": ""
+  }
+ ]
+}

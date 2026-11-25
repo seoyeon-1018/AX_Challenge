@@ -1,0 +1,51 @@
+{
+  "case_id": "109393",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109393/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 한미 첨단분야 청년교류 지원사업 예비 장학생 선발공고 안내(기간연장)",
+  "list_date": "2025.05.02",
+  "collected_at": "2026-11-23T06:35:31.436440+00:00",
+  "metadata": {
+    "published": "2025.05.02",
+    "modified": "2025.05.02"
+  },
+  "html_sha256": "49905d15de316f0a68f14930d435c2dafc4771964d139a835531d3810ef45c5f",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 한미 첨단분야 청년교류 지원사업 예비 장학생 선발공고 안내(기간연장)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MzkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "cbff35b6e9486c464a3dee7ebf1e333ec5ced0c9058278cbac4e780c93883181"
+    },
+    {
+      "title": "2025년도 한미 첨단분야 청년교류 지원사업 예비장학생 선발 공고문(수정).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128645/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:32.436735+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128645/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "bb4d94ec9e5275b3d420efd55d55927ed228c6bed0ec2dc9db74683dd0ca4bc0"
+    },
+    {
+      "title": "붙임. (대학양식) 추천학생 리스트.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/128646/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:35:33.689292+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/128646/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "9c645545817e013177dcbd9a2c8d4ff3457f9eb6d976cbd699443c9c594e09c5"
+    }
+  ],
+  "complete": true
+}

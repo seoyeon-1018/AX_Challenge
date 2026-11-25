@@ -1,0 +1,117 @@
+{
+ "case": "126488",
+ "source_tag": "D-medium-pilot-v22",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "in",
+   "values": [
+    "기초수급",
+    "차상위"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "C"
+   ],
+   "subject": "본인",
+   "basis": "2026년 1학기 성적 기준, 평균 C학점 이상",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "출신고교_소재지",
+   "op": "=",
+   "values": [
+    "통영시"
+   ],
+   "subject": "본인",
+   "basis": "관내 고등학교 졸업자",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "통영시"
+   ],
+   "subject": "본인",
+   "basis": "6년 이상 계속, 공고일 2026-10-28 기준 주민등록상",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "통영시 관내 학교를 6년 이상 다녔나요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "통영시 저소득 대학생 장학금을 4회 이상 받았나요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-23"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 6의 '기초생활수급자 및 차상위 계층'은 둘 중 하나에 해당하면 충족되는 것으로 보고 특수사정 in으로 표현함",
+  "fact 7의 C학점 이상은 학점 등급 순서가 원문에 없어 values를 'C'로 두었으므로 학점 체계 확인이 필요함",
+  "fact 8의 '관내'는 통영시로 해석함",
+  "fact 15 마감의 basis(학교 내부/재단·기관 구분)와 제출처는 원문에 없어 비워 둠",
+  "g_method(선발 방법)와 g_docs(제출 서류)는 조건이 아니므로 제외함"
+ ]
+}

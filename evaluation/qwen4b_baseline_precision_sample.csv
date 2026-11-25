@@ -1,0 +1,100 @@
+i,case_id,field,unit_id,kind,label,label_desc,raw
+0,eunpyeong,eligibility,U000018,image,F,"내용은 원문과 일치, 필드 오분류","직인, 이름, 생년월일, 발급일자가 반드시 확인되어야 함"
+1,tongyeong,exclusions,U000001,text,N,제목·조각·무의미,제외대상 첨부참조
+2,eunpyeong,overlap_policy,U000015,text,G,내용·필드 모두 맞음,등록금성 장학금 중복 지원을 받은 경우 초과금액 반납 의무
+3,munurim,exclusions,U000018,image,W,틀림/환각/프롬프트 복붙,제6기 장학금은 캠퍼스 표시가 없으므로 모든 학생이 지원 가능하다는 자격으로 확대하지 않는다.
+4,ioson,overlap_policy,U000001,text,F,"내용은 원문과 일치, 필드 오분류",기수혜자 제외
+5,sajeong,organization,U000004,text,F,"내용은 원문과 일치, 필드 오분류",해당 건 장학금 기수혜자 제외
+6,munurim,contact,U000017,image,G,내용·필드 모두 맞음,문의는 가급적 구글폼에 남겨주시기 바랍니다.
+7,munurim,scholarship_name,U000015,image,G,내용·필드 모두 맞음,문우림 제6기 장학생 선발
+8,sajeong,benefit,U000004,text,F,"내용은 원문과 일치, 필드 오분류","소요예산 : 20,000,000원 (약 1인당 200만원 기준 × 10명)"
+9,eunpyeong,exclusions,U000016,image,G,내용·필드 모두 맞음,"가) 학점은행제, 사이버(원격)대학, 방송통신대학은 신정대상에서 제외
+나) 하반기 장학생 3개 분야 모두 세대당 신정 제한 없음"
+10,munurim,eligibility,U000001,text,G,내용·필드 모두 맞음,"4년제 대학교 학부 2, 3학년(전공 제한 없음)
+- 대한민국 국적 보유자(복수국적자 지원 가능)
+- 학부 2, 3학년이며 2개 학기 이상 이수자 (학년 수료기준은 재학 중인 학교 기준을 따름)
+- 평균 학점 3.5 이상(4.5 만점 기준)
+- 2년간 재단 연수 프로그램에 대면 참여할 수 있는 자"
+11,ioson,required_documents,U000001,text,G,내용·필드 모두 맞음,"- 사회봉사활동 자소서: 첨부서식 (1365 또는 VMS 사회봉사실적 및 관련 증빙 포함)
+- 성적증명서 (2026-1학기 포함 전체학기), 재학증명서 각 1부
+- 한국장학재단 학자금지원구간 통지서 (2026-1학기) 1부
+- 본인명의의 통장사본 1부"
+12,eunpyeong,contact,U000017,text,F,"내용은 원문과 일치, 필드 오분류",카) 우편 접수 시 신청 기간 내 도착분에 한하며 확인 전화 요망
+13,eunpyeong,scholarship_name,U000014,text,G,내용·필드 모두 맞음,나비 장학생
+14,ioson,eligibility,U000001,text,G,내용·필드 모두 맞음,"1) 올바른 가치관과 봉사정신이 투철한 학생으로서 장학금지급규정에 반하지 않는자 (주요 사회봉사활동자 우대)
+2) 2027-1학기 재학생으로서 2026-2학기 한국장학재단 소득분위 4분위 이내
+3) 공고일 현재, 본교 4개학기 (편입생 2개학기) 이상 이수자로 전체학기 백분율 90점 이상
+4) 공고일 현재, 1365 또는 VMS 사회봉사실적 30시간 이상 자 (대학 재학중에 한함)
+5) 2027-1학기 학적변동자 (휴학, 자퇴 등) 신청 불가"
+15,sajeong,exclusions,U000003,text,G,내용·필드 모두 맞음,해당 건 장학금 기수혜자 제외
+16,eunpyeong,application_method,U000002,text,G,내용·필드 모두 맞음,등기우편·방문 접수
+17,eunpyeong,application_period,U000001,text,G,내용·필드 모두 맞음,"2026년 10월 12일(월) ~ 10월 28일(수) 18:00까지 (주말, 공휴일 및 점심시간 12:00~13:00 제외)"
+18,ioson,other,U000002,text,N,제목·조각·무의미,본 사항은 해당 단과대학에도 안내함
+19,eunpyeong,target_term,U000007,image,G,내용·필드 모두 맞음,2026년 2학기
+20,sajeong,overlap_policy,U000003,text,N,제목·조각·무의미,제외
+21,munurim,organization,U000012,image,F,"내용은 원문과 일치, 필드 오분류",인재양성 프로그램 > 현재 모집중인 프로그램> 문우림
+22,eunpyeong,application_period,U000004,image,G,내용·필드 모두 맞음,신청 기간 : 2026년 10월 12일(월) ~ 10월 28일(수) 18:00까지
+23,ioson,required_documents,U000002,text,G,내용·필드 모두 맞음,재학증명서 각 1부 - 한국장학재단 학자금지원구간 통지서 (2026-1학기) 1부 - 본인명의의 통장사본 1부
+24,munurim,contact,U000017,image,N,제목·조각·무의미,FAQ
+25,munurim,target_term,U000008,image,F,"내용은 원문과 일치, 필드 오분류","1년차: 고전선독 1Q~4Q, 2년차: 고전선독 1Q~4Q"
+26,tongyeong,scholarship_name,U000002,text,G,내용·필드 모두 맞음,통영시 저소득 대학생 장학금
+27,eunpyeong,organization,U000004,image,G,내용·필드 모두 맞음,재단법인 은평구민장학재단
+28,munurim,exclusions,U000006,image,F,"내용은 원문과 일치, 필드 오분류",- 동아시아의 고전적 텍스트 및 주요 학술 저작을 과거 원문을 함께 읽고 토론
+29,munurim,exclusions,U000006,image,F,"내용은 원문과 일치, 필드 오분류","(주 1회, 토요일 오전 3시간 수업, 연간 24회 내외)"
+30,ioson,selection,U000001,text,G,내용·필드 모두 맞음,학과/전공당 1명 이내 (학교선발 3명)
+31,munurim,campus,U000012,image,W,틀림/환각/프롬프트 복붙,모든 학생이 지원 가능
+32,munurim,eligibility,U000004,image,N,제목·조각·무의미,"동아시아 고전을 읽고, 역사의 현장을 직접 보고 느끼면서 함께 공부하고, 우정을 쌓아가는 '글벗들의 숲 - 문우림(文友林)'에 여러분을 초대합니다."
+33,eunpyeong,overlap_policy,U000016,image,F,"내용은 원문과 일치, 필드 오분류","마) 제출 서류는 공고일 이후 발급된 서류만 인정(개인 상장 사본, 기타 입증 증빙 서류 제외)
+바) 제출 서류는 반환하지 않으며, 추후 허위 사실이 발견된 경우, 장학생 선발 취소, 장학금 환수 및 관계 법령에 따른 조치를 받을 수 있음"
+34,ioson,benefit,U000001,text,G,내용·필드 모두 맞음,(생활비-학비보조) 200만원/인 (2027-1학기 개강 후 지급)
+35,eunpyeong,organization,U000002,text,G,내용·필드 모두 맞음,재단법인 은평구민장학재단
+36,ioson,preferences,U000001,text,G,내용·필드 모두 맞음,주요 사회봉사활동자 우대
+37,munurim,organization,U000018,image,G,내용·필드 모두 맞음,한국고등교육재단
+38,tongyeong,organization,U000004,text,G,내용·필드 모두 맞음,통영시
+39,eunpyeong,eligibility,U000013,image,F,"내용은 원문과 일치, 필드 오분류",5. 개인 상장 사본 - 2026년 1월부터 6월 중 가장 높은 성적 제출 - 수상일자 확인 가능한 상장 - 고등학교 3학년은 공고일까지 성적반영
+40,tongyeong,campus,U000003,text,F,"내용은 원문과 일치, 필드 오분류",통영시 관내학교
+41,munurim,scholarship_name,U000018,image,G,내용·필드 모두 맞음,문우림 제6기
+42,sajeong,other,U000004,text,G,내용·필드 모두 맞음,"예산 범위 내, 지급인원 변동 가능"
+43,munurim,campus,U000004,image,N,제목·조각·무의미,한국고등교육재단에서는 동아시아 고전이 가진 지혜를 현재의 문제 대응과 미래 대비에 적용할 수 있는 인재를 양성하는 프로그램을 운영합니다.
+44,eunpyeong,eligibility,U000017,text,F,"내용은 원문과 일치, 필드 오분류",군인·소방관·경찰관 - 재직증명서 - 부모에 한함
+45,munurim,target_term,U000001,text,G,내용·필드 모두 맞음,2년(2027년 2월~2029년 2월)
+46,munurim,contact,U000008,image,F,"내용은 원문과 일치, 필드 오분류",※ 각 퀴터의 개강은 시작 월의 마지막 주 토요일
+47,munurim,benefit,U000015,image,W,틀림/환각/프롬프트 복붙,성적의 만점/백분율/기준학기 등을 명시하지 않음
+48,tongyeong,required_documents,U000004,text,G,내용·필드 모두 맞음,"장학금 지급신청서(개인정보수집‧이용동의서 포함), 기초생활수급자 또는 차상위계층 증명서, 재학증명서, 성적증명서, 생활기록부, 주민등록초본, 통장사본"
+49,sajeong,application_period,U000004,text,G,내용·필드 모두 맞음,장학금신청 기한 1월중(예정)
+50,munurim,campus,U000018,image,F,"내용은 원문과 일치, 필드 오분류",국내 4년제 대학생 2~3학년 10명 내외
+51,munurim,exclusions,U000012,image,N,제목·조각·무의미,"다음 사항에 해당할 시, 서류심사를 진행하지 않음"
+52,tongyeong,contact,U000002,text,G,내용·필드 모두 맞음,통영시 평생교육과 평생학습팀
+53,eunpyeong,preferences,U000001,text,F,"내용은 원문과 일치, 필드 오분류",나비 장학생은 학교장 추천 불요
+54,sajeong,benefit,U000004,text,G,내용·필드 모두 맞음,"재난피해자의 경우, 본인 희망 시 생활비 장학금으로 지급 가능(단, 1인당 장학금의 50%만 지급)"
+55,munurim,organization,U000006,image,F,"내용은 원문과 일치, 필드 오분류","동아시아의 역사와 현재, 그리고 미래에 남다른 흥미와 관심이 있는 학부생을 선발하여 인재 양성"
+56,munurim,application_method,U000001,text,G,내용·필드 모두 맞음,온라인 지원
+57,ioson,selection,U000002,text,G,내용·필드 모두 맞음,"선발기준: 성적 30%(백분율*0.3) + 소득분위 20%(복지,1~4분위 구간별 1점차) + 사회봉사 50%(시행 시간 및 주요사례 중심) * 동점시 성적(전체학기,직전학기순), 소득분위 순으로 선발"
+58,munurim,target_term,U000006,image,G,내용·필드 모두 맞음,2년(2027년 2월~2029년 2월)
+59,munurim,eligibility,U000018,image,F,"내용은 원문과 일치, 필드 오분류","2년 동안 총 8쿼터 수업을 통해 논, 맹당 등 주요 동아시아 고전을 읽고 토론하며, 이를 동아시아 역사·근대 국제관계, 한국 외교적 대응의 맥락과 연결해 탐구"
+60,eunpyeong,scholarship_name,U000004,image,G,내용·필드 모두 맞음,2026. 하반기 은평구민 장학생 선발 공고
+61,eunpyeong,contact,U000003,text,F,"내용은 원문과 일치, 필드 오분류",장학생마당 ⇒ 모집공고 또는 열린마당 ⇒ 공지사항
+62,munurim,benefit,U000015,image,W,틀림/환각/프롬프트 복붙,장학금 지급액은 상한/학기당/연간/횟수를 명시하지 않음
+63,munurim,scholarship_name,U000008,image,G,내용·필드 모두 맞음,문우림 제6기 장학생 선발
+64,eunpyeong,application_period,U000006,text,F,"내용은 원문과 일치, 필드 오분류",공고일 기준 1년 이상 거래 중인 신청 학생
+65,munurim,selection,U000012,image,F,"내용은 원문과 일치, 필드 오분류","고등학교, 대학교 순으로 모두 기입"
+66,eunpyeong,eligibility,U000017,text,N,제목·조각·무의미,가점 대상 및 제출 서류
+67,eunpyeong,required_documents,U000016,image,G,내용·필드 모두 맞음,"1. 신정서(별지3)
+2. 개인정보 수집·이용·제공 및 조회 동의서(별지4)
+3. 주민등록초본
+4. 재학증명서
+5. 자격증 증명서
+6. 통장 사본"
+68,eunpyeong,required_documents,U000007,image,N,제목·조각·무의미,"2) 신청 자격
+3) 제출 서류 (※공고일 이후 발급본만 유효/ 연번 순서 준수하여 제출)"
+69,eunpyeong,exclusions,U000015,text,F,"내용은 원문과 일치, 필드 오분류","제출 서류는 반환하지 않으며, 추후 허위 사실이 발견된 경우, 장학생 선발 취소, 장학금 환수 및 관계 법령에 따른 조치를 받을 수 있음"
+70,eunpyeong,eligibility,U000013,image,F,"내용은 원문과 일치, 필드 오분류",10. 가정 대상 서류 - 해당 시 제출(유의사항 참고)
+71,eunpyeong,campus,U000004,image,F,"내용은 원문과 일치, 필드 오분류",서울특별시 은평구 은평로195(녹번동) 은평구청 본관 3층 시민교육과
+72,munurim,selection,U000017,image,N,제목·조각·무의미,전화
+73,munurim,application_period,U000009,text,G,내용·필드 모두 맞음,서류접수 (온라인) 2026. 11. 9.(월)~12. 11.(금)
+74,munurim,selection,U000012,image,N,제목·조각·무의미,현재 시점 기준으로 선택
+75,eunpyeong,target_term,U000016,image,F,"내용은 원문과 일치, 필드 오분류",자격증 3개 이상 취득자(취득기간: 2025. 9. 1 ~ 2026. 8. 31)
+76,sajeong,exclusions,U000003,text,G,내용·필드 모두 맞음,동일한 재난피해로 인한 기수혜자는 제외
+77,munurim,campus,U000008,image,G,내용·필드 모두 맞음,공통
+78,munurim,scholarship_name,U000001,text,G,내용·필드 모두 맞음,문우림 제6기 장학생 선발
+79,eunpyeong,contact,U000002,text,G,내용·필드 모두 맞음,02-351-8512~3

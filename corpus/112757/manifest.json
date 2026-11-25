@@ -1,0 +1,42 @@
+{
+  "case_id": "112757",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/112757/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNzU3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                 [한국장학재단] 2025년 2학기 국가장학금 신청자 가구원 동의 독려",
+  "list_date": "2025.09.02",
+  "collected_at": "2026-11-23T06:29:37.946953+00:00",
+  "metadata": {
+    "published": "2025.09.02",
+    "modified": "2025.09.02"
+  },
+  "html_sha256": "0a5d3f7b59a6fde5661c304e077bd69e10320368e6b15888dc8bc41b7ffc807b",
+  "discovered_links": [
+    "http://www.kosaf.go.kr",
+    "https://mo.kosaf.go.kr/apps"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                 [한국장학재단] 2025년 2학기 국가장학금 신청자 가구원 동의 독려",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEyNzU3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "aa0823ecfcc6bc48b9a308ef72c3d1e1b7f504744b8cbd566bb60e7ec0e44232"
+    },
+    {
+      "title": "붙임2. 가구원 정보제공 동의 매뉴얼(홈페이지, 모바일앱).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/134794/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:29:38.947204+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/134794/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "a291fc3b685d70dc879fbca59f7e721cfedeeb0057d3859f7ff8fc764e23095e"
+    }
+  ],
+  "complete": true
+}

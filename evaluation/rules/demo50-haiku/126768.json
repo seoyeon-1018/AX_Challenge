@@ -1,0 +1,194 @@
+{
+ "case": "126768",
+ "source_tag": "D-medium-pilot-v22",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-11-16"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "1"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "<=",
+   "values": [
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "외국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": "<=",
+   "values": [
+    "8"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기",
+    "졸업유예"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "지급받을 수 있는 장학금보다 적은 금액이 등록금에 반영되어 추가 장학금 지급이 필요한가요?"
+  },
+  {
+   "fact_index": 7,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "단순히 장학금을 추가로 받고 싶은 것이 목적인가요?"
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.0"
+   ],
+   "subject": "해당없음",
+   "basis": "2020학번 이전 적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.5"
+   ],
+   "subject": "해당없음",
+   "basis": "2021학번 이후 적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "어학",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "TOPIK 3급 이상을 취득했나요?"
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "재학생 적용",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "9"
+   ],
+   "subject": "해당없음",
+   "basis": "최종학년 적용",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 3: 신청기간 중 마감일만 조건으로 만들었다. 제출처와 basis(학교 내부/재단·기관/합격 후 절차)가 원문에 없어 basis를 비워 두었다.",
+  "fact 6: 원문의 '대표적인 예'(TOPIK 등급 미반영 사례)는 예시이므로 조건으로 만들지 않았다.",
+  "fact 7: 신청 대상이 아님을 밝히는 제외 문장이라 기타 is_true 조건으로 옮겼다.",
+  "fact 8·9: 학번별 성적 기준은 학번 attr이 없어 basis에 적용 범위를 적었다.",
+  "fact 10·11: 학년별 이수학점 기준은 학년 조건 대신 basis에 적용 대상을 적었다.",
+  "groups g2·g3는 branch 관계로, g1은 all 관계로 입력 group을 따르고 새로 만들지 않았다. g4는 연결된 fact가 없어 처리하지 않았다.",
+  "fact 4의 '순수 외국인 유학생'은 국적을 외국으로 보았고, 복수국적 처리 여부는 원문에 없어 확인하지 않았다."
+ ]
+}

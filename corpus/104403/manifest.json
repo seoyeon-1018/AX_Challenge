@@ -1,0 +1,51 @@
+{
+  "case_id": "104403",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/104403/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NDAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2024-2학기 교직원봉사단 '또바기'-㈜헤스론컴퍼니 장학금 장학생 선발 안내",
+  "list_date": "2024.12.17",
+  "collected_at": "2026-11-23T06:46:45.255688+00:00",
+  "metadata": {
+    "published": "2024.12.17",
+    "modified": "2024.12.17"
+  },
+  "html_sha256": "422aea9a74f60e8a3b86f54c40e452e6d30605e93fcf5b9b46717a2678a26659",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2024-2학기 교직원봉사단 '또바기'-㈜헤스론컴퍼니 장학금 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA0NDAzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "5b9812e28338e959380375f72fe2a59b48579a6ef37f4e0065511e6f234cc0d7"
+    },
+    {
+      "title": "교직원봉사단 또바기-헤스론컴퍼니(추천서)1.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121631/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:46.255986+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121631/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "86786b9e4208c1423b826664c3f7bdd4d7375dcf8b8f958af28c7e10645e3b50"
+    },
+    {
+      "title": "교직원봉사단 또바기-헤스론컴퍼니(신청서)1.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/121632/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:46:47.298590+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/121632/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "01227f37b051b3d1f2aa9b8fbe0ec7b3c8efe0a7ebf29995204e974f84e2f088"
+    }
+  ],
+  "complete": true
+}

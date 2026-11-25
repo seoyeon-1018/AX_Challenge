@@ -1,0 +1,51 @@
+{
+  "case_id": "120739",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120739/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNzM5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 (재)인천인재평생교육진흥원 대학생 해외봉사 장학생 추가선발",
+  "list_date": "2026.05.26",
+  "collected_at": "2026-11-23T06:15:03.341934+00:00",
+  "metadata": {
+    "published": "2026.05.26",
+    "modified": "2026.05.26"
+  },
+  "html_sha256": "9bff7983adb15e579e523e0326b7f62a2f86815de8d92ffa221596f090fd6292",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 (재)인천인재평생교육진흥원 대학생 해외봉사 장학생 추가선발",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNzM5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "f76cbc943e6a46dde3634bd2f77c40611b75a00320c1449a6173fb6fa7b6c46b"
+    },
+    {
+      "title": "[붙임1] 대학생 해외봉사 추가모집 공고(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148151/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:04.342229+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148151/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f5dce68a8bdb30f92a025102ba1aeb84a571596f12ae5ab169cf42dee52bc786"
+    },
+    {
+      "title": "[붙임2] 2026년도 대학생 해외봉사 추가선발 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148152/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:05.409056+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148152/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3cfeaa805f68ed2a3fb4002acf05ee0ccc5917b7f2969ae7d95fc291eb0e0b59"
+    }
+  ],
+  "complete": true
+}

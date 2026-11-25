@@ -1,0 +1,633 @@
+{
+  "case_id": "125712",
+  "config": "D",
+  "tag": "D-medium-demo",
+  "model": "claude-opus-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01596wRNA6rkLv2UxRcVknia",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 1
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 1,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "하나장학생",
+      "quote": "2026학년도 2학기 하나금융나눔재단 하나장학생 선발 안내",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "하나금융나눔재단",
+      "quote": "하나금융나눔재단 최종 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026학년도 2학기",
+      "quote": "[공통] 2026학년도 2학기",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "[공통] (글로벌캠퍼스, 메디컬캠퍼스)",
+      "quote": "[공통]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "장학금액: 80만원 (생활비 지원 장학금)",
+      "quote": "2.장학금액: 80만원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "연 1회 선발",
+      "quote": "연 1회 선발하며",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대한민국 국적자",
+      "quote": "대한민국 국적자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026학년도 2학기 현재 재학 중인 자",
+      "quote": "2026학년도 2학기 현재 재학 중인 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "휴학생 불가",
+      "quote": "(휴학생 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전 학기 12학점 이상 취득한 자",
+      "quote": "직전 학기 12학점 이상 취득한 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_elig",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전 학기 성적(평점)이 3.0 이상인 자",
+      "quote": "직전 학기 성적(평점)이 3.0 이상인 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "본인이 장애인인 경우 성적 요건 미적용",
+      "quote": "본인이 장애인인 경우 성적 요건 미적용",
+      "source_id": "R0001",
+      "scope": "본인 장애인",
+      "group": "g_grade",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "한국장학재단 학자금 지원구간 5구간 이내(2026년 2학기)인 자",
+      "quote": "한국장학재단 학자금 지원구간 5구간 이내(2026년 2학기)인 자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_income",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "2026-2학기 학자금 지원구간 산정 중인 자에 한하여, 2026-1학기 학자금 지원구간 인정",
+      "quote": "2026-2학기 학자금 지원구간 산정 중인 자에 한하여, 2026-1학기 학자금 지원구간 인정",
+      "source_id": "R0001",
+      "scope": "2026-2학기 지원구간 산정 중인 자",
+      "group": "g_income",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "휴학 등의 사유로 2025학년도 이전 통지서 제출 불가",
+      "quote": "휴학 등의 사유로 2025학년도 이전 통지서 제출 불가",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "2026학년도 1학기~현재(접수마감일 기준)까지 타 교외장학재단으로 생활비성 장학금 수혜 이력이 있는 학생의 경우, 선발에서 제외될 수 있음",
+      "quote": "2026학년도 1학기~현재(접수마감일 기준)까지 타 교외장학재단으로 생활비성 장학금 수혜 이력이 있는 학생의 경우, 선발에서 제외될 수 있음",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발 방법: 서류 심사 → 추천 → 하나금융나눔재단 최종 선발",
+      "quote": "선발 방법: 서류 심사 → 추천 → 하나금융나눔재단 최종 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "심사 기준: 성적(직전 학기) 50%, 소득 분위 30%, 자기 소개서 20%",
+      "quote": "성적(직전 학기) | 소득 분위 | 자기 소개서\n50% | 30% | 20%",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "학교 추천 후 하나금융나눔재단 심의 절차가 있으므로 학교 추천은 최종 선발이 아님",
+      "quote": "학교 추천 후 하나금융나눔재단 심의 절차가 있으므로 학교 추천은 최종 선발이 아님",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "하나장학생 신청서[서식1]",
+      "quote": "하나장학생 신청서[서식1]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "개인정보 수집 이용 및 제공 동의서[서식2]",
+      "quote": "개인정보 수집 이용 및 제공 동의서[서식2]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "성적 증명서",
+      "quote": "다. 성적 증명서",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금 수혜 확인서(전체 학년)",
+      "quote": "장학금 수혜 확인서(전체 학년)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "주민등록등본(학생 기준 발급 및 본인 주민등록번호는 전체 공개 발급)",
+      "quote": "주민등록등본(학생 기준 발급 및 본인 주민등록번호는 전체 공개 발급)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "학자금 지원구간 통지서(0~5구간, 한국장학재단 발급)",
+      "quote": "학자금 지원구간 통지서(0~5구간, 한국장학재단 발급)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "(해당 시) 본인 또는 동거하는 부모가 장애인일 경우 장애인증명서 (장애인등록증 또는 복지 카드 사본)",
+      "quote": "(해당 시)본인 또는 동거하는 부모가 장애인일 경우 장애인증명서 (장애인등록증 또는 복지 카드 사본)",
+      "source_id": "R0001",
+      "scope": "본인 또는 동거 부모가 장애인인 경우",
+      "group": "g_docs",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "document_issue_rule",
+      "raw": "모든 제출 서류는 2026년 8월 1일 이후 발급된 서류만 인정",
+      "quote": "모든 제출 서류는 2026년 8월 1일 이후 발급된 서류만 인정",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "신청서[서식1] 내 자기 소개 작성: 본인 소개(성장 과정, 학교생활, 성격, 취미활동 등), 학업 수행에 어려움이 되는 환경 요인과 본인의 노력, 진로계획 등 자신의 미래에 대한 생각, 하나장학생 지원동기 및 장학금 사용계획",
+      "quote": "본인 소개(성장 과정, 학교생활, 성격, 취미활동 등)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청서에 2026년 2학기 현재 휴학생이 아님을 확인 후 V 표시",
+      "quote": "2026년 2학기 현재 휴학생이 아님을 확인합니다. □ (확인 후 V 표시)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청서에 학생성명 기재 및 인 또는 서명",
+      "quote": "학생성명 :                  (인 또는 서명)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "신청서에 사진 부착(핸드폰 등으로 촬영한 사진도 가능)",
+      "quote": "(핸드폰 등으로 \n촬영한 사진도 가능)",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "개인정보 동의서에 생년월일, 성명 기재 및 날인(인)",
+      "quote": "성 명: (인)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "개인정보 수집·이용 및 제공 동의를 하지 않는 경우 장학생 신청·선발·지원 등과 관련하여 불이익을 받을 수 있음",
+      "quote": "다만 동의하지 않는 경우 장학생 신청∙선발∙지원 등과\n관련하여 불이익을 받을 수 있음",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "10.02(금) 17:00 까지",
+      "quote": "7.접수 기한: 10.02(금) 17:00 까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "방문 제출(온라인 제출 불가)",
+      "quote": "방문 제출(온라인 제출 불가)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "글로벌캠퍼스: 학생회관 302호 학생지원팀, 031-750-5053~5055",
+      "quote": "글로벌캠퍼스: 학생회관 302호 학생지원팀, 031-750-5053~5055",
+      "source_id": "R0001",
+      "scope": "글로벌캠퍼스",
+      "group": "g_place",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "메디컬캠퍼스: 의과학대학 104호 학생복지팀, 032-820-4062~4063",
+      "quote": "메디컬캠퍼스: 의과학대학 104호 학생복지팀, 032-820-4062~4063",
+      "source_id": "R0001",
+      "scope": "메디컬캠퍼스",
+      "group": "g_place",
+      "group_logic": "branch",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "운영시간: 09:00 ~ 17:30 (점심시간 12:00 ~ 13:00 제외)",
+      "quote": "운영시간: 09:00 ~ 17:30 (점심시간 12:00 ~ 13:00 제외)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "서류 누락 시 심사 제외",
+      "quote": "서류 누락시 심사 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "'열람용' 서류 제출 불가",
+      "quote": "‘열람용’ 서류 제출 불가",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "스테이플러 X, 양면 인쇄 X",
+      "quote": "스테이플러 X, 양면 인쇄 X",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "미비 또는 오제출된 서류는 반드시 접수 마감 기한 내 보완 제출하여야 하며, 기한 이후 제출된 서류는 심사 대상에서 제외",
+      "quote": "미비 또는 오제출된 서류는 반드시 접수 마감 기한 내 보완 제출하여야 하며, 기한 이후 제출된 서류는 심사 대상에서 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_elig",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_grade",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_income",
+      "logic": "any",
+      "scope": "전체",
+      "parent": "g_elig",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_docs",
+      "logic": "list",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g_place",
+      "logic": "branch",
+      "scope": "캠퍼스별 제출처",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 5,
+    "facts_in_groups": 17,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "추천인원이 '00명'으로 표기되어 실제 인원을 알 수 없음"
+    },
+    {
+      "request_id": "whole",
+      "issue": "접수 기한 '10.02(금) 17:00'에 연도 표기가 없음(공지 등록일 2026.09.29 기준 2026년으로 보임)"
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 9604,
+        "output_tokens": 6368,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.082888
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 9604,
+    "output_tokens": 6368,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0829,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 42,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-25T03:08:10.541414+00:00"
+}

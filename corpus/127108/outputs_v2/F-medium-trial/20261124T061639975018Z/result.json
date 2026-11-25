@@ -1,0 +1,598 @@
+{
+  "case_id": "127108",
+  "config": "F",
+  "tag": "F-medium-trial",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01HxGwFqSTRRJYYUnJNR3kyp",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0003",
+      "kind": "pdf",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 2,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "국가우수(이공계) 일시지원유형",
+      "quote": "국가우수(이공계) 일시지원유형",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026-2학기(한학기지원)",
+      "quote": "2026-2학기 국가우수(이공계) 일시지원유형(한학기지원) 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "공통",
+      "quote": "[공통] 2026-2학기 국가우수(이공계) 일시지원유형(한학기지원) 선발",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "이공계열 학과 3학년 재학생",
+      "quote": "이공계열 학과 3학년 재학생",
+      "source_id": "R0001",
+      "scope": "3학년",
+      "group": "G2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "5년제 학과는 5~6개 학기를 이수한 학생 대상",
+      "quote": "단, 5년제 학과의 경우 5~6개 학기를 이수한 학생 대상으로 선발",
+      "source_id": "R0001",
+      "scope": "5년제 학과",
+      "group": "G2",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전학기 성적백분위 87점 이상",
+      "quote": "직전학기 성적백분위 87점 이상",
+      "source_id": "R0001",
+      "scope": "직전학기 성적",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전학기 백분위 87점 이상 또는 3.5이상/4.5만점 기준",
+      "quote": "직전학기 백분위 87점 이상 또는 3.5이상/4.5만점 기준",
+      "source_id": "R0003",
+      "scope": "직전학기 성적",
+      "group": "G3",
+      "group_logic": "any",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "취득학점 12학점 이상",
+      "quote": "취득학점 12학점 이상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "대학 추천을 받은 자",
+      "quote": "3학년 재학생 중 대학 추천을 받은 자",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "G1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "preferences",
+      "raw": "총이수학점 48학점 이상인 자 우선선발, TO 부족시 48학점 미만 선발 가능",
+      "quote": "총이수학점 48학점 이상인 자를 우선선발(단, TO 부족시 48학점 미만 선발 가능)",
+      "source_id": "R0003",
+      "scope": "총이수학점 48학점 이상",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "직전학기 성적 50% + 총 성적 50% 배점, 소득분위 배점 없이 성적으로만 선발",
+      "quote": "직전학기 성적 50% + 총 성적 50% 배점에 따라 선발 (※ 소득분위 배점없음, 성적으로만 선발)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "총 100점 만점(직전학기 성적 50점 + 총성적 50점)",
+      "quote": "총 100점 만점(직전학기 성적 50점 + 총성적 50점)",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "총성적 87점 이하는 신청 가능하나 해당 배점 0점",
+      "quote": "총성적 87점이하는 신청가능하나 해당 배점 0점으로 평가됨",
+      "source_id": "R0001",
+      "scope": "총성적 87점 이하",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "배점합계 동일 시 총 평점평균이 높은 학생, 저소득층학생 우선선발",
+      "quote": "배점합계가 동일할 경우 1)총 평점평균이 높은 학생 2)저소득층학생 우선선발",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "학교 자체기준 선발자 중 재단 권고사항에 부합하는 학생이 없으면 선발하지 않음",
+      "quote": "학교 자체기준에 따라 선발된 학생 중 재단 권고사항에 부합하는 학생이 없을 경우 선발",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발인원 11명(글로벌 9명, 메디컬 2명)",
+      "quote": "11명(글로벌 : 9명, 메디컬 2명)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "선발 10명(글로벌 9명, 메디컬 1명), 후보 5명(글로벌 4명, 메디컬 1명)",
+      "quote": "계 10 5",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "발표 2026.11.25(수) 예정",
+      "quote": "2026.11.25(수) 예정",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "2026-2학기 현재 휴학생, 초과학기생",
+      "quote": "2026-2학기 현재 휴학생, 초과학기생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "동일학기 한국장학재단 타 장학금 장학생 자격 유지자",
+      "quote": "동일학기에 한국장학재단에서 운영 중인 타 장학금* 장학생 자격 유지자",
+      "source_id": "R0001",
+      "scope": "동일학기 타 장학금 수혜자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "대통령과학장학금, 국가우수(인문100년, 예술체육비전), 전문기술인재장학금, 중소기업취업연계장학금(희망사다리Ⅰ), 고졸 후학습자 장학금(희망사다리Ⅱ)",
+      "quote": "대통령과학장학금, 국가우수(인문100년, 예술체육비전), 전문기술인재장학금, 중소기업취업연계장학금(희망사다리Ⅰ), 고졸 후학습자 장학금(희망사다리Ⅱ)",
+      "source_id": "R0001",
+      "scope": "타 장학금 목록",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "2026-2학기 현재 전액장학금 수혜학생 선발 불가",
+      "quote": "2026-2학기 현재 전액장학금 수혜학생 선발 불가",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "국가우수장학금(이공계) 자격 유지자",
+      "quote": "국가우수장학금(이공계) 자격 유지자",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "정규 수업연한 초과 이수자(복수전공, 미졸업 등) 또는 국가우수장학금(이공계) 지원 종료된 자",
+      "quote": "정규 수업연한 초과 이수자(복수전공, 미졸업 등) 또는 국가우수장학금(이공계) 지원 종료된 자",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "국가우수장학금(이공계) 영구탈락자 (자퇴·포기 후 동일 대학 신입학, 타 대학 신·편입학 시 신청 가능)",
+      "quote": "국가우수장학금(이공계) 영구탈락자.",
+      "source_id": "R0003",
+      "scope": "영구탈락자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "전액장학금 수혜(예정)자 제외",
+      "quote": "전액장학금 수혜(예정)자는 제외",
+      "source_id": "R0003",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "국가우수(이공계)장학금 2년 또는 4년지원유형 선발 이력자 제외",
+      "quote": "국가우수(이공계)장학금 2년 또는 4년지원유형에 선발된 이력이 있는 학생 제외",
+      "source_id": "R0003",
+      "scope": "2년 또는 4년지원유형 선발 이력",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "장학사정관 장학금 수혜가능성이 높은 경우 장학사정관 장학금 우선배정",
+      "quote": "장학사정관(국가장학금 Ⅱ유형 대응)장학금 수혜가능성이 높은 경우 장학사정관 장학금 우선배정",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "국가우수장학금으로만 지급하여 기존 2026-2학기 등록금성 장학금 전액 반환",
+      "quote": "※ 해당 장학금은 국가우수장학금으로만 지급 가능하여 기존에 받았던 2026-2학기 등록금성 장학금(국가장학금1유형, 성적우수 등) 은 전액 반환",
+      "source_id": "R0001",
+      "scope": "2026-2학기 등록금성 장학금 수혜자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "2026-2학기(한학기) 등록금 범위내 전액 장학금",
+      "quote": "2026-2학기(한학기) 등록금 범위내 전액 장학금 지원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_period",
+      "raw": "2026.11.13(금)~11.23(월) 17:00까지",
+      "quote": "2026.11.13(금)~ 11.23(월) 17:00까지",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "장학복지팀/학생복지팀에 장학금신청서 방문 제출",
+      "quote": "장학복지팀/학생복지팀에 장학금신청서 방문 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "합격자는 2026.11.26(목) 17시까지 한국장학재단 홈페이지에서 장학금 신청",
+      "quote": "합격을 통보받은 학생은 11.26(목) 17시까지 한국장학재단 홈페이지를 통해 장학금 신청을 진행하여야함",
+      "source_id": "R0001",
+      "scope": "합격자",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금 신청서(양식) 제출",
+      "quote": "장학금 신청서",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "신청자 서명",
+      "quote": "신 청 자 : ㊞",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "학과장 추천 확인 서명",
+      "quote": "학 과 장 : ㊞",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "장학금 반환 서약 동의(□동의함)",
+      "quote": "자퇴, 장학생 자격상실(박탈) 등으로 장학금 반환 사유 발생 시 본 장학금을 반환할 것을 서약합니다.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "개인정보 및 민감정보 수집·이용 동의(□동의함)",
+      "quote": "장학금 신청·선발·지급을 위한 개인정보 및 민감 정보 수집·이용에 동의합니다.",
+      "source_id": "R0002",
+      "scope": "전체",
+      "group": "G4",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "contact",
+      "raw": "031-750-5059 / 032-820-4062",
+      "quote": "031-750-5059 / 032-820-4062",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "G2",
+      "logic": "any",
+      "scope": "학년·학기 기준",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G3",
+      "logic": "any",
+      "scope": "직전학기 성적 기준",
+      "parent": "G1",
+      "request_id": "whole"
+    },
+    {
+      "id": "G4",
+      "logic": "list",
+      "scope": "신청서류",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 4,
+    "facts_in_groups": 11,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "R0001 선발인원은 11명(글로벌 9명, 메디컬 2명)이고 R0003은 선발 10명과 후보 5명으로 서로 달라 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "직전학기 3.5/4.5만점 기준은 R0003에만 있고 R0001에는 없으며, 학과 범위도 R0001은 이공계열, R0003은 자연과학 및 공학계열로 표기가 다르다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "한국장학재단 장학금신청 메뉴얼은 합격 통보 후 업로드 예정이라 외부 페이지 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "세부사항은 2026년도 국가우수장학금(이공계) 업무처리기준을 참조하라고 되어 있으나 해당 자료가 제공되지 않았다."
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 9382,
+        "output_tokens": 18118,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.004999
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 9382,
+    "output_tokens": 18118,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.005,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 39,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T06:16:39.982930+00:00"
+}

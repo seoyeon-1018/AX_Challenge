@@ -1,0 +1,41 @@
+{
+  "case_id": "121498",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121498/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNDk4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[메디컬]\n                \n                [메디컬] 2026-1학기 하계방학 일반(교내,교외) 국가근로장학생 추가모집",
+  "list_date": "2026.06.23",
+  "collected_at": "2026-11-23T06:14:05.437903+00:00",
+  "metadata": {
+    "published": "2026.06.23",
+    "modified": "2026.06.23"
+  },
+  "html_sha256": "63ff6ddb835116e53e504e20719799392cfd14cdf632a050fdf3f3224c9b2b1f",
+  "discovered_links": [
+    "https://naver.me/F05ZxEm5"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[메디컬]\n                \n                [메디컬] 2026-1학기 하계방학 일반(교내,교외) 국가근로장학생 추가모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNDk4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a01952ae33edb513d7e85f25166cc9fc118ce427110a0f1cf76f2fb625aa112d"
+    },
+    {
+      "title": "2026-1학기 하계방학 일반 국가근로장학생 추가모집 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/149906/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:06.438194+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/149906/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "076e61a531006212cd9c139275177f441fc487513e9b72b6b3cbadb76da05c74"
+    }
+  ],
+  "complete": true
+}

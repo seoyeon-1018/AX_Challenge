@@ -1,0 +1,14 @@
+﻿tag,notices,tier1_unique,with_relation_pct,branch_worded,branch_without_relation,branch_without_relation_pct
+A,6,258,0.0,42,42,100.0
+A-rp11,6,236,0.0,60,60,100.0
+A-split,6,289,0.0,62,62,100.0
+D-medium-pilot,6,83,60.2,14,1,7.1
+D-medium-pilot-v21,6,89,61.8,13,1,7.7
+E-low-pilot,6,74,56.8,11,2,18.2
+E-low-pilot-v21,6,82,58.5,13,2,15.4
+E-medium-pilot,6,81,55.6,12,2,16.7
+E-medium-pilot-run2,6,79,57.0,12,1,8.3
+F-low-pilot,6,78,53.8,10,3,30.0
+F-medium-pilot,6,95,63.2,12,1,8.3
+F-medium-pilot-run2,6,94,54.3,12,2,16.7
+F-medium-pilot-v21,6,88,69.3,12,1,8.3

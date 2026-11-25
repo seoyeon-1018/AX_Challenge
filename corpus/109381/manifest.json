@@ -1,0 +1,27 @@
+{
+  "case_id": "109381",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109381/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MzgxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                개교기념 휴무(05.09)에 따른 국가근로 활동 불가 안내",
+  "list_date": "2025.05.02",
+  "collected_at": "2026-11-23T06:35:35.106789+00:00",
+  "metadata": {
+    "published": "2025.05.02",
+    "modified": "2025.05.02"
+  },
+  "html_sha256": "c4552bd7ad0d0b1fc93c4f3fc2cb7eab571fb9515bc6f57c4e4be26c4d71a2dc",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                개교기념 휴무(05.09)에 따른 국가근로 활동 불가 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5MzgxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "fcdb3367d196e2a6c98a3e0abdb62937a11a074f518db5c191b8564f2171ba81"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,122 @@
+// 메인 페이지: 입력 → 맞춤 장학금, 진행 중 공고 목록
+const form = document.getElementById("profile-form");
+const msg = document.getElementById("form-msg");
+const matchBox = document.getElementById("match-list");
+const openBox = document.getElementById("open-list");
+const EMPTY_MATCH = matchBox.innerHTML;
+
+const SIDO = ["서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원",
+  "충북", "충남", "전북", "전남", "경북", "경남", "제주"];
+for (const sel of form.querySelectorAll("select[data-sido]")) {
+  sel.append(el("option", { value: "" }, "시·도 선택"), ...SIDO.map(s => el("option", {}, s)));
+}
+
+const LIMITS = {
+  semesters: [0, 16, "마친 학기 수"], gpa_last: [0, 4.5, "직전 학기 평점"], gpa_total: [0, 4.5, "전체 평점"],
+  pct_last: [0, 100, "직전 백분율"], pct_total: [0, 100, "전체 백분율"], credits_last: [0, 30, "직전 학기 이수학점"],
+  self_years: [0, 100, "본인 거주 기간"], guard_years: [0, 100, "보호자 거주 기간"],
+};
+
+function readForm() {
+  const input = {};
+  for (const f of form.elements) {
+    if (!f.name) continue;
+    if (f.type === "checkbox" && f.name === "special") {
+      input.special = input.special || [];
+      if (f.checked) input.special.push(f.value);
+    } else if (f.type === "checkbox") {
+      input[f.name] = f.checked;
+    } else {
+      input[f.name] = String(f.value).trim();
+    }
+  }
+  return input;
+}
+
+function writeForm(input) {
+  for (const f of form.elements) {
+    if (!f.name || !(f.name in (input || {}))) continue;
+    if (f.type === "checkbox" && f.name === "special") f.checked = (input.special || []).includes(f.value);
+    else if (f.type === "checkbox") f.checked = !!input[f.name];
+    else f.value = input[f.name];
+  }
+}
+
+function validate(input) {
+  const scale = Number(input.gpa_scale || 4.5);
+  for (const [k, [lo, hi, label]] of Object.entries(LIMITS)) {
+    if (!input[k]) continue;
+    const v = Number(input[k]);
+    const max = k.startsWith("gpa_") ? scale : hi;
+    if (!Number.isFinite(v) || v < lo || v > max) return `${label}은(는) ${lo}~${max} 사이로 입력해 주세요.`;
+  }
+  for (const [p, label] of [["self", "본인"], ["guard", "보호자"], ["hs", "출신 고교"]]) {
+    if (input[`${p}_sigungu`] && !input[`${p}_sido`]) return `${label} 주소의 시·도를 골라 주세요.`;
+  }
+  return "";
+}
+
+async function runMatch(input) {
+  matchBox.replaceChildren(el("div", { class: "empty" }, "찾는 중…"));
+  try {
+    const data = await api("/api/match", { input });
+    const rec = data.results.filter(r => r.status === "추천");
+    const check = data.results.filter(r => r.status === "확인 필요");
+    const excluded = data.results.filter(r => r.status === "제외").length;
+    const parts = [];
+    if (rec.length) {
+      parts.push(el("div", { class: "group-title" }, "지원 가능 ", el("span", { class: "count" }, `${rec.length}건`)));
+      parts.push(titleList(rec));
+    }
+    if (check.length) {
+      parts.push(el("div", { class: "group-title" }, "조건 확인 필요 ", el("span", { class: "count" }, `${check.length}건`)));
+      parts.push(titleList(check));
+    }
+    if (!parts.length) parts.push(el("div", { class: "empty" }, "입력한 조건으로 지원할 수 있는 진행 중 공고가 없습니다."));
+    if (excluded) parts.push(el("p", { class: "note" }, `조건이 맞지 않는 공고 ${excluded}건은 뺐습니다.`));
+    matchBox.replaceChildren(...parts);
+  } catch (e) {
+    matchBox.replaceChildren(el("div", { class: "empty" }, "추천 결과를 불러오지 못했습니다. 서버가 켜져 있는지 확인해 주세요."));
+  }
+}
+
+async function loadOpen() {
+  try {
+    const data = await api("/api/notices");
+    document.getElementById("open-sub").textContent =
+      `${data.today} 기준 마감일이 지나지 않은 공고 ${data.notices.length}건입니다.`;
+    openBox.replaceChildren(data.notices.length ? titleList(data.notices)
+      : el("div", { class: "empty" }, "지금 진행 중인 공고가 없습니다."));
+  } catch (e) {
+    openBox.replaceChildren(el("div", { class: "empty" }, "공고를 불러오지 못했습니다. 서버가 켜져 있는지 확인해 주세요."));
+  }
+}
+
+form.addEventListener("submit", ev => {
+  ev.preventDefault();
+  const input = readForm();
+  const err = validate(input);
+  msg.textContent = err;
+  if (err) return;
+  if (!hasAnyValue(input)) {
+    msg.textContent = "한 칸 이상 입력해 주세요.";
+    return;
+  }
+  saveInput(input);
+  runMatch(input);
+});
+
+document.getElementById("reset-btn").addEventListener("click", () => {
+  form.reset();
+  msg.textContent = "";
+  clearInput();
+  matchBox.innerHTML = EMPTY_MATCH;
+});
+
+// 저장된 입력이 있으면 되살린다 (상세 페이지에서 돌아왔을 때, 다시 방문했을 때)
+const saved = loadInput();
+if (hasAnyValue(saved)) {
+  writeForm(saved);
+  runMatch(saved);
+}
+loadOpen();

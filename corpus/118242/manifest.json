@@ -1,0 +1,53 @@
+{
+  "case_id": "118242",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118242/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MjQyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 상반기 군산시 대학생 학자금 이자 지원사업 홍보",
+  "list_date": "2026.03.12",
+  "collected_at": "2026-11-23T06:20:05.693126+00:00",
+  "metadata": {
+    "published": "2026.03.12",
+    "modified": "2026.03.12"
+  },
+  "html_sha256": "b8921771aacac0e0d98f824b95bd788120c05049d86d0a49395d835dc538feec",
+  "discovered_links": [
+    "https://www.gunsan.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 상반기 군산시 대학생 학자금 이자 지원사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4MjQyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3ba25ede71285f6e98d3d2477dedcebb3c4676f0c974b33e61436f5e1070b390"
+    },
+    {
+      "title": "[공고]2026년 상반기 군산시 대학생 학자금 이자지원.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143884/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:06.693357+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143884/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f2df1428f89d94c8915842f3f36c7f13328bd0d50ba77febbfc1f07b83460069"
+    },
+    {
+      "title": "홍보이미지.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/143885/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:20:07.790758+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/143885/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "a0d6d8d8c319789d75e4ff184c8de5903aeb21a9f7525ebb04f9a94511295e88"
+    }
+  ],
+  "complete": true
+}

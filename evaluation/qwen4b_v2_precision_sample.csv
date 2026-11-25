@@ -1,0 +1,54 @@
+i,case_id,field,unit_id,kind,evidence_status,label,label_desc,raw
+0,eunpyeong,other,U000011,text,quote_found,G,내용·필드 모두 맞음,학업 사유로 타 지역 거주 시에는 은평구 2년 이상 거주 확인 가능한 주민등록초본과 사유가 된 입학일을 확인할 수 있는 서류를 추가 제출
+1,eunpyeong,benefit,U000004,text,quote_found,G,내용·필드 모두 맞음,최대 200만원(2026년 2학기 등록금)
+2,munurim,eligibility,U000006,text,quote_found,G,내용·필드 모두 맞음,"학부 2, 3 학년이며 2 개 학기 이상 이수자 (학년 수료 기준은 재학 중인 학교 기준을 따름)"
+3,eunpyeong,eligibility,U000002,text,quote_found,G,내용·필드 모두 맞음,공고일 현재 주민등록 기준 은평구 2년 이상 계속 거주 하고 있는 초·중·고·대학생
+4,eunpyeong,eligibility,U000005,text,quote_segments_found,F,"내용은 원문과 일치, 필드 오분류",2026년 2학기 대상 타 기관 등록금성 장학금 수혜 증명서 제출
+5,munurim,required_documents,U000007,text,quote_found,G,내용·필드 모두 맞음,"필수: 온라인 지원서 1 부, 대학교 성적증명서 (최근 학기 성적 반영)
+선택: 추천서 1 부, 공인 어학 성적증명서 (마감일 기준 2년 이내 성적)"
+6,eunpyeong,eligibility,U000006,text,quote_found,G,내용·필드 모두 맞음,"기능 분야: 국가, 특별시·광역시·특별자치시·도·특별자치도 이상 광역자치단체, 국제기능올림픽 대회 한국위원회 등이 주관·주최하는 전국규모 이상의 대회에서 최상위 등위를 1위로 인정하여 3위권 이내 입상"
+7,munurim,target_term,U000004,text,quote_found,G,내용·필드 모두 맞음,2년(2027 년 2 월~2029 년 2 월)
+8,eunpyeong,eligibility,U000005,text,quote_found,F,"내용은 원문과 일치, 필드 오분류",2026년 1학기 성적 포함 전체 학년 성적 제출
+9,munurim,application_method,U000006,text,quote_found,G,내용·필드 모두 맞음,온라인 접수 (apply.kfas.or.kr > 인재양성 프로그램)
+10,eunpyeong,required_documents,U000008,text,quote_found,G,내용·필드 모두 맞음,제출 서류 (※공고일 이후 발급분만 유효/ 연번 순서 준수하여 제출)
+11,eunpyeong,campus,U000001,text,quote_found,F,"내용은 원문과 일치, 필드 오분류",공고일 현재 주민등록 기준 은평구 2년 이상 계속 거주하고 있는 초·중·고·대학생
+12,eunpyeong,eligibility,U000006,text,quote_found,G,내용·필드 모두 맞음,"체육 분야: 국가, 특별시·광역시·특별자치시·도·특별자치도 이상 광역자치단체, 대한체육회(산하 가맹 경기단체를 포함)에서 주관·주최하는 전국규모 이상의 대회에서 최상위 등위를 1위로 인정하여 3위권 이내 입상"
+13,munurim,exclusions,U000001,text,quote_found,G,내용·필드 모두 맞음,"※ 도중 어학연수 및 교환학생, 군 복무 등의 사유로 프로그램 중단이 불가함"
+14,munurim,eligibility,U000007,text,quote_found,F,"내용은 원문과 일치, 필드 오분류","학력사항 작성: 고등학교, 대학교 순으로 모두 기입. 고등학교의 경우 최종 졸업한 학교만 기입. 현재 시점 기준으로 선택. 학점: 해당 대학 학점 체계(4.5, 4.3, 4.0 만점 등)에 맞추어 기입. 대학 공식 성적증명서 첨부."
+15,eunpyeong,eligibility,U000005,text,quote_found,F,"내용은 원문과 일치, 필드 오분류",2026년 2학기 총 등록금 액수 확인 가능한 자료 제출
+16,eunpyeong,required_documents,U000008,text,quote_segments_found,G,내용·필드 모두 맞음,7. 건강보험료 납부 확인서
+17,eunpyeong,eligibility,U000006,text,quote_found,G,내용·필드 모두 맞음,"문화예술 분야: 국가, 특별시·광역시·특별자치시·도·특별자치도 이상 광역자치단체, 한국문화예술교육진흥원, 주요 언론사(종합지 및 공중파 방송) 등이 주관·주최하는 전국규모 이상의 대회에서 최상위 등위를 1위로 인정하여 3위권 이내 입상"
+18,munurim,eligibility,U000011,image,visual_check_required,F,"내용은 원문과 일치, 필드 오분류","2년 동안 총 8쿼터 수업을 통해 논, 맹당 등 주요 동아시아 고전을 읽고 토론하며, 이들 동아시아 역사·근대 국제관계, 한국 외교적 대응의 맥락과 연결해 탐구"
+19,eunpyeong,eligibility,U000005,text,quote_found,F,"내용은 원문과 일치, 필드 오분류",한국장학재단 학자금 지원구간 통지서 제출
+20,eunpyeong,exclusions,U000010,text,quote_found,G,내용·필드 모두 맞음,"학점은행제, 사이버(원격)대학, 방송통신대학은 신청대상에서 제외"
+21,eunpyeong,required_documents,U000008,text,quote_found,G,내용·필드 모두 맞음,3. 주민등록초본
+22,munurim,application_method,U000009,text,quote_found,G,내용·필드 모두 맞음,"추천인이 추천서 작성에 필요한 시간을 고려하여 기본사항 및 학력사항 작성 후, 추천인에게 먼저 추천서를 발송할 것을 권장함"
+23,munurim,other,U000002,text,quote_found,N,제목·조각·무의미,문우림 프로그램은 동아시아 고전이 가진 지혜를 현재의 문제 대응과 미래 대비에 적용할 수 있는 인재를 양성하는 프로그램입니다.
+24,munurim,other,U000001,text,quote_found,N,제목·조각·무의미,"공지제목: [공통]
+                
+                한국고등교육재단 문우림 제6기 장학생 선발 안내
+등록일: 2026.11.10
+수정일: 2026.11.17
+본문:
+한국고등교육재단의 요청에 따라, 동아시아 고전이 가진 지혜를 바탕으로 현대 사회의 문제 해결과
+미래 대비에 기여하고자 하는 학부생을 위해 시행하는 인재양성 프로그램 ‘문우림 제6기 장학생 선발’을 아래와 같이 안내합니다."
+25,eunpyeong,required_documents,U000008,text,quote_segments_found,G,내용·필드 모두 맞음,2. 개인정보 수집·이용·제공 및 조회 동의서(별지4)
+26,eunpyeong,organization,U000002,text,quote_found,G,내용·필드 모두 맞음,재단법인 은평구민장학재단
+27,eunpyeong,selection,U000010,text,quote_found,G,내용·필드 모두 맞음,장학생 선정심사위원회에서 선발
+28,munurim,eligibility,U000011,image,visual_check_required,F,"내용은 원문과 일치, 필드 오분류","한국, 중국, 일본 등 동아시아의 역사·문화 유적지를 탐방하며 학문적 현장 학습"
+29,munurim,contact,U000002,text,quote_found,G,내용·필드 모두 맞음,forest.learning@kfas.or.kr / 02-6310-7878
+30,eunpyeong,overlap_policy,U000011,text,quote_found,G,내용·필드 모두 맞음,등록금성 장학금 중복 지원을 받은 경우 초과금액 반납 의무
+31,eunpyeong,required_documents,U000004,text,quote_found,W,틀림/환각/왜곡,"1) 신청서(별지1) - 학과장 직인, 학교명 확인 불가 직인 미인정, 원본 제출
+2) 개인정보 수집·이용·제공 동의서(별지4) - 본인 서명 필수, 신청 학생 본인 명의 발급
+3) 주민등록초본 - 주소 변동 전체이력 포함, 주민번호 뒷자리 비공개 필수
+4) 주민등록등본 - 원본 제출, 주민번호 뒷자리 비공개 필수
+5) 재학증명서 - 2026년 2학기 기준, 2026년 1학기 성적 포함 전체 학년 성적 제출
+6) 성적증명서 - 휴학생은 직전 학기 성적이 포함된 성적증명서 및 휴학증명서 각 1부 제출"
+32,munurim,contact,U000011,image,visual_check_required,G,내용·필드 모두 맞음,문의 이메일 forest.learning@kfas.or.kr
+33,eunpyeong,selection,U000001,text,quote_found,G,내용·필드 모두 맞음,선발분야 : 3개 분야(일반·특기·나비)
+34,munurim,application_method,U000007,text,quote_found,G,내용·필드 모두 맞음,온라인 지원서 작성 및 제출
+35,eunpyeong,contact,U000002,text,quote_found,G,내용·필드 모두 맞음,02-351-8512~3
+36,eunpyeong,benefit,U000006,text,quote_found,G,내용·필드 모두 맞음,"초등학생: 30만원, 중학생: 40만원, 고등학생: 50만원"
+37,munurim,application_period,U000009,text,quote_found,G,내용·필드 모두 맞음,2026 년 12 월 11 일(금)
+38,munurim,eligibility,U000006,text,quote_found,G,내용·필드 모두 맞음,"학제가 5년 혹은 6년인 전공에 한하여, 각각 2~4학년과 2~5학년에 재학중인 자 (ex. 건축학과 / 한의예과 등)"
+39,munurim,scholarship_name,U000002,text,quote_found,G,내용·필드 모두 맞음,문우림 제6기 장학생

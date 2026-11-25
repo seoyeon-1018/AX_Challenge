@@ -1,0 +1,65 @@
+{
+  "case_id": "106130",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106130/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MTMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 인천시 국제기구 직업체험 프로그램 참가자 모집 홍보 요청",
+  "list_date": "2025.02.07",
+  "collected_at": "2026-11-23T06:44:29.883465+00:00",
+  "metadata": {
+    "published": "2025.02.07",
+    "modified": "2025.02.07"
+  },
+  "html_sha256": "801fc1eae2d5d080bf67b9e5b9be344a8e329b314bbc0a69632a51e33c1cdd7f",
+  "discovered_links": [
+    "https://www.incheon.go.kr/IC040539"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 인천시 국제기구 직업체험 프로그램 참가자 모집 홍보 요청",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MTMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "175387c23618bd9de03ae9c69baabc9d18fe730b764b1d7159e1f7ab9a50519b"
+    },
+    {
+      "title": "[본문] 2025년 인천시 국제기구 직업체험 프로그램 참가자 모집 홍보 요청.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123839/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:30.883756+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123839/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "23a523e58b9da43149a51c74313408349864e5d71b8be8f938710113130b39cd"
+    },
+    {
+      "title": "[서식]개인정보 수집·이용·제공 동의.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123840/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:31.979906+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123840/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2ca15bd6ca49d3733ba087ff12e1a295c66c917c4a9192c5d58ebd4cdeb12fa4"
+    },
+    {
+      "title": "CTCN 2025 국제기구 직업체험 프로그램 모집 안내(1분기).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123841/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:33.025027+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123841/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "793eb8bfcdc53dac8447d921c103ab6e052863c587d9ac1b41eda9758ba56302"
+    }
+  ],
+  "complete": true
+}

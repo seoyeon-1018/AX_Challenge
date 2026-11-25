@@ -1,0 +1,139 @@
+{
+ "case": "126731",
+ "source_tag": "F-medium-pilot-v22",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "올바른 가치관과 봉사정신이 투철하며 장학금지급규정에 반하지 않나요?"
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2027-1학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "2026-2학기 한국장학재단 소득분위",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "공고일 현재, 편입생 제외",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "이수학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "편입생 대상",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "성적_전체백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "본인",
+   "basis": "전체학기 기준, 100점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2027.1.16. 장학증서수여식 예정",
+   "alt_set": "",
+   "question": "2027.1.16. 장학증서수여식에 참석할 수 있나요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "본인",
+   "basis": "2027-1학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "추천자격 기준",
+   "alt_set": "",
+   "question": "이 추천 장학금의 기수혜자인가요?"
+  },
+  {
+   "fact_index": 25,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-12-04"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 13(2026-2학기 복학생은 이전학기 일반기준 적용)은 적용 규칙을 설명하는 문장이라 조건으로 만들지 않음",
+  "fact 5는 fact 4 quote에 포함된 소득분위 조건과 같은 내용이며 별도 fact로 나와 있어 소득구간 조건으로만 변환함",
+  "fact 11의 자퇴 등 학적변동은 학적 값 목록에 자퇴가 없어 휴학만 반영함",
+  "fact 3 조건은 계산할 수 없는 정성 기준이라 기타 항목으로 질문만 작성함",
+  "fact 6과 7의 본교 이수 묶음(G2 any) 관계는 group으로 표현되어 있어 별도 alt_set을 두지 않음"
+ ]
+}

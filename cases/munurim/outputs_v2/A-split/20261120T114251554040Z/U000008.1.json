@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:44:04.509304258Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"프로그램 일정 및 내용\",\n      \"quote\": \"프로그램 일정 및 내용\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"27년 2월~4월 1년차: 고전선독 1Q 유가 고전의 이해 1(맹자)\",\n      \"quote\": \"27년 2월~4월 1년차: 고전선독 1Q 유가 고전의 이해 1(맹자)\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"27년 4월~6월 1년차: 고전선독 2Q 유가 고전의 이해 2(논어)\",\n      \"quote\": \"27년 4월~6월 1년차: 고전선독 2Q 유가 고전의 이해 2(논어)\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"27년 6월 or 7월 하계 담사\",\n      \"quote\": \"27년 6월 or 7월 하계 담사\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"27년 8월~10월 1년차: 고전선독 3Q 동아시아 고전 텍스트 입문\",\n      \"quote\": \"27년 8월~10월 1년차: 고전선독 3Q 동아시아 고전 텍스트 입문\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"27년 10월~12월 1년차: 고전선독 4Q 동아시아 역사와 인간\",\n      \"quote\": \"27년 10월~12월 1년차: 고전선독 4Q 동아시아 역사와 인간\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 1월 동계 담사\",\n      \"quote\": \"28년 1월 동계 담사\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 2월~4월 2년차: 고전선독 1Q 동아시아의 종교 신앙\",\n      \"quote\": \"28년 2월~4월 2년차: 고전선독 1Q 동아시아의 종교 신앙\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 5758256605,
+  "load_duration": 1573211,
+  "prompt_eval_count": 2946,
+  "prompt_eval_cached_count": 1257,
+  "prompt_eval_duration": 442550000,
+  "eval_count": 796,
+  "eval_duration": 5108605000
+}

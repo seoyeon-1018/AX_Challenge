@@ -1,0 +1,29 @@
+{
+  "case_id": "121631",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121631/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNjMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                 2026년 하반기 인천시 대학(원)생 학자금대출 이자지원 홍보",
+  "list_date": "2026.06.29",
+  "collected_at": "2026-11-23T06:13:47.384065+00:00",
+  "metadata": {
+    "published": "2026.06.29",
+    "modified": "2026.06.29"
+  },
+  "html_sha256": "6e6a73730723becca948ce3f43fa1183eb930d7007f8df6b571b84beaa9dea74",
+  "discovered_links": [
+    "https://www.incheon.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                 2026년 하반기 인천시 대학(원)생 학자금대출 이자지원 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxNjMxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d93534756c86bd9e1b2c1715abf46303f5e1c4b82711d03d37bd6e29051f5955"
+    }
+  ],
+  "complete": true
+}

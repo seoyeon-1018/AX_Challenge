@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:03:11.916652392Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"[공통] 2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고\",\n      \"quote\": \"[공통] 2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"통영시\",\n      \"quote\": \"통영시\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"benefit\",\n      \"raw\": \"1인당 상한액 100만 원(선발결과에 따라 지원인원 및 지원금액은 조정될 수 있음)\",\n      \"quote\": \"1인당 상한액 100만 원(선발결과에 따라 지원인원 및 지원금액은 조정될 수 있음)\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"가.「국민기초생활 보장법」에 따른 기초생활수급자 및 차상위 계층 대학생으로,\\n나. 학업성적 평균 C학점 이상(2026년 1학기 성적 기준)을 취득하고,\\n다. 관내 고등학교 졸업자로, 공고일 현재 주민등록상 6년 이상 통영시에 주소를 두고,\\n통영시 관내 학교를 6년 이상 다닌 자\",\n      \"quote\": \"가.「국민기초생활 보장법」에 따른 기초생활수급자 및 차상위 계층 대학생으로,\\n나. 학업성적 평균 C학점 이상(2026년 1학기 성적 기준)을 취득하고,\\n다. 관내 고등학교 졸업자로, 공고일 현재 주민등록상 6년 이상 통영시에 주소를 두고,\\n통영시 관내 학교를 6년 이상 다닌 자\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"exclusions\",\n      \"raw\": \"제외대상 첨부참조\",\n      \"quote\": \"제외대상 첨부참조\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_period\",\n      \"raw\": \"2026. 11. 2.(월) ~ 11. 23.(월)\",\n      \"quote\": \"2026. 11. 2.(월) ~ 11. 23.(월)\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"방문(업무시간(월~금, 09:00~18:00)중에만 신청 가능)또는 우편(등기우편을 원칙으로 하며, 신청 마감일 소인 분까지 인정) 접수\",\n      \"quote\": \"방문(업무시간(월~금, 09:00~18:00)중에만 신청 가능)또는 우편(등기우편을 원칙으로 하며, 신청 마감일 소인 분까지 인정) 접수\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"기타 세부내용은 첨부 참조\",\n      \"quote\": \"기타 세부내용은 첨부 참조\",\n      \"source_id\": \"R0001\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 6488529922,
+  "load_duration": 522714,
+  "prompt_eval_count": 2311,
+  "prompt_eval_cached_count": 1270,
+  "prompt_eval_duration": 147771000,
+  "eval_count": 992,
+  "eval_duration": 6234200000
+}

@@ -1,0 +1,63 @@
+{
+  "case_id": "116355",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116355/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 (재)은평구민장학재단 지역사회기여장학생 모집 안내",
+  "list_date": "2026.01.12",
+  "collected_at": "2026-11-23T06:24:02.702289+00:00",
+  "metadata": {
+    "published": "2026.01.12",
+    "modified": "2026.01.12"
+  },
+  "html_sha256": "a0b3c10850be107f8f5a6a3ad4ea4112a12c81947856ca2e1de678179848d130",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 (재)은평구민장학재단 지역사회기여장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MzU1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "e25c847e294071f2e5831eaca2395852077dc84d6d511332cfe9399956f82999"
+    },
+    {
+      "title": "은평구민장학재단(지역사회기여장학생)-개인정보_수집_이용_제공_및_조회_동의서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140884/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:03.702488+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140884/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "09829509363ac1561ee6a2525ac0b38eaf10420ffa053622ae2ce6c7bbde4f74"
+    },
+    {
+      "title": "은평구민장학재단(지역사회기여장학생)-장학생_신청서_및_자기소개서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140885/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:04.754136+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140885/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "fbd2f858e4604bb73a8e97d618c4c358b16c767c836b0096f0f9948e146e0a2e"
+    },
+    {
+      "title": "은평구민장학재단(지역사회기여장학생)-선발_공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140886/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:05.793267+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140886/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "87af278409036f71a8a9b2a7c8987d4f6b466c45389d79e4d183d673cbd00e0f"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "117053",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/117053/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3MDUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 세계시민포럼 이주배경 장학생 신청 안내",
+  "list_date": "2026.02.03",
+  "collected_at": "2026-11-23T06:22:33.089235+00:00",
+  "metadata": {
+    "published": "2026.02.03",
+    "modified": "2026.02.03"
+  },
+  "html_sha256": "9530890090de705b33f0e3325bb2e4a4bbc871c67adad2b399cc41e6f252c793",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 세계시민포럼 이주배경 장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3MDUzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "196aa91226ba4401184000f04e721d2ce7f10aec4895e0c7a52fc8f2bb73e360"
+    },
+    {
+      "title": "세계시민포럼-장학금신청서_2026_포럼(기관명).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141827/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:34.089474+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141827/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6af856232eb97e3332bef82f4004027a8b0929c5f15b2f99e857f2042e1dc057"
+    },
+    {
+      "title": "세계시민포럼-장학사업_안내_외부용_일반.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141828/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:22:35.163862+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141828/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "8e16e85a60abce5be4fb7fd4088e160a63a18d9f2142dbc264fa78e5997ac1b7"
+    }
+  ],
+  "complete": true
+}

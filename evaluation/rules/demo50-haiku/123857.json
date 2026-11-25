@@ -1,0 +1,416 @@
+{
+ "case": "123857",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "초·중·고·대학교 재학생(휴학생 제외)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "익산시"
+   ],
+   "subject": "본인",
+   "basis": "1년 이상 연속, 공고일 2026-08-26 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "익산시"
+   ],
+   "subject": "보호자",
+   "basis": "부·모 중 1인, 1년 이상 연속, 공고일 2026-08-26 기준",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "익산시"
+   ],
+   "subject": "본인",
+   "basis": "관내 대학교 재학생, 6개월 이상 연속, 공고일 2026-08-26 기준",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "익산시"
+   ],
+   "subject": "보호자",
+   "basis": "관내 대학교 재학생, 부·모 중 1인, 6개월 이상 연속, 공고일 2026-08-26 기준",
+   "alt_set": "a2",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "익산시"
+   ],
+   "subject": "본인",
+   "basis": "관외 대학교 재학생, 1년 이상 연속, 공고일 2026-08-26 기준",
+   "alt_set": "a3",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "익산시"
+   ],
+   "subject": "보호자",
+   "basis": "관외 대학교 재학생, 부·모 중 1인, 1년 이상 연속, 공고일 2026-08-26 기준",
+   "alt_set": "a3",
+   "question": ""
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "가계곤란"
+   ],
+   "subject": "가족",
+   "basis": "특별 분야",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "다자녀"
+   ],
+   "subject": "가족",
+   "basis": "다자녀 분야, 3자녀 이상. 기혼 신청자는 본인 자녀 수 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "다문화"
+   ],
+   "subject": "가족",
+   "basis": "다문화 분야",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "해당 학기 취득 학점, 계절학기 제외. 일반·특별·다자녀·다문화 대학생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "4.00"
+   ],
+   "subject": "해당없음",
+   "basis": "4.50 만점 기준, 일반 분야 대학생 A학점. 복학생은 직전 학기 성적",
+   "alt_set": "a4",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.70"
+   ],
+   "subject": "해당없음",
+   "basis": "4.30 만점 기준, 일반 분야 대학생 A학점. 복학생은 직전 학기 성적",
+   "alt_set": "a4",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.00"
+   ],
+   "subject": "해당없음",
+   "basis": "4.50 만점 기준, 특별·다자녀·다문화 대학생 B학점. 복학생은 직전 학기 성적",
+   "alt_set": "a5",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "2.70"
+   ],
+   "subject": "해당없음",
+   "basis": "4.30 만점 기준, 특별·다자녀·다문화 대학생 B학점. 복학생은 직전 학기 성적",
+   "alt_set": "a5",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "기초수급"
+   ],
+   "subject": "가족",
+   "basis": "부·모 또는 학생, 특별 분야",
+   "alt_set": "a6",
+   "question": ""
+  },
+  {
+   "fact_index": 19,
+   "kind": "자격",
+   "attr": "특수사정",
+   "op": "=",
+   "values": [
+    "차상위"
+   ],
+   "subject": "가족",
+   "basis": "부·모 또는 학생, 특별 분야",
+   "alt_set": "a6",
+   "question": ""
+  },
+  {
+   "fact_index": 20,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "50,000원 이하"
+   ],
+   "subject": "가족",
+   "basis": "부·모 합산 건강보험료 월 납부 금액, 특별 분야",
+   "alt_set": "",
+   "question": "부·모 합산 건강보험료가 월 50,000원 이하인가요?"
+  },
+  {
+   "fact_index": 22,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "예체기능 대회규모 기준",
+   "alt_set": "",
+   "question": "수상한 대회가 5개국 이상이 참가한 국제대회이거나 전국대회인가요?"
+  },
+  {
+   "fact_index": 23,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "1위~4위"
+   ],
+   "subject": "해당없음",
+   "basis": "단체전 수상자 포함",
+   "alt_set": "",
+   "question": "대회에서 1위~4위를 수상했나요? (단체전 수상자 포함)"
+  },
+  {
+   "fact_index": 24,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "2025-07-01~2026-06-30"
+   ],
+   "subject": "해당없음",
+   "basis": "수상실적 인정 기간",
+   "alt_set": "",
+   "question": "수상실적이 2025. 7. 1. ~ 2026. 6. 30. 기간에 있나요?"
+  },
+  {
+   "fact_index": 25,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "국가",
+    "지방자치단체",
+    "공공기관",
+    "대학",
+    "대한체육회 및 가맹단체",
+    "한국예술문화단체총연합회 회원협회"
+   ],
+   "subject": "해당없음",
+   "basis": "주최·주관(후원) 기관",
+   "alt_set": "",
+   "question": "대회가 국가·지방자치단체·공공기관·대학, 대한체육회 및 가맹단체, 한국예술문화단체총연합회 회원협회 중 한 곳이 주최·주관(후원)한 대회인가요?"
+  },
+  {
+   "fact_index": 26,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "2025-07-01~2026-06-30"
+   ],
+   "subject": "해당없음",
+   "basis": "자원봉사 실적 필수, 실적 인정 기간",
+   "alt_set": "",
+   "question": "2025. 7. 1. ~ 2026. 6. 30. 기간의 자원봉사 실적이 있나요?"
+  },
+  {
+   "fact_index": 28,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "70시간 이상"
+   ],
+   "subject": "해당없음",
+   "basis": "인성 분야 봉사활동 실적 기준",
+   "alt_set": "",
+   "question": "인성 분야 봉사활동 실적이 70시간 이상인가요?"
+  },
+  {
+   "fact_index": 29,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "자원봉사 실적 없음"
+   ],
+   "subject": "해당없음",
+   "basis": "전체",
+   "alt_set": "",
+   "question": "자원봉사 실적이 없나요?"
+  },
+  {
+   "fact_index": 30,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "사이버(디지털)대학",
+    "직업전문대학",
+    "국외(해외)대학",
+    "학점은행제"
+   ],
+   "subject": "해당없음",
+   "basis": "전체",
+   "alt_set": "",
+   "question": "사이버(디지털)대학, 직업전문대학, 국외(해외)대학, 학점은행제 학생인가요?"
+  },
+  {
+   "fact_index": 31,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학",
+    "대학원생"
+   ],
+   "subject": "해당없음",
+   "basis": "전체",
+   "alt_set": "a11",
+   "question": ""
+  },
+  {
+   "fact_index": 31,
+   "kind": "제외",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "외국"
+   ],
+   "subject": "해당없음",
+   "basis": "외국인 학생 제외",
+   "alt_set": "a11",
+   "question": ""
+  },
+  {
+   "fact_index": 31,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [
+    "교환학생"
+   ],
+   "subject": "해당없음",
+   "basis": "전체",
+   "alt_set": "a11",
+   "question": "교환학생인가요?"
+  },
+  {
+   "fact_index": 42,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-09 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 7은 공고일 날짜로 조건이 아니며, 거주지 기준일(2026-08-26)의 근거로만 사용했다.",
+  "fact 8, 12, 13은 분야 이름만 있는 설명이라 조건으로 만들지 않았다. 실제 기준은 성적(17·18), 예체기능(22~25), 인성(26·28)에 있다.",
+  "fact 9는 특별 분야 명칭이라 '가계곤란' 특수사정으로 옮겼고, 기초수급·차상위·건강보험료 기준(19·20)과 함께 g_special_income 묶음으로 판단한다.",
+  "fact 14·15는 학점 평균 A/B 기준을 letter로 쓴 문장이며, 같은 기준의 숫자 조건이 fact 17·18에 있어 중복을 피하려 제외했다. 복학생은 직전 학기 성적을 적용한다는 점은 17·18 basis에 남겼다.",
+  "fact 21(다자녀 기혼 신청자는 본인 자녀 수 기준)은 독립 조건이 아니라 fact 10의 적용 방식이므로 fact 10 basis에 반영했다.",
+  "fact 27(VMS, 1365 포털 실적 인정 범위)은 증빙 범위 안내라 조건으로 만들지 않았다.",
+  "fact 32(제출 서류 허위 시 제외)는 일반 안내 문장이라 조건으로 만들지 않았다.",
+  "fact 42의 제출처가 원문에 없어 basis를 비워 두었다. 학교 내부, 재단·기관, 합격 후 절차 중 무엇인지 확인이 필요하다.",
+  "group g_once, g_docs는 연결된 fact가 없어 사용하지 않았다."
+ ]
+}

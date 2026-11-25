@@ -1,0 +1,102 @@
+{
+ "case": "124125",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-30"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "전통예술학과",
+    "한국음악과",
+    "전통미술공예학과",
+    "전통연희학과",
+    "국악과",
+    "전통조경학과"
+   ],
+   "subject": "해당없음",
+   "basis": "전통 기·예능 분야",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "고고인류학과",
+    "고고미술사학과",
+    "국가유산관리학과",
+    "문화유산보존학과",
+    "사학과",
+    "문화인류학과"
+   ],
+   "subject": "해당없음",
+   "basis": "매장유산 관련 분야",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.0"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학년",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 3: 서류접수 마감일 2026-09-30만 조건으로 만들었다. 제출처(학교 내부/재단·기관 구분)가 원문에 없어 basis를 비워 두었다.",
+  "fact 4·5: '등(이와 유사한 ... 학과 포함)' 문구는 목록으로 열거할 수 없어 명시된 학과만 values에 넣었다. 유사 학과 해당 여부는 학생 확인이 필요하다.",
+  "fact 7: '학교생활이 모범적인 학생'은 학생 정보로 계산할 수 없는 평가 기준이라 조건에서 제외했다.",
+  "fact 6: 성적 기준은 전체학기 평점 4.5 만점 기준 3.0 이상으로 적었다."
+ ]
+}

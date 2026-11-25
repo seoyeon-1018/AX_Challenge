@@ -1,0 +1,99 @@
+{
+  "case_id": "114538",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114538/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NTM4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2025-2학기 국가우수(인문100년, 예술체육비전) 일시지원유형(한학기지원) 선발 안내(선발후수정)",
+  "list_date": "2025.11.04",
+  "collected_at": "2026-11-23T06:27:10.435129+00:00",
+  "metadata": {
+    "published": "2025.11.04",
+    "modified": "2025.11.28"
+  },
+  "html_sha256": "11cbf7d78f04086c91a5173391551f5ed719e97d552a08e0c2dc754966ef5d18",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2025-2학기 국가우수(인문100년, 예술체육비전) 일시지원유형(한학기지원) 선발 안내(선발후수정)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0NTM4JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ee364969e6677bcf481423da207a147309ed1344d9817df1f38afcc81d9ddc61"
+    },
+    {
+      "title": "인문100년 및 예술체육비전 신청가능 학과.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137630/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:11.435425+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137630/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "357353bccb9c6d2937cbdc0f196e00ae88bf33500c2711a05a94fdf723c75ed4"
+    },
+    {
+      "title": "(양식)장학금 신청서(인문100년,예술체육비전) 일시지원.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137631/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:12.521926+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137631/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6d7f614b397e15d3b2087183482d1088c1b1af94a6167a160305d9f1485c2d4a"
+    },
+    {
+      "title": "2025-2학기 인문100년장학금 일시지원유형 신규 선발(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137632/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:13.568887+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137632/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d6fcb460b25d17a8497bec14dbe7e4ccde61b899422245f5bbb50969f9563ed3"
+    },
+    {
+      "title": "2025-2학기 예술체육비전장학금 일시지원유형 신규 선발(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137633/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:14.652309+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137633/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "df20ca33f3c04c8b178fa2f0411fa77d9014d9cf313a6a7afe46d7c63871644c"
+    },
+    {
+      "title": "2025년 우수학생 국가장학금(인문100년·예술체육비전) 일시지원 학생 신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/138436/download.do",
+      "kind": "attachment",
+      "id": "R0006",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:15.713846+00:00",
+      "local_path": "raw/R0006.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/138436/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "67fbea5e46fba7e0153f2d30915c9165eb291ec90aad208802dd05283eda4a67"
+    },
+    {
+      "title": "장학금_포기_신청서(새양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/139011/download.do",
+      "kind": "attachment",
+      "id": "R0007",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:16.869256+00:00",
+      "local_path": "raw/R0007.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/139011/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "aa2d20e297609b1e2d47f02c4472d4a898b69749cac6ae60054bed5b4a79a53b"
+    }
+  ],
+  "complete": true
+}

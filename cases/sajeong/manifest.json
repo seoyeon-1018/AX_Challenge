@@ -1,0 +1,55 @@
+{
+  "case_id": "sajeong",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/127125/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MTI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 장학사정관(릴레이쉽) 장학금 신청 안내",
+  "collected_at": "2026-11-19T14:43:59.235085+00:00",
+  "metadata": {
+    "published": "2026.11.16",
+    "modified": "2026.11.16"
+  },
+  "html_sha256": "02ec34a897ef942bf4e2d057dae968b8e2363822e1f7315aa2945aba92be27ca",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 장학사정관(릴레이쉽) 장학금 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI3MTI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "ccd4c0228dde0aa38a4e3f7c3bd4617befe112bcb85e461c4d605641404dd59d"
+    },
+    {
+      "title": "2026-2학기 장학사정관(릴레이쉽) 시행(안).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/158824/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-19T14:43:59.235335+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/158824/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b2953d49c720eff90fc53f72adf398c2003dab1f7c5a8698d97b9f5c35a66cc0"
+    },
+    {
+      "title": "장학금 신청서(장사관_릴레이쉽).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/158825/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-19T14:44:00.467651+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/158825/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0ff91e386b864e540657c1a74bd82e463636d11cbb48ed33a53c2d0c33f7d0b6"
+    }
+  ],
+  "reparse_log": [
+    {
+      "at": "2026-11-19T15:06:42.731072+00:00",
+      "previous_body": "raw/body.before_reparse_20261119T150642Z.txt"
+    }
+  ]
+}

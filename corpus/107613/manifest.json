@@ -1,0 +1,53 @@
+{
+  "case_id": "107613",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107613/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NjEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 구미시 (재)구미시장학재단 장학생 선발계획 안내",
+  "list_date": "2025.03.18",
+  "collected_at": "2026-11-23T06:41:39.799782+00:00",
+  "metadata": {
+    "published": "2025.03.18",
+    "modified": "2025.03.18"
+  },
+  "html_sha256": "516ecf9d7f3c1db49b8d2e5fcc8e333919861cb03b0e63caa93ff199d41fbb0f",
+  "discovered_links": [
+    "https://www.gumigh.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 구미시 (재)구미시장학재단 장학생 선발계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NjEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "dd45e3db1a3d230420ab4b4efd261d3a9bf253149fe0a1849d2242b703704590"
+    },
+    {
+      "title": "구미시(구미시장학재단)-장학금 신청서류 (2025).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125828/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:40.800024+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125828/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "3919ad2eff603cfaa51c4c4e9f154dc0028f8e7f1286a25fd591b38947341d35"
+    },
+    {
+      "title": "구미시(구미시장학재단)-선발계획 공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125829/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:41.865770+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125829/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "905776f51cd6a64d6c5771b2fa12b2a7406bb61aa1fb7fb2ec8433cd881842d3"
+    }
+  ],
+  "complete": true
+}

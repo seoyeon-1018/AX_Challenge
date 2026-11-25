@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:01:39.145009648Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"사회봉사활동 자기소개서\",\n      \"quote\": \"사회봉사활동 자기소개서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"이오순장학재단\",\n      \"quote\": \"이오순장학재단\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"target_term\",\n      \"raw\": \"2027-1학기\",\n      \"quote\": \"2027-1학기\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"campus\",\n      \"raw\": \"공통\",\n      \"quote\": \"공통\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"required_documents\",\n      \"raw\": \"사회봉사활동 자기소개서\",\n      \"quote\": \"사회봉사활동 자기소개서\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"recommendation\",\n      \"raw\": \"필요\",\n      \"quote\": \"필요\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"application_method\",\n      \"raw\": \"자기소개서 제출\",\n      \"quote\": \"자기소개서 제출\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"other\",\n      \"raw\": \"1. 사회봉사활동에 대한 본인의 생각이나 의지\\n2. 사회봉사활동 실천 사례(구체적으로 기재 및 증명서류 별첨)\\n3. 향후 사회봉사활동 계획\",\n      \"quote\": \"1. 사회봉사활동에 대한 본인의 생각이나 의지\\n2. 사회봉사활동 실천 사례(구체적으로 기재 및 증명서류 별첨)\\n3. 향후 사회봉사활동 계획\",\n      \"source_id\": \"R0002\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3859751219,
+  "load_duration": 470331,
+  "prompt_eval_count": 1983,
+  "prompt_eval_cached_count": 1982,
+  "prompt_eval_duration": 7871000,
+  "eval_count": 606,
+  "eval_duration": 3724771000
+}

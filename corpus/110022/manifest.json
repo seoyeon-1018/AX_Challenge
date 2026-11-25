@@ -1,0 +1,51 @@
+{
+  "case_id": "110022",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/110022/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwMDIyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년도 상반기 강화군 대학생 등록금 지원 사업 안내",
+  "list_date": "2025.05.22",
+  "collected_at": "2026-11-23T06:34:40.248471+00:00",
+  "metadata": {
+    "published": "2025.05.22",
+    "modified": "2025.05.22"
+  },
+  "html_sha256": "3ac15022a737da96fa53575064d2ff18f9f14380bf0dec81ec43bdd7ef9fd6fc",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년도 상반기 강화군 대학생 등록금 지원 사업 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTEwMDIyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "be5dd2642628d1dc7f20788072159fdb32d641791502953b78ffe345e73bd350"
+    },
+    {
+      "title": "강화군(대학생등록금지원사업)-공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129805/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:41.248762+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129805/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "72759b6ec66e849b71fa1444ba7b7e10082423eae8378d0f4563636f0743483e"
+    },
+    {
+      "title": "강화군(대학생등록금지원사업)-포스터.png",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/129806/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:34:42.298703+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/129806/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "1a0c54fd0989e376cf1196188c2c2a3cedcef3cd5f0b16cb1daa9a9b4cca568d"
+    }
+  ],
+  "complete": true
+}

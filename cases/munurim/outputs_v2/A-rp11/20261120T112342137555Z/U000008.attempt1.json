@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:25:16.883856035Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"문우림 제6기 장학생 선발\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"한국고등교육재단\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"target_term\",\n      \"raw\": \"27년 2월~4월, 27년 4월~6월, 27년 6월 or 7월, 27년 8월~10월, 27년 10월~12월, 28년 1월, 28년 2월~4월, 28년 4월~6월, 28년 6월 or 7월, 28년 8월~10월, 28년 10월~12월, 29년 1월\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"campus\",\n      \"raw\": \"공통\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"1년차: 고전선독 1Q, 유가 고전의 이해 1(맹자), 1년차: 고전선독 2Q, 유가 고전의 이해 2(논어), 1년차: 고전선독 3Q, 동아시아 고전 텍스트 읽문, 1년차: 고전선독 4Q, 동아시아 역사와 인간, 2년차: 고전선독 1Q, 동아시아의 종교 신앙, 2년차: 고전선독 2Q, 동아시아 국제질서의 어제와 오늘, 2년차: 고전선독 3Q, 근대 동아시아 국제 관계와 한국의 외교적 대응, 2년차: 고전선독 4Q, 동아시아의 詞와 인간\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 1월, 동계 담사, 28년 2월~4월, 2년차: 고전선독 1Q, 동아시아의 종교 신앙, 28년 4월~6월, 2년차: 고전선독 2Q, 동아시아 국제질서의 어제와 오늘, 28년 6월 or 7월, 하계 담사, 28년 8월~10월, 2년차: 고전선독 3Q, 근대 동아시아 국제 관계와 한국의 외교적 대응, 28년 10월~12월, 2년차: 고전선독 4Q, 동아시아의 詞와 인간, 29년 1월, 동계 담사\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"※ 상기 커리큘럼은 제5기 커리큘럼으로 제6기의 경우, 변동될 수 있음\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"※ 각 퀴터의 개강은 시작 월의 마지막 주 토요일\",\n      \"quote\": \"문우림 제6기 장학생 선발 모집요강.pdf\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 8719532382,
+  "load_duration": 2457356,
+  "prompt_eval_count": 3613,
+  "prompt_eval_cached_count": 1256,
+  "prompt_eval_duration": 724103000,
+  "eval_count": 1133,
+  "eval_duration": 7865930000
+}

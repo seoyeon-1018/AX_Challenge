@@ -1,0 +1,75 @@
+{
+  "case_id": "119763",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/119763/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2026년 재단법인 보건장학회 연구지원 장학생 신청 안내",
+  "list_date": "2026.04.21",
+  "collected_at": "2026-11-23T06:16:56.658913+00:00",
+  "metadata": {
+    "published": "2026.04.21",
+    "modified": "2026.04.21"
+  },
+  "html_sha256": "e270477c5db48d32e062965398538c658d0f34b367b9cadab3d90727de2dae80",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2026년 재단법인 보건장학회 연구지원 장학생 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE5NzYzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c62365a96f2131ce38d6e0e7c5a497091e272281e4a813920af2e416608282a3"
+    },
+    {
+      "title": "1. 선발 공고문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146316/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:57.659208+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146316/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "9547039c2d22e4e9752b31428737c0951f7592788f3e426c8c201df9bfd72ebd"
+    },
+    {
+      "title": "2. 총장 추천서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146317/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:58.703583+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146317/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "59cec1788373e7ce04a3d0be5f888c498e1f8085bc12c6baed7ce08a4c73f1eb"
+    },
+    {
+      "title": "3. 지원서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146318/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:16:59.744129+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146318/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d0b67120c5127d00f7d18ec05ff31fc610841609b4c59807da2cfa01f3a5a5c9"
+    },
+    {
+      "title": "4. 연구계획서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/146319/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:17:00.784033+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/146319/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "b020467806eaf7d40ea6b35898bf1a4300f44308524623f3b8a7add02f28ef36"
+    }
+  ],
+  "complete": true
+}

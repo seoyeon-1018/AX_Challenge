@@ -1,0 +1,39 @@
+{
+  "case_id": "106000",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106000/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDAwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (학비보조) 2025학년도 (재)성보장학회 장학생 선발 안내(3~4학년)",
+  "list_date": "2025.02.04",
+  "collected_at": "2026-11-23T06:44:50.761034+00:00",
+  "metadata": {
+    "published": "2025.02.04",
+    "modified": "2025.02.04"
+  },
+  "html_sha256": "4576de8654c94222a24af5917add431904a70212fe2539c085c35a96cfcc1bc4",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (학비보조) 2025학년도 (재)성보장학회 장학생 선발 안내(3~4학년)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDAwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "6543f3e6917d8dc3298ca2d893fb7afd92acae6453e2edf75bcb554b1d6a005c"
+    },
+    {
+      "title": "성보장학회(요강 및 양식).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/123675/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:44:51.761332+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/123675/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d283fccbafc03b3d8eb20042b3871e9bf66397a7aa28283f44da3b8dbafbf8eb"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "121021",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121021/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMDIxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (홍보) 굿네이버스 2026년 우리Up 학습멘토링 모집",
+  "list_date": "2026.06.05",
+  "collected_at": "2026-11-23T06:14:44.943772+00:00",
+  "metadata": {
+    "published": "2026.06.05",
+    "modified": "2026.06.05"
+  },
+  "html_sha256": "3b62445fd913ad21176c397498f5bd16a86553d88ee7b3d478e242079740acf8",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (홍보) 굿네이버스 2026년 우리Up 학습멘토링 모집",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMDIxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "bc06f3f58d276bcf63b15fdb86af647e17a76c04b0f133394c3049c76d2c2e51"
+    },
+    {
+      "title": "2. [양식] 2026년 「우리 Up학습멘토링」 멘토 신청서 및 자기소개서.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148615/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:45.943961+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148615/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "97e5201a3bf09c0251914b2c5ee5f23cf74e27879e0da77d54fbf089add8c23a"
+    },
+    {
+      "title": "1. [포스터] 2026년 「우리 Up학습멘토링」 추가 모집 홍보 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148616/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:46.981034+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148616/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "79525c694011fc6f4887d2e3bb70153eefbc5994330b37c08d277689b3f9cb7a"
+    }
+  ],
+  "complete": true
+}

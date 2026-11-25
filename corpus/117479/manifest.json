@@ -1,0 +1,27 @@
+{
+  "case_id": "117479",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/117479/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3NDc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026학년도 주거안정장학금 관련 우선지원 및 지급 제외 기준 안내",
+  "list_date": "2026.02.23",
+  "collected_at": "2026-11-23T06:22:04.353446+00:00",
+  "metadata": {
+    "published": "2026.02.23",
+    "modified": "2026.02.23"
+  },
+  "html_sha256": "698b9f42b721d8298027b5aa653cbc67e625592c6cbfd4ae1b99349a4bb6f659",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026학년도 주거안정장학금 관련 우선지원 및 지급 제외 기준 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE3NDc5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "3127ff61fb665498de2b8f7005b917007b8bb963d1a543ad6233b56870a5fa91"
+    }
+  ],
+  "complete": true
+}

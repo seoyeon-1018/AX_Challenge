@@ -1,0 +1,51 @@
+{
+  "case_id": "114274",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/114274/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0Mjc0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2025년 대한산업보건협회 산재 노동자 자녀 성장지원사업 신청 안내",
+  "list_date": "2025.10.28",
+  "collected_at": "2026-11-23T06:27:34.410536+00:00",
+  "metadata": {
+    "published": "2025.10.28",
+    "modified": "2025.10.28"
+  },
+  "html_sha256": "5bd9662a8d904ca5c25b2a37866d3f9916f2b9be44d6218af87e1375eb04a773",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2025년 대한산업보건협회 산재 노동자 자녀 성장지원사업 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE0Mjc0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "49eec55ff874047e6567ba1bc928dda710dfce6453a9874c4dee5795b739ed78"
+    },
+    {
+      "title": "대한산업보건협회-모집 포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137177/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:35.410828+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137177/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "b045e1c54abc0f31181a58a9afcdf91beb7f0f08aa7d84c4e3ee303d9c54c0ee"
+    },
+    {
+      "title": "대한산업보건협회-신청 안내문.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/137178/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:27:36.588031+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/137178/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "0e20ed2754579823ae8d52599d45689aa496f6afd65b5c147f192a8f98577282"
+    }
+  ],
+  "complete": true
+}

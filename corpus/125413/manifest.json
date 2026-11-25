@@ -1,0 +1,51 @@
+{
+  "case_id": "125413",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125413/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NDEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026-2학기 외국인 유학생 다자녀장학금 신청 안내",
+  "list_date": "2026.09.17",
+  "collected_at": "2026-11-23T06:07:48.752813+00:00",
+  "metadata": {
+    "published": "2026.09.17",
+    "modified": "2026.09.17"
+  },
+  "html_sha256": "6244bda1926e472bad43d2a5e4915b921f0e70c3e359b5a9a4151b7cfe78f573",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026-2학기 외국인 유학생 다자녀장학금 신청 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NDEzJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c766dffd6d582fe84aceccaa91a6488732da2bcf54eb6b6a3220a11b3de1dc85"
+    },
+    {
+      "title": "붙임1외국인유학생다자녀장학금신청서.docx",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155499/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:49.753046+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155499/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "e0cf7b5b5531bcab1cd586e0d1efaa68d5243e8f1c9b80993a794402211cc908"
+    },
+    {
+      "title": "붙임2OECDDACODARecipientsList.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155500/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:50.789708+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155500/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "38c61b78e0e34dc10f7a546d4d8c8658cd549757c3494c224f29952fa3bb2a5c"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "118801",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/118801/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4ODAxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [경기동부보훈지청] 2026년도 1학기 보훈장학생 접수 홍보",
+  "list_date": "2026.03.26",
+  "collected_at": "2026-11-23T06:18:57.628419+00:00",
+  "metadata": {
+    "published": "2026.03.26",
+    "modified": "2026.03.26"
+  },
+  "html_sha256": "f48f5b3d43a624b3e8d295d50106f38788d08496dbf6f9251d4a5a1dea3390bb",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [경기동부보훈지청] 2026년도 1학기 보훈장학생 접수 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE4ODAxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2dbc8ef73d5457ea46bc49327118c63f360bb254e09653325386dbf0f2ebce6d"
+    },
+    {
+      "title": "2026년 1학기 보훈(가족)장학 신청 안내 공고(최종)2.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/144786/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:18:58.628686+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/144786/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ff045965b3effcf188aba155efd8648c5dee9e73b1326523502659da5e4d1ed1"
+    }
+  ],
+  "complete": true
+}

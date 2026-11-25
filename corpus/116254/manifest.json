@@ -1,0 +1,53 @@
+{
+  "case_id": "116254",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116254/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MjU0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년 상반기 경기도 대학생 학자금 대출이자 지원 사업 홍보",
+  "list_date": "2026.01.08",
+  "collected_at": "2026-11-23T06:24:24.140331+00:00",
+  "metadata": {
+    "published": "2026.01.08",
+    "modified": "2026.01.08"
+  },
+  "html_sha256": "1eabd9af3db8b22713dec4064c6ffc4e491ce9e0cc9624ad45a8049a3e39e680",
+  "discovered_links": [
+    "https://gg24.gg.go.kr/"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년 상반기 경기도 대학생 학자금 대출이자 지원 사업 홍보",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MjU0JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "27317951e24541f3db665fa423b35b9786f01d2e078a62fc4687c71a77730bfd"
+    },
+    {
+      "title": "2026년 상반기 경기도 대학생 학자금 대출이자 지원 공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140745/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:25.140629+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140745/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "ce8c5bf8aa6c79301169bffe46b75d6b943c1ae334df5b53b9203e04f315415d"
+    },
+    {
+      "title": "2026년 상반기 경기도 대학생 학자금 대출이자 지원사업- 웹포스터.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140746/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:26.312178+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140746/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e24a2240b3537faf2e7337b43189e53ca43e8d51f56056fad57a3b296e067ba7"
+    }
+  ],
+  "complete": true
+}

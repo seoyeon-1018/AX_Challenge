@@ -1,0 +1,35 @@
+{
+  "id": "msg_011ChNuHfRgtxZnVN2xAve8S",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "{\"facts\":[{\"field\":\"scholarship_name\",\"raw\":\"(긴급-생활비) 2026-2학기 (재)효림장학재단 장학생 추가 선발\",\"quote\":\"(긴급-생활비)2026-2학기 (재)효림장학재단 장학생 추가 선발 안내\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"organization\",\"raw\":\"(재)효림장학재단\",\"quote\":\"(재)효림장학재단의 요청에 따라\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"target_term\",\"raw\":\"2026-2학기\",\"quote\":\"'2026-2학기 장학생 추가 선발'\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"campus\",\"raw\":\"[공통]\",\"quote\":\"[공통] (긴급-생활비)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"eligibility\",\"raw\":\"한국장학재단 소득분위 6분위 이내 승인자 (2026-2학기 기준)\",\"quote\":\"한국장학재단 소득분위 6분위 이내 승인자 (2026-2학기 기준)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"G1\"},{\"field\":\"eligibility\",\"raw\":\"본교 전체 평균평점이 3.8이상인 자\",\"quote\":\"본교 전체 평균평점이 3.8이상인 자\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"G1\"},{\"field\":\"eligibility\",\"raw\":\"2026-2학기 재학생으로서 아래 소속전공분야에 해당하는 자\",\"quote\":\"2026-2학기 재학생으로서 아래 소속전공분야에 해당하는 자\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"G1\"},{\"field\":\"eligibility\",\"raw\":\"소속전공: 화공생명공학전공, 바이오나노학과, 식품생명공학과, 생명과학과, 화학화, 약학과, 바이오로직스학과\",\"quote\":\"*화공생명공학전공, 바이오나노학과, 식품생명공학과, 생명과학과, 화학화, 약학과, 바이오로직스학과\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"G1\"},{\"field\":\"eligibility\",\"raw\":\"언행이 타의 모범이 되는 학생\",\"quote\":\"언행이 타의 모범이 되는 학생\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"G1\"},{\"field\":\"other\",\"raw\":\"2026-2학기 복학생의 경우 직전학기 소득분위, 성적증명 가능\",\"quote\":\"2026-2학기 복학생의 경우 직전학기 소득분위, 성적증명 가능\",\"source_id\":\"R0001\",\"scope\":\"2026-2학기 복학생\",\"group\":\"\"},{\"field\":\"preferences\",\"raw\":\"자랑스러운 가천인상 수상자, 가천인재상 가산점 부여(증빙서류 제출자에 한함)\",\"quote\":\"자랑스러운 가천인상 수상자, 가천인재상 가산점 부여(증빙서류 제출자에 한함)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"overlap_policy\",\"raw\":\"공고일 기준, 2026-2학기 본교 및 한국장학재단을 제외한 타 재단/기관 장학금 수혜자 제외\",\"quote\":\"공고일 기준, 2026-2학기 본교 및 한국장학재단을 제외한 타 재단/기관 장학금 수혜자 제외\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"benefit\",\"raw\":\"(생활비-학비보조) 100만원\",\"quote\":\"장학금액 : (생활비-학비보조) 100만원\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_method\",\"raw\":\"아래서류 미제출 미비자(사진포함) 심사제외, 원본서류 제출 원칙\",\"quote\":\"아래서류 미제출 미비자(사진포함) 심사제외, 원본서류 제출 원칙\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"recommendation\",\"raw\":\"(학과장 또는 학부장)장학생 추천서 1부 (첨부양식, 학과 학부(과)장 서명 또는 인)\",\"quote\":\"(학과장 또는 학부장)장학생 추천서, 개인정보수집 및 활용 동의서 각 1부 → 첨부양식\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"required_documents\",\"raw\":\"개인정보수집 및 활용 동의서 1부 (첨부양식)\",\"quote\":\"(학과장 또는 학부장)장학생 추천서, 개인정보수집 및 활용 동의서 각 1부 → 첨부양식\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"D1\"},{\"field\":\"required_documents\",\"raw\":\"개인정보 제공자 성명 (서명)\",\"quote\":\"개인정보 제공자 성명 (서명)\",\"source_id\":\"R0003\",\"scope\":\"전체\",\"group\":\"D1\"},{\"field\":\"required_documents\",\"raw\":\"전학년 성적증명서(2026-1학기 포함) 1부\",\"quote\":\"전학년 성적증명서(2026-1학기 포함), 학적부, 주민등록등본 각 1부\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"D1\"},{\"field\":\"required_documents\",\"raw\":\"학적부 1부\",\"quote\":\"전학년 성적증명서(2026-1학기 포함), 학적부, 주민등록등본 각 1부\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"D1\"},{\"field\":\"required_documents\",\"raw\":\"주민등록등본 1부\",\"quote\":\"전학년 성적증명서(2026-1학기 포함), 학적부, 주민등록등본 각 1부\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"D1\"},{\"field\":\"required_documents\",\"raw\":\"2026-2학기 한국장학재단 학자금지원구간통지서\",\"quote\":\"2026-2학기 한국장학재단 학자금지원구간통지서\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"D1\"},{\"field\":\"required_documents\",\"raw\":\"사진 1매(사진파일포함→제출처 bumsan2@gachon.ac.kr) 및 기타 증빙서류\",\"quote\":\"사진 1매(사진파일포함→제출처 bumsan2@gachon.ac.kr) 및 기타 증빙서류\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"D1\"},{\"field\":\"application_method\",\"raw\":\"사진파일 제출 메일제목 : 효림장학재단/학과/성명으로 명기\",\"quote\":\"사진파일 제출 메일제목 : 효림장학재단/학과/성명으로 명기\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"선발인원 : 2명(기 신청자를 제외한 별도 선발)\",\"quote\":\"선발인원 : 2명(기 신청자를 제외한 별도 선발)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_period\",\"raw\":\"2026.10.6(화).12시까지\",\"quote\":\"2026.10.6(화).12시까지\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"application_method\",\"raw\":\"장학복지팀 또는 학생복지팀에 직접 제출(메일제출 불가)\",\"quote\":\"장학복지팀 또는 학생복지팀에 직접 제출(메일제출 불가)\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"},{\"field\":\"selection\",\"raw\":\"선발기준 : 성적60%(전체학기 백분율*0.6)+소득분위40%(분위별 1점차)+가산점 3점\",\"quote\":\"선발기준 : 성적60%(전체학기 백분율*0.6)+소득분위40%(분위별 1점차)+가산점 3점\",\"source_id\":\"R0001\",\"scope\":\"전체\",\"group\":\"\"}],\"groups\":[{\"id\":\"G1\",\"logic\":\"all\",\"scope\":\"전체\",\"parent\":\"\"},{\"id\":\"D1\",\"logic\":\"list\",\"scope\":\"전체\",\"parent\":\"\"}],\"issues\":[\"소속전공 목록의 '화학화'는 '화학과'의 오기로 보임\",\"제목의 '바이오'와 본문의 '바이오나노학과' 표기가 다름\",\"추천서 양식에는 '2026학년도 장학생'으로 기재되어 있으나 본문은 2026-2학기 추가 선발임\",\"'기 신청자를 제외한 별도 선발'의 의미(이전 신청자 신청 가능 여부)가 불명확함\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 5663,
+    "output_tokens": 2954,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": null,
+    "service_tier": "batch",
+    "speed": "standard"
+  }
+}

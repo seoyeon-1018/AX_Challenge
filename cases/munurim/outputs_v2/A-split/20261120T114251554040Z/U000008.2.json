@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:44:10.205444466Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 1월 동계 담사\",\n      \"quote\": \"28년 1월 동계 담사\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 2월~4월 2년차: 고전선독 1Q\",\n      \"quote\": \"28년 2월~4월 2년차: 고전선독 1Q\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 4월~6월 2년차: 고전선독 2Q\",\n      \"quote\": \"28년 4월~6월 2년차: 고전선독 2Q\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 6월 or 7월 하계 담사\",\n      \"quote\": \"28년 6월 or 7월 하계 담사\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 8월~10월 2년차: 고전선독 3Q\",\n      \"quote\": \"28년 8월~10월 2년차: 고전선독 3Q\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"28년 10월~12월 2년차: 고전선독 4Q\",\n      \"quote\": \"28년 10월~12월 2년차: 고전선독 4Q\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"29년 1월 동계 담사\",\n      \"quote\": \"29년 1월 동계 담사\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"※ 상기 커리큘럼은 제5기 커리큘럼으로 제6기의 경우, 변동될 수 있음\",\n      \"quote\": \"※ 상기 커리큘럼은 제5기 커리큘럼으로 제6기의 경우, 변동될 수 있음\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"※ 각 퀴터의 개강은 시작 월의 마지막 주 토요일\",\n      \"quote\": \"※ 각 퀴터의 개강은 시작 월의 마지막 주 토요일\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 5694935512,
+  "load_duration": 1680946,
+  "prompt_eval_count": 2946,
+  "prompt_eval_cached_count": 1257,
+  "prompt_eval_duration": 442032000,
+  "eval_count": 811,
+  "eval_duration": 5104511000
+}

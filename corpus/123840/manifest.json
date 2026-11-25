@@ -1,0 +1,65 @@
+{
+  "case_id": "123840",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/123840/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026학년도 2학기 푸른등대 기부장학사업 신규장학생 선발 (홍보)",
+  "list_date": "2026.08.27",
+  "collected_at": "2026-11-23T06:09:34.966883+00:00",
+  "metadata": {
+    "published": "2026.08.27",
+    "modified": "2026.08.27"
+  },
+  "html_sha256": "2c2ad0365b07fe636f9ebac1759eb408773ebc4c661e23621c838066faab2642",
+  "discovered_links": [
+    "https://www.kosaf.go.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026학년도 2학기 푸른등대 기부장학사업 신규장학생 선발 (홍보)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIzODQwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "620f7b3cb5fc893285e6fdbe0eb6924947dff03a880573e30ff240319cc93f8a"
+    },
+    {
+      "title": "붙임12026년2학기푸른등대기부장학금신규장학생선발내용요약표.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153650/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:35.967172+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153650/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "1c5a19261a03c4830f19c82e02b32467e60158e35899c893217c2f168850d647"
+    },
+    {
+      "title": "붙임22026년2학기푸른등대기부장학금사업계획서및업무처리기준.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153651/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:37.046194+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153651/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "17b0c476063a654b2efba1cc5db6e921cb2e757433fddb64f1e2ce7233a1cdb9"
+    },
+    {
+      "title": "붙임32026년2학기푸른등대기부장학금학생신청매뉴얼PC모바일통합.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/153652/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:09:38.750032+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/153652/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "4f8eeb3589a0c322397f68bb237408cd1f1e8162b942cf7c6920104afab326e9"
+    }
+  ],
+  "complete": true
+}

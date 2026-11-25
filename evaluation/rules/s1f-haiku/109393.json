@@ -1,0 +1,265 @@
+{
+ "case": "109393",
+ "source_tag": "F-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "국내 정규대학 학부생",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "자격",
+   "attr": "학제",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "본인",
+   "basis": "4년제 국내 정규대학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "=",
+   "values": [
+    "이공계열"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "=",
+   "values": [
+    "이공계열"
+   ],
+   "subject": "해당없음",
+   "basis": "복수·부전공이 이공계이며 해당 전공으로 파견가는 경우 가능",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "본교에서 美 대학 교환학생 파견 자격을 취득할 수 있는 상태인가요?"
+  },
+  {
+   "fact_index": 9,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "2026-봄학기~2026-가을학기 본교 재학 등록",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": "파견 예정인 美 대학(또는 단과대학)이 본교와 교류협정을 체결한 곳인가요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "파견교에서 정규학기를 이수하고 학기당 첨단산업분야 전공과목을 1개 이상 이수할 예정인가요?"
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "파견교에서 이수하는 과목이 본교에서 학점인정 가능한가요?"
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "3.00"
+   ],
+   "subject": "본인",
+   "basis": "4.5 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "성적_전체평점",
+   "op": ">=",
+   "values": [
+    "2.87"
+   ],
+   "subject": "본인",
+   "basis": "4.3 만점",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 14,
+   "kind": "자격",
+   "attr": "어학",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "TOEFL, TOEIC, IELTS, TOEIC-S/OPIC 등 공인영어성적이 있나요?"
+  },
+  {
+   "fact_index": 15,
+   "kind": "제외",
+   "attr": "학과",
+   "op": "not_in",
+   "values": [
+    "이공계열"
+   ],
+   "subject": "본인",
+   "basis": "인문, 상경계 등 이공계 학적이 아닌 경우",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "대학원생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "제외",
+   "attr": "국적",
+   "op": "in",
+   "values": [
+    "외국",
+    "복수국적"
+   ],
+   "subject": "본인",
+   "basis": "이중국적, 외국 국적 등",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "현재 해외 대학에 파견되어 수학 중인가요?"
+  },
+  {
+   "fact_index": 19,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "해외여행에 결격사유가 있나요?"
+  },
+  {
+   "fact_index": 33,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-05-09"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 34,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2025-11-05"
+   ],
+   "subject": "해당없음",
+   "basis": "합격 후 절차",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 5의 '학부생'은 별도 학적 값이 없어 학적 재학과 학제 4로 나눠 표현함",
+  "fact 6과 7은 입력 group g3(any)로 묶여 있어 alt_set을 주지 않음",
+  "fact 12의 3.00/4.5와 2.87/4.3은 같은 fact 안의 선택이라 alt_set a1을 줌",
+  "fact 13은 fact 12 기준을 2025년 1학기 포함해 유지하라는 설명이라 별도 조건을 만들지 않음",
+  "fact 19의 '등'은 결격사유 범위가 원문에 없어 질문을 일반 형태로 만듦",
+  "fact 20은 선발 후 신청 절차 안내라 조건이 아닌 절차로 보고 조건에서 제외함",
+  "fact 33과 34의 basis는 원문에 제출처가 명시되지 않아 접수 성격에 따라 학교 내부와 합격 후 절차로 구분함",
+  "groups g5(학기별 장학금 지급), g6(학생 제출 서류), g7(대학 제출 서류)은 조건 대상이 아니라 제외함"
+ ]
+}

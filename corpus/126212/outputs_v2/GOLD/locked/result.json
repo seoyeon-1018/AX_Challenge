@@ -1,0 +1,173 @@
+{
+ "case_id": "126212",
+ "tag": "GOLD",
+ "facts": [
+  {
+   "field": "eligibility",
+   "raw": "만 30세 미만",
+   "quote": "만 30세 미만",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E1",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "2026년 2학기 한국장학재단 국가장학금 신청자",
+   "quote": "2026년 2학기 한국장학재단 국가장학금 신청자",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E2",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "최종학년, 최종학년 직전학년 대학생",
+   "quote": "최종 학년, 최종 학년 직전 학년 대학생",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E3",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "직전 학기 12학점 이상 이수",
+   "quote": "직전 학기 12학점 이상 이수",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E4",
+   "tier": "2"
+  },
+  {
+   "field": "eligibility",
+   "raw": "직전 학기 평균 2.5점(4.5만점) 이상",
+   "quote": "평균 2.5학점(4.5만점)",
+   "group": "G1",
+   "scope": "전체",
+   "gold_id": "E5",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "학생: 공고일 기준 3년 이상 계속하여 거창군에 주민등록",
+   "quote": "공고일 기준 현재 3년 이상 계속하여 거창군에",
+   "group": "G2",
+   "scope": "학생",
+   "gold_id": "E6",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "학생: 거창군 소재 중학교 또는 고등학교를 3년 동안 재학하고 졸업",
+   "quote": "거창군 소재 중학교 또는 고등학교를 3년 동안",
+   "group": "G2",
+   "scope": "학생",
+   "gold_id": "E7",
+   "tier": "1"
+  },
+  {
+   "field": "eligibility",
+   "raw": "가족: 1명 이상의 가족(부모, 조부모, 외조부모, 배우자)이 공고일 기준 3년 이상 계속하여 거창군에 주민등록",
+   "quote": "1명 이상의 가족(부모, 조부모, 외조부모,",
+   "group": "G1",
+   "scope": "가족",
+   "gold_id": "E8",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "자퇴 또는 퇴학 등의 사유로 학업을 중지한 경우 제외",
+   "quote": "자퇴 또는 퇴학 등의 사유로 학업을 중지한 경우",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X1",
+   "tier": "1"
+  },
+  {
+   "field": "exclusions",
+   "raw": "장학금 수혜 등으로 본인 부담 등록금이 1만 원 미만인 경우 제외",
+   "quote": "장학금 수혜 등으로 본인 부담 등록금이 1만 원 미만인 경우",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X2",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "부정한 방법으로 등록금 지원을 받거나 착오로 지급한 경우 제외",
+   "quote": "부정한 방법으로 등록금 지원을 받거나 착오로 지급한 경우",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X3",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "사회적 물의를 야기하는 등 수혜자로서 적절하지 않다고 판단되는 경우 제외",
+   "quote": "사회적 물의를 야기하는 등 수혜자로서 적절하지 않다고 판단되는 경우",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X4",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "환수해야 할 지원금이 있는 경우 전액 반환 후 신청 가능",
+   "quote": "환수해야 할 지원금이 있는 경우 전액 반환 후 신청 가능",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X5",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "「거창군 학교법인 한국승강기대학 및 재학생 지원조례」에 따라 지원받는 대학생 제외",
+   "quote": "「거창군 학교법인 한국승강기대학 및 재학생 지원조례」에 따라",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X6",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "한국장학재단 국가장학금 지원 대학 재학생만 신청 가능, 외국대학·사이버대학 학생 제외",
+   "quote": "외국대학, 사이버대학, 대학원 학생 제외",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X7",
+   "tier": "2"
+  },
+  {
+   "field": "exclusions",
+   "raw": "대학원 학생 제외",
+   "quote": "외국대학, 사이버대학, 대학원 학생 제외",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "X8",
+   "tier": "1"
+  },
+  {
+   "field": "application_period",
+   "raw": "접수기간 2026.10.16(금) ~ 11.16(월) 09:00~18:00 (업무시간 중)",
+   "quote": "2026. 10. 16.(금) ~ 11. 16.(월) 09:00~18:00(업무시간 중)",
+   "group": "",
+   "scope": "전체",
+   "gold_id": "D1",
+   "tier": "1"
+  }
+ ],
+ "groups": [
+  {
+   "id": "G1",
+   "logic": "all",
+   "parent": "",
+   "scope": ""
+  },
+  {
+   "id": "G2",
+   "logic": "any",
+   "parent": "G1",
+   "scope": ""
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "115437",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/115437/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NDM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 재일한국인본국투자협회 재일동포 장학생 모집 안내",
+  "list_date": "2025.12.04",
+  "collected_at": "2026-11-23T06:25:48.261280+00:00",
+  "metadata": {
+    "published": "2025.12.04",
+    "modified": "2025.12.04"
+  },
+  "html_sha256": "c0f2f3270bdaa1869fa04715392061f66a6810d951075590c95b3b200e44f52f",
+  "discovered_links": [
+    "https://www.kjdream.org"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 재일한국인본국투자협회 재일동포 장학생 모집 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE1NDM3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "2eb7cf51b027bc961a9015cd1a3b90364ad75c13fb3028b457069a3a7080eeb4"
+    }
+  ],
+  "complete": true
+}

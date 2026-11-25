@@ -1,0 +1,27 @@
+{
+  "case_id": "109559",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109559/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NTU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 국가우수장학(이공계) 장학생 성적우수 고교성적 이의제기 기간 안내",
+  "list_date": "2025.05.08",
+  "collected_at": "2026-11-23T06:35:27.425373+00:00",
+  "metadata": {
+    "published": "2025.05.08",
+    "modified": "2025.05.13"
+  },
+  "html_sha256": "a9e363fe69de902fbdd757309e6a6b8c8de0f196fef42467131a518cb5be6cc8",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 국가우수장학(이공계) 장학생 성적우수 고교성적 이의제기 기간 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5NTU5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d12171a024221c452f3ac281a87d085e8198ce9fe677ec182e9d1aa30d773951"
+    }
+  ],
+  "complete": true
+}

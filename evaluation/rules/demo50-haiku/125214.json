@@ -1,0 +1,130 @@
+{
+ "case": "125214",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "26년 2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "1"
+   ],
+   "subject": "해당없음",
+   "basis": "26년 2학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 4,
+   "kind": "자격",
+   "attr": "학제",
+   "op": "=",
+   "values": [
+    "4"
+   ],
+   "subject": "해당없음",
+   "basis": "국내 4년제 대학교",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "사이버대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "a1",
+   "question": "방송통신대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "15"
+   ],
+   "subject": "해당없음",
+   "basis": "26년 정규 1학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "성적_직전평점",
+   "op": ">=",
+   "values": [
+    "3.5"
+   ],
+   "subject": "해당없음",
+   "basis": "4.5 만점, 26년 정규 1학기 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-30 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 3(두을장학재단 인재상 공감, 여성 지도자 희망)은 학생 정보로 계산할 수 없는 의지·인재상 문장이므로 조건으로 만들지 않았다.",
+  "fact 4의 '여자 대학생'은 성별을 나타내는 학적·학년 등의 attr가 없어 조건으로 만들지 않았다. 확인이 필요하다.",
+  "fact 4의 '국내'는 국적이나 캠퍼스 항목과 정확히 대응하지 않아 학제 조건과 함께 기재만 하고 별도 조건을 만들지 않았다.",
+  "fact 4의 '1학년 2학기 재학'은 학년 1로 옮겼으나, 2학기 이수 여부를 나타내는 이수학기 조건은 원문에 숫자가 없어 만들지 않았다.",
+  "fact 5의 사이버대학·방송통신대학 제외는 학교 유형 attr가 없어 기타 항목의 예/아니오 질문으로 바꾸고, 두 조건에 같은 alt_set을 주었다.",
+  "fact 6의 '26년 정규 1학기 이수 15학점'은 직전 학기 이수학점으로 보고 이수학점_직전에 넣었다. 기준 학기가 직전 학기가 아니면 확인이 필요하다.",
+  "fact 11의 시작일 2026.09.01은 마감 조건이 아니므로 조건으로 만들지 않았다. 마감 basis(학교 내부/재단·기관/합격 후 절차)와 제출처는 원문에 없어 비워 두었다."
+ ]
+}

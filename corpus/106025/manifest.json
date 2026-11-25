@@ -1,0 +1,27 @@
+{
+  "case_id": "106025",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106025/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                2024-2학기 동계방학 교내외 국가근로장학생 근로가능 종료일 변경 안내",
+  "list_date": "2025.02.04",
+  "collected_at": "2026-11-23T06:44:39.145801+00:00",
+  "metadata": {
+    "published": "2025.02.04",
+    "modified": "2025.02.04"
+  },
+  "html_sha256": "183c7b1a80e87c920d071d5d06a7f66dfaa08a896fd118038d3ef31d052b620d",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                2024-2학기 동계방학 교내외 국가근로장학생 근로가능 종료일 변경 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2MDI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "16d45acf0cb88c7801d0ccf1c7c60f201b91fe4e32c82eb9db35e242e1ae4bb3"
+    }
+  ],
+  "complete": true
+}

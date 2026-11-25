@@ -1,0 +1,53 @@
+{
+  "case_id": "125417",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/125417/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NDE3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2026년도 하반기 춘천인재육성장학재단 봄내장학생 선발 안내",
+  "list_date": "2026.09.18",
+  "collected_at": "2026-11-23T06:07:45.303584+00:00",
+  "metadata": {
+    "published": "2026.09.18",
+    "modified": "2026.09.18"
+  },
+  "html_sha256": "be749924b940b95b970940205ab079d9ce311f7313c56a2073e8264f0d6701e7",
+  "discovered_links": [
+    "http://ccbomnae.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2026년도 하반기 춘천인재육성장학재단 봄내장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTI1NDE3JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "a8fd24343ddc4f6eb238c3f3c5ccb62a18a79817e8a04ce032b31f70507497e2"
+    },
+    {
+      "title": "춘천인재육성장학재단2026-2-자주묻는질문26년하반기_봄내장학금.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155504/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:46.303807+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155504/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "70ce7d44826be6aaee4599de0d0f1a75cbe6b6e07c4ce32513f8919c932cc5b9"
+    },
+    {
+      "title": "춘천인재육성장학재단2026-2-2026년하반기봄내장학생선발공고게시용-QR.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/155505/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:07:47.344800+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/155505/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "d20aad21c10edffba22e72c582d58a23e221f11514f1a748214e967eecf554c0"
+    }
+  ],
+  "complete": true
+}

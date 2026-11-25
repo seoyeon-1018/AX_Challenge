@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "created_at": "2026-11-20T11:43:14.748901338Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"facts\": [\n    {\n      \"field\": \"scholarship_name\",\n      \"raw\": \"문우림 제6기 장학생\",\n      \"quote\": \"문우림 제6기 장학생 모집요강\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"organization\",\n      \"raw\": \"한국고등교육재단\",\n      \"quote\": \"한국고등교육재단\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"campus\",\n      \"raw\": \"한국고등교육재단\",\n      \"quote\": \"한국고등교육재단\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"eligibility\",\n      \"raw\": \"동아시아 고전을 읽고, 역사의 현장을 직접 보고 느끼면서 함께 공부하고, 우정을 쌓아가는 '글벗들의 숲 - 문우림(文友林)'에 여러분을 초대합니다.\",\n      \"quote\": \"동아시아 고전을 읽고, 역사의 현장을 직접 보고 느끼면서 함께 공부하고, 우정을 쌓아가는 '글벗들의 숲 - 문우림(文友林)'에 여러분을 초대합니다.\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    },\n    {\n      \"field\": \"contact\",\n      \"raw\": \"한국고등교육재단\",\n      \"quote\": \"한국고등교육재단\",\n      \"source_id\": \"R0003\",\n      \"scope\": \"전체\",\n      \"group\": \"\"\n    }\n  ],\n  \"groups\": [],\n  \"issues\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3575345694,
+  "load_duration": 2163387,
+  "prompt_eval_count": 3613,
+  "prompt_eval_cached_count": 1256,
+  "prompt_eval_duration": 713046000,
+  "eval_count": 437,
+  "eval_duration": 2822762000
+}

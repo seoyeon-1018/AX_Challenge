@@ -1,0 +1,548 @@
+{
+  "case_id": "116206",
+  "config": "F",
+  "tag": "F-medium-eval",
+  "model": "claude-haiku-5-5",
+  "mode": "whole",
+  "prompt_version": "v2.2-20261123",
+  "status": "awaiting_human_review",
+  "batch_id": "msgbatch_01SNPXi2amviD3mXbDopBJR3",
+  "source_status": [
+    {
+      "source_id": "R0001",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    },
+    {
+      "source_id": "R0002",
+      "kind": "text",
+      "status": "prepared",
+      "error": null,
+      "pdf_pages": 0,
+      "images": 0
+    }
+  ],
+  "facts": [
+    {
+      "field": "scholarship_name",
+      "raw": "2026-1학기 재단법인 문숙장학재단 장학생 모집",
+      "quote": "2026-1학기 재단법인 문숙장학재단 장학생 모집",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "organization",
+      "raw": "재단법인 문숙장학재단",
+      "quote": "재단법인 문숙장학재단의 요청에 따라",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "target_term",
+      "raw": "2026-1학기",
+      "quote": "2026-1학기 재단법인 문숙장학재단 장학생 모집",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "campus",
+      "raw": "글로벌",
+      "quote": "[글로벌]",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "공과, 바이오나노, 반도체, IT융합대학 소속 학생",
+      "quote": "공과, 바이오나노, 반도체, IT융합대학 소속 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "초과학기 등록학생, 휴학/현장실습/인턴 예정자 제외",
+      "quote": "초과학기 등록학생, 휴학/현장실습/인턴 예정자 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "직전 학기 성적이 3.5 이상",
+      "quote": "직전 학기 성적이 3.5 이상",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "학기 계속 등록자",
+      "quote": "학기 계속 등록자",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "exclusions",
+      "raw": "직전 학기 휴학자 제외",
+      "quote": "직전 학기 휴학자 제외",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "국가장학금지급대상자 중 0분위~6분위에 속한 학생",
+      "quote": "국가장학금지급대상자 중 0분위~6분위에 속한 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "eligibility",
+      "raw": "가정의 총 월 건강보험료가 36만원을 넘지 않는 학생 (부모합산, 회사부담금 포함)",
+      "quote": "가정의 총 월 건강보험료가 36만원을 넘지 않는 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "문숙장학금을 포함한 모든 장학금 수혜금액이 등록금을 초과하지 않는 학생",
+      "quote": "문숙장학금을 포함한 모든 장학금 수혜금액이 등록금을 초과하지 않는 학생",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "g1",
+      "group_logic": "all",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "초과될 경우 초과분 타 장학금 반납 : 본 장학금 우선 수령",
+      "quote": "초과될 경우 초과분 타 장학금 반납 : 본 장학금 우선 수령",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "단대별 2명 이내 (학교추천 2명)",
+      "quote": "추천인원 : 단대별 2명 이내 (학교추천 2명)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "benefit",
+      "raw": "150만원",
+      "quote": "장학금액 : 150만원",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 자격기준 유지시 계속장학생 추천",
+      "quote": "장학생 자격기준 유지시 계속장학생 추천",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "휴학, 자퇴시 수혜장학금을 원칙적으로 반환하여야 함",
+      "quote": "휴학, 자퇴시 수혜장학금을 원칙적으로 반환하여야 함",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "internal_deadline",
+      "raw": "2026.1.16.(금)까지 단과대학 추천에 한함",
+      "quote": "신청기한 : 2026.1.16.(금)까지 단과대학 추천에 한함",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "소속 학과를 통해 해당 단과대학을 경유하여 제출",
+      "quote": "소속 학과를 통해 해당 단과대학을 경유하여 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "소속 해당 단과대학에서 장학복지팀에 제출",
+      "quote": "소속 해당 단과대학에서 장학복지팀에 제출",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "학과, 단과대학 행정처리 경유 소요시일(2~3일)을 감안하여 사전 요청 바람",
+      "quote": "학과, 단과대학 행정처리 경유 소요시일(2~3일)을 감안하여 사전 요청 바람",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "서류미비자 심사제외",
+      "quote": "서류미비자 심사제외",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "문숙 장학생 지원 신청서 및 장학생 추천서 : 재단 소정양식",
+      "quote": "문숙 장학생 지원 신청서 및 장학생 추천서 : 재단 소정양식",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "추천서 날인은 학과장 또는 지도교수",
+      "quote": "추천서 날인은 학과장 또는 지도교수",
+      "source_id": "R0001",
+      "scope": "추천서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "recommendation",
+      "raw": "자기소개서 : 재단소정양식",
+      "quote": "자기소개서, 서약서와 조회 동의서 : 재단소정양식",
+      "source_id": "R0001",
+      "scope": "자기소개서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "서약서와 조회 동의서 : 재단소정양식",
+      "quote": "자기소개서, 서약서와 조회 동의서 : 재단소정양식",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "직전학기 성적증명서 (2025-2학기 포함, 학교발급 불가시 추후 별도제출 가능)",
+      "quote": "직전학기 성적증명서 (2025-2학기 포함, 학교발급 불가시 추후 별도제출 가능)",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "최근 월이 포함된 건강·장기요양보험료 납부확인서",
+      "quote": "최근 월이 포함된 건강·장기요양보험료 납부확인서",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "국민건강관리공단에서 확인 가능, 부모 각자 납부시 따로 제출",
+      "quote": "국민건강관리공단에서 확인 가능, 부모 각자 납부시 따로 제출",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "건강보험증 사본 또는 건강보험 자격확인(통보)서",
+      "quote": "건강보험증 사본 또는 건강보험 자격확인(통보)서",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "자격득실확인서가 아님, 부모 따로 가입된 경우 부.모 각 1부씩 제출",
+      "quote": "자격득실확인서가 아님, 부모 따로 가입된 경우 부.모 각 1부씩 제출",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "required_documents",
+      "raw": "한국장학재단 학자금지원구간 통지서(2025-2학기) 1부",
+      "quote": "한국장학재단 학자금지원구간 통지서(2025-2학기) 1부",
+      "source_id": "R0001",
+      "scope": "제출서류",
+      "group": "g2",
+      "group_logic": "list",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "selection",
+      "raw": "신규자 선발시 다수자인 경우 총 성적 백분율순(동점시 직전학기)",
+      "quote": "신규자 선발시 다수자인 경우 총 성적 백분율순(동점시 직전학기)",
+      "source_id": "R0001",
+      "scope": "전체",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "보호자의 연서로 신청서를 제출",
+      "quote": "보호자의 연서로 신청서를 제출합니다",
+      "source_id": "R0002",
+      "scope": "신청서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "overlap_policy",
+      "raw": "본인의 등록금 범위를 초과하여 장학금이 수령되었을 경우 즉시 상환 또는 반환하는 것에 동의",
+      "quote": "본인의 등록금 범위를 초과하여 장학금이 수령되었을 경우 즉시 상환 또는 반환하는 것에 동의 합니다",
+      "source_id": "R0002",
+      "scope": "서약서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "other",
+      "raw": "장학생 수여식 등 관련 행사 참석",
+      "quote": "본인은 문숙 장학생에 관련된 행사(장학생 수여식 등)가 있을 시에는 참석할 것입니다",
+      "source_id": "R0002",
+      "scope": "서약서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    },
+    {
+      "field": "application_method",
+      "raw": "동의하지 않으시는 경우 장학금 신청·선정·지급에 불이익을 받으실 수 있습니다",
+      "quote": "동의하지 않으시는 경우 장학금 신청·선정·지급에 불이익을 받으실 수 있습니다",
+      "source_id": "R0002",
+      "scope": "개인정보 수집·이용 및 제공 동의서",
+      "group": "",
+      "group_logic": "single",
+      "request_id": "whole",
+      "salvaged": false,
+      "evidence_status": "auto_confirmed"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "scope": "전체",
+      "parent": "",
+      "request_id": "whole"
+    },
+    {
+      "id": "g2",
+      "logic": "list",
+      "scope": "제출서류",
+      "parent": "",
+      "request_id": "whole"
+    }
+  ],
+  "relation_check": {
+    "groups": 2,
+    "facts_in_groups": 16,
+    "duplicate_group_ids": 0,
+    "fact_refs_to_missing_group": [],
+    "parent_refs_to_missing_group": [],
+    "empty_groups": []
+  },
+  "issues": [
+    {
+      "request_id": "whole",
+      "issue": "재단 기준 최종 마감일은 본문에 명시되지 않았으므로 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "신청 양식(R0002)은 hwp 첨부 본문 텍스트로만 제공되어 서명란과 체크란의 실제 배치는 원본 파일 확인이 필요하다."
+    },
+    {
+      "request_id": "whole",
+      "issue": "추천인 수 표현이 '단대별 2명 이내'와 '학교추천 2명'으로 함께 적혀 있어 실제 추천 인원 기준을 확인할 필요가 있다."
+    }
+  ],
+  "dropped": [],
+  "failures": [],
+  "requests": [
+    {
+      "request_id": "whole",
+      "depth": 0,
+      "attempt": 1,
+      "seconds": null,
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 6263,
+        "output_tokens": 8831,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "cost_usd": 0.002521
+    }
+  ],
+  "totals": {
+    "requests": 1,
+    "failed_requests": 0,
+    "notice_failed": false,
+    "seconds": 0,
+    "input_tokens": 6263,
+    "output_tokens": 8831,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0025,
+    "calls": 1,
+    "retries": 0,
+    "split_calls": 0,
+    "salvaged_parts": 0,
+    "facts": 37,
+    "dropped": 0
+  },
+  "finished_at": "2026-11-24T07:22:58.018107+00:00"
+}

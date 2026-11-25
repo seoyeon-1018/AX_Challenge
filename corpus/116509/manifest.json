@@ -1,0 +1,39 @@
+{
+  "case_id": "116509",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116509/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2NTA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                (긴급)2026-1학기 문숙장학재단 신규장학생 추가 선발 안내(이공계중 일부)",
+  "list_date": "2026.01.17",
+  "collected_at": "2026-11-23T06:23:26.571679+00:00",
+  "metadata": {
+    "published": "2026.01.17",
+    "modified": "2026.01.17"
+  },
+  "html_sha256": "1e783605b791aa65a7e7b410c5374e13b6da72b7fbd33074470c70fba375df08",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                (긴급)2026-1학기 문숙장학재단 신규장학생 추가 선발 안내(이공계중 일부)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2NTA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "1ae0a623fbf65afcb3dc818e68967ee0645110cbeef083aeb8b4e0ef140be65e"
+    },
+    {
+      "title": "문숙장학재단-장학생지원 신청 양식(2026년).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/141176/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:23:27.571879+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/141176/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "6ad3e5a56a682a4ad7a178a24dd8ce6cde9a1db9ea8bce0c5542aa3d437abfe9"
+    }
+  ],
+  "complete": true
+}

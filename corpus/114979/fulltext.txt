@@ -1,0 +1,1264 @@
+[R0001 [공통] 2026-2027 중국 정부초청 장학생 선발 안내]
+공지제목: [공통] 2026-2027 중국 정부초청 장학생 선발 안내
+등록일: 2025.11.17
+수정일: 2025.11.17
+본문:
+국립국제교육원 요청에 따라, 2026-2027 중국 정부초청 장학생(CSC) 선발 모집을 아래와 같이 안내드립니다.
+가. 선발과정: 정규 학위과정(학사, 석사, 박사과정) 및 단기 연수과정
+나. 선발인원: 28명
+다. 선발분야: 전 분야
+라. 장학금 지원내역: 학비, 생활비, 보험료, 기숙사비 등 * 항공료 미포함
+마. 지원자격: 모집요강 참고
+바. 지원방법: 온라인 지원 후 국립국제교육원 제출 서류 이메일 송부 (※ 문의는 국제교류지원팀이 아닌 반드시 '국립국제교육원'에 해주시기 부탁드립니다)
+1) 온라인 지원: https://www.campuschina.org
+2) 이메일: niied1382@korea.kr
+3) 지원 마감 일시: 2026. 2. 12.(목) 24:00까지 (한국 시간 기준)
+붙임
+1. (붙임 1) 2026-2027 중국 정부초청 장학생 모집요강.
+2. (붙임 2) 중국유학관리정보시스템 이용안내.
+3. (붙임 3) 장학생 신청자료 목록.
+4. (붙임 4) 제출서류 지정서식. 끝. - 서식 1~4 참고 (2번은 excel 파일 업로드 불가로 pdf로 업로드)
+
+[R0002 (붙임 1) 2026-2027 중국 정부초청 장학생 모집요강.pdf]
+       2026-2027 중국 정부초청 장학생 모집요강
+
+
+
+
+ 본 장학금은 한국과 중국 교육부 간에 체결한 「한-중 교육교류협력 양해각서(2024. 6. 15.)」에 근거하여,
+ 양국 정부가 상호 우수한 인재를 초청하여 수학 기회를 제공함으로써, 교육교류를 통하여 양국 간의
+ 교육적 이해를 도모하고, 귀국 후 교육발전에 기여하고자 시행하고 있는 장학생 지원 프로그램임.
+
+
+1. 초청 과정 및 분야
+ ◦ 선발 과정: 정규 학위과정(학사, 석사 및 박사과정) 및 비학위 단기과정(일반·고급연수)
+ ◦ 장학 기간: 각 과정별 상이
+ ◦ 선발 분야: 제한 없음. 최대 3개 대학까지 지원 가능
+
+    ※ 지원 가능 대학 및 학과 목록: http://www.campuschina.org/universities/index.html
+
+
+2. 선발 인원: 최대 28명
+
+
+3. 장학금 내역  ※ 장학금 규모는 대학별, 전공별로 중국 정부에서 조정 가능
+ ◦ 학비: 면제
+ ◦ 생활비: 학사 과정 월 2,500위안
+      석사 과정 및 일반연수 월 3,000위안
+      박사 과정 및 고급연수 월 3,500위안
+ ◦ 기숙사 제공 혹은 기숙사비 지원금 제공
+ ◦ 종합의료보험 지원
+    ※ 항공료 등 여비 미제공
+
+
+4. 지원자격  : 2026년 가을(9월 학기) 중국 대학 또는 대학원 입학희망자로서, 2026년 2월 28일 기준
+       아래 요건을 모두 충족하는 자
+
+       학사과정      석사과정      박사과정      일반연수      고급연수
+ 구 분
+        本科        碩士        博士       普通進修      高級進修
+
+                                              석사학위 이상
+ 학 력    고등학교      학사학위      석사학위      고등학교
+                                             또는 부교수 이상
+
+          HSK 3급 이상      HSK 4급 이상      HSK 4급 이상      HSK 3급 이상      HSK 3급 이상
+ 어 학
+                 중국어로 수업을 듣지 않는 경우   중국어 연수 지원자는
+                                HSK 3급 이상 제출      성적 제출 불필요
+
+ 연 령   만 25세 이하    만 35세 이하    만 40세 이하    만 45세 이하    만 50세 이하
+
+      성적 제출 필수
+  CSCA                           성적 제출 불필요
+        (하단 안내 참조)
+
+     ▪ 장기간 해외 유학이 가능할 정도로 심신이 건강한 자
+     ▪ 대한민국 국적자(중국 이중국적자 지원 불가)
+     ▪ (중국 포함) 해외 고등학교/대학 졸업자 지원 가능(단, 해외 유학 미경험자 우대)
+ 공 통
+     ▪ 기존(또는 현재) 중국 정부초청 장학생도 재지원 가능
+     ▪ 현재 중국에서 재학 중인 유학생도 지원 가능(합격 시 남은 학위 과정에 대해서만 지원)
+     ▪ 미성년자(만 18세 미만) 지원자는 중국 내 법정대리인 자료 제출
+
+
+                                                  - 1 -
+  ◦ 학사과정 지원자의 CSCA* 성적 제출 안내
+
+      - 2026/2027학년도부터, 학사과정 지원자는 “중국유학 학부입학 학업능력평가(CSCA)”를 반드시 응시하여, 유효한
+
+   성적표를 온라인 시스템에 업로드해야 함(각 대학의 입학심사 필수 서류)
+       * CSCA (China Scholastic Competency Assessment/来华留学本科入学学业水平测试): 중국에서 학사학위를 취득하려는
+
+    유학생들을 위해 설계된 표준화 시험(신설)
+
+     ※ 시험 주관 기관: 중국국가유학기금관리위원회(CSC_China Scholarship Council)
+
+      - 시험 관련 안내: www.csca.cn
+
+      - 필수 과목: 수학, 전공중국어 / 선택 과목: 물리, 화학 (지원대학/학과의 지원요건 확인하여 응시)
+
+      - 시험 일정: 2025.12.21. & 2026.1.25. (연 5회 시행 예정)
+
+      - 성적 발표: 응시일 7일(업무일 기준) 이내 결과 발표
+
+      - 석사 이상 과정 지원자와 연수 과정 지원자는 해당 없음
+
+      - 현재 중국 내 대학에서 학사과정에 재학 중인 지원자도 CSCA 시험 성적이 있어야 학사과정 지원 가능
+
+
+
+5. 자격 제한
+ ◦ 2026년 8월 졸업예정자
+ ◦ 해외여행에 결격 사유가 있는 자
+ ◦ 중국 국적을 소지한 자
+ ◦ (2022년~2025년) 중국정부초청 장학생 추천후보로 선정된 후 또는 최종합격 후 유학을 포기한 자
+
+
+
+6. 지원 순서
+
+   (1) CSC Study in China(留学中国) 웹사이트에서 온라인 지원
+
+ ◦ 온라인 접수처: http://www.campuschina.org
+
+    ※ ‘(붙임 2) 중국유학관리정보시스템 이용안내’ 반드시 확인
+     - 프로그램 유형(Program Category): Type A 선택 / 기관 코드(Agency Number): 4101 입력
+
+
+   (2) 온라인 지원 후 국립국제교육원으로 이메일 제출
+ ◦ 국립국제교육원 이메일 접수처: niied1382@korea.kr
+ ◦ 국립국제교육원 이메일 접수 마감: 2026. 2. 12.(목) 24:00 (한국시간 기준)
+
+    ※ 국립국제교육원 이메일 제출 없이 온라인 지원만 하는 경우 불합격
+
+
+7. 2026년 선발 일정
+
+  지원서 접수(~2.12.) → 1차 심사 및 추천 후보 확정(~2월말) → 중국 대학별 2차 심사(3~6월)
+ → 최종 합격자 발표(7~8월) → 비자 발급(8월) → 중국 도착 및 학기 시작(9월)
+
+
+8. 합격자 발표
+ ◦ 추천 후보(1차 합격자) 발표: 2026. 2. 27.(예정)
+    - 합격자 개별 이메일 발송
+ ◦ 최종 합격자 발표: 2026. 7월 중순~8월 초(예정)
+    - 국립국제교육원 홈페이지 공고 및 온라인 지원 사이트에서 확인
+
+
+
+
+                                                  - 2 -
+9. 지원자 유의 사항
+
+ ◼ 지원 전 필수 확인사항
+
+ ◦ 장학 프로그램의 개요, 신청방법 및 절차, 중국대학 소개 등은 www.campuschina.org 에서 확인
+
+ ◦ 지원자의 국립국제교육원 모집요강 및 중국 측 안내자료 미숙지로 인한 불이익은 국립국제교육원이
+
+   책임지지 않음
+
+ ◦ 반드시 1개 이상의 대학으로부터 예비입학허가서를 확보한 후 지원(‘참고2’참조)
+
+ ◦ 학사과정 지원자는 CSCA 시험에 응시하여 유효한 성적표를 제출하되, 응시과목은 지원하는
+
+   대학/학과에 사전확인
+
+ ◦ 공무원 및 병역 미필자는 유학가능 여부를 관련 기관(임용기관, 병무청 등)에 확인 후 지원
+
+ ◦ 제출서류의 위․변조 및 허위사실 기재 확인 시 불합격 또는 장학자격 박탈, 향후 국립국제교육원
+
+   기타 장학 프로그램 지원 불가
+
+ ◦ 중국 정부/대학의 타 장학금(일회성 포상금 제외) 중복 수혜 불가
+
+    ※ 중복 수혜가 적발될 경우, 기 수령한 장학금은 전액 환수되며, 향후 3년간 중국정부장학금 지원 불가
+
+
+ ◼ 선발 절차 및 제출 서류 관련 유의사항
+
+ ◦ 최대 3개 대학까지 지원 가능하나, 모든 대학에서 불합격하면 최종 불합격
+
+ ◦ 최종 합격자의 대학원/전공 배정은 입학허가증빙서류, 지원 분야 및 현지 대학 사정 등을 고려해
+
+   중국 정부가 결정
+
+ ◦ 現 중국 정부초청 장학생이 장학기간 연장 희망 시 국립국제교육원 심사를 거쳐 장학기간
+
+   연장 가능(별도 문의 요망)
+
+ ◦ 대학에서 요구하는 추가 서류는 온라인 지원 시스템에서 ‘기타서류’로 제출하되, 국립국제교육원으로
+
+   제출하지 않음
+
+ ◦ 중국 대학 재학생이 남은 학업 기간에 대해 장학금을 신청하고자 하는 경우, 현재 재학 중인 학교와
+
+   수학 중인 전공을 제1지망으로 선택해야 하며, CSCA 성적도 함께 제출
+
+ ◦ 지원 대학이 정한 별도의 언어성적(중국어, 영어 등) 기준이 본 모집요강의 기준보다 높은 경우,
+
+   대학의 기준을 우선하여 지원
+
+ ◦ 중국 대학에서 중국어로 학위를 취득한 지원자는 별도의 증명서(중국어 성적) 제출 면제
+
+
+ ◼ 합격 후 절차 및 기타 사항
+
+ ◦ 대학의 판단에 따라 정규 과정 개시 전 중국어 어학과정(1년)이 추가될 수 있음
+
+ ◦ 최종 합격자는 중국 정부(주한 대사관) 및 대학의 안내에 따라 비자 발급, 입국, 등록, 장학금 수령
+
+  등의 후속 절차를 직접 진행
+
+ ◦ 신체검사서 및 검사결과지 원본은 중국 입국 시 반드시 지참
+
+ ◦ 장학생은 중국 정부 초청 장학생 관리 규정에 따라야 하며, 유학 생활 중 물의를 일으키는 경우
+
+   자격 박탈 및 귀국 조치 가능
+
+
+
+
+
+                                                  - 3 -
+10. 국립국제교육원 1차 심사 안내
+
+
+ ◦ 국립국제교육원으로 이메일 제출 시 유의 사항
+
+      - ‘(서식 2) 지원자 정보(엑셀)‘를 제외한 모든 파일은 pdf 파일로 제출
+
+    ※ (서식 2)는 파일명을 ’지원자 정보_영문성명’으로 저장하여 엑셀 파일로 제출
+
+       ‣ 파일명 예시: 2. 지원자 정보_GildongHong.xlsx
+
+      - 모든 파일명에 연번과 서류명 표기
+
+       ‣ 파일명 예시: 5. 학사 졸업증명서.pdf
+
+      - 17번을 제외한 전체 서류를 압축하여 하나의 첨부파일로 제출
+
+      - 압축파일명을 ‘영문성명_2026CSC.zip’로 저장하여 국립국제교육원으로 이메일(niied1382@korea.kr) 제출
+
+       ‣ 압축파일명 예시: GildongHong_2026CSC.zip
+
+      - 클라우드(예: iCloud, Google Drive, OneDrive 등)를 통한 제출서류 접수 불가
+
+
+  ◦ 국립국제교육원 1차 심사 가산점
+
+      - 공인영어성적(TOEFL iBT 79점 이상 또는 IELTS 6.5 이상) 제출자 가점 부여
+
+      - 한국사능력검정시험 3급 이상 제출자 가점 부여
+
+
+
+11. 제출 서류 [연번 1~13: 필수제출, 14~17: 해당자만 제출]
+
+ 연번       제출 서류                      비고
+
+  1  중국정부초청장학생 지원서       【서식1】 작성 후 자필 서명
+
+  2  중국정부초청장학생 지원자 정보   【서식2】 작성 후 엑셀 파일로 제출
+
+    개인정보 수집·이용 및
+  3                            【서식3】 작성 후 자필 서명
+    제3자 제공 동의서
+
+    중국정부초청장학생 온라인 지원서
+  4                                                   - 온라인 지원사이트에서 pdf로 내려받아 해당 파일 제출
+     (영문 또는 중문)
+
+                                                        - 출신 고교/대학에서 공식 발급한 증명서
+                                                        * 정부24/행정복지센터를 통해 발급받은 서류는 인정하지 않음
+    최종학교 졸업증명서                       - 졸업예정자는 졸업예정증명서를 제출하되, 최종합격 후 아포스티유 인증받은 공식
+  5
+     (영문 또는 중문)             졸업증명 중국 대학으로 제출
+                                                        - 원본 서류가 영문이나 중문이 아닌 경우, 영문 또는 중문으로 번역공증 및 아포스티유
+                            /영사확인 받아 제출(‘참고1’ 참조)
+
+                                                        - 출신 고교/대학에서 공식 발급한 증명서
+                                                        * 정부24/행정복지센터를 통해 발급받은 서류는 인정하지 않음(고교성적 예외)
+    최종학교 성적증명서                       - 졸업예정자는 지원 시점을 기준으로 가장 최근의 성적증명서 제출
+  6
+     (영문 또는 중문)                            - 박사과정 지원자는 학부 및 석사과정 성적증명서 모두 제출
+                                                        - 편입학자는 수학한 모든 학교의 성적증명서 제출
+                                                        - 원본 서류가 영문이나 중문이 아닐 시, 영문 또는 중문으로 번역공증하여 함께 제출
+
+     학업(연구) 계획서                         - 중문 기준 200자 이상(학부), 500자 이상(연수과정), 800자 이상(석사 이상)
+  7
+     (영문 또는 중문)                            - 국립국제교육원으로 제출 시 국문 번역본 함께 제출(번역공증 불필요)
+
+                                                        - 석·박사 또는 고급연수 과정 지원자만 해당
+    추천서 총 2부                            - 정교수(또는 부교수) 2인의 추천서
+  8
+     (영문 또는 중문)                            - 추천자의 근무기관, 직책, 연락처, 자필 서명(도장) 및 날짜 기입 필요
+                                                        - 원본 서류가 영문이나 중문이 아닐 시, 영문 또는 중문으로 번역공증하여 함께 제출
+
+                                                        - 중국어로 수업을 듣는 석·박사 및 연수생은 HSK 성적 제출 필수
+  9   HSK 성적표                               - 지원마감일 기준 2년 이내 취득한 성적만 유효
+                                                        - 공식성적표를 스캔하여 pdf 제출
+
+  10  여권 사본(사진 부착 면)                  - 여권 기간만료일이 ‘26년 9월 1일 기준, 1년 이상 남아 있어야 함
+
+
+
+                                                  - 4 -
+연번       제출 서류                      비고
+
+                                                      - 【서식4】 지정 서식에 맞춰 영문으로 작성
+                                                      - 신체검사서와 Chest X-ray 및 Laboratory exam 검사결과지 함께 제출
+   외국인 신체검사서 사본                - 지원 마감일 기준 6개월 이내 발급된 신체검사서만 인정
+ 11
+     (영문)                                        - pdf 스캔 파일로 제출하되, 원본은 중국 입국 시 지참
+                                                      - 사진 미부착, 사진에 직인 누락, 담당의사(병원)의 서명(직인) 누락, 기타 기재 누락 항목이
+                        있으면 서류접수 불가
+
+
+                                                      - 영문 범죄경력회보서 발급받아 pdf 파일로 제출
+                                                      - 지원마감일 기준 6개월 이내 발급한 증명서만 인정
+ 12  범죄경력회보서
+                                                      - 온라인* 발급 또는 본인이 신분증 지참하고 경찰서 방문하여 발급
+                                                      * https://crims.police.go.kr/index.jsp > ‘외국 입국/체류’ 허가용으로 신청
+
+
+                                                      - 최소 1개 이상 대학으로부터 예비입학허가서를 확보해야 지원 가능(‘참고2’ 참조)
+   예비입학허가서
+ 13                                                  - 지원하려는 대학에 연락하여 예비입학허가서, 지도교수(또는 학교)의 초청장/수락서/
+       (Pre-admission Documents)
+                         의향서 등 발급
+
+     CSCA 성적표
+ 14                                                  - 지원대학/학과에 문의하여 해당 전공에 필요한 시험 과목 확인
+    [학사과정 지원자만 제출]
+
+                                                      - 유효한 TOEFL 또는 IELTS만 인정(TOEIC, OPIC, TEPS 등 불가)
+     공인영어성적표(TOEFL/IELTS)
+ 15                                                  - 공식성적표 스캔본 국립국제교육원 이메일 제출
+    [해당자만 제출]                                                 - TOEFL iBT 79 이상 또는 IELTS 6.5 이상 제출자 1차 심사 시 가점 부여
+
+   한국사능력검정시험 인증서              - 공식성적표 스캔본 국립국제교육원 이메일 제출
+ 16
+    [해당자만 제출]                            - 3급 이상 제출자는 1차 심사 시 가점 부여
+
+
+                                                      - 예술·디자인 전공 지원자는 작품 파일(영상, 그림 등)을 온라인 지원 사이트의
+   포트폴리오
+ 17                              “작품/기타 참고자료”란에 업로드 또는 대학의 별도 요구가 있으면 대학으로 직접 제출
+    [해당자만 제출]
+                                                      - 포트폴리오는 국립국제교육원으로 제출하지 않음.
+
+
+
+
+
+                                                 - 5 -
+참고 1  번역공증 및 아포스티유 관련
+
+
+◦ 중문 또는 영문으로 작성되지 않은 졸업증명서(또는 학위기)와 성적증명서는 영문 또는 중문으로
+
+  번역공증하여 원본과 함께 제출
+
+◦ 중국을 제외한 해외 고교/대학 졸업자(국내 졸업자 포함)는 졸업증명서(학위기)에 아포스티유
+
+     (Apostille) 인증을 받아 제출
+
+   ① 해당 서류를 발급한 국가가 아포스티유 협약 가입국일 경우 해당 국가의 아포스티유 발급
+
+   ② 해당 서류를 발급한 국가가 아포스티유 협약 가입국이 아닐 경우 한국 주재 해당 국가 대사관(영사관)의 영사확인
+
+
+참고 2  예비입학허가서(Pre-Admission Documents) 관련
+
+
+◦ 지원자는 희망 대학의 입학담당 부서*와 직접 연락하여 예비입학허가서를 반드시 확보해야 하며,
+
+  최소 1개 대학의 예비입학허가서가 있어야 심사 가능. 지원마감일까지 미제출 시 불합격
+
+      * 국제처(International students admission department) 등
+  ※ 예비입학허가서는입학을위한“지원”을허가하는개념이며, 입학자체를허가하는서류가아님에유의
+
+◦ 중국 대학의 겨울방학은 1월 중순부터 시작이므로, 방학 시작 전에 희망 대학에 연락하여 예비
+
+  입학허가서를 받아야 함
+
+◦ 하단 예시를 참고하여 희망 대학으로 이메일을 발송하고 예비입학허가서를 요청
+
+  ※ 대학측요구자료(이력서, 학업계획서, 여권사본, 연락처등) 확인하여첨부
+
+
+                                    (예시)
+
+本人是申请2026-2027年度中国政府奖学金项目“A”类型政府互换的韩国学生。根据中国驻韩国
+大使馆与韩国国立国际教育院的通知要求，需要获得贵校的“预录取通知”或“意向录取文件”才能
+正式申请该项目。
+衷心希望能够在1月底前获得贵校的“预录取通知”或“意向录取文件”。该文件是申请上述中国政府
+奖学金的必须材料，恳请贵校予以大力协助或告知申请方法。
+
+
+◦ 지원대학 학과 지도교수 명의의 초청장으로도 대체 가능(타 학과 교수 명의 불가)
+
+
+
+
+
+                                                - 6 -
+
+[R0003 (붙임 2) 중국유학관리정보시스템 이용안내.pdf]
+驻韩国使馆
+
+
+     中国政府奖学金来华留学管理信息系统操作流程
+
+
+                                   -适用于申请人
+
+申请人开始奖学金申请前，请仔细阅读以下操作流程。
+第 1 步： 访问“留学中国”网站，点击“中国政府奖学金来华留学管理信息系统”图标
+
+进入申请系统。
+
+“ 留 学 中 国 ” 网 站 链 接 ： http://www.campuschina.org
+
+点击【学生注册】按钮，注册账户。注册成功后，使用注册的账户登录系统。
+第 2 步：录入申请人“个人资料”。 点击【编辑个人资料】开始录入个人资料，逐
+
+项完成个人资料的录入，并验证保存。完成个人资料录入后，点击【完成】返 回上一
+
+界面，开始录入个人申请信息。申请人须在完成个人资料录入后，方可开始填写申请
+
+信息。
+第 3 步：选择正确的“留学项目种类”。
+请选择 “A类”留学项目种类。
+第 4 步：填写正确的 “受理机构编号”。
+您的受理机构编号为：4101
+“留学项目种类”和“受理机构编号”两者彼此关联，均为“中国政府奖学金来华留学管理
+信息系统”中的必填内容。
+
+申请人填写后，系统会自动显示所填写的代码代表的受理部门的名称。留学项目 种类
+
+和受理机构编号存在对应关系，如果填写错误，奖学金受理部门将无法收到在线申请
+
+信息。
+第 5 步：填写“申请信息”。
+完成上述操作后，录入“语言能力及学习计划”并上传“补充材料”，直至点击【提交】
+
+完成申请。
+
+提交申请前请仔细检查各项信息及补充材料，请确保信息及材料的正确性、真实性。
+
+“A类申请”的申请人填写学习计划时，系统将根据申请人选择的“学生类别及授课语
+言”匹配具备招生条件的院校， 申请人仅能从中进行选择“申请院校”及相应院校所具
+备的“专业”。 如对学校开设专业情况有疑问，请访问以下链接。
+http://www.campuschina.org/zh/universities/index.html
+如果对“学科门类”有疑问，可从“帮助”菜单下载“专业对照表”。
+第 6 步：申请一经提交，申请人将无法修改“个人资料”及“申请信息”。 申请被
+
+受理前，申请人可通过点击【撤销】撤回已提交申请，并进行修改。申请被 撤回后，
+
+申请人须在编辑后再次提交，否则该申请将无法被受理。申请被受理后，申请人将无
+
+法撤回该申请。
+第 7 步：点击“打印申请”下载申请表。
+第 8 步：按照受理机构要求提交奖学金申请。
+
+国家留学基金管理委员会未委托任何个人或中介代为受理中国政府奖学金申请， 申请
+
+人务必通过官方受理机构提交奖学金申请，避免上当受骗。以下为国家留学 基金管理
+
+委员会发布来华留学相关信息的唯一官方网站，请广大申请人注意甄别 虚假信息。
+
+http://www.campuschina.org/
+
+备注：
+
+未填写正确“受理机构编号”的申请将无法受理。
+注意：建议使用火狐或 IE 11 浏览器，如果使用 IE 浏览器，请去掉浏览器的“兼容性
+视图模式”后使用。
+
+申请人须使用中文或英文完成全部申请信息的填写。
+    Instructions for Chinese Government Scholarship
+
+              Information System (CGSIS)
+
+                                                                             -For Applicants
+Please carefully read the instructions before applying for the scholarship.
+
+
+Step 1: Visit “CSC Study in China” website and click “Scholarship Application for Students”
+at http://www.campuschina.org
+
+
+Register an account through [CREATE AN ACCOUNT] and login with your account.
+
+Step 2: Input Personal Details. Click “Edit Personal Details” and finish inputting
+personal details by filling in all the information, verifying and saving the information. After
+the completion of this section, return to the previous page by clicking “Finish” and start
+filling in your application information.
+
+Step 3: Select the correct “Program Category”.
+
+
+Please select Program Category “Type A”.
+
+Step 4: Input the correct Agency Number.
+
+
+Your Agency Number is: 4101
+
+
+Program Category and Agency Number are directly matched, both are mandatory for
+online application.
+
+
+After inputting agency number, the matched agency name will automatically show on the
+page. As Program Category and Agency Number are directly matched, application
+processing authorities will not receive your online application if the program category or
+agency number are not correct.
+
+Step 5: Input Application Information
+
+
+Next, please move on to the section of “Language Proficiency and Study Plan” and upload
+“Supporting Documents” as requested, then click “Submit” to complete the application.
+Check each part of your application carefully before submission. Please make sure that all
+the information and uploaded documents are valid and accurate.
+
+
+When applicants of “Type A” application choose the “Preferences of Institutes”, system
+will automatically match the available universities according to the selected “Student
+Category, Preferred teaching language”. With any inquiry concerning the available majors of
+each university, please visit the following website.
+
+
+http://www.campuschina.org/universities/index.html
+
+
+“Catalog of Discipline Field, First-level Discipline, Specialty” is available from the “Help”,
+applicants could download the file to identify the relation between Discipline and Major.
+
+Step 6: Once submitted, amendment cannot be made on “Personal Details” and
+“Application Information”. Before the application being processed by the processing
+authorities, applicant can revoke the submitted application by clicking “Withdraw” and edit
+the application. After revoking the application, applicant must submit at second time after
+re-editing, or the application will not be processed. Once the application is processed,
+application cannot be revoked.
+
+Step 7: Click” Print the Application Form” and download the form.
+
+Step 8: Submit  scholarship  application under  the  requirements  of  the  dispatching
+authorities (or application processing agency)
+
+
+China Scholarship Council never entrust any individual or intermediary agent to process
+Chinese government scholarship applications. Kindly remind that all applicants to directly
+submit your scholarship applications through official dispatching authorities, avoiding being
+deceived. The website below is the only official website that China Scholarship Council
+publishing Study in China information, please do not trust information from any other portals
+or sources.
+
+
+http://www.campuschina.org/
+
+Notes: Application with incorrect Agency Number will not be processed.
+
+
+Please use Firefox or Internet Explorer (11.0).
+
+
+For applicants using Internet Explorer, please close the “compatible view mode” function
+ahead of editing.
+
+
+Please fill in all application information in Chinese or English.
+
+[R0004 (붙임 3) 장학생 신청자료 목록.pdf]
+            国家留学基金管理委员会 · China Scholarship Council
+
+
+    中国政府奖学金申请材料清单
+
+  中国政府奖学金生的遴选工作已经开始，符合条件的申请人须向有关受理部
+
+门提出申请，可通过留学中国网（www.campuschina.org）了解各奖学金项目介
+
+绍、申请办法及流程、中国高校介绍等信息。
+
+  申请条件
+
+  1.非中国籍公民，身心健康；
+
+  2.年龄、学历、语言要求：
+
+  ●申请攻读学士学位者，应当具有高中毕业同等学力，学习成绩优秀，年龄一
+
+般不超过25 周岁；
+
+  ●申请攻读硕士学位者，应当具有学士学位或同等学力，学习成绩优秀，年龄
+
+一般不超过35 周岁；
+
+  ●申请攻读博士学位者，应当具有硕士学位或同等学力，学习成绩优秀，年龄
+
+一般不超过40 周岁；
+
+  ●普通进修生入学时应当具有高中毕业以上学历，年龄一般不超过45 周岁；
+
+  ●高级进修生入学时应当具有硕士以上学位或副教授以上职称，年龄一般不
+
+超过50 周岁。
+
+  ●申请攻读学士学位者须参加“来华留学本科入学学业水平测试（CSCA）”。
+
+  ●申请以中文为专业教学语言的学科、专业的，攻读普通进修生（汉语言专业
+
+除外）、高级进修生，中文水平原则上至少达到汉语水平考试（HSK）三级，攻读
+
+硕士、博士学位者，中文水平原则上至少达到汉语水平考试（HSK）四级。
+
+  ●申请人应当同时符合所申请学校在学术能力、语言能力及其它相关方面的
+
+入学要求。
+
+  申请材料
+
+  1.《中国政府奖学金申请表》（中文或英文填写）；
+
+  2.护照首页。申请人须提交本人普通护照的首页清晰扫描件，如现持有护照有
+            国家留学基金管理委员会 · China Scholarship Council
+
+效期不足12 个月（自预计学习开始日期起算），请及时申领新护照，并使用新护
+
+照完成奖学金申请。对于因客观原因无法在提交申请前办理护照的申请人，经受理
+
+机构允许后，可提交包含本人“英文姓名、性别、国籍、出生日期”等信息的有效
+
+证件或证明文件；
+
+  3.经公证的最高学历证明。如申请人为在校学生，须提交本人就读学校出具的
+
+预计毕业证明或在学证明；
+
+  4.学习成绩单。中英文以外文本须附经公证的中文或英文的译文；
+
+  5.语言能力证明。来华选择以中文为教学语言的硕士、博士、普通进修生及高
+
+级进修生申请人须提供有效期内且与相应中文水平要求相符的HSK 成绩报告。申
+
+请以外语为专业教学语言的申请人应根据学校要求提供相应的语言能力证明，如
+
+雅思或托福成绩单；
+
+  6.来华留学本科入学学业水平测试（CSCA）成绩单。申请攻读学士学位者须
+
+在申报截止日期前报名参加CSCA 并取得有效成绩单（申请2026 年9 月入学的，
+
+须报名参加2025 年12 月21 日或2026 年1 月25 日的CSCA 考试）。申请专业
+
+所需的必考测试科目请联系志愿院校查询获取。
+
+  7.预录取材料。申请来华学习者须提供申请院校出具的预录取材料，可包括学
+
+校国际学生招生部门出具的预录取通知书，或学院、导师开具的邀请函等。
+
+  8.来华学习或研究计划。（本科生不少于200 字，进修生不少于500 字，研究
+
+生不少于800 字），用中文或英文书写；
+
+  9.推荐信。申请攻读硕士、博士学位者和申请作为高级进修生来华学习者，须
+
+提交两名教授或副教授的推荐信，用中文或英文书写；
+
+  10.个人作品。申请攻读艺术、设计类等专业者，可通过“作品/其他支撑材料”
+
+上传个人作品类材料（如影像、绘画作品等），亦可按照申请院校要求以其他方式
+
+提供；
+
+   11.年龄不满18 周岁的申请人，须提交在华法定监护人的相关法律文件；
+
+  12.来华学习时间超过6 个月的申请人，须提交《外国人体格检查表》复印件
+
+（原件自行保存，此表格由中国卫生检疫部门统一印制，须英文填写）。申请人应
+            国家留学基金管理委员会 · China Scholarship Council
+
+严格按照《外国人体格检查表》中要求的项目进行检查。缺项、未贴有本人照片或
+
+照片上未盖骑缝章、无医师和医院签字盖章的《外国人体格检查表》无效。检查结
+
+果有效期为6 个月；
+
+  13.无犯罪记录证明。申请人须提交由所在地公安机关出具的有效期内的无犯
+
+罪记录证明，通常应为提交申请之日前6 个月以内的证明文件。
+
+  注意：通过系统上传的材料须清晰、真实、有效。建议申请人使用专业设备扫
+
+描需提交的有关文件，因材料不清晰或无法可识别造成的后果由申请人承担。
+              国家留学基金管理委员会 · China Scholarship Council
+            Chinese Government Scholarship Application
+
+   Chinese Government Scholarship is now open for application. Online application and the
+
+   corresponding application documents should be submitted to application receiving
+
+   agency. For more information, please refer to www.campuschina.org
+
+
+    Eligibility: To be eligible, applicants must
+
+     - be a citizen of a country other than the People’s Republic of China, and be in good health
+
+   both mentally and physically.
+
+     - be a high school graduate under the age of 25 when applying for undergraduate programs;
+
+     - be a bachelor’s degree holder under the age of 35 when applying for master’s programs;
+
+     - be a master’s degree holder under the age of 40 when applying for doctoral programs;
+
+     - be a high school graduate (at least) under the age of 45 when applying for general scholar
+
+   programs;
+
+     - be a master’s degree holder or an associate professor (or above) under the age of 50
+
+   when applying for senior scholar programs.
+
+     - take the "China Scholastic Competency Assessment (short as CSCA)" and upload a
+
+    valid score report when applying for bachelor programs.
+
+     - have acquired the Chinese proficiency of HSK Level 3 when applying for Chinese-
+
+    taught general scholar programs (studying Chinese language are exempted);
+
+     - have acquired the Chinese proficiency of HSK Level 3 when applying for Chinese-
+
+    taught senior scholar programs;
+
+     - have acquired the Chinese proficiency of HSK Level 4 when applying for Chinese-
+
+    taught master’s or doctoral programs;
+
+     - meet the admission requirements of the applied universities in terms of academic ability,
+
+   language proficiency and other relevant criterial.
+
+
+   Application Documents
+
+a)  Application Form for Chinese Government Scholarship (in Chinese or English).
+
+b)  Passport Home Page: Applicants are required to submit a clear scanned copy of the
+
+   information page of their ordinary passports. If the validity period of the currently held
+
+    passport is less than 12 months (calculated from the expected start date of study), please
+
+   renew the passport and use it to complete the scholarship application. An applicant who
+
+    fails to apply for a passport due to objective reasons may submit valid documentation or
+
+   documentary evidence that carries information about the full English name, gender,
+              国家留学基金管理委员会 · China Scholarship Council
+    nationality and date of birth of the applicant upon the approval of the application receiving
+
+   agency;
+
+c)  Notarized highest diploma: Prospective diploma winners must submit official proof of
+
+    student status by their current school. Documents in languages other than Chinese or
+
+   English must be attached with notarized Chinese or English translations.
+
+d) Academic transcripts: Transcripts in languages other than Chinese or English must be
+
+    attached with notarized Chinese or English translations.
+
+e) Language qualification certificates. Applicants for master's, doctoral, general scholar, and
+
+    senior scholar programs taught in Chinese must submit a valid HSK score report that
+
+   meets the corresponding Chinese language proficiency requirements. Applicants for
+
+   programs taught in other languages are required to provide relevant language proficiency
+
+    certificates, such as IELTS or TOEFL score reports, in accordance with the requirements
+
+    of each university.
+
+f) CSCA Score Report. Applicants seeking to pursue a bachelor's degree must register for
+
+   and take the CSCA before the application deadline, and obtain a valid Score Report.
+
+   Please contact the target institution to inquire about and obtain the required test
+
+   subjects for the applied major. Applicants intending to enroll in September 2026 are
+
+    required to register for and take the CSCA on December 21, 2025, or January 25, 2026.
+
+g) Pre-Admission Documents. All applicants must provide a pre-admission document issued
+
+   by the universities applying. Pre-admission documents include pre-admission notice
+
+    issued by the international students’ admission department or invitation letter from the
+
+    schools or professors, etc.
+
+h) A Study Plan or Research Proposal in Chinese or English. (A minimum of 200 words for
+
+    undergraduates, 500 words for non-degree students, and 800 words for postgraduates.)
+
+i)  Recommendation letters: Applicants for graduate programs or senior scholar programs
+
+   must submit two letters of recommendation in Chinese or English from professors or
+
+    associate professors.
+
+j)  Example of Art. To apply for art or design related majors, applicants could submit their
+
+   own works through “Example of Art/Other Supporting Documents” in the system.
+
+   Applicants could also provide such materials to the applied universities directly in other
+
+   ways.
+
+k)  Applicants under the age of 18 should submit the valid documents of their legal guardians
+
+    in China.
+
+l)  Applicants planning to stay in China for more than 6 months must submit a photocopy of
+              国家留学基金管理委员会 · China Scholarship Council
+    the Foreigner Physical Examination Form completed in English (the original copy should
+
+   be kept by the applicant. The form is designed by the Chinese quarantine authority and
+
+   can be obtained from the dispatching authority. The physical examinations must cover all
+
+    the items listed in the Foreigner Physical Examination Form. Incomplete records or those
+
+   without the signature of the attending physician, the official stamp of the hospital or a
+
+    sealed photograph of the applicants are invalid. Please select the appropriate time to take
+
+    physical examination as the result is valid for only 6 months.
+
+m) Non-criminal record report. The applicant shall submit a valid certificate of Non-Criminal
+
+   Record issued by the local public security authority, usually issued within 6 months prior
+
+    to the submission date of the application.
+
+
+   Reminder: Uploaded supporting documents must be clear, authentic and valid.
+
+   Applicants are recommended to use professional device to scan the relevant
+
+   documents.  Applicants  shall  bear  the  consequences  caused by  unclear  or
+
+    unidentifiable uploaded materials.
+
+[R0005 [본문] 2026-2027 중국 정부초청 장학생 선발 안내(수정).pdf]
+            세계와 소통하며 글로벌 교육을 선도하는 국제교육협력 중심기관
+
+          국립국제교육원
+
+
+
+수신 수신자 참조
+
+(경유)
+
+제목  2026-2027 중국 정부초청 장학생 선발 안내(수정)
+
+1. 귀 기관의 무궁한 발전을 기원합니다.
+
+
+2. 2026-2027 중국 정부초청 장학생 선발을 다음과 같이 알려드리니 귀 대학의 관심 있는
+
+학생들이 지원할 수 있도록 국제처(국내학생담당) 및 중국 관련 학과에 적극적으로 홍보하여
+
+주시기 바랍니다.
+
+
+  가. 선발과정: 정규 학위과정(학사, 석사, 박사과정) 및 단기 연수과정
+
+  나. 선발인원: 28명
+
+  다. 선발분야: 전 분야
+
+  라. 장학금 지원내역: 학비, 생활비, 보험료, 기숙사비 등 * 항공료는 개인 부담
+
+  마. 지원자격: 모집요강 참고
+
+  바. 지원방법: 온라인 지원 후, 국립국제교육원 제출서류 이메일 송부
+
+     1) 온라인 지원: https://www.campuschina.org
+
+     2) 이메일: niied1382@korea.kr
+
+     3) 지원 마감 일시(수정): 2026. 2. 12.(목) 24:00까지 (한국 시간 기준)
+
+    ※ 선발요강 등 세부사항은 [붙임] 문서 참조
+
+
+붙임  1. (붙임 1) 2026-2027 중국 정부초청 장학생 모집요강 1부.
+
+      2. (붙임 2) 중국유학관리정보시스템 이용안내 1부.
+
+      3. (붙임 3) 장학생 신청자료 목록 1부.
+
+      4. (붙임 4) 제출서류 지정서식.zip(서식1~4) 1부. 끝.
+            국립국제교육원장       관인생략
+
+
+
+
+수신자  고등교육기관전체
+
+
+
+
+
+                                고등교육국제화 전결 2025. 11. 17.
+실무관             국제장학센터장
+               LEE JUNGEUN ELLEN        김주희      부장     김율
+
+협조자
+
+시행 고등교육국제화부-11170      (2025. 11. 17.)     접수
+
+우13557   경기도 성남시 분당구 정자일로 191, (정자동)                  / www.niied.go.kr
+
+전화번호  02-3668-1389    팩스번호  02-743-4992        / ellen26@korea.kr            / 대국민 공개
+
+                 청렴 앞에 당당하게, 부패 앞에 단호하게
+
+[R0006 (서식 1) 2026 중국 정부초청 장학생 지원서.docx]
+2026-2027 중국 정부초청 장학생 지원서
+ | 
+지원과정
+ | 예: 석사과정
+ | 최종학위
+ | 국제관계학 학사
+ | 사  진
+
+(최근 6개월
+이내 촬영)
+ | 
+성  명
+ | (한글)                   (영문) 여권명과 동일하게 이름-성 순으로
+ | 
+ | 
+성  별
+ | ☐ 남     ☐ 여
+ |   병역(남성)   ☐ 필 ☐ 면제 ☐ 미필
+ | 
+ | 
+생년월일
+ |   YYYY-MM-DD
+ | 
+ | 
+주  소
+ |  
+ | 
+ | 
+연락처
+ | [전화번호]                               [비상연락처/관계] 
+[본인 이메일] 
+ | 
+타장학금
+수혜 및 유학 여부
+ | ■ 중국 정부장학금을 받은 적이 있습니까? ☐ 아니오  ☐ 예: 장학금 종류 ______________
+■ 해외에서 공부한 적이 있습니까? ☐ 아니오  ☐ 예: 아래 내용 기입
+- 유학 형태: ☐ 어학연수  ☐ 교환학생  ☐ 정규유학  ☐ 기타 (             )
+- 학교명: _________________________ 기간 (          -         )
+ | 
+
+최종학위
+성    적
+(CGPA와 백분율
+가능한 모두 기재)
+ | 
+ | CGPA
+ | 백분율(%)
+ | 공인어학시험
+(해당자만)
+ | 성적
+ | 응시일
+ | 
+
+ | 학사
+ | /
+ |        %
+ | HSK
+ |   급
+ | 
+ | 
+
+ | 석사
+ | /
+ |        %
+ | TOEFL iBT
+ | 
+ | 
+ | 
+
+ | 박사
+ | /
+ |        %
+ | IELTS
+ | 
+ | 
+ | 
+
+ | CSCA 성적(해당자만)
+ | 
+ | 한국사능력검정시험
+ |           급
+ | 
+학   력
+ | 
+ | 재 학 기 간
+ | 학 교 명
+ | 전   공
+ | 
+
+ | 고교
+ |    년     월 ~     년     월
+ | 
+ | 
+ | 
+
+ | 학사
+ |    년     월 ~     년     월
+ | 
+ | 
+ | 
+
+ | 석사
+ |    년     월 ~     년     월
+ | 
+ | 
+ | 
+
+ | 박사
+ |    년     월 ~     년     월
+ | 
+ | 
+ | 
+지원한수학대학 및 전공
+ | 1순위
+ | 대학명
+ | 
+ | 전공
+ | 
+ | 
+
+ | 2순위
+ | 대학명
+ | 
+ | 전공
+ | 
+ | 
+
+ | 3순위
+ | 대학명
+ | 
+ | 전공
+ | 
+ | 
+상기 본인은 2026-2027 중국 정부초청 장학생으로 지원하고자 지원서를 제출하며, 만일 위의 기재 사실이 허위로 판명될 경우에는 추후 합격이 무효 또는 취소가 되더라도 이의를 제기하지 않을 것임을 서약합니다.
+202  .     .     .
+
+지 원 자                         서명
+
+
+국립국제교육원장  귀하
+ |
+
+[R0007 (서식 2) 2026 중국 지원자 정보.pdf]
+                                                                                          2026-2027 중국 정부초청 장학생 지원자 정보
+
+
+* (예시)를 참고하여 작성
+                                                                                                                                                                  한국사능력                  성명(영문)                                                                                지원 과정                                                                    성  CSC                                                                        온라인 지원                                                                                                                1지망                                                                                                                           1지망                                                                                                                                      2지망                                                                                                                                                 2지망                                                                                                                                                            3지망                                                                                                                                                                       3지망                                                                                                                                                                                                                                   HSK 공인영어시                                                                                       수학 언어 성명(국문) 성명(한자)  (여권명과                    동일하게                                                                                                                        (학사/석사/박사                                                                  적                                                                                                                                                           험   점수                                                                                                                                                                  시험                                                                                                                                          (영어/중국어)                                                                                                                                                                    급수  (YYYY-MM-DD)여권만료일  전화번호   비상연락처(보호자)  지원자 본인 이메일   비고                                                                        접수번호                                                                                               대학명                                                                                                        희망                                                                                                          전공      대학명                                                                                                                           희망                                                                                                                             전공      대학명                                                                                                                                              희망                                                                                                                                                전공   급수                대문자로                           작성)                                                                                                                  /일반연수/고급연수)                      국적   (남/여)성별  (YYYY-MM-DD)생년월일     (2026.2.28.만나이기준)  (재학생은졸업기관명소속기관명) 졸업(예정)일최종(학사학위이상)전공 최종학위(백분율)                                                                                                                                                                                                                                                               (해당자)                                                                                                                                                                                                                                                                             (해당자)
+
+(예시)홍길동          GILDONGHONG 대한민국 남   2003-06-05    22    한국대학교    2026년2월  중어중문       92.38      261A234BC5    석사    중국어   북경대학교    중국고대문학    복단대학교    중국언어문학    북경사범대학   국제중문교육   4   TOEFLiBT  79   3      2028-11-05  010-****-5678  02-345-6789
+
+[R0008 (서식 3) 개인정보 수집, 이용 및 제3자 제공동의서.pdf]
+    개인정보 수집·이용 및 제3자 제공 동의서
+
+
+ 국립국제교육원은 2026-2027 중국 정부초청 장학생 추천을 위하여 아래와 같이 「개인정보보호법」 관계
+ 법령에 따라 지원자의 개인정보를 수집·이용 및 제3자 제공하고자 합니다. 수집된 개인정보는 정해진
+ 목적 이외의 용도로는 사용되지 않으며, 수집 목적 등이 변경될 경우에는 사전에 이용자에게 알리고
+ 동의를 받을 예정입니다. 아래의 내용을 자세히 읽어 보신 후 동의 여부를 결정하여 주시기 바랍니다.
+
+■ 개인정보 수집·이용 내역
+
+          항 목            수집목적       보유기간
+                          장학생 추천   중국 정부초청 장학생
+ 이름, 성별, 생년월일, 국적, 지원정보, 학력, 성적,
+                         대상자 선정 심사  최종 후보자 선발일까지  e-mail, 전화번호(비상연락처 포함)
+                       및 장학생 관리     (※ 합격자의 경우 ‘준영구’)
+※ 위의개인정보수집·이용에대한동의를거부할권리가있습니다.
+ 그러나동의를거부할경우원활한서류심사를할수없어추천에제한을받을수있습니다.
+☞위와같이개인정보를수집·이용하는데동의하십니까?
+
+                            동의          미동의
+
+■ 고유식별정보 처리 내역
+
+   항 목        수집목적             보유기간
+
+   여권사본    국적, 여권기간만료일 확인 중국 정부초청 장학생 최종 후보자 선발일까지
+※ 위와같이고유식별정보처리에동의를거부할권리가있습니다.
+ 그러나동의를거부할경우원활한서류심사를할수없어추천에제한을받을수있습니다.
+☞위와같이고유식별정보를처리하는데동의하십니까?
+
+                            동의          미동의
+
+■ 민감정보 처리 내역
+
+    항 목        수집목적            보유기간
+            지원자 자격요건 확인  중국 정부초청 장학생 최종 후보자 선발일까지
+ 건강정보, 범죄기록
+             및 유학비자 발급           (※ 합격자의 경우 2026.9.30.까지)
+※ 위와같이민감정보처리에동의를거부할권리가있습니다.
+ 그러나동의를거부할경우원활한서류심사를할수없어추천에제한을받을수있습니다.
+☞위와같이민감정보를처리하는데동의하십니까?
+
+
+                            동의          미동의
+
+■ 개인정보의 제3자 제공 내역
+
+  제공받는 자      제공 항목        제공 목적       보유기간
+           이름, 성별, 지원정보,
+ 주한중국대사관                 유학 비자 발급     출국일까지
+                  e-mail, 전화번호, 범죄기록
+※ 위의개인정보를제3자에제공하는데동의를거부할권리가있습니다.
+ 그러나동의를거부할경우최종합격자선발을위한진행및출국을위한안내에제한을받을수있습니다.
+☞위와같이개인정보를수집·이용하는데동의하십니까?
+
+                            동의          미동의
+
+
+                                  202 년  월  일
+
+
+       본인   성명 _______________________ (서명 또는 인)
+
+                           국립국제교육원장 귀하
+
+[R0009 (서식 4) 외국인 신체검사서.pdf]
+        外 国 人 体 格 检 查 表
+
+           FOREIGNER PHYSICAL EXAMINATION FORM
+
+ 姓名        性别 □男 Male     出生日期
+                                          照片
+ Name               Sex  □女 Female    Birth Day-Month-Year
+                                       （加盖检查单位印章）
+现在通讯地址                           血型
+Present mailing address                                               Blood type
+
+国籍或地区                                                                              Photo
+              出生地址
+  Nationality                                                                         (Stamped Official
+                                Birth Place
+   (or Area)                                                                              Stamp)
+
+           过去是否患有下列疾病：（每项后面请回答“否”或“是”）
+                           Have you ever had any of the following diseases?
+                                (Each item must be answered “Yes” or “No”)
+斑疹伤寒  Typhus fever   □No □Yes   菌    痢  Bacillary dysentery      □No □Yes
+小儿麻痹症  Poliomyelitis   □No □Yes  布氏杆菌病  Brucellosis          □No □Yes
+白    喉  Diphtheria     □No □Yes  病毒性肝炎   Viral hepatitis        □No □Yes
+猩  红  热   Scarlet fever    □No □Yes  产褥期链球  Puerperal    streptococcus
+回  归  热  Relapsing fever  □No □Yes                        infection           □No □Yes
+                       菌 感 染                 □No □Yes
+伤 寒 和 付 伤 寒  Typhoid and paratyphoid fever       □No □Yes
+流行性脑脊髓膜炎  Epidemic cerebrospinal meningitis     □No □Yes
+
+       是否患有下列危及公共秩序和安全的病症：（每项后面请回答“否”或“是”）
+       Do you have any of the following diseases or disorders endangering the public order and security?
+                                (Each item must be answered “Yes” or “No”)
+       毒 物 瘾 Toxicomania………………………………...  □No □Yes
+       精神错乱  Mental confusion……………………………  □No □Yes
+            躁狂型 Manic Paychosis…………………...  □No □Yes
+       精 神 病
+            妄想型 Paranoid Psychosis………………… □No □Yes
+                 Psychosis
+            幻觉型 Hallucinatory Psychosis……………  □No □Yes
+身高       厘米     体重        公斤     血压      毫米汞柱
+Height           cm           Weight                kg           Blood pressure     mmHg
+
+发育情况            营养情况             颈部
+Development                       Nourishment                      Neck
+
+视力     左 L       矫正视力    左 L       眼
+Vision     右 R               Corrected Vision 右 R               Eyes
+
+辩色力             皮肤               淋巴结
+Colour sense                        Skin                           Lymph nodes
+
+耳               鼻                扁桃体
+Ears                            Nose                                     Tonsils
+
+心               肺                腹部
+Heart                            Lungs                          Abdomen
+                                神经系统
+    脊柱             四肢
+                                                                  Nervous
+        Spine                             Extremities
+                                                                      system
+
+
+其他所见
+Other abnormal findings
+
+
+    胸部X 线
+    检查结果
+  （附检查报告单）
+                       心电图
+       Chest X-ray
+                                   ECG
+        Exam
+   (Attached chest X-ray
+           report)
+   化验室检查
+（包括艾滋病、梅毒等血
+   清学检查）
+     Laboratory exam
+  (Attached test report of
+   AIDS, Syphilis etc.)
+
+
+            未发现患有下列检疫传染病和危害公共健康的疾病：
+             None of the following diseases of disorders found during the present examination.
+
+
+
+         霍 乱  Cholera         性 病  Venereal Disease
+         黄热病  Yellow fever       肺结核  Lung tuberculosis
+         鼠 疫  Plague         艾滋病  AIDS
+         麻 风  Leprosy         精神病  Psychosis
+
+
+
+
+意见                         检查单位盖章
+Suggestion                                                           Official Stamp
+
+
+
+
+
+医师签字                       日期
+Signature of physician                                       Date

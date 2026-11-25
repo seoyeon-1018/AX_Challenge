@@ -1,0 +1,52 @@
+{
+ "case": "125269",
+ "source_tag": "D-medium-demo",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "성적_전체백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "본인",
+   "basis": "100점 만점 기준, 전체학기 누적",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "학년",
+   "op": "=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "2027학년도 2학년 1학기 진학(복학 포함) 예정자 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 18,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-22 12:00"
+   ],
+   "subject": "해당없음",
+   "basis": "학교 내부 (제출처 원문 미기재)",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 16은 '진학 예정자'를 학년 2로 옮긴 것이며, 현재 학년 기준이 원문에 없어 학생이 진학 예정 여부를 직접 확인해야 함",
+  "fact 18의 제출처가 원문에 명시되지 않아 basis를 학교 내부로 잠정 지정함",
+  "g_pref, g_pref_talent, g_docs, g_bonus 그룹에 해당하는 fact가 입력에 없어 조건을 만들지 않음"
+ ]
+}

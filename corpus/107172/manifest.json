@@ -1,0 +1,77 @@
+{
+  "case_id": "107172",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107172/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3MTcyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                (생활비)2025년 <서울희망 대학 진로 장학금> 장학생 선발 안내",
+  "list_date": "2025.03.10",
+  "collected_at": "2026-11-23T06:42:32.264643+00:00",
+  "metadata": {
+    "published": "2025.03.10",
+    "modified": "2025.03.10"
+  },
+  "html_sha256": "74b49c1700f4547e11dd702c316cc79e8b1b3addb5af38f0bded051b2a14ea6a",
+  "discovered_links": [
+    "https://www.hissf.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                (생활비)2025년 <서울희망 대학 진로 장학금> 장학생 선발 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3MTcyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c2108d3de4d619d525d3a0e3c7e518c499b80a7f4b531d93cb8b514b60f67842"
+    },
+    {
+      "title": "01. 2025년 서울희망대학진로 장학금 선발공고문.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125259/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:33.264881+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125259/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "44cbee30741a83094327c1a9f8e754f0cf55d0a11f8606f59dac775a3f258c7f"
+    },
+    {
+      "title": "02. 서울희망대학진로 장학금 자기소개서 서식.hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125260/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:34.419650+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125260/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "2884e4e2e3ea8d5272daa724173b608e278ea9cb56b37c22c64663770474887c"
+    },
+    {
+      "title": "04. 2025년 서울희망대학진로 장학금 체크리스트(제출 불필요).hwp",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125261/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:35.481122+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125261/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "76401c7b99b3b6df196e1ce6724d8eb0df57ddbbe2f2265ef90681d44116facd"
+    },
+    {
+      "title": "05. 서울희망대학진로 장학금 신규시스템 신청 방법 안내.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125262/download.do",
+      "kind": "attachment",
+      "id": "R0005",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:42:36.527339+00:00",
+      "local_path": "raw/R0005.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125262/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "7c8cd7f6c19f33b4126e4a8360c63cb5a32873dae1a9d12269f57533a0f446fd"
+    }
+  ],
+  "complete": true
+}

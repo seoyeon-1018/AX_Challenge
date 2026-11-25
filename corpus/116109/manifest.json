@@ -1,0 +1,39 @@
+{
+  "case_id": "116109",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/116109/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MTA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-2학기 주거안정장학금 지급 안내(10~12월)",
+  "list_date": "2025.12.31",
+  "collected_at": "2026-11-23T06:24:36.981517+00:00",
+  "metadata": {
+    "published": "2025.12.31",
+    "modified": "2025.12.31"
+  },
+  "html_sha256": "2bdbef5e5df0df9080989aadeb9d85ce0889b9a6ce732780afae11a470e5c2ff",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-2학기 주거안정장학금 지급 안내(10~12월)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTE2MTA5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "525b560a1ade16fafe648e90bf05c24f9b1aee2f798fc92fa6472c8b264d103b"
+    },
+    {
+      "title": "25학년도 주거안정 장학금 지급요청서 작성 방법 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/140436/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:24:37.981724+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/140436/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "3656da99a15531316c3a541b6b6aa6bd0ba03c91a10ac69c8e4ed05a75583f3d"
+    }
+  ],
+  "complete": true
+}

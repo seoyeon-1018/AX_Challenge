@@ -1,0 +1,39 @@
+{
+  "case_id": "121041",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/121041/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMDQxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                 2027년 소아·청소년 당뇨인 푸른빛 희망 장학금 지원 안내",
+  "list_date": "2026.06.05",
+  "collected_at": "2026-11-23T06:14:42.525895+00:00",
+  "metadata": {
+    "published": "2026.06.05",
+    "modified": "2026.06.05"
+  },
+  "html_sha256": "4e88bbbb87480a3d51f65da26ed7a5023fa2bede8401a56e62327373ac54df8e",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                 2027년 소아·청소년 당뇨인 푸른빛 희망 장학금 지원 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIxMDQxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "15abb1035c20eed86d3056cd26afa40dad5f70c20a590ac279daa98f949d8388"
+    },
+    {
+      "title": "2027학년도 소아청소년 푸른빛 희망 장학금 지원사업 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/148647/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:14:43.526187+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/148647/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "173935508966a98beb0e5f455e6c07fda3909d7f92da94d76af6102f59643ed7"
+    }
+  ],
+  "complete": true
+}

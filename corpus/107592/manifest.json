@@ -1,0 +1,41 @@
+{
+  "case_id": "107592",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/107592/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NTkyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025년 상반기 (재)은평구민장학재단 장학생 선발계획 안내",
+  "list_date": "2025.03.17",
+  "collected_at": "2026-11-23T06:41:46.981500+00:00",
+  "metadata": {
+    "published": "2025.03.17",
+    "modified": "2025.03.17"
+  },
+  "html_sha256": "82feceb3006f7981ea53fc6276d4652d4862fbdd308b78ba3d104fa184e479a3",
+  "discovered_links": [
+    "https://www.epjh.or.kr"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025년 상반기 (재)은평구민장학재단 장학생 선발계획 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA3NTkyJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "af8d8989696720667ecbdce7fa4b5f266712703c1b35aa89d3f4e2825d892cee"
+    },
+    {
+      "title": "은평구민장학재단-선발공고.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/125792/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:41:47.981788+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/125792/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "5e7f0af02ac252206e51c58c45c75d82182876a63f0cc6d03e263b84bc6738ad"
+    }
+  ],
+  "complete": true
+}

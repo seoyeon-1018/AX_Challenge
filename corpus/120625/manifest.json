@@ -1,0 +1,63 @@
+{
+  "case_id": "120625",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/120625/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                [공통] 2026년 2학기 1차 국가근로장학금 학생 신청기간 안내",
+  "list_date": "2026.05.20",
+  "collected_at": "2026-11-23T06:15:25.033734+00:00",
+  "metadata": {
+    "published": "2026.05.20",
+    "modified": "2026.05.20"
+  },
+  "html_sha256": "3e2dc96f8cb887c727591aabaf4d5706274d20654c2cc19405049321f32684b3",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                [공통] 2026년 2학기 1차 국가근로장학금 학생 신청기간 안내",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTIwNjI1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "d8e1df8e83e6bf4fa61f2bac228c564e61bfeb153ef858e8233350175f5bddc8"
+    },
+    {
+      "title": "1. 2026년 2학기 1차 국가근로장학금 학생신청 방법(홈페이지).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147908/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:26.033977+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147908/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "beeffa44af32293ee0acd78432bab4bc4cf6fd09542d46a143caf3ecdc396e78"
+    },
+    {
+      "title": "2. 2026년 2학기 1차 국가근로장학금 학생신청 방법(모바일).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147909/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:27.398544+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147909/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "e45770ce4f0d8888bef632c54081873ae64b4d417e815336e62d9fb1b587930d"
+    },
+    {
+      "title": "붙임3. 2026년 2학기 1차 국가근로장학금 학생신청 포스터.jpg",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/147910/download.do",
+      "kind": "attachment",
+      "id": "R0004",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:15:28.674392+00:00",
+      "local_path": "raw/R0004.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/147910/download.do",
+      "content_type": "application/x-msdownload; charset=UTF-8;",
+      "sha256": "f68696f6f40a18b5d3f5eb6aa5dec02c94c641f1993ed3474bcc2218a0d67307"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,302 @@
+{
+ "case": "118779",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 3,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "국내 4년제 또는 전문대학교 재학생인가요?"
+  },
+  {
+   "fact_index": 4,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "전공대, 대학원대, 방송통신대, 원격대, 사이버대, 기능대, 평생교육원 재학생인가요?"
+  },
+  {
+   "fact_index": 5,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생",
+    "편입생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "자격",
+   "attr": "잔여학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "신청 시작일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 6,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 7,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "AI 핵심분야로 진로를 희망하나요?"
+  },
+  {
+   "fact_index": 8,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "푸른등대 삼성기부장학사업 인재육성 프로그램에 참가할 수 있나요?"
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "본인",
+   "basis": "100점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 10,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "국적",
+   "op": "=",
+   "values": [
+    "대한민국"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 11,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 12,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "석·박사 통합과정 재학생인가요?"
+  },
+  {
+   "fact_index": 13,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": "특수대학원 또는 전문대학원 재학생인가요?"
+  },
+  {
+   "fact_index": 14,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "신입생"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "자격",
+   "attr": "잔여학기",
+   "op": ">=",
+   "values": [
+    "2"
+   ],
+   "subject": "본인",
+   "basis": "신청 시작일 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 15,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "초과학기"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "학과",
+   "op": "in",
+   "values": [
+    "인문·사회계열"
+   ],
+   "subject": "본인",
+   "basis": "한국교육개발원 2025년 고등교육통계 계열 구분 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "80"
+   ],
+   "subject": "본인",
+   "basis": "100점 기준",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 17,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "3"
+   ],
+   "subject": "본인",
+   "basis": "",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 29,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "반환 예외 승인일 기준 1년 이내",
+   "alt_set": "",
+   "question": "반환 예외 승인일 기준 1년 이내 반환 예외자인가요?"
+  },
+  {
+   "fact_index": 30,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-04-07 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관 (제출처 원문 미확인)",
+   "alt_set": "",
+   "question": ""
+  }
+ ],
+ "notes": [
+  "fact 3의 4년제·전문대 구분, fact 11의 전일제 재학, fact 12 석·박사 통합과정 포함 여부는 학적 enum으로 표현할 수 없어 기타 질문 또는 메모로 둠",
+  "fact 11과 12는 group g_grad_any(any)로 묶여 석사과정 또는 석·박사 통합과정 중 하나면 충족",
+  "fact 16의 계열 구분은 원문에 학과 목록이 없어 '인문·사회계열' 그대로 적음",
+  "fact 30의 제출처(재단·기관)는 원문에 명시되지 않아 확인이 필요함",
+  "fact 7, 8은 학생 정보로 계산할 수 없어 기타 예/아니오 질문으로 변환",
+  "fact 29는 반환 예외 승인일 기준 기간 조건이라 날짜 확인이 필요함"
+ ]
+}

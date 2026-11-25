@@ -1,0 +1,29 @@
+{
+  "case_id": "109926",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/109926/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5OTI2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[글로벌]\n                \n                국가근로장학생 2025년 하계방학 중 \"계속근로\" 여부 조사",
+  "list_date": "2025.05.20",
+  "collected_at": "2026-11-23T06:34:47.694894+00:00",
+  "metadata": {
+    "published": "2025.05.20",
+    "modified": "2025.05.21"
+  },
+  "html_sha256": "8c89c6acc855d2a6d2bc44573dc7ada6aa9dff7ca03d3c77c6447bc8ec6c5d0b",
+  "discovered_links": [
+    "https://forms.gle/YqbGYC6ZDxopjMuy7"
+  ],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[글로벌]\n                \n                국가근로장학생 2025년 하계방학 중 \"계속근로\" 여부 조사",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA5OTI2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "bb8e9923e052df28767d0cecd802452ca16b2c63081a5e0b40f28712546e5308"
+    }
+  ],
+  "complete": true
+}

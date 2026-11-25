@@ -1,0 +1,339 @@
+{
+ "case": "123831",
+ "source_tag": "D-medium-eval",
+ "model": "claude-haiku-5-5",
+ "stop_reason": "end_turn",
+ "conditions": [
+  {
+   "fact_index": 6,
+   "kind": "마감",
+   "attr": "마감",
+   "op": "<=",
+   "values": [
+    "2026-09-28 18:00"
+   ],
+   "subject": "해당없음",
+   "basis": "재단·기관 (제출처 원문 미기재)",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대구 달서구"
+   ],
+   "subject": "본인",
+   "basis": "선발 공고일 현재 1년 이상 계속 거주",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "거주지",
+   "op": "=",
+   "values": [
+    "대구 달서구"
+   ],
+   "subject": "보호자",
+   "basis": "선발 공고일 현재 1년 이상 계속 거주 (구민의 자녀인 경우)",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 16,
+   "kind": "자격",
+   "attr": "학적",
+   "op": "=",
+   "values": [
+    "재학"
+   ],
+   "subject": "해당없음",
+   "basis": "초·중·고·대학교 재학",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 27,
+   "kind": "제외",
+   "attr": "수혜이력",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "2026년도 달서인재육성장학재단 장학생",
+   "alt_set": "",
+   "question": "2026년도 달서인재육성장학재단 장학생으로 선발되어 있나요?"
+  },
+  {
+   "fact_index": 28,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "휴학"
+   ],
+   "subject": "해당없음",
+   "basis": "2026년도 휴학생",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 28,
+   "kind": "제외",
+   "attr": "학적",
+   "op": "in",
+   "values": [
+    "복학예정"
+   ],
+   "subject": "해당없음",
+   "basis": "2학기 복학생",
+   "alt_set": "a1",
+   "question": ""
+  },
+  {
+   "fact_index": 29,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026년도 징계처분",
+   "alt_set": "",
+   "question": "2026년도에 징계처분을 받은 적이 있나요?"
+  },
+  {
+   "fact_index": 30,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "외국대학 재학",
+   "alt_set": "",
+   "question": "외국대학에 재학 중인가요?"
+  },
+  {
+   "fact_index": 31,
+   "kind": "제외",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "사이버(원격)대학, 기능대학, 기술대학, 한국농수산대학, 2년 미만 각종학교, 직업전문학교 등",
+   "alt_set": "",
+   "question": "사이버(원격)대학, 기능대학, 기술대학, 한국농수산대학, 2년 미만 교육과정 각종학교, 직업전문학교 등에 재학 중인가요?"
+  },
+  {
+   "fact_index": 32,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "2026년 1학기, p(pass) 선택과목 미포함",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 32,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "90"
+   ],
+   "subject": "해당없음",
+   "basis": "100점 만점 평균 90점 이상, 2026년 1학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 33,
+   "kind": "자격",
+   "attr": "소득구간",
+   "op": "<=",
+   "values": [
+    "9"
+   ],
+   "subject": "가족",
+   "basis": "학자금 지원구간 통지서",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 35,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2026년 중졸·고졸 검정고시 최종 합격",
+   "alt_set": "",
+   "question": "2026년 중졸 또는 고졸 검정고시 최종 합격자인가요?"
+  },
+  {
+   "fact_index": 47,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "행복e음 조회, 2026년 기준중위소득",
+   "alt_set": "",
+   "question": "가구 소득이 2026년 기준중위소득(4인 가구 6,494,738원) 이내인가요?"
+  },
+  {
+   "fact_index": 49,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "행복e음 조회",
+   "alt_set": "",
+   "question": "재산총액이 2억원 이하인가요?"
+  },
+  {
+   "fact_index": 51,
+   "kind": "자격",
+   "attr": "이수학점_직전",
+   "op": ">=",
+   "values": [
+    "12"
+   ],
+   "subject": "해당없음",
+   "basis": "2026년 1학기, p(pass) 선택과목 미포함",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 51,
+   "kind": "자격",
+   "attr": "성적_직전백분위",
+   "op": ">=",
+   "values": [
+    "70"
+   ],
+   "subject": "해당없음",
+   "basis": "100점 만점 평균 70점 이상, 2026년 1학기",
+   "alt_set": "",
+   "question": ""
+  },
+  {
+   "fact_index": 60,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "행복e음 전산조회, 2026년 기준중위소득 100%",
+   "alt_set": "",
+   "question": "가구 소득이 2026년 기준중위소득 100% 이내인가요?"
+  },
+  {
+   "fact_index": 61,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "가족",
+   "basis": "행복e음 전산조회",
+   "alt_set": "",
+   "question": "재산총액이 2억원 이하인가요?"
+  },
+  {
+   "fact_index": 62,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "9등급제, 2026년 1학기 이수과목",
+   "alt_set": "",
+   "question": "9등급제 기준으로, 2026년 1학기 이수과목의 50% 이상이 5등급 이상인가요?"
+  },
+  {
+   "fact_index": 63,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "5등급제, 2026년 1학기 이수과목",
+   "alt_set": "",
+   "question": "5등급제 기준으로, 2026년 1학기 이수과목의 50% 이상이 3등급 이상인가요?"
+  },
+  {
+   "fact_index": 65,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "해당없음",
+   "basis": "특기 선발분야",
+   "alt_set": "",
+   "question": "예술, 체육, 문학, 기능 등 특기 선발분야에 해당하나요?"
+  },
+  {
+   "fact_index": 67,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "광역시·도 단위대회 우승",
+   "alt_set": "a1",
+   "question": "광역시·도 단위대회에서 우승한 적이 있나요?"
+  },
+  {
+   "fact_index": 67,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "전국규모 이상 대회 3위 이상 입상",
+   "alt_set": "a1",
+   "question": "전국규모 이상 대회에서 3위 이상 입상한 적이 있나요?"
+  },
+  {
+   "fact_index": 69,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "2024. 8. 28.~2026. 8. 28.까지 실적",
+   "alt_set": "",
+   "question": "공고일 기준 2년 이내(2024.8.28.~2026.8.28.)의 수상실적이 있나요?"
+  },
+  {
+   "fact_index": 71,
+   "kind": "자격",
+   "attr": "기타",
+   "op": "is_true",
+   "values": [],
+   "subject": "본인",
+   "basis": "달서구체육회 특기, 공고일 기준 1년 이내 수상실적",
+   "alt_set": "",
+   "question": "공고일 기준 1년 이내 체육 분야 수상실적이 있나요?"
+  }
+ ],
+ "notes": [
+  "fact 6: 제출처가 원문에 없어 basis를 재단·기관으로만 적었고, 제출처 확인이 필요함",
+  "fact 16: 구민 또는 그 자녀는 본인 또는 보호자 거주로 나누어 alt_set a1로 묶음",
+  "fact 35: 추천권자가 본인이라는 절차 정보는 조건이 아니라 안내로 보고 조건에서 제외함",
+  "fact 48: 기준중위소득 금액(6,494,738)은 fact 47 조건의 질문에 반영하고 별도 조건은 만들지 않음",
+  "fact 50: 재산 산정 방식(토지 공시지가, 건물 과세시가, 전·월세보증금 포함) 설명이라 조건이 아니므로 notes에만 기록함",
+  "fact 66: 신청대상 초·중·고·대학생은 fact 16의 학적 재학 조건과 같은 내용이라 중복 생성하지 않음",
+  "fact 68: 3위 이상 입상자 판단 기준 설명이므로 조건이 아니라 해석 안내로 기록함",
+  "fact 62, 63: 9등급제와 5등급제는 학생의 성적 체계에 따라 선택하는 branch 관계이므로 group g_hope_grade로 표현됨",
+  "fact 65: 선발분야는 목록 안내 성격이 있어 해당 여부를 묻는 기타 조건으로만 기록함",
+  "fact 71: 추천권자 달서구 체육회장은 추천 절차 정보라 조건에 넣지 않고 basis에 참고로만 적음"
+ ]
+}

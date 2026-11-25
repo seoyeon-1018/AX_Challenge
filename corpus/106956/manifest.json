@@ -1,0 +1,51 @@
+{
+  "case_id": "106956",
+  "notice_url": "https://www.gachon.ac.kr/bbs/kor/478/106956/artclView.do",
+  "final_url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+  "title": "[공통]\n                \n                2025-1학기 중소기업 취업연계 장학사업(희망사다리 I유형) 신규장학생 신청 안내(기간연장)",
+  "list_date": "2025.03.05",
+  "collected_at": "2026-11-23T06:43:02.970189+00:00",
+  "metadata": {
+    "published": "2025.03.05",
+    "modified": "2025.04.01"
+  },
+  "html_sha256": "3a60af587b185c099236b35393f6d76da196ea85a9bc6fe85e3940e936a91bff",
+  "discovered_links": [],
+  "sources": [
+    {
+      "id": "R0001",
+      "kind": "body",
+      "title": "[공통]\n                \n                2025-1학기 중소기업 취업연계 장학사업(희망사다리 I유형) 신규장학생 신청 안내(기간연장)",
+      "url": "https://www.gachon.ac.kr/kor/1146/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGNDc4JTJGMTA2OTU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "status": "downloaded",
+      "content_type": "text/html; charset=UTF-8",
+      "local_path": "raw/body.txt",
+      "sha256": "c8f70d59d0bce82130ad1121ae3adf218c7021547d9aa44bebee05307c744d72"
+    },
+    {
+      "title": "2. 2025년 중소기업 취업연계 장학사업 업무처리기준(안).pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124994/download.do",
+      "kind": "attachment",
+      "id": "R0002",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:03.970484+00:00",
+      "local_path": "raw/R0002.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124994/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "a0f4ca2a1269dc8649d18ce06913de1af85396cbf19a5a11d3327a5912140a87"
+    },
+    {
+      "title": "2_(희리1) 신규장학생 학생신청 매뉴얼.pdf",
+      "url": "https://www.gachon.ac.kr/bbs/kor/478/124995/download.do",
+      "kind": "attachment",
+      "id": "R0003",
+      "status": "downloaded",
+      "fetched_at": "2026-11-23T06:43:05.836385+00:00",
+      "local_path": "raw/R0003.bin",
+      "final_url": "https://www.gachon.ac.kr/bbs/kor/478/124995/download.do",
+      "content_type": "application/pdf; charset=UTF-8;",
+      "sha256": "f3e3876ca369670bab227d226fead5bd34b6df29c2e605d57f6f3d684d7e892b"
+    }
+  ],
+  "complete": true
+}
