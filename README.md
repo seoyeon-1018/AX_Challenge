@@ -8,7 +8,7 @@ Python 3.12만 있으면 됩니다.
 
 ```bash
 python3 web/server.py                       # http://127.0.0.1:8000
-python3 web/server.py --today 2026-10-01    # 기준일을 바꿔서 보기
+python3 web/server.py --today 2026-10-01    # 기준일을 바꿔서 보기.
 ```
 
 자세한 내용은 [web/README.md](web/README.md)에 있습니다. 입력 항목 기준은 [evaluation/INPUT_ITEMS.md](evaluation/INPUT_ITEMS.md)를 보세요.
