@@ -7,9 +7,11 @@ const id = new URLSearchParams(location.search).get("id");
 const NEEDS_INPUT = ["입력 필요: ", "입력하면 확인: "];
 
 // 항목 문장 앞에 이름표(합친 섹션의 원래 항목)와 적용 대상을 붙인다
+// 택1 = "다음 중 하나만 충족하면 되는" 조건 묶음의 한 선택지 (예: 평점 3.0 이상 / 본인이 장애인)
 function factText(it) {
   return el("span", {},
     it.tag ? el("span", { class: "tag label" }, it.tag) : "",
+    it.alt ? el("span", { class: "tag label", title: "같은 묶음의 조건 중 하나만 충족하면 됩니다" }, "택1") : "",
     it.scope ? el("span", { class: "scope" }, `[${it.scope}]`) : "",
     it.text);
 }
@@ -24,6 +26,11 @@ function verdictPanel(r) {
     || ["bad", r.status];
   const panel = el("section", { class: "panel verdict" },
     el("h2", {}, "내 정보로 본 결과 ", el("span", { class: `chip ${chip[0]}` }, chip[1])));
+  if (r.other_campus)
+    panel.append(el("p", { class: "callout" },
+      `제목에 [${r.campus_tag}] 태그가 있어 소속 캠퍼스와 다를 수 있습니다. 지원할 수 있는지 원문을 확인하세요.`));
+  if (!r.deadline)
+    panel.append(el("p", { class: "callout" }, "공지에서 마감일을 찾지 못했습니다. 원문에서 마감일을 꼭 확인하세요."));
   // 제외가 아닌데 reasons가 있으면: 특정 대상에만 걸리는 조건이라 엔진이 보류한 것
   if (r.reasons.length)
     panel.append(el("h3", {}, r.status === "제외" ? "맞지 않는 조건" : "해당 대상이면 맞지 않는 조건 (대상인지 확인하세요)"),
@@ -94,6 +101,7 @@ async function main() {
     return;
   }
   document.title = `${d.title} · ScholarFit`;
+  showToday(d);
 
   const meta = el("div", { class: "meta" },
     el("span", {}, "마감 ", el("strong", {}, fmtDeadline(d.deadline))),

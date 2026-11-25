@@ -2,14 +2,25 @@
 
 장학 공지에서 자격·서류·마감·중복 수혜 정보를 LLM으로 뽑고, 규칙 엔진으로 "나에게 맞는 장학금"을 판정하는 프로젝트입니다.
 
-## 1. 웹 데모만 보기 (설치 필요 없음)
+## 0. 받기
 
-Python 3.12만 있으면 됩니다.
+zip 다운로드 대신 **`git clone`으로 받으세요.** zip으로 받으면 한글 파일 이름이 깨지고 줄바꿈이 바뀝니다.
 
 ```bash
-python3 web/server.py                       # http://127.0.0.1:8000
-python3 web/server.py --today 2026-10-01    # 기준일을 바꿔서 보기
+git clone https://github.com/seoyeon-1018/AX_Challenge.git
+cd AX_Challenge
 ```
+
+## 1. 웹 데모만 보기 (설치 필요 없음)
+
+Python 3.12만 있으면 됩니다. Windows에서는 `python3` 대신 `python`이라고 입력합니다.
+
+```bash
+python3 web/server.py --today 2026-10-01    # 시연용: http://127.0.0.1:8000
+python3 web/server.py                       # 오늘 날짜 기준
+```
+
+**시연과 영상은 꼭 `--today 2026-10-01`로 띄우세요.** 데모 데이터가 2026년 9~11월 공고라서, 오늘 날짜로 띄우면 진행 중인 공고가 거의 없습니다. 기준일을 바꾸면 화면 오른쪽 위에 "기준일 2026-10-01 (시연용)"이 표시됩니다.
 
 자세한 내용은 [web/README.md](web/README.md)에 있습니다. 입력 항목 기준은 [evaluation/INPUT_ITEMS.md](evaluation/INPUT_ITEMS.md)를 보세요.
 

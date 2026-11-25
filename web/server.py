@@ -4,7 +4,7 @@
   .venv/bin/python web/server.py --today 2026-11-01   # pretend today is another day (demo)
 
 API
-  GET  /api/notices            진행 중인 공고 (마감일이 기준일 이후) — 제목·마감일만
+  GET  /api/notices            진행 중인 공고 (마감일이 기준일 이후 + 마감일을 못 찾은 공고) — 제목·마감일·캠퍼스 태그
   GET  /api/notices/<id>       공고 상세 (추출된 사실을 항목별로)
   POST /api/notices/<id>       {"input": {...}} → 상세 + 항목별 자동 체크(auto) + 이 공고 판정(verdict)
   POST /api/match              {"input": {...}, "ids": [...]?} → 추천 / 확인 필요 공고와 판정 근거
@@ -113,6 +113,51 @@ def clean(s):
     return re.sub(r"\s+", " ", s or "").strip()
 
 
+# 제목 앞 캠퍼스 태그: [공통] / [글로벌] / [메디컬]. 태그의 정확한 의미는 장학팀 확인 전이라
+# 다른 캠퍼스 태그여도 제외하지 않고 "다른 캠퍼스 공고"로 따로 보여 준다.
+CAMPUS_TAGS = ("공통", "글로벌", "메디컬")
+
+
+def campus_tag(title):
+    m = re.match(r"\s*\[([^\]]+)\]", title or "")
+    return m.group(1).strip() if m and m.group(1).strip() in CAMPUS_TAGS else ""
+
+
+def other_campus(tag, prof):
+    return bool(prof and prof.get("캠퍼스") and tag in ("글로벌", "메디컬") and tag != prof["캠퍼스"])
+
+
+# "신청 방법"에 섞인 연락처·운영시간 줄 → "문의"로 옮긴다. 제출·작성 같은 행동이 있는 줄은 단계라서 그대로 둔다.
+PHONE = re.compile(r"\d{2,4}-\d{3,4}-\d{4}")
+HOURS = re.compile(r"^\s*(?:\S+\s*)?(?:운영|근무|방문접수|접수|업무)\s*시간|^\s*점심")
+ACTION = re.compile(r"제출|작성|업로드|출력|신청(?!서)|발송|전송|첨부|확인")
+
+
+def is_contact_line(raw):
+    return bool(PHONE.search(raw) or HOURS.search(raw)) and not ACTION.search(raw)
+
+
+def alt_facts(result):
+    """Fact index → group id, for facts that are one option of an any-group (택1)."""
+    logic = {g["id"]: g.get("logic", "all") for g in result.get("groups", [])}
+    return {i: f["group"] for i, f in enumerate(result["facts"]) if logic.get(f.get("group")) == "any"}
+
+
+def met_elsewhere(result, checks):
+    """택1 묶음에서 불충족(F)인 선택지 중, 같은 묶음이 아직 실패하지 않은 것 (다른 선택지가 충족이거나 모름).
+    이런 선택지는 '맞지 않는 조건'이 아니라 '고르지 않은 다른 길'이므로 화면에 불충족으로 보이지 않는다."""
+    alts = alt_facts(result)
+    children = {g.get("parent") for g in result.get("groups", [])}
+    out = set()
+    for i, gid in alts.items():
+        if checks.get(i, {}).get("value") != R.F:
+            continue
+        siblings = [checks[j]["value"] for j, g in alts.items() if g == gid and j in checks]
+        if gid in children or any(v != R.F for v in siblings):
+            out.add(i)
+    return out
+
+
 def fact_checks(result, structured, prof):
     """Per fact index: T/F/U for the student, plus the open questions of that fact (same logic as R.evaluate)."""
     facts = result["facts"]
@@ -132,25 +177,30 @@ def fact_checks(result, structured, prof):
 
 
 class Store:
-    def __init__(self, sources, rules, today):
+    def __init__(self, sources, rules, today, today_set=False):
         self.today = today
+        self.today_set = today_set          # --today로 기준일을 바꿨는지 (화면에 "시연용 기준일"로 표시)
         self.notices = {}
         for case, result, structured in R.load(sources, rules):
             man = ROOT / "corpus" / case / "manifest.json"
-            meta = json.loads(man.read_text()) if man.exists() else {}
+            meta = json.loads(man.read_text(encoding="utf-8")) if man.exists() else {}
             base = R.evaluate(result, structured, {}, {}, today)        # 빈 프로필: 마감일만 본다
+            title = clean(meta.get("title")) or R.title_of(case)
             self.notices[case] = dict(
-                id=case, title=clean(meta.get("title")) or R.title_of(case),
+                id=case, title=title, campus_tag=campus_tag(title),
                 url=meta.get("notice_url") or f"https://www.gachon.ac.kr/bbs/kor/478/{case}/artclView.do",
                 posted=(meta.get("list_date") or "").replace(".", "-"),
                 deadline=base["deadline"], result=result, structured=structured)
 
     def is_open(self, n):
-        """진행 중 = 마감일을 찾았고 기준일보다 늦다. 마감일을 못 찾은 공고는 넣지 않는다."""
-        return bool(n["deadline"]) and R.num_date(n["deadline"]).date() >= self.today
+        """진행 중 = 마감일이 기준일 이후이거나, 마감일을 못 찾은 공고.
+        마감일을 못 찾았다고 빼면 받을 수 있는 장학금을 놓칠 수 있어서 "마감일 확인 필요"로 보여 준다."""
+        return not n["deadline"] or R.num_date(n["deadline"]).date() >= self.today
 
     def open_notices(self):
-        return sorted((n for n in self.notices.values() if self.is_open(n)), key=lambda n: n["deadline"])
+        """마감 순, 마감일을 못 찾은 공고는 맨 뒤."""
+        return sorted((n for n in self.notices.values() if self.is_open(n)),
+                      key=lambda n: (not n["deadline"], n["deadline"]))
 
     def detail(self, case, inp=None):
         n = self.notices.get(case)
@@ -158,6 +208,8 @@ class Store:
             return None
         prof = to_profile(inp) if inp else None
         checks = fact_checks(n["result"], n["structured"], prof) if prof is not None else {}
+        alts = alt_facts(n["result"])
+        skip = met_elsewhere(n["result"], checks)
         items, name, info = {}, "", {}
         info_fields = dict(INFO_FIELDS)
         for i, f in enumerate(n["result"]["facts"]):
@@ -174,10 +226,14 @@ class Store:
                 continue
             # 원래 필드를 키로 쓴다: 체크 기록 키(필드:문장)가 섹션을 합쳐도 바뀌지 않게
             key = f["field"] if f["field"] in FIELD_SECTION else "other"
-            item = items.setdefault((key, raw), dict(text=raw, scope="", values=[], asks=set()))
+            if key == "application_method" and is_contact_line(raw):
+                key = "contact"
+            item = items.setdefault((key, raw), dict(text=raw, scope="", values=[], asks=set(), alt=False))
             if f.get("scope") not in ("", "전체", None):
                 item["scope"] = f["scope"]
-            if i in checks:
+            if i in alts:
+                item["alt"] = True
+            if i in checks and i not in skip:
                 ch = checks[i]
                 # 특정 대상에만 걸리는 사실이 불충족이면 확정하지 않는다 (엔진과 같은 원칙)
                 item["values"].append(R.U if ch["scoped"] and ch["value"] == R.F else ch["value"])
@@ -191,28 +247,36 @@ class Store:
                         continue
                     auto = R.AND(it["values"]) if it["values"] else ""   # T 충족 / F 불충족 / U 모름 / "" 판단 정보 없음
                     rows.append(dict(field=field, tag=s.get("tags", {}).get(field, ""), text=it["text"],
-                                     scope=it["scope"], auto=auto, asks=sorted(it["asks"]) if auto == R.U else []))
+                                     scope=it["scope"], alt=it["alt"], auto=auto,
+                                     asks=sorted(it["asks"]) if auto == R.U else []))
             if rows:
                 sections.append(dict(key=s["key"], label=s["label"], check=s.get("check", False),
                                      hint=s.get("hint", ""), items=rows))
         info_rows = [dict(label=label, text=" / ".join(info[f])) for f, label in INFO_FIELDS if info.get(f)]
         out = dict(id=n["id"], title=n["title"], url=n["url"], posted=n["posted"], deadline=n["deadline"],
-                   open=self.is_open(n), name=name, info=info_rows, sections=sections, today=self.today.isoformat())
+                   campus_tag=n["campus_tag"], open=self.is_open(n), name=name, info=info_rows, sections=sections,
+                   **self.day())
         if prof is not None:
             out["verdict"] = self.judge(n, prof)
         return out
 
+    def day(self):
+        return dict(today=self.today.isoformat(), today_set=self.today_set)
+
     def judge(self, n, prof):
         r = R.evaluate(n["result"], n["structured"], prof, {}, self.today)
+        idx = {id(f): i for i, f in enumerate(n["result"]["facts"])}
+        skip = met_elsewhere(n["result"], fact_checks(n["result"], n["structured"], prof))
         return dict(id=n["id"], title=n["title"], deadline=n["deadline"], status=r["status"],
-                    reasons=sorted({clean(f["raw"]) for f, _ in r["reasons"]}),
+                    campus_tag=n["campus_tag"], other_campus=other_campus(n["campus_tag"], prof),
+                    reasons=sorted({clean(f["raw"]) for f, _ in r["reasons"] if idx.get(id(f)) not in skip}),
                     open=sorted({R.question_key(c).replace("[입력] ", "입력 필요: ") for _, c in r["open"]}),
                     cautions=sorted({R.question_key(c).replace("[입력] ", "") for _, c in r["cautions"]}))
 
     def match(self, inp, ids=None):
         prof = to_profile(inp)
         rows = [self.judge(n, prof) for n in self.open_notices() if not ids or n["id"] in ids]
-        return dict(profile=prof, today=self.today.isoformat(), results=rows)
+        return dict(profile=prof, results=rows, **self.day())
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -241,8 +305,9 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         path = urlparse(self.path).path
         if path == "/api/notices":
-            rows = [dict(id=n["id"], title=n["title"], deadline=n["deadline"]) for n in self.store.open_notices()]
-            return self.send_json(dict(today=self.store.today.isoformat(), notices=rows))
+            rows = [dict(id=n["id"], title=n["title"], deadline=n["deadline"], campus_tag=n["campus_tag"])
+                    for n in self.store.open_notices()]
+            return self.send_json(dict(notices=rows, **self.store.day()))
         m = re.fullmatch(r"/api/notices/(\w+)", path)
         if m:
             d = self.store.detail(m.group(1))
@@ -275,11 +340,13 @@ def main():
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--sources", default=str(ROOT / "evaluation/demo50_sources.csv"))
     ap.add_argument("--rules", default=str(ROOT / "evaluation/rules/demo50-haiku"))
-    ap.add_argument("--today", default=datetime.now().strftime("%Y-%m-%d"))
+    ap.add_argument("--today", help="기준일 YYYY-MM-DD (시연용). 없으면 오늘")
     a = ap.parse_args()
-    today = datetime.strptime(a.today, "%Y-%m-%d").date()
-    Handler.store = Store(a.sources, a.rules, today)
-    print(f"공지 {len(Handler.store.notices)}건 로드, 기준일 {today}, 진행 중 {len(Handler.store.open_notices())}건")
+    today = datetime.strptime(a.today, "%Y-%m-%d").date() if a.today else datetime.now().date()
+    Handler.store = Store(a.sources, a.rules, today, today_set=bool(a.today) and today != datetime.now().date())
+    rows = Handler.store.open_notices()
+    print(f"공지 {len(Handler.store.notices)}건 로드, 기준일 {today}, 진행 중 {len(rows)}건"
+          f" (마감일 확인 필요 {sum(not n['deadline'] for n in rows)}건 포함)")
     print(f"http://{a.host}:{a.port}  (끄려면 Ctrl+C)")
     httpd = ThreadingHTTPServer((a.host, a.port), Handler)
     try:

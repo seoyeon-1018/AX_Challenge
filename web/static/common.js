@@ -47,7 +47,7 @@ function el(tag, attrs = {}, ...children) {
 
 // "2026-12-11 23:59" → "2026년 12월 11일 23:59", 시각이 00:00이면 날짜만
 function fmtDeadline(s) {
-  if (!s) return "마감일 미확인";
+  if (!s) return "마감일 확인 필요 (원문 확인)";
   const [d, t] = s.split(" ");
   const [y, m, day] = d.split("-").map(Number);
   return `${y}년 ${m}월 ${day}일` + (t && t !== "00:00" ? ` ${t}` : "");
@@ -67,7 +67,16 @@ function textKey(s) {
   return h.toString(36);
 }
 
+// 공고 제목 목록. 마감일을 못 찾은 공고에는 "마감일 확인 필요"를 붙인다.
 function titleList(rows) {
   return el("ul", { class: "titles" },
-    rows.map(r => el("li", {}, el("a", { href: `notice.html?id=${encodeURIComponent(r.id)}` }, r.title))));
+    rows.map(r => el("li", {}, el("a", { href: `notice.html?id=${encodeURIComponent(r.id)}` },
+      r.title, r.deadline === "" ? el("span", { class: "tag warn" }, "마감일 확인 필요") : ""))));
+}
+
+// --today로 기준일을 바꿔 띄웠으면 머리글에 "시연용 기준일"을 보여 준다 (오늘 날짜와 헷갈리지 않게)
+function showToday(d) {
+  if (!d || !d.today_set || document.querySelector(".today-badge")) return;
+  document.querySelector("header.top .wrap").append(
+    el("span", { class: "today-badge", title: "서버를 --today 옵션으로 띄웠습니다" }, `기준일 ${d.today} (시연용)`));
 }

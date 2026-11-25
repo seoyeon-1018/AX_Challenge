@@ -44,9 +44,17 @@ a { color: var(--accent); }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
 
 header.top { background: var(--surface); border-bottom: 1px solid var(--line); }
-header.top .wrap { display: flex; align-items: baseline; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+header.top .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-top: 14px; padding-bottom: 14px; }
 .brand { font-size: 20px; font-weight: 700; text-decoration: none; color: var(--text); }
 .tagline { color: var(--muted); font-size: 14px; }
+.today-badge {
+  margin-left: auto; font-size: 12px; font-weight: 600; white-space: nowrap;
+  padding: 2px 8px; border-radius: 99px; background: var(--warn-soft); color: var(--warn);
+}
+ul.titles .tag { margin-left: 6px; vertical-align: 1px; }
+.tag.warn { background: var(--warn-soft); color: var(--warn); }
+.note.tight { margin: 0 0 6px; }
+.callout { font-size: 13px; background: var(--warn-soft); color: var(--warn); padding: 8px 10px; border-radius: 6px; margin: 8px 0; }
 
 main { padding: 24px 0 48px; }
 section.panel {
