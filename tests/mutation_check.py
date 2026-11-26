@@ -34,6 +34,8 @@ MUTANTS = [
     ("기간의 시작 날짜를 마감으로", "if key not in per_fact or d[0] > per_fact[key][0]:",
      "if key not in per_fact or d[0] < per_fact[key][0]:"),
     ("마감 당일을 마감 지남으로", "if due and due.date() < today:", "if due and due.date() <= today:"),
+    ("질문에 한 답을 무시", "        return T if answers[q] else F", "        return U"),
+    ("입력 칸으로 판정하는 조건에도 답 버튼", "return c[\"attr\"] not in PROFILE_ATTRS and bool(", "return bool("),
 ]
 
 

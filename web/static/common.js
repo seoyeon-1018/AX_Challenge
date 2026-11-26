@@ -1,6 +1,7 @@
 // 두 페이지가 같이 쓰는 도구
-// 입력값과 체크 기록은 이 브라우저의 localStorage에만 저장한다 (서버에는 저장하지 않음)
+// 입력값, 질문에 한 답, 체크 기록은 이 브라우저의 localStorage에만 저장한다 (서버에는 저장하지 않음)
 const INPUT_KEY = "scholarfit.input";
+const ANSWER_KEY = "scholarfit.answers";      // {"질문 문장": true/false} — 같은 질문이면 모든 공고에 적용
 const CHECK_KEY = id => `scholarfit.check.${id}`;
 const DEFAULT_ONLY = new Set(["gpa_scale", "system"]);      // 기본값이 있는 칸은 "입력함"으로 세지 않는다
 
@@ -17,6 +18,11 @@ function storeDel(key) {
 const saveInput = input => storeSet(INPUT_KEY, input);
 const loadInput = () => storeGet(INPUT_KEY);
 const clearInput = () => storeDel(INPUT_KEY);
+const loadAnswers = () => storeGet(ANSWER_KEY) || {};
+const saveAnswers = a => storeSet(ANSWER_KEY, a);
+const clearAnswers = () => storeDel(ANSWER_KEY);
+// 서버로 보내는 입력: 폼 값 + 질문에 한 답
+const withAnswers = input => ({ ...input, answers: loadAnswers() });
 
 function hasAnyValue(input) {
   return !!input && Object.entries(input).some(([k, v]) =>
@@ -67,11 +73,13 @@ function textKey(s) {
   return h.toString(36);
 }
 
-// 공고 제목 목록. 마감일을 못 찾은 공고에는 "마감일 확인 필요"를 붙인다.
-function titleList(rows) {
+// 공고 제목 목록. 마감일이 있으면 D-day(기준일 today), 못 찾은 공고에는 "마감일 확인 필요"를 붙인다.
+function titleList(rows, today) {
   return el("ul", { class: "titles" },
     rows.map(r => el("li", {}, el("a", { href: `notice.html?id=${encodeURIComponent(r.id)}` },
-      r.title, r.deadline === "" ? el("span", { class: "tag warn" }, "마감일 확인 필요") : ""))));
+      r.title,
+      r.deadline === "" ? el("span", { class: "tag warn" }, "마감일 확인 필요")
+        : today ? el("span", { class: "chip dday", title: `마감 ${fmtDeadline(r.deadline)}` }, dday(r.deadline, today)) : ""))));
 }
 
 // --today로 기준일을 바꿔 띄웠으면 머리글에 "시연용 기준일"을 보여 준다 (오늘 날짜와 헷갈리지 않게)

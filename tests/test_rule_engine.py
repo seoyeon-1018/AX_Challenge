@@ -171,6 +171,22 @@ class SentenceReasons(unittest.TestCase):
         self.assertEqual(reason_texts(r), [])
 
 
+class Answers(unittest.TestCase):
+    def test_answers_decide_only_question_conditions(self):
+        """입력 칸으로 판정하는 조건(성적 등)은 질문에 답해도 바뀌지 않고, 그 밖의 조건(기타 등)만 답으로 판정한다.
+        (성적 조건에 질문 문장이 붙어 있어도 '예'라고 답해서 성적을 건너뛰면 안 된다)"""
+        q = "직전학기 평점이 3.0 이상인가요?"
+        grade = cond("성적_직전평점", ">=", [3.0], basis="4.5 만점", question=q)
+        self.assertFalse(R.answerable(grade))
+        self.assertEqual(R.check(grade, {}, {q: True}), R.U)
+        q2 = "지도교수 추천서를 받을 수 있나요?"
+        other = cond("기타", "is_true", ["true"], question=q2)
+        self.assertTrue(R.answerable(other))
+        self.assertEqual((R.check(other, {}, {}), R.check(other, {}, {q2: True}), R.check(other, {}, {q2: False})),
+                         (R.U, R.T, R.F))
+        self.assertFalse(R.answerable(cond("기타", "is_true", ["true"], question="")))   # 물을 문장이 없음
+
+
 class Deadlines(unittest.TestCase):
     FOUNDATION = fact("재단 접수 마감 10월 20일", cond("마감", "<=", ["2026-10-20 17:00"], kind="마감", basis="재단 마감"),
                       field="application_period")

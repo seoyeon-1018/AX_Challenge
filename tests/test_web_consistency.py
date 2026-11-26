@@ -52,6 +52,56 @@ class TakeOneOnScreen(unittest.TestCase):
         self.assertEqual(autos["장애 학생"], R.T)
 
 
+RECO_Q = "지도교수 추천서를 받을 수 있나요?"
+AID_Q = "국가장학금을 받고 있나요?"
+GRADE_Q = "직전학기 평점이 3.0 이상인가요?"
+
+
+def answer_notice():
+    from test_rule_engine import ENROLLED, cond, fact
+    return notice([ENROLLED,
+                   fact("지도교수 추천서 필수", cond("기타", "is_true", ["true"], question=RECO_Q)),
+                   fact("직전학기 평점 3.0 이상", cond("성적_직전평점", ">=", [3.0], basis="4.5 만점", question=GRADE_Q)),
+                   fact("국가장학금 수혜자 제외", cond("기타", "is_true", ["true"], kind="제외", question=AID_Q),
+                        field="exclusions")])
+
+
+class AnswerAndRejudge(unittest.TestCase):
+    """2단계 질문 답하기 인수 기준 (A1~A4). 학생: 재학, 평점 3.5 (4.5 만점)."""
+    STUDENT = {"status": "재학", "gpa_last": "3.5", "gpa_scale": "4.5"}
+
+    def verdict(self, answers=None):
+        inp = dict(self.STUDENT, **({"answers": answers} if answers is not None else {}))
+        return store_without_data().judge(answer_notice(), S.to_profile(inp), S.answers_of(inp))
+
+    def test_questions_listed_with_buttons(self):
+        """A1·A2: 버튼을 달 질문은 추천서·국가장학금 두 개. 성적 질문은 입력 칸으로 판정하므로 없음."""
+        v = self.verdict()
+        self.assertEqual(v["status"], "확인 필요")
+        self.assertEqual(v["questions"], [dict(q=AID_Q, answer=None), dict(q=RECO_Q, answer=None)])
+
+    def test_yes_recommends_no_excludes(self):
+        """A3: 추천서 '예' → 추천 (국가장학금은 '해당하면 제외' 주의로 남음), '아니오' → 제외 + 그 문장이 이유."""
+        v = self.verdict({RECO_Q: True})
+        self.assertEqual((v["status"], v["cautions"]), ("추천", [AID_Q]))
+        self.assertIn(dict(q=RECO_Q, answer=True), v["questions"])          # 답 지우기 버튼용
+        v = self.verdict({RECO_Q: False})
+        self.assertEqual((v["status"], v["reasons"]), ("제외", ["지도교수 추천서 필수"]))
+
+    def test_exclusion_question(self):
+        """A4: 국가장학금 '아니오' → 주의 사라짐, '예' → 제외 + 그 문장이 이유."""
+        v = self.verdict({RECO_Q: True, AID_Q: False})
+        self.assertEqual((v["status"], v["cautions"]), ("추천", []))
+        v = self.verdict({RECO_Q: True, AID_Q: True})
+        self.assertEqual((v["status"], v["reasons"]), ("제외", ["국가장학금 수혜자 제외"]))
+
+    def test_bad_answers_are_ignored(self):
+        """예/아니오(true/false)가 아닌 값은 무시한다 → 답하지 않은 것과 같다."""
+        v = self.verdict({RECO_Q: "yes", AID_Q: 1})
+        self.assertEqual(v["status"], "확인 필요")
+        self.assertEqual(S.answers_of({"answers": ["x"]}), {})
+
+
 class DemoDataAgrees(unittest.TestCase):
     """데모 공고 전체 × 가상 학생 15명 (evaluation/personas.json)에 대해 두 가지를 검사한다.
     1. 체크리스트가 "자동 체크"(충족)로 보이는 문장을 엔진이 모름·불충족으로 판정하지 않는다.

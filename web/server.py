@@ -6,7 +6,7 @@
 API
   GET  /api/notices            진행 중인 공고 (마감일이 기준일 이후 + 마감일을 못 찾은 공고) — 제목·마감일·캠퍼스 태그
   GET  /api/notices/<id>       공고 상세 (추출된 사실을 항목별로)
-  POST /api/notices/<id>       {"input": {...}} → 상세 + 항목별 자동 체크(auto) + 이 공고 판정(verdict)
+  POST /api/notices/<id>       {"input": {..., "answers": {"질문": true/false}}} → 상세 + 항목별 자동 체크(auto) + 이 공고 판정(verdict)
   POST /api/match              {"input": {...}, "ids": [...]?} → 추천 / 확인 필요 공고와 판정 근거
 """
 import argparse
@@ -159,12 +159,22 @@ def met_elsewhere(result, checks):
     return out
 
 
-def fact_checks(result, structured, prof):
+def answers_of(inp):
+    """{"질문 문장": true/false} from the request (the student's answers to yes/no conditions). Anything else is
+    ignored; an unanswered question is simply absent (= 모름)."""
+    a = (inp or {}).get("answers")
+    if not isinstance(a, dict):
+        return {}
+    return {k: v for k, v in list(a.items())[:500] if isinstance(k, str) and len(k) <= 500 and isinstance(v, bool)}
+
+
+def fact_checks(result, structured, prof, answers=None):
     """Per fact index: T/F/U for the student, plus the open questions of that fact.
     The value is the one the verdict uses (R.evaluate → fact_values), so the detail page and the list never
     disagree; the scope rule lives only in R.weaken_scoped."""
     facts = result["facts"]
-    shown = R.evaluate(result, structured, prof, {}, date.min)["fact_values"]   # date only affects 마감, unused here
+    answers = answers or {}
+    shown = R.evaluate(result, structured, prof, answers, date.min)["fact_values"]   # date only affects 마감, unused here
     by_fact = {}
     for c in structured["conditions"]:
         if c["kind"] != "마감" and c["fact_index"] < len(facts):
@@ -175,7 +185,7 @@ def fact_checks(result, structured, prof):
             continue
         is_ex = facts[i]["field"] == "exclusions" or all(c["kind"] == "제외" for c in conds)
         asks = {R.question_key(c).replace("[입력] ", "입력하면 확인: ")
-                for c in conds if R.effective(c, prof, {}, is_ex) == R.U}
+                for c in conds if R.effective(c, prof, answers, is_ex) == R.U}
         out[i] = dict(value=shown[i], asks=sorted(asks))
     return out
 
@@ -211,7 +221,8 @@ class Store:
         if not n:
             return None
         prof = to_profile(inp) if inp else None
-        checks = fact_checks(n["result"], n["structured"], prof) if prof is not None else {}
+        answers = answers_of(inp)
+        checks = fact_checks(n["result"], n["structured"], prof, answers) if prof is not None else {}
         alts = alt_facts(n["result"])
         skip = met_elsewhere(n["result"], checks)
         items, name, info = {}, "", {}
@@ -260,25 +271,32 @@ class Store:
                    campus_tag=n["campus_tag"], open=self.is_open(n), name=name, info=info_rows, sections=sections,
                    **self.day())
         if prof is not None:
-            out["verdict"] = self.judge(n, prof)
+            out["verdict"] = self.judge(n, prof, answers)
         return out
 
     def day(self):
         return dict(today=self.today.isoformat(), today_set=self.today_set)
 
-    def judge(self, n, prof):
-        r = R.evaluate(n["result"], n["structured"], prof, {}, self.today)
+    def judge(self, n, prof, answers=None):
+        answers = answers or {}
+        r = R.evaluate(n["result"], n["structured"], prof, answers, self.today)
         idx = {id(f): i for i, f in enumerate(n["result"]["facts"])}
-        skip = met_elsewhere(n["result"], fact_checks(n["result"], n["structured"], prof))
+        skip = met_elsewhere(n["result"], fact_checks(n["result"], n["structured"], prof, answers))
+        # 예/아니오로 답할 수 있는 질문: 아직 모르는 것(answer None) + 이 공고에서 이미 답한 것 (답 지우기용)
+        questions = {c["question"]: None for _, c in r["open"] + r["cautions"] if R.answerable(c)}
+        for c in n["structured"]["conditions"]:
+            if c["kind"] != "마감" and R.answerable(c) and c["question"] in answers:
+                questions[c["question"]] = answers[c["question"]]
         return dict(id=n["id"], title=n["title"], deadline=n["deadline"], status=r["status"],
                     campus_tag=n["campus_tag"], other_campus=other_campus(n["campus_tag"], prof),
                     reasons=sorted({clean(f["raw"]) for f, _ in r["reasons"] if idx.get(id(f)) not in skip}),
                     open=sorted({R.question_key(c).replace("[입력] ", "입력 필요: ") for _, c in r["open"]}),
-                    cautions=sorted({R.question_key(c).replace("[입력] ", "") for _, c in r["cautions"]}))
+                    cautions=sorted({R.question_key(c).replace("[입력] ", "") for _, c in r["cautions"]}),
+                    questions=[dict(q=q, answer=a) for q, a in sorted(questions.items())])
 
     def match(self, inp, ids=None):
-        prof = to_profile(inp)
-        rows = [self.judge(n, prof) for n in self.open_notices() if not ids or n["id"] in ids]
+        prof, answers = to_profile(inp), answers_of(inp)
+        rows = [self.judge(n, prof, answers) for n in self.open_notices() if not ids or n["id"] in ids]
         return dict(profile=prof, results=rows, **self.day())
 
 

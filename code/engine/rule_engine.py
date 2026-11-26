@@ -120,6 +120,18 @@ def status_set(p):
     return s
 
 
+# attributes check() decides from the student profile (input form). Every other attribute is decided by the
+# student's answer to the condition's question (answers[question] = True/False), or stays unknown.
+PROFILE_ATTRS = {"학적", "학년", "이수학기", "잔여학기", "학제", "성적_직전평점", "성적_전체평점", "성적_직전백분위",
+                 "성적_전체백분위", "소득구간", "이수학점_직전", "나이", "국적", "캠퍼스", "거주지", "출신고교_소재지",
+                 "학과", "특수사정"}
+
+
+def answerable(c):
+    """The condition is decided by a yes/no answer (not by the profile) and has a question to ask."""
+    return c["attr"] not in PROFILE_ATTRS and bool((c.get("question") or "").strip())
+
+
 def check(c, p, answers):
     """One structured condition → T/F/U."""
     attr, op, vals, basis = c["attr"], c["op"], c["values"], c.get("basis", "")
@@ -197,7 +209,7 @@ def check(c, p, answers):
             return U
         return F if p.get("특수사정_확인") else U
     q = c.get("question", "")
-    if q in answers:
+    if answerable(c) and q in answers:
         return T if answers[q] else F
     return U
 

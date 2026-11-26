@@ -20,8 +20,25 @@ function list(items) {
   return el("ul", {}, items.map(t => el("li", {}, t)));
 }
 
+// 예/아니오로 답할 수 있는 질문 한 줄. 답하면 onAnswer(질문, true/false)로 다시 판정한다.
+function askItem(q, onAnswer) {
+  const yes = el("button", { type: "button" }, "예");
+  const no = el("button", { type: "button" }, "아니오");
+  yes.addEventListener("click", () => onAnswer(q, true));
+  no.addEventListener("click", () => onAnswer(q, false));
+  return el("li", {}, q, el("span", { class: "answer" }, yes, no));
+}
+
+// 질문 목록: 답할 수 있는 질문(unanswered)에는 예/아니오 버튼을 단다
+function askList(items, unanswered, onAnswer) {
+  return el("ul", {}, items.map(t => unanswered.has(t) ? askItem(t, onAnswer) : el("li", {}, t)));
+}
+
 // 입력한 정보가 있으면 이 공고에 대한 판정을 위에 보여 준다
-function verdictPanel(r) {
+function verdictPanel(r, onAnswer) {
+  const questions = r.questions || [];
+  const unanswered = new Set(questions.filter(x => x.answer === null).map(x => x.q));
+  const answered = questions.filter(x => x.answer !== null);
   const chip = { "추천": ["ok", "지원 가능"], "확인 필요": ["warn", "조건 확인 필요"], "제외": ["bad", "조건 불충족"] }[r.status]
     || ["bad", r.status];
   const panel = el("section", { class: "panel verdict" },
@@ -39,8 +56,18 @@ function verdictPanel(r) {
   const asks = r.open.filter(q => !inputs.includes(q));
   if (inputs.length) panel.append(el("h3", {}, "더 입력하면 확인할 수 있는 정보"),
     list(inputs.map(q => q.replace("입력 필요: ", ""))));
-  if (asks.length) panel.append(el("h3", {}, "직접 확인할 조건"), list(asks));
-  if (r.cautions.length) panel.append(el("h3", {}, "해당하면 지원할 수 없는 조건"), list(r.cautions));
+  if (unanswered.size) panel.append(el("p", { class: "sub tight" },
+    "예/아니오로 답하면 바로 다시 판정합니다. 답은 이 브라우저에만 저장되고, 같은 질문이 있는 다른 공고에도 적용됩니다."));
+  if (asks.length) panel.append(el("h3", {}, "직접 확인할 조건"), askList(asks, unanswered, onAnswer));
+  if (r.cautions.length) panel.append(el("h3", {}, "해당하면 지원할 수 없는 조건"),
+    askList(r.cautions, unanswered, onAnswer));
+  if (answered.length) {
+    panel.append(el("h3", {}, "내가 답한 조건"), el("ul", {}, answered.map(x => {
+      const undo = el("button", { type: "button" }, "답 지우기");
+      undo.addEventListener("click", () => onAnswer(x.q, null));
+      return el("li", {}, x.q, el("span", { class: "answer" }, el("strong", {}, x.answer ? "예" : "아니오"), undo));
+    })));
+  }
   if (!r.reasons.length && !r.open.length && !r.cautions.length)
     panel.append(el("p", { class: "sub" }, "입력한 정보로 확인한 조건을 모두 충족합니다. 아래 서류와 신청 방법을 확인하세요."));
   return panel;
@@ -95,7 +122,7 @@ async function main() {
   const withInput = hasAnyValue(input);
   let d;
   try {
-    d = await api(`/api/notices/${encodeURIComponent(id)}`, withInput ? { input } : undefined);
+    d = await api(`/api/notices/${encodeURIComponent(id)}`, withInput ? { input: withAnswers(input) } : undefined);
   } catch (e) {
     box.replaceChildren(el("section", { class: "panel" }, el("div", { class: "empty" }, "공고를 찾지 못했습니다.")));
     return;
@@ -115,7 +142,7 @@ async function main() {
     head.append(el("dl", { class: "info" }, d.info.flatMap(x => [el("dt", {}, x.label), el("dd", {}, x.text)])));
 
   const parts = [head];
-  if (d.verdict && d.open) parts.push(verdictPanel(d.verdict));
+  if (d.verdict && d.open) parts.push(verdictPanel(d.verdict, answerAndRejudge));
 
   const saved = storeGet(CHECK_KEY(d.id)) || {};
   const updaters = [];
@@ -149,6 +176,17 @@ async function main() {
   }
   parts.push(el("p", { class: "note" }, "공고 내용은 원문에서 자동으로 뽑은 것입니다. 지원 전 반드시 원문 공지를 확인하세요."));
   box.replaceChildren(...parts);
+}
+
+// 질문에 답하거나(true/false) 답을 지우면(null) 저장하고 같은 자리에서 다시 판정한다
+async function answerAndRejudge(q, value) {
+  const a = loadAnswers();
+  if (value === null) delete a[q];
+  else a[q] = value;
+  saveAnswers(a);
+  const y = window.scrollY;
+  await main();
+  window.scrollTo(0, y);
 }
 
 main();

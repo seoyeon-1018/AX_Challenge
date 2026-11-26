@@ -59,7 +59,7 @@ function validate(input) {
 async function runMatch(input) {
   matchBox.replaceChildren(el("div", { class: "empty" }, "찾는 중…"));
   try {
-    const data = await api("/api/match", { input });
+    const data = await api("/api/match", { input: withAnswers(input) });
     showToday(data);
     const kept = data.results.filter(r => r.status === "추천" || r.status === "확인 필요");
     // 제목의 캠퍼스 태그가 내 캠퍼스와 다른 공고: 빼지 않고 맨 아래 따로 (태그 의미는 장학팀 확인 전)
@@ -71,17 +71,17 @@ async function runMatch(input) {
     const parts = [];
     if (rec.length) {
       parts.push(el("div", { class: "group-title" }, "지원 가능 ", el("span", { class: "count" }, `${rec.length}건`)));
-      parts.push(titleList(rec));
+      parts.push(titleList(rec, data.today));
     }
     if (check.length) {
       parts.push(el("div", { class: "group-title" }, "조건 확인 필요 ", el("span", { class: "count" }, `${check.length}건`)));
-      parts.push(titleList(check));
+      parts.push(titleList(check, data.today));
     }
     if (other.length) {
       parts.push(el("div", { class: "group-title" }, "다른 캠퍼스 공고 ", el("span", { class: "count" }, `${other.length}건`)));
       parts.push(el("p", { class: "note tight" },
         "제목의 캠퍼스 태그가 소속 캠퍼스와 다릅니다. 지원할 수 있는지 원문을 확인하세요."));
-      parts.push(titleList(other));
+      parts.push(titleList(other, data.today));
     }
     if (!parts.length) parts.push(el("div", { class: "empty" }, "입력한 조건으로 지원할 수 있는 진행 중 공고가 없습니다."));
     if (excluded) parts.push(el("p", { class: "note" }, `조건이 맞지 않는 공고 ${excluded}건은 뺐습니다.`));
@@ -101,7 +101,7 @@ async function loadOpen() {
       `${data.today} 기준 마감일이 지나지 않은 공고 ${dated.length}건` +
       (undated.length ? `, 마감일을 찾지 못한 공고 ${undated.length}건입니다.` : "입니다.");
     const parts = [];
-    if (dated.length) parts.push(titleList(dated));
+    if (dated.length) parts.push(titleList(dated, data.today));
     if (undated.length) {
       parts.push(el("div", { class: "group-title" }, "마감일 확인 필요 ", el("span", { class: "count" }, `${undated.length}건`)));
       parts.push(el("p", { class: "note tight" }, "공지에서 마감일을 찾지 못했습니다. 원문에서 마감일을 확인하세요."));
@@ -131,6 +131,7 @@ document.getElementById("reset-btn").addEventListener("click", () => {
   form.reset();
   msg.textContent = "";
   clearInput();
+  clearAnswers();                 // 공고 상세에서 질문에 한 답도 내 정보이므로 함께 지운다
   matchBox.innerHTML = EMPTY_MATCH;
 });
 
