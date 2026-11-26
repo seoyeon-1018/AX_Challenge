@@ -8,7 +8,7 @@
 - 각 테스트는 "판별 사례"다: 잘못된 해석(괄호 안)을 쓰면 결과가 달라지는 입력을 고른다.
 - 공고는 실제 데이터가 아니라 문장 한두 개짜리 가상 공고다. 데모 데이터를 다시 만들어도 테스트는 바뀌지 않는다.
 기대값의 근거: evaluation/INPUT_ITEMS.md "확정 보완"(2026-11-25), evaluation/REPORT_engine_test.md "시험 중 고친 엔진 오류",
-웹 데모 1단계 피드백(2026-11-25), 상세 화면 일치 수정(2026-11-26).
+웹 데모 1단계 피드백(2026-11-25), 상세 화면 일치 수정·가장 이른 마감 결정(2026-11-26).
 """
 import os
 import sys
@@ -177,22 +177,21 @@ class Deadlines(unittest.TestCase):
     SCHOOL = fact("학교 내부 마감 10월 10일", cond("마감", "<=", ["2026-10-10 17:00"], kind="마감", basis="학교 내부 마감"),
                   field="internal_deadline")
 
-    def test_school_deadline_comes_first(self):
+    def test_earlier_school_deadline(self):
         """공고: 재단 마감 10/20, 학교 내부 마감 10/10. 기대: 학생에게 보일 마감은 2026-10-10 17:00.
         (재단 마감을 쓰면 학교 마감을 넘긴 학생에게 추천)"""
         r = judge([ENROLLED, self.FOUNDATION, self.SCHOOL], {"학적": "재학"}, today=date(2026, 10, 1))
         self.assertEqual(r["deadline"], "2026-10-10 17:00")
 
-    def test_school_deadline_even_if_later(self):
+    def test_earlier_foundation_deadline(self):
         """판별 사례: 재단 마감 10/5, 학교 내부 마감 10/10 (학교 마감이 더 늦음).
-        기대(현재 설계): 2026-10-10 17:00. "학교를 거쳐 내는 공지는 학교 마감이 학생 마감, 재단 기간은 2단계 정보"
-        (EXPERIMENT_REPORT_1.md 결정 표). 가장 이른 날짜를 고르면 10/5.
-        ※ 팀 확인 필요: 재단 온라인 신청을 학생이 직접 먼저 해야 하는 공고라면 10/5를 놓칠 수 있다."""
+        기대: 2026-10-05 17:00. 학교·재단 구분 없이 가장 이른 날짜 (11/26 사용자 결정: 재단 온라인 신청을 학생이
+        먼저 직접 해야 하는 공고에서 이른 마감을 놓치지 않게). (학교 마감을 우선하면 10/10)"""
         early_foundation = fact("재단 접수 마감 10월 5일",
                                 cond("마감", "<=", ["2026-10-05 17:00"], kind="마감", basis="재단 마감"),
                                 field="application_period")
         r = judge([ENROLLED, early_foundation, self.SCHOOL], {"학적": "재학"}, today=date(2026, 10, 1))
-        self.assertEqual(r["deadline"], "2026-10-10 17:00")
+        self.assertEqual(r["deadline"], "2026-10-05 17:00")
 
     def test_deadline_day_is_still_open(self):
         """학교 마감 2026-10-10. 기준일 10/10 → 추천(당일은 아직 신청 가능), 10/11 → 마감 지남."""

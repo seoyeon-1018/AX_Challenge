@@ -12,6 +12,7 @@ Per notice:
   5. result: 추천 (T) / 확인 필요 (U, with the open conditions) / 제외 (F, with the violated conditions and quotes)
      / 마감 지남; the next question is the open condition that appears in the most 확인 필요 notices.
 Profile format: evaluation/profiles/sample.json. Unanswered = unknown, never "no".
+Deadline (2026-11-26): the earliest end date among school and foundation deadlines.
 Confirmed design (2026-11-25): unknown exclusions only add a caution; unverifiable targets stay unknown; grades take
 평점 and 백분율; 학과 plus 단과대학; the special-circumstance list has an explicit "해당 없음" (특수사정_확인 = true);
 가계곤란 is never violated by "해당 없음" (vague "경제적으로 어려운" wording).
@@ -307,9 +308,9 @@ def evaluate(result, structured, p, answers, today):
             if key not in per_fact or d[0] > per_fact[key][0]:
                 per_fact[key] = d
         dated = list(per_fact.values())
-        # the student deadline is the school's internal deadline when there is one, otherwise the earliest end date
-        school = [d for d in dated if "학교" in d[1].get("basis", "")]
-        pick = min(school or dated, key=lambda d: d[0]) if (school or dated) else None
+        # the student deadline is the earliest end date, school or foundation (user decision 2026-11-26): a later
+        # school deadline must not hide an earlier step the student does directly (e.g. 재단 온라인 신청)
+        pick = min(dated, key=lambda d: d[0]) if dated else None
         if pick:
             due = pick[0]
     if due and due.date() < today:
