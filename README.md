@@ -33,6 +33,7 @@ python3.12 -m venv .venv
 
 | 하는 일 | 명령 | 비용 |
 | --- | --- | --- |
+| 엔진·화면 테스트 (설치 필요 없음) | `python3 -m unittest discover tests` → 엔진을 고친 뒤 `python3 tests/mutation_check.py`로 테스트가 오류를 잡는지 확인 | 무료 |
 | 규칙 엔진 단독 실행 | `.venv/bin/python code/engine/rule_engine.py --profile evaluation/profiles/sample.json --rules evaluation/rules/demo50-haiku --sources evaluation/demo50_sources.csv --today 2026-09-01` | 무료 |
 | 가상 학생 시험 | `.venv/bin/python code/eval/persona_test.py` | 무료 |
 | 규칙 기반 기준선 | `.venv/bin/python code/eval/regex_baseline.py` | 무료 |
@@ -70,6 +71,7 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 | `code/eval/` | 평가·분석 도구: 가상 학생 시험, 정답·비교 시트, 조건 빈도, 규칙 기반 기준선 |
 | `code/archive/` | 끝난 일회성 스크립트 (보관용, 실행 가능). 실험 시점 코드는 `git tag`(예: `eval-B`)로 확인 |
 | `web/` | 웹 데모 |
+| `tests/` | 엔진 판별 테스트(사람이 정한 기대값), 화면 일치 테스트, 일부러 틀린 엔진 검사 |
 | `config.json` | 수집·Qwen 설정 |
 | `corpus/<공지번호>/` | 최근 2년 공지: `manifest.json`, `fulltext.txt`, 추출 결과 `outputs_v2/` |
 | `cases/<이름>/` | 개발용 공지 6건 |

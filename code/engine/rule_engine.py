@@ -356,7 +356,9 @@ def question_key(c):
 
 def load(sources_csv, rules_dir):
     out = []
-    for s in csv.DictReader(open(sources_csv, encoding="utf-8")):
+    with open(sources_csv, encoding="utf-8") as fh:
+        sources = list(csv.DictReader(fh))
+    for s in sources:
         rp = Path(rules_dir) / f"{s['case']}.json"
         runs = sorted((ROOT / s["root"] / s["dir"] / "outputs_v2" / s["tag"]).glob("*/result.json"))
         if rp.exists() and runs:
