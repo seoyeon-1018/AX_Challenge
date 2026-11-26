@@ -24,7 +24,7 @@ python3 web/server.py                       # 오늘 날짜 기준
 
 자세한 내용은 [web/README.md](web/README.md)에 있습니다. 입력 항목 기준은 [evaluation/INPUT_ITEMS.md](evaluation/INPUT_ITEMS.md)를 보세요.
 
-## 2. 스크립트까지 돌리기 (추출·규칙 구조화·평가)
+## 2. 스크립트까지 돌리기 (추출·규칙 구조화·평가).
 
 ```bash
 python3.12 -m venv .venv
