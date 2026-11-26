@@ -13,7 +13,7 @@ import argparse
 import json
 import re
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
@@ -137,16 +137,17 @@ def is_contact_line(raw):
     return bool(PHONE.search(raw) or HOURS.search(raw)) and not ACTION.search(raw)
 
 
-def alt_facts(result):
-    """Fact index → group id, for facts that are one option of an any-group (택1)."""
+def alt_facts(result, kinds=("any",)):
+    """Fact index → group id, for facts that are one option of an OR group: any (택1, the default — used for the
+    tag) or also branch (분기: 학번별·대상별 기준, the student's branch is not known)."""
     logic = {g["id"]: g.get("logic", "all") for g in result.get("groups", [])}
-    return {i: f["group"] for i, f in enumerate(result["facts"]) if logic.get(f.get("group")) == "any"}
+    return {i: f["group"] for i, f in enumerate(result["facts"]) if logic.get(f.get("group")) in kinds}
 
 
 def met_elsewhere(result, checks):
-    """택1 묶음에서 불충족(F)인 선택지 중, 같은 묶음이 아직 실패하지 않은 것 (다른 선택지가 충족이거나 모름).
+    """택1·분기 묶음에서 불충족(F)인 선택지 중, 같은 묶음이 아직 실패하지 않은 것 (다른 선택지가 충족이거나 모름).
     이런 선택지는 '맞지 않는 조건'이 아니라 '고르지 않은 다른 길'이므로 화면에 불충족으로 보이지 않는다."""
-    alts = alt_facts(result)
+    alts = alt_facts(result, ("any", "branch"))
     children = {g.get("parent") for g in result.get("groups", [])}
     out = set()
     for i, gid in alts.items():
@@ -159,20 +160,23 @@ def met_elsewhere(result, checks):
 
 
 def fact_checks(result, structured, prof):
-    """Per fact index: T/F/U for the student, plus the open questions of that fact (same logic as R.evaluate)."""
+    """Per fact index: T/F/U for the student, plus the open questions of that fact.
+    The value is the one the verdict uses (R.evaluate → fact_values), so the detail page and the list never
+    disagree; the scope rule lives only in R.weaken_scoped."""
     facts = result["facts"]
+    shown = R.evaluate(result, structured, prof, {}, date.min)["fact_values"]   # date only affects 마감, unused here
     by_fact = {}
     for c in structured["conditions"]:
         if c["kind"] != "마감" and c["fact_index"] < len(facts):
             by_fact.setdefault(c["fact_index"], []).append(c)
     out = {}
     for i, conds in by_fact.items():
+        if i not in shown:
+            continue
         is_ex = facts[i]["field"] == "exclusions" or all(c["kind"] == "제외" for c in conds)
-        v = R.fact_value(conds, prof, {}, is_ex)
-        scoped = facts[i].get("scope") not in ("", "전체", None)
-        asks = sorted({R.question_key(c).replace("[입력] ", "입력하면 확인: ")
-                       for c in conds if R.effective(c, prof, {}, is_ex) == R.U})
-        out[i] = dict(value=v, scoped=scoped, asks=asks)
+        asks = {R.question_key(c).replace("[입력] ", "입력하면 확인: ")
+                for c in conds if R.effective(c, prof, {}, is_ex) == R.U}
+        out[i] = dict(value=shown[i], asks=sorted(asks))
     return out
 
 
@@ -234,9 +238,8 @@ class Store:
             if i in alts:
                 item["alt"] = True
             if i in checks and i not in skip:
-                ch = checks[i]
-                # 특정 대상에만 걸리는 사실이 불충족이면 확정하지 않는다 (엔진과 같은 원칙)
-                item["values"].append(R.U if ch["scoped"] and ch["value"] == R.F else ch["value"])
+                ch = checks[i]          # 대상 한정 조건 처리까지 엔진이 마친 값
+                item["values"].append(ch["value"])
                 item["asks"] |= set(ch["asks"])
         sections = []
         for s in SECTIONS:

@@ -215,13 +215,28 @@ def fact_value(conds, p, answers, is_exclusion):
     return NOT(v) if is_exclusion else v
 
 
+def is_scoped(fact):
+    return fact.get("scope") not in ("", "전체", None)
+
+
+def weaken_scoped(v, fact, logic):
+    """A scoped fact (scope ≠ 전체) never decides, because the engine cannot tell whether the scope covers this
+    student: F in an AND context (logic "all", or no group) and T in an OR context (any / branch) become U.
+    The single place for this rule: the verdict and the detail page both use it (via fact_values)."""
+    if not is_scoped(fact):
+        return v
+    if (logic == "all" and v == F) or (logic != "all" and v == T):
+        return U
+    return v
+
+
 def evaluate(result, structured, p, answers, today):
     facts = result["facts"]
     by_fact = {}
     for c in structured["conditions"]:
         by_fact.setdefault(c["fact_index"], []).append(c)
     groups = {g["id"]: g for g in result.get("groups", [])}
-    fv, detail = {}, {}
+    fv, detail, ex_facts = {}, {}, set()
     deadlines = []
     for i, conds in by_fact.items():
         if i >= len(facts):
@@ -232,9 +247,18 @@ def evaluate(result, structured, p, answers, today):
             continue
         is_ex = facts[i]["field"] == "exclusions" or all(c["kind"] == "제외" for c in cond_elig)
         fv[i] = fact_value(cond_elig, p, answers, is_ex)
+        if is_ex:
+            ex_facts.add(i)
         detail[i] = [(c, effective(c, p, answers, is_ex)) for c in cond_elig]
 
     grouped_cautions = set()
+    # per fact: the value the verdict treats it as (scope rule applied), for display. Exclusion facts are stored
+    # before the "unknown exclusion → caution" step, so an unknown exclusion still shows as unknown.
+    shown = {}
+    for i, v in fv.items():
+        gid = facts[i].get("group")
+        logic = groups[gid].get("logic", "all") if gid in groups else "all"
+        shown[i] = weaken_scoped(v, facts[i], "all" if logic == "list" else logic)
 
     def group_value(gid, seen=()):
         if gid in seen:
@@ -246,13 +270,10 @@ def evaluate(result, structured, p, answers, today):
         members = []
         for i, v in fv.items():
             if facts[i].get("group") == gid:
-                scoped = facts[i].get("scope") not in ("", "전체", None)
                 if facts[i]["field"] == "exclusions" and v == U:
                     grouped_cautions.add(i)       # unknown exclusion inside a group: caution, do not block
                     v = T
-                if scoped and ((logic == "all" and v == F) or (logic != "all" and v == T)):
-                    v = U                         # scope not checkable: never decide on an unverified target
-                members.append(v)
+                members.append(weaken_scoped(v, facts[i], logic))   # never decide on an unverified target
         members += [group_value(k, seen + (gid,)) for k, h in groups.items() if h.get("parent") == gid]
         if not members:
             return T
@@ -264,15 +285,14 @@ def evaluate(result, structured, p, answers, today):
     for i, v in fv.items():
         gid = facts[i].get("group")
         if not gid or gid not in groups:
-            scoped = facts[i].get("scope") not in ("", "전체", None)
             if facts[i]["field"] == "exclusions":
                 # a standalone exclusion only removes the notice when it surely applies; unknown → caution
-                if v == F and not scoped:
+                if v == F and not is_scoped(facts[i]):
                     top.append(F)
                 elif v != T:
                     cautions.append(i)
                 continue
-            top.append(U if scoped and v == F else v)
+            top.append(weaken_scoped(v, facts[i], "all"))
     overall = AND(top) if top else U
 
     due = None
@@ -296,13 +316,16 @@ def evaluate(result, structured, p, answers, today):
         status = "마감 지남"
     else:
         status = {T: "추천", U: "확인 필요", F: "제외"}[overall]
-    reasons = [(facts[i], c) for i, lst in detail.items() for c, v in lst
-               if (v == F and facts[i]["field"] != "exclusions") or (v == T and facts[i]["field"] == "exclusions")]
+    # reasons are whole sentences that come out violated (fv F): a sentence with "A 또는 B" is not a reason when only A
+    # fails. Scoped ones stay in (shown as "해당 대상이면 맞지 않는 조건"). Per sentence, the conditions that broke it:
+    # unmet ones, or for an exclusion sentence the excluded state that applies.
+    reasons = [(facts[i], c) for i, lst in detail.items() if fv[i] == F
+               for c, v in lst if v == (T if i in ex_facts else F)]
     cautions = cautions + sorted(grouped_cautions)
     open_conds = [(facts[i], c) for i, lst in detail.items() for c, v in lst if v == U and i not in cautions]
     caution_conds = [(facts[i], c) for i in cautions for c, v in detail[i] if v == U]
     return dict(status=status, overall=overall, deadline=due.strftime("%Y-%m-%d %H:%M") if due else "",
-                reasons=reasons, open=open_conds, cautions=caution_conds)
+                reasons=reasons, open=open_conds, cautions=caution_conds, fact_values=shown)
 
 
 def num_date(s, year=None):
