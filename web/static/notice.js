@@ -73,6 +73,40 @@ function verdictPanel(r, onAnswer) {
   return panel;
 }
 
+// 역산 할 일: 마감에서 거꾸로 계산한 일정. 원문 날짜와 ScholarFit 권장 날짜를 구분해 보여 준다.
+const WEEKDAY = "일월화수목금토";
+function shortDate(it) {
+  if (!it.date) return "날짜 미정";
+  const d = new Date(it.date + "T00:00:00");
+  return `${d.getMonth() + 1}/${d.getDate()}(${WEEKDAY[d.getDay()]})` + (it.time ? ` ${it.time}` : "") + (it.edge ? ` ${it.edge}` : "");
+}
+function todoRow(it) {
+  const badges = el("span", { class: "tags" },
+    el("span", { class: `tag ${it.kind === "원문" ? "label" : "soft"}`,
+      title: it.kind === "원문" ? "공고에 적힌 날짜" : "공고에 없는 준비 기간을 ScholarFit 기본값으로 계산한 날짜" }, it.kind),
+    it.optional ? el("span", { class: "tag soft" }, "해당자만") : "",
+    it.late ? el("span", { class: "tag bad" }, "권장일 지남 · 지금 바로") : "");
+  const body = el("div", { class: "todo-body" }, el("div", {}, it.label, badges));
+  const ev = it.evidence.filter(e => e !== it.label);
+  if (ev.length) body.append(el("details", {}, el("summary", {}, `원문 근거 ${ev.length}`), list(ev)));
+  return el("li", { class: it.late ? "late" : "" }, el("div", { class: "todo-date" }, shortDate(it)), body);
+}
+function todoPanel(t) {
+  const panel = el("section", { class: "panel todo" }, el("h2", {}, "할 일 (마감에서 거꾸로 계산)"));
+  if (!t.items.length && !t.after.length) {
+    panel.append(el("p", { class: "sub" }, "이 공고에서 준비할 서류·추천 정보를 찾지 못했습니다. 원문 공지를 확인하세요."));
+    return panel;
+  }
+  const lead = t.lead.filter(x => x.days > 0).map(x => `${x.label.split(" (")[0]} ${x.days}일 전`).join(", ");
+  panel.append(el("p", { class: "sub" },
+    t.has_deadline
+      ? `'원문'은 공고에 적힌 날짜, '권장'은 공고에 없는 준비 기간을 기본값(${lead})으로 계산한 날짜입니다.`
+      : "공지에서 마감일을 찾지 못해 날짜를 계산하지 않았습니다. 원문에서 마감일을 확인하세요."));
+  if (t.items.length) panel.append(el("ul", { class: "todo-list" }, t.items.map(todoRow)));
+  if (t.after.length) panel.append(el("h3", {}, "합격·선정 후 할 일"), el("ul", { class: "todo-list" }, t.after.map(todoRow)));
+  return panel;
+}
+
 // 체크리스트 한 섹션
 function checkSection(s, saved, onChange) {
   const counter = el("span", { class: "progress" });
@@ -143,6 +177,7 @@ async function main() {
 
   const parts = [head];
   if (d.verdict && d.open) parts.push(verdictPanel(d.verdict, answerAndRejudge));
+  if (d.todo) parts.push(todoPanel(d.todo));
 
   const saved = storeGet(CHECK_KEY(d.id)) || {};
   const updaters = [];

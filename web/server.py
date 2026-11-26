@@ -22,6 +22,7 @@ WEB = Path(__file__).resolve().parent
 ROOT = WEB.parent
 sys.path.insert(0, str(ROOT / "code" / "engine"))
 import rule_engine as R  # noqa: E402
+import todo as TODO  # noqa: E402  (역산 할 일)
 
 # 상세 페이지 항목 순서: 어떻게 뽑나(선발 기준, 사용자 요청으로 맨 위) → 언제까지 → 무엇을 주나 → 내가 대상인가
 # → 무엇을 준비·제출하나 → 참고 정보.
@@ -269,6 +270,8 @@ class Store:
         info_rows = [dict(label=label, text=" / ".join(info[f])) for f, label in INFO_FIELDS if info.get(f)]
         out = dict(id=n["id"], title=n["title"], url=n["url"], posted=n["posted"], deadline=n["deadline"],
                    campus_tag=n["campus_tag"], open=self.is_open(n), name=name, info=info_rows, sections=sections,
+                   todo=TODO.plan(n["result"], n["deadline"], self.today, R.notice_year(n["result"]))
+                   if self.is_open(n) else None,
                    **self.day())
         if prof is not None:
             out["verdict"] = self.judge(n, prof, answers)
