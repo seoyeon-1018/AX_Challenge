@@ -67,9 +67,14 @@ async function runMatch(input) {
   matchBox.replaceChildren(mascotCard("muhan-walk.png", "걸어가는 무한이", "장학금 찾으러 가는 중…",
     "진행 중인 공고의 조건을 확인하고 있어요", el("div", { class: "dots", "aria-hidden": "true" }, el("i"), el("i"), el("i"))));
   try {
-    const data = await api("/api/match", { input });
-    const rec = data.results.filter(r => r.status === "추천");
-    const check = data.results.filter(r => r.status === "확인 필요");
+    const data = await api("/api/match", { input: withAnswers(input) });
+    showToday(data);
+    const kept = data.results.filter(r => r.status === "추천" || r.status === "확인 필요");
+    // 제목의 캠퍼스 태그가 내 캠퍼스와 다른 공고: 빼지 않고 맨 아래 따로 (태그 의미는 장학팀 확인 전)
+    const mine = kept.filter(r => !r.other_campus);
+    const other = kept.filter(r => r.other_campus);
+    const rec = mine.filter(r => r.status === "추천");
+    const check = mine.filter(r => r.status === "확인 필요");
     const excluded = data.results.filter(r => r.status === "제외").length;
     const parts = [];
     if (rec.length || check.length) {
@@ -86,6 +91,12 @@ async function runMatch(input) {
       parts.push(el("div", { class: "group-title" }, "조건 확인 필요 ", el("span", { class: "count" }, `${check.length}건`)));
       parts.push(noticeList(check, data.today));
     }
+    if (other.length) {
+      parts.push(el("div", { class: "group-title" }, "다른 캠퍼스 공고 ", el("span", { class: "count" }, `${other.length}건`)));
+      parts.push(el("p", { class: "note tight" },
+        "제목의 캠퍼스 태그가 소속 캠퍼스와 다릅니다. 지원할 수 있는지 원문을 확인하세요."));
+      parts.push(noticeList(other, data.today));
+    }
     if (!parts.length) parts.push(mascotCard("muhan-walk.png", "걸어가는 무한이", "지금은 맞는 공고가 없어요",
       "새 공고가 올라오면 다시 찾아봐 줘. 오른쪽의 진행 중 공고도 둘러볼 수 있어요"));
     if (excluded) parts.push(el("p", { class: "note" }, `조건이 맞지 않는 공고 ${excluded}건은 뺐습니다.`));
@@ -98,13 +109,17 @@ async function runMatch(input) {
 async function loadOpen() {
   try {
     const data = await api("/api/notices");
+    showToday(data);
+    const dated = data.notices.filter(n => n.deadline);
+    const undated = data.notices.filter(n => !n.deadline);
     document.getElementById("open-sub").textContent =
-      `${data.today} 기준 마감일이 지나지 않은 공고 ${data.notices.length}건입니다.`;
+      `${data.today} 기준 마감일이 지나지 않은 공고 ${dated.length}건` +
+      (undated.length ? `, 마감일을 찾지 못한 공고 ${undated.length}건(맨 아래, "마감일 확인 필요")입니다.` : "입니다.");
     if (!data.notices.length) {
       openBox.replaceChildren(el("div", { class: "empty" }, "지금 진행 중인 공고가 없습니다."));
       return;
     }
-    // 마감이 가까운 공고만 먼저 보여 주고, 나머지는 버튼으로 펼친다
+    // 마감이 가까운 공고만 먼저 보여 주고, 나머지는 버튼으로 펼친다 (마감일을 못 찾은 공고는 서버가 맨 뒤로 보낸다)
     const FIRST = 8;
     openBox.replaceChildren(noticeList(data.notices.slice(0, FIRST), data.today));
     if (data.notices.length > FIRST) {
@@ -135,6 +150,7 @@ document.getElementById("reset-btn").addEventListener("click", () => {
   form.reset();
   msg.textContent = "";
   clearInput();
+  clearAnswers();                 // 공고 상세에서 질문에 한 답도 내 정보이므로 함께 지운다
   matchBox.innerHTML = EMPTY_MATCH;
 });
 

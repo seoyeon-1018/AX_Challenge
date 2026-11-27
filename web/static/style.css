@@ -46,6 +46,14 @@ header.top { background: #fff; border-bottom: 1px solid var(--line); position: r
 header.top .wrap { display: flex; align-items: baseline; gap: 12px; padding-top: 16px; padding-bottom: 16px; }
 .brand { font-size: 21px; font-weight: 800; letter-spacing: -0.3px; text-decoration: none; color: var(--accent); }
 .tagline { color: var(--muted); font-size: 13px; }
+header.top .wrap { flex-wrap: wrap; row-gap: 4px; }
+.today-badge {
+  margin-left: auto; font-size: 12px; font-weight: 600; white-space: nowrap;
+  padding: 2px 8px; border-radius: 99px; background: var(--warn-soft); color: var(--warn);
+}
+.tag.warn { background: var(--warn-soft); color: var(--warn); }
+.note.tight { margin: 0 0 6px; }
+.callout { font-size: 13px; background: var(--warn-soft); color: var(--warn); padding: 8px 10px; border-radius: 6px; margin: 8px 0; }
 
 /* 첫 화면: 무한이 상 배경 + 인사하는 무한이
    무한이 상 사진(img/statue.jpg) 속 대형 무한이 인형 자리에 우리 무한이가 서도록, 사진을 무한이 그림에 붙여 놓는다.
@@ -311,6 +319,23 @@ dl.info { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; 
 dl.info dt { color: var(--muted); }
 dl.info dd { margin: 0; }
 .tag.label { background: var(--accent-soft); color: var(--accent); margin-right: 6px; vertical-align: 1px; }
+
+/* 질문 답하기 (공고 상세 판정 칸) */
+.verdict .sub.tight { margin: 8px 0 0; }
+.verdict .answer { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; vertical-align: middle; }
+.verdict .answer button { font-size: 12px; padding: 2px 10px; }
+
+/* 역산 할 일 (공고 상세) */
+.tag.soft { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+.todo h3 { font-size: 14px; margin: 14px 0 0; }
+.todo-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.todo-list > li { display: grid; grid-template-columns: 9.5em 1fr; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.todo-list > li:first-child { border-top: 0; }
+.todo-date { font-weight: 600; font-size: 13px; white-space: nowrap; }
+.todo-list > li.late .todo-date { color: var(--bad); }
+.todo-body details { margin-top: 4px; font-size: 12px; color: var(--muted); }
+.todo-body details ul { margin: 4px 0 0; padding-left: 18px; }
+@media (max-width: 560px) { .todo-list > li { grid-template-columns: 1fr; gap: 2px; } }
 
 /* 상세 페이지 배경: 위쪽만 옅은 하늘색 */
 body:has(.back) { background: linear-gradient(180deg, var(--sky-bg) 0, #fff 420px) no-repeat; }
