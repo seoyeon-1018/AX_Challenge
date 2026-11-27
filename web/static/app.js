@@ -56,34 +56,38 @@ function validate(input) {
   return "";
 }
 
+// 무한이가 말하는 상태 카드 (찾는 중, 결과 요약, 결과 없음)
+function mascotCard(img, alt, title, sub, extra) {
+  return el("div", { class: "mascot-card" },
+    el("img", { src: `img/${img}`, alt, width: 77, height: 140 }),
+    el("div", {}, el("div", { class: "mc-title" }, title), sub ? el("div", { class: "mc-sub" }, sub) : "", extra || ""));
+}
+
 async function runMatch(input) {
-  matchBox.replaceChildren(el("div", { class: "empty" }, "찾는 중…"));
+  matchBox.replaceChildren(mascotCard("muhan-walk.png", "걸어가는 무한이", "장학금 찾으러 가는 중…",
+    "진행 중인 공고의 조건을 확인하고 있어요", el("div", { class: "dots", "aria-hidden": "true" }, el("i"), el("i"), el("i"))));
   try {
-    const data = await api("/api/match", { input: withAnswers(input) });
-    showToday(data);
-    const kept = data.results.filter(r => r.status === "추천" || r.status === "확인 필요");
-    // 제목의 캠퍼스 태그가 내 캠퍼스와 다른 공고: 빼지 않고 맨 아래 따로 (태그 의미는 장학팀 확인 전)
-    const mine = kept.filter(r => !r.other_campus);
-    const other = kept.filter(r => r.other_campus);
-    const rec = mine.filter(r => r.status === "추천");
-    const check = mine.filter(r => r.status === "확인 필요");
+    const data = await api("/api/match", { input });
+    const rec = data.results.filter(r => r.status === "추천");
+    const check = data.results.filter(r => r.status === "확인 필요");
     const excluded = data.results.filter(r => r.status === "제외").length;
     const parts = [];
+    if (rec.length || check.length) {
+      const head = [rec.length ? `지원 가능 ${rec.length}건` : "", check.length ? `확인하면 될 공고 ${check.length}건` : ""]
+        .filter(Boolean).join(", ") + "!";
+      parts.push(mascotCard("muhan-excited.png", "두근두근 무한이", head,
+        rec.length ? "마감이 가까운 순서로 정리했어요" : "조건만 확인하면 지원할 수 있을지도 몰라요"));
+    }
     if (rec.length) {
       parts.push(el("div", { class: "group-title" }, "지원 가능 ", el("span", { class: "count" }, `${rec.length}건`)));
-      parts.push(titleList(rec, data.today));
+      parts.push(noticeList(rec, data.today));
     }
     if (check.length) {
       parts.push(el("div", { class: "group-title" }, "조건 확인 필요 ", el("span", { class: "count" }, `${check.length}건`)));
-      parts.push(titleList(check, data.today));
+      parts.push(noticeList(check, data.today));
     }
-    if (other.length) {
-      parts.push(el("div", { class: "group-title" }, "다른 캠퍼스 공고 ", el("span", { class: "count" }, `${other.length}건`)));
-      parts.push(el("p", { class: "note tight" },
-        "제목의 캠퍼스 태그가 소속 캠퍼스와 다릅니다. 지원할 수 있는지 원문을 확인하세요."));
-      parts.push(titleList(other, data.today));
-    }
-    if (!parts.length) parts.push(el("div", { class: "empty" }, "입력한 조건으로 지원할 수 있는 진행 중 공고가 없습니다."));
+    if (!parts.length) parts.push(mascotCard("muhan-walk.png", "걸어가는 무한이", "지금은 맞는 공고가 없어요",
+      "새 공고가 올라오면 다시 찾아봐 줘. 오른쪽의 진행 중 공고도 둘러볼 수 있어요"));
     if (excluded) parts.push(el("p", { class: "note" }, `조건이 맞지 않는 공고 ${excluded}건은 뺐습니다.`));
     matchBox.replaceChildren(...parts);
   } catch (e) {
@@ -94,20 +98,20 @@ async function runMatch(input) {
 async function loadOpen() {
   try {
     const data = await api("/api/notices");
-    showToday(data);
-    const dated = data.notices.filter(n => n.deadline);
-    const undated = data.notices.filter(n => !n.deadline);
     document.getElementById("open-sub").textContent =
-      `${data.today} 기준 마감일이 지나지 않은 공고 ${dated.length}건` +
-      (undated.length ? `, 마감일을 찾지 못한 공고 ${undated.length}건입니다.` : "입니다.");
-    const parts = [];
-    if (dated.length) parts.push(titleList(dated, data.today));
-    if (undated.length) {
-      parts.push(el("div", { class: "group-title" }, "마감일 확인 필요 ", el("span", { class: "count" }, `${undated.length}건`)));
-      parts.push(el("p", { class: "note tight" }, "공지에서 마감일을 찾지 못했습니다. 원문에서 마감일을 확인하세요."));
-      parts.push(titleList(undated));
+      `${data.today} 기준 마감일이 지나지 않은 공고 ${data.notices.length}건입니다.`;
+    if (!data.notices.length) {
+      openBox.replaceChildren(el("div", { class: "empty" }, "지금 진행 중인 공고가 없습니다."));
+      return;
     }
-    openBox.replaceChildren(...(parts.length ? parts : [el("div", { class: "empty" }, "지금 진행 중인 공고가 없습니다.")]));
+    // 마감이 가까운 공고만 먼저 보여 주고, 나머지는 버튼으로 펼친다
+    const FIRST = 8;
+    openBox.replaceChildren(noticeList(data.notices.slice(0, FIRST), data.today));
+    if (data.notices.length > FIRST) {
+      const more = el("button", { type: "button", class: "more-btn" }, `전체 ${data.notices.length}건 보기`);
+      more.addEventListener("click", () => openBox.replaceChildren(noticeList(data.notices, data.today)));
+      openBox.append(more);
+    }
   } catch (e) {
     openBox.replaceChildren(el("div", { class: "empty" }, "공고를 불러오지 못했습니다. 서버가 켜져 있는지 확인해 주세요."));
   }
@@ -131,7 +135,6 @@ document.getElementById("reset-btn").addEventListener("click", () => {
   form.reset();
   msg.textContent = "";
   clearInput();
-  clearAnswers();                 // 공고 상세에서 질문에 한 답도 내 정보이므로 함께 지운다
   matchBox.innerHTML = EMPTY_MATCH;
 });
 
@@ -139,6 +142,10 @@ document.getElementById("reset-btn").addEventListener("click", () => {
 const saved = loadInput();
 if (hasAnyValue(saved)) {
   writeForm(saved);
+  // 접어 둔 권장 정보·특수 사정에 저장된 값이 있으면 펼쳐서 보여 준다
+  const more = document.getElementById("more-fields");
+  if (more && [...more.querySelectorAll("input, select")].some(f => f.type === "checkbox" ? f.checked : f.value))
+    more.open = true;
   runMatch(saved);
 }
 loadOpen();

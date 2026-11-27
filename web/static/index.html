@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ScholarFit</title>
+  <link rel="icon" href="img/moodang.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,9 +15,26 @@
     </div>
   </header>
 
+  <!-- 첫 화면: 무한이 상 배경 + 인사하는 무한이 -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <h1>받을 수 있는 장학금,<br><b>무한이가 찾아 줄게요</b></h1>
+        <p>장학 공지와 첨부파일을 대신 읽고,<br> 지원 가능한 장학금과 학교 마감일까지 알려 드려요.</p>
+      </div>
+      <div class="guide">
+        <p class="bubble">내 정보만 알려 줘!<br class="m-only"> 모르는 칸은 비워도 돼</p>
+        <span class="mascot">
+          <span class="statue" aria-hidden="true"></span>
+          <img src="img/muhan-hello.png" alt="인사하는 무한이와 무당이" width="179" height="280">
+        </span>
+      </div>
+    </div>
+  </section>
+
   <main class="wrap">
     <!-- 1. 입력 (evaluation/INPUT_ITEMS.md 확정본) -->
-    <section class="panel" aria-labelledby="h-input">
+    <section class="panel form-panel" aria-labelledby="h-input">
       <h2 id="h-input">내 정보 입력</h2>
       <p class="sub">모르는 칸은 비워 두세요. 비운 칸 때문에 장학금이 빠지지 않고 "조건 확인 필요"로 표시됩니다.</p>
 
@@ -36,7 +54,7 @@
             <label for="plan">다음 학기 예정</label>
             <select id="plan" name="plan">
               <option value="">선택 안 함</option>
-              <option>없음</option>
+              <option value="없음">계속 재학</option>
               <option>휴학 예정</option>
               <option>복학 예정</option>
             </select>
@@ -174,6 +192,8 @@
           </fieldset>
         </div>
 
+        <details class="more" id="more-fields">
+        <summary>권장 정보 · 특수 사정 <span class="opt">입력하면 "확인 필요"가 줄어들어요</span></summary>
         <h3 class="form-group">권장 정보 <span class="opt">건너뛰어도 됩니다</span></h3>
         <div class="fields">
           <fieldset class="box">
@@ -216,6 +236,7 @@
           <label class="check none"><input type="checkbox" name="special_none"> 위에 체크한 것 말고는 <b>해당 없음</b></label>
           <p class="hint">"해당 없음"을 체크하면 특수 사정 전용 장학금을 목록에서 정리합니다. 체크하지 않으면 정리하지 않고 "확인 필요"로 둡니다.</p>
         </fieldset>
+        </details>
 
         <div class="actions">
           <button type="submit" class="primary">장학금 찾기</button>
@@ -229,7 +250,7 @@
       <!-- 2. 맞춤 장학금 -->
       <section class="panel" aria-labelledby="h-match">
         <h2 id="h-match">나에게 맞는 장학금</h2>
-        <p class="sub">입력한 정보로 지원할 수 있는 진행 중 공고입니다.</p>
+        <p class="sub">입력한 정보로 지원할 수 있는 진행 중 공고입니다. 마감이 가까운 순서예요.</p>
         <div id="match-list">
           <div class="empty">정보를 입력하고 <b>장학금 찾기</b>를 누르면<br>여기에 지원할 수 있는 장학금이 표시됩니다.</div>
         </div>
@@ -243,6 +264,8 @@
       </section>
     </div>
   </main>
+
+  <footer class="credit">캐릭터: 가천대학교 마스코트 무한이·무당이 · 배경: 무한이 상</footer>
 
   <script src="common.js"></script>
   <script src="app.js"></script>
