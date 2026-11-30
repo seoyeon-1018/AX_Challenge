@@ -10,6 +10,8 @@ cd /root/workspace/AX_Challenge
 
 설치할 것은 없다 (Python 표준 라이브러리 + `code/engine/rule_engine.py`).
 
+인터넷 주소로 열려면 저장소 최상위의 `render.yaml`(Render 배포)을 쓴다. 방법은 최상위 README 1장 "인터넷 주소로 열기". 배포 환경에서는 `--host 0.0.0.0 --port $PORT`로 띄운다 (기본값 `127.0.0.1`이면 바깥 접속이 안 된다).
+
 ## 구성
 
 | 파일 | 역할 |

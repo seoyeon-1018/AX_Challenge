@@ -1,0 +1,19 @@
+# Render 배포 설정 (Blueprint). 사용법은 README 1장 "인터넷 주소로 열기".
+# 웹 서버는 Python 표준 라이브러리만 쓰고 API를 부르지 않는다 → 설치 단계 없음, API 키 없음.
+services:
+  - type: web
+    name: scholarfit
+    runtime: python
+    plan: free
+    branch: main
+    autoDeploy: true            # main에 push하면 자동으로 다시 배포
+    buildCommand: echo "설치할 패키지 없음 (표준 라이브러리만 사용)"
+    # --today: 데모 데이터가 2026년 9~11월 공고라서 시연 기준일을 고정한다. 빼면 실제 오늘 기준.
+    startCommand: python web/server.py --host 0.0.0.0 --port $PORT --today 2026-10-01
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: TZ                 # Render 서버는 UTC. 없으면 오전 0~9시에 "오늘"이 하루 전으로 잡힌다
+        value: Asia/Seoul
+      - key: PYTHONUNBUFFERED   # 시작 메시지("공지 48건 로드…")가 Render 로그에 바로 보이게
+        value: "1"

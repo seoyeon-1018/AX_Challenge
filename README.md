@@ -27,6 +27,21 @@ python3 web/server.py                       # 오늘 날짜 기준
 
 자세한 내용은 [web/README.md](web/README.md)에 있습니다. 입력 항목 기준은 [evaluation/INPUT_ITEMS.md](evaluation/INPUT_ITEMS.md)를 보세요.
 
+### 인터넷 주소로 열기 (Render 무료 배포)
+
+내 컴퓨터를 켜 두지 않아도 `https://<서비스이름>.onrender.com` 주소로 누구나 들어올 수 있게 합니다. 설정은 저장소의 [render.yaml](render.yaml)에 있습니다.
+
+1. [render.com](https://render.com)에 GitHub 계정으로 가입하고, 이 저장소 접근을 허용합니다.
+2. **New → Blueprint**에서 이 저장소를 고르면 `render.yaml`대로 서비스가 만들어집니다. 1~3분 뒤 로그에 `공지 48건 로드…`가 나오면 성공입니다.
+3. 이후에는 `main`에 push할 때마다 자동으로 다시 배포됩니다. **`main`에 올린 내용이 곧 공개 사이트에 반영되니** 실험은 다른 브랜치에서 합니다.
+
+알아 둘 점:
+
+- 기준일은 `--today 2026-10-01`로 고정되어 있습니다(시연용). 실제 오늘 기준으로 바꾸려면 `render.yaml`의 `startCommand`에서 `--today …`를 뺍니다.
+- 무료 플랜은 15분 동안 접속이 없으면 잠들고, 다음 첫 접속에 약 1분이 걸립니다. **시연 직전에 한 번 열어서** 목록 → 상세 → 추천까지 눌러 두세요.
+- 서버는 아무것도 저장하지 않습니다. 공고는 저장소 파일을 읽기만 하고, 학생 입력은 각자 브라우저(localStorage)에만 남습니다. 그래서 재시작이나 재배포를 해도 잃는 데이터가 없습니다.
+- 화면에서 직접 설정할 때: Start Command `python web/server.py --host 0.0.0.0 --port $PORT --today 2026-10-01`, Build Command는 비워 두고, 환경변수 `TZ=Asia/Seoul`, `PYTHONUNBUFFERED=1`, `PYTHON_VERSION=3.12.7`을 넣습니다.
+
 ## 2. 스크립트까지 돌리기 (추출·규칙 구조화·평가).
 
 ```bash
@@ -86,6 +101,7 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 
 ### 2026-11-30
 
+- **인터넷 배포 설정 추가.** `render.yaml`로 Render 무료 플랜에 올리면 `https://….onrender.com` 주소로 열 수 있다 (1장 "인터넷 주소로 열기").
 - **개인정보 정리 (커밋 기록 전체를 다시 씀).** 예전에 받은 폴더에서 `git pull` 하지 말고 새로 clone한다.
 - 선발·근로 배치 명단(가린 학번·이름, 담당자 연락처 등)이 들어 있던 공지 94건을 기록 전체에서 지웠다. 저장소의 공지는 642건 → 548건. 다시 받지 않도록 `.gitignore`에 막아 두었다.
 - 휴대전화 번호는 기록 전체에서 `010-****-1234` 형태로 가렸다.
