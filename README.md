@@ -2,6 +2,8 @@
 
 장학 공지에서 자격·서류·마감·중복 수혜 정보를 LLM으로 뽑고, 규칙 엔진으로 "나에게 맞는 장학금"을 판정하는 프로젝트입니다.
 
+**바로 보기: https://scholarfit-8jn8.onrender.com** (시연 기준일 2026-10-01. 한동안 접속이 없었으면 첫 화면이 뜨는 데 1분쯤 걸립니다.)
+
 ## 0. 받기
 
 zip 다운로드 대신 **`git clone`으로 받으세요.** zip으로 받으면 한글 파일 이름이 깨지고 줄바꿈이 바뀝니다.
@@ -29,7 +31,7 @@ python3 web/server.py                       # 오늘 날짜 기준
 
 ### 인터넷 주소로 열기 (Render 무료 배포)
 
-내 컴퓨터를 켜 두지 않아도 `https://<서비스이름>.onrender.com` 주소로 누구나 들어올 수 있게 합니다. 설정은 저장소의 [render.yaml](render.yaml)에 있습니다.
+내 컴퓨터를 켜 두지 않아도 인터넷 주소로 누구나 들어올 수 있게 합니다. 지금 배포된 주소는 **https://scholarfit-8jn8.onrender.com** 입니다. 설정은 저장소의 [render.yaml](render.yaml)에 있습니다.
 
 1. [render.com](https://render.com)에 GitHub 계정으로 가입하고, 이 저장소 접근을 허용합니다.
 2. **New → Blueprint**에서 이 저장소를 고르면 `render.yaml`대로 서비스가 만들어집니다. 1~3분 뒤 로그에 `공지 48건 로드…`가 나오면 성공입니다.
@@ -101,7 +103,7 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 
 ### 2026-11-30
 
-- **인터넷 배포 설정 추가.** `render.yaml`로 Render 무료 플랜에 올리면 `https://….onrender.com` 주소로 열 수 있다 (1장 "인터넷 주소로 열기").
+- **인터넷 배포 설정 추가.** `render.yaml`로 Render 무료 플랜에 올리면 https://scholarfit-8jn8.onrender.com 으로 공개했다 (1장 "인터넷 주소로 열기").
 - **개인정보 정리 (커밋 기록 전체를 다시 씀).** 예전에 받은 폴더에서 `git pull` 하지 말고 새로 clone한다.
 - 선발·근로 배치 명단(가린 학번·이름, 담당자 연락처 등)이 들어 있던 공지 94건을 기록 전체에서 지웠다. 저장소의 공지는 642건 → 548건. 다시 받지 않도록 `.gitignore`에 막아 두었다.
 - 휴대전화 번호는 기록 전체에서 `010-****-1234` 형태로 가렸다.
