@@ -9,7 +9,10 @@ zip 다운로드 대신 **`git clone`으로 받으세요.** zip으로 받으면 
 ```bash
 git clone https://github.com/seoyeon-1018/AX_Challenge.git
 cd AX_Challenge
+git config core.hooksPath .githooks   # 커밋 전 개인정보 검사 켜기 (clone 후 한 번, 모두 꼭)
 ```
+
+커밋할 때마다 `code/tools/pii_check.py`가 이번 커밋 파일을 검사한다. 안 가린 휴대전화, 가린 학번, 명단 모양(가린 이름 옆에 번호), 지운 공지·원본 첨부가 있으면 커밋을 멈추고 파일과 줄 번호를 알려 준다(값은 출력하지 않음). 오탐이 확실할 때만 `git commit --no-verify`로 넘기고 팀에 알린다. 저장소 전체 점검은 `python code/tools/pii_check.py --all`.
 
 ## 1. 웹 데모만 보기 (설치 필요 없음)
 
@@ -57,6 +60,7 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 | 없는 것 | 필요할 때 |
 | --- | --- |
 | 공지 원본 첨부 `corpus/*/raw/` (1.3GB) | 다시 추출할 때만 필요합니다. `.venv/bin/python code/extract/collect_population.py fetch`로 받습니다 (학교 서버, 1초 간격, 이어받기 가능) |
+| 명단이 든 공지 94건 | 개인정보 때문에 지웠습니다(2026-11-30). 위 명령이 다시 받아도 `.gitignore`가 막으니 커밋하지 않습니다 |
 | Qwen 모델 (3.2GB) | Qwen 구성(A)을 돌릴 때만 필요합니다. Ollama를 설치한 뒤 `ollama pull qwen3-vl:4b-instruct-q4_K_M` |
 | 실행 로그·보고서·계획서 | 노션에서 공유합니다 |
 
@@ -69,6 +73,7 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 | `code/extract/` | 공지 수집·원문 전처리(`collect_population.py`, `pipeline.py`), LLM 추출(`extract_v2.py`, 스키마·프롬프트 v2.2) |
 | `code/engine/` | 추출 사실 → 판정 규칙(`structure_rules.py`), 판정 엔진(`rule_engine.py`, 충족 / 불충족 / 모름) |
 | `code/eval/` | 평가·분석 도구: 가상 학생 시험, 정답·비교 시트, 조건 빈도, 규칙 기반 기준선 |
+| `code/tools/` | 커밋 전 개인정보 검사(`pii_check.py`, `.githooks/pre-commit`이 부름) |
 | `code/archive/` | 끝난 일회성 스크립트 (보관용, 실행 가능). 실험 시점 코드는 `git tag`(예: `eval-B`)로 확인 |
 | `web/` | 웹 데모 |
 | `tests/` | 엔진 판별 테스트(사람이 정한 기대값), 화면 일치 테스트, 일부러 틀린 엔진 검사 |
@@ -78,6 +83,16 @@ chmod 600 ~/.config/scholarfit/anthropic_key
 | `evaluation/` | 평가 데이터, 정답(`skeleton/gold/`), 구조화 규칙(`rules/`), 가상 학생(`personas.json`) |
 
 ## 5. 변경 내역
+
+### 2026-11-30
+
+- **개인정보 정리 (커밋 기록 전체를 다시 씀).** 예전에 받은 폴더에서 `git pull` 하지 말고 새로 clone한다.
+- 선발·근로 배치 명단(가린 학번·이름, 담당자 연락처 등)이 들어 있던 공지 94건을 기록 전체에서 지웠다. 저장소의 공지는 642건 → 548건. 다시 받지 않도록 `.gitignore`에 막아 두었다.
+- 휴대전화 번호는 기록 전체에서 `010-****-1234` 형태로 가렸다.
+- 시연 목록에서 126163을 뺐다 (49건 → 48건). 나머지 48건의 판정 결과는 그대로다.
+- `evaluation/feature_hits.csv`(조건 문장 모음)는 원문 문장이 그대로 들어 있어 지웠다. 필요하면 `code/eval/feature_stats.py`로 다시 만든다.
+- 커밋 전 개인정보 검사 훅 추가 (`.githooks/pre-commit`, `code/tools/pii_check.py`, 테스트 13개). clone 후 `git config core.hooksPath .githooks`로 켠다 (0장).
+- 시연 비교 수치를 48건 기준으로 다시 계산 (`EXPERIMENT_REPORT_1.md` 9장: 판정 일치율 88.8% → 88.3%).
 
 ### 2026-11-27
 

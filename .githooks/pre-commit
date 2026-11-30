@@ -1,0 +1,13 @@
+#!/bin/sh
+# 커밋 전 개인정보 검사. 켜는 법 (clone 후 한 번): git config core.hooksPath .githooks
+# 검사 내용은 code/tools/pii_check.py 맨 위 설명 참고.
+ROOT=$(git rev-parse --show-toplevel) || exit 1
+export PYTHONIOENCODING=utf-8
+for PY in "$ROOT/.venv/bin/python" "$ROOT/.venv/Scripts/python.exe" python3 python py; do
+    # Windows의 python3 바로가기(스토어 안내)처럼 이름만 있고 안 도는 것은 건너뛴다
+    if "$PY" -c "import sys; sys.exit(sys.version_info < (3, 8))" >/dev/null 2>&1; then
+        exec "$PY" "$ROOT/code/tools/pii_check.py"
+    fi
+done
+echo "[개인정보 검사] Python 3.8 이상을 찾지 못해 커밋을 멈췄습니다. Python을 설치하거나 .venv를 만든 뒤 다시 커밋하세요."
+exit 1
