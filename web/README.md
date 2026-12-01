@@ -62,6 +62,7 @@ cd /root/workspace/AX_Challenge
 - 배지 "공고 NN%가 확인"의 숫자는 `analysis/field_contribution.csv`의 `badge_pct`다. 0%인 캠퍼스에는 배지를 달지 않는다.
 - 캠퍼스는 학생이 직접 고른다. 다른 캠퍼스 공고를 따로 묶어 보여 주는 데 쓴다.
 - 공고 데이터가 바뀌면 `python analysis/field_contribution.py`로 다시 계산하고 `index.html`의 배지·순서를 맞춘 뒤 `python analysis/ui_regression.py`로 확인한다 (Edge나 Chrome 필요. 데이터나 매칭 로직이 바뀌면 회귀 기준도 다시 저장해야 한다).
+- 처음 실행하거나 UI를 고치기 전에는 먼저 `python analysis/ui_regression.py --save`로 기준을 만든 뒤, 고친 다음 `python analysis/ui_regression.py`로 비교한다.
 
 ## 상세 페이지 체크리스트
 
