@@ -160,7 +160,7 @@ if (hasAnyValue(saved)) {
   writeForm(saved);
   // 접어 둔 권장 정보·특수 사정에 저장된 값이 있으면 펼쳐서 보여 준다
   const more = document.getElementById("more-fields");
-  if (more && [...more.querySelectorAll("input, select")].some(f => f.type === "checkbox" ? f.checked : f.value))
+  if (more && [...more.querySelectorAll("input, select")].some(f => !DEFAULT_ONLY.has(f.name) && (f.type === "checkbox" ? f.checked : f.value)))
     more.open = true;
   runMatch(saved);
 }
