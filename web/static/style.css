@@ -288,6 +288,7 @@ ul.titles a:hover { color: var(--accent); text-decoration: underline; }
 .box.special .checks label.check { margin-top: 6px; }
 .box.special label.none { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+fieldset.box legend.sr-only { width: 1px; }  /* 칸 제목의 폭 100%가 .sr-only를 이겨 가로 스크롤이 생기지 않게 */
 input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent); flex: none; }
 
 /* 상세 페이지 체크리스트 */
