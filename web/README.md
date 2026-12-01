@@ -48,7 +48,20 @@ cd /root/workspace/AX_Challenge
 2. `server.py`의 `to_profile()`에서 그 키를 규칙 엔진 프로필 키로 옮긴다 (`evaluation/profiles/sample.json` 참고).
 3. 비운 칸은 프로필에 넣지 않는다 → 엔진에서 "모름"으로 처리되어 공고를 빼지 않는다.
 
-입력 항목은 `evaluation/INPUT_ITEMS.md` 확정본(필수 7 + 권장 3 + 특수 사정)을 따른다.
+### 입력 항목 구성 (2026-12-01부터)
+
+**필수 7 + 권장 8 + 특수 사정.** 구분 기준은 [analysis/field_contribution.md](../analysis/field_contribution.md)의 기여도(이 정보를 판정(자격·제외)에 쓰는 공고 비율, 시연 공고 48건 기준)이고, **30% 이상이 필수**다. 이전 구성의 근거는 [evaluation/INPUT_ITEMS.md](../evaluation/INPUT_ITEMS.md)에 기록으로 남아 있다.
+
+| 구역 | 항목 (기여도 높은 순) |
+| --- | --- |
+| 필수 7 | 학적 상태, 직전 학기 성적, 직전 학기 이수학점, 현재 학년, 거주지, 전체 성적, 국적 |
+| 권장 8 (접어 둠) | 학자금 지원구간, 마친 학기 수·학제, 입학 구분, 학과·단과대학, 과정, 출신 고교 소재지, 다음 학기 예정, 캠퍼스 |
+| 특수 사정 | 체크 9개(기여도 높은 순) + 해당 없음 |
+
+- 직전 학기 성적과 전체 성적은 화면에서 한 칸("성적")에 함께 있다.
+- 배지 "공고 NN%가 확인"의 숫자는 `analysis/field_contribution.csv`의 `badge_pct`다. 0%인 캠퍼스에는 배지를 달지 않는다.
+- 캠퍼스는 학생이 직접 고른다. 다른 캠퍼스 공고를 따로 묶어 보여 주는 데 쓴다.
+- 공고 데이터가 바뀌면 `python analysis/field_contribution.py`로 다시 계산하고 `index.html`의 배지·순서를 맞춘 뒤 `python analysis/ui_regression.py`로 확인한다 (Edge나 Chrome 필요. 데이터나 매칭 로직이 바뀌면 회귀 기준도 다시 저장해야 한다).
 
 ## 상세 페이지 체크리스트
 
