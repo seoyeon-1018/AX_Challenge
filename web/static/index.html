@@ -60,11 +60,13 @@
             <div class="row">
               <div>
                 <label for="gpa_last">직전 학기 평점 <span class="use-badge" data-unit="직전 학기 성적">공고 56%가 확인</span></label>
-                <input id="gpa_last" name="gpa_last" type="number" min="0" max="4.5" step="0.01" inputmode="decimal" placeholder="예: 3.8">
+                <input id="gpa_last" name="gpa_last" type="number" min="0" max="4.5" step="0.01" inputmode="decimal" placeholder="예: 3.8" aria-describedby="range-gpa_last">
+                <p class="hint range-hint" id="range-gpa_last" data-range="gpa_last"></p>
               </div>
               <div>
                 <label for="gpa_total">전체 평점 <span class="use-badge" data-unit="전체 성적">공고 31%가 확인</span></label>
-                <input id="gpa_total" name="gpa_total" type="number" min="0" max="4.5" step="0.01" inputmode="decimal" placeholder="예: 3.6">
+                <input id="gpa_total" name="gpa_total" type="number" min="0" max="4.5" step="0.01" inputmode="decimal" placeholder="예: 3.6" aria-describedby="range-gpa_total">
+                <p class="hint range-hint" id="range-gpa_total" data-range="gpa_total"></p>
               </div>
             </div>
             <label for="gpa_scale">만점 기준</label>
@@ -75,11 +77,13 @@
             <div class="row">
               <div>
                 <label for="pct_last">직전 백분율</label>
-                <input id="pct_last" name="pct_last" type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="100점">
+                <input id="pct_last" name="pct_last" type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="100점" aria-describedby="range-pct_last">
+                <p class="hint range-hint" id="range-pct_last" data-range="pct_last"></p>
               </div>
               <div>
                 <label for="pct_total">전체 백분율</label>
-                <input id="pct_total" name="pct_total" type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="100점">
+                <input id="pct_total" name="pct_total" type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="100점" aria-describedby="range-pct_total">
+                <p class="hint range-hint" id="range-pct_total" data-range="pct_total"></p>
               </div>
             </div>
             <p class="hint">백분율은 성적표에 함께 나옵니다.</p>
@@ -88,7 +92,8 @@
           <fieldset class="box">
             <legend>직전 학기 이수학점 <span class="use-badge" data-unit="직전 학기 이수학점">공고 42%가 확인</span></legend>
             <label for="credits_last">학점</label>
-            <input id="credits_last" name="credits_last" type="number" min="0" max="30" step="1" inputmode="numeric" placeholder="예: 18">
+            <input id="credits_last" name="credits_last" type="number" min="0" max="30" step="1" inputmode="numeric" placeholder="예: 18" aria-describedby="range-credits_last">
+            <p class="hint range-hint" id="range-credits_last" data-range="credits_last"></p>
           </fieldset>
 
           <fieldset class="box">
@@ -111,14 +116,15 @@
               <span class="place-who">본인</span>
               <select name="self_sido" data-sido aria-label="본인 시·도"></select>
               <input name="self_sigungu" type="text" placeholder="시·군·구 (예: 성남시)" aria-label="본인 시·군·구">
-              <input name="self_years" type="number" min="0" max="100" step="0.5" inputmode="decimal" placeholder="거주 년수" aria-label="본인 거주 기간(년)">
+              <input name="self_years" type="number" min="0" max="100" step="0.5" inputmode="decimal" placeholder="거주 년수" aria-label="본인 거주 기간(년)" aria-describedby="range-years">
             </div>
             <div class="place">
               <span class="place-who">보호자</span>
               <select name="guard_sido" data-sido aria-label="보호자 시·도"></select>
               <input name="guard_sigungu" type="text" placeholder="시·군·구" aria-label="보호자 시·군·구">
-              <input name="guard_years" type="number" min="0" max="100" step="0.5" inputmode="decimal" placeholder="거주 년수" aria-label="보호자 거주 기간(년)">
+              <input name="guard_years" type="number" min="0" max="100" step="0.5" inputmode="decimal" placeholder="거주 년수" aria-label="보호자 거주 기간(년)" aria-describedby="range-years">
             </div>
+            <p class="hint range-hint" id="range-years" data-range="self_years guard_years" data-label="거주 년수" data-unit="년"></p>
             <p class="hint">지역 장학금(시·군·구 장학재단)은 주소와 계속 거주한 기간으로 대상을 정합니다. 6개월은 0.5년으로 적으세요.</p>
           </fieldset>
 
@@ -162,7 +168,8 @@
           <fieldset class="box">
             <legend>학기·학제 <span class="use-badge" data-unit="마친 학기 수·학제">공고 25%가 확인</span></legend>
             <label for="semesters">마친 학기 수</label>
-            <input id="semesters" name="semesters" type="number" min="0" max="16" step="1" inputmode="numeric" placeholder="예: 5">
+            <input id="semesters" name="semesters" type="number" min="0" max="16" step="1" inputmode="numeric" placeholder="예: 5" aria-describedby="range-semesters">
+            <p class="hint range-hint" id="range-semesters" data-range="semesters"></p>
             <label for="system">학제</label>
             <select id="system" name="system">
               <option value="4">4년제</option>

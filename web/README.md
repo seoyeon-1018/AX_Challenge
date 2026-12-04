@@ -59,6 +59,7 @@ cd /root/workspace/AX_Challenge
 | 특수 사정 | 체크 9개(기여도 높은 순) + 해당 없음 |
 
 - 직전 학기 성적과 전체 성적은 화면에서 한 칸("성적")에 함께 있다.
+- 숫자 칸 아래의 범위 표시와 범위 밖 경고(빨간 글씨·테두리, `aria-invalid`)는 `app.js`의 `LIMITS`(평점 만점은 "만점 기준" 칸)와 칸의 `step`에서 읽는다. 범위를 바꾸려면 `LIMITS`와 칸의 `min`/`max` 두 곳을 같이 고친다. 경고가 있으면 제출해도 `/api/match`를 부르지 않는다.
 - 배지 "공고 NN%가 확인"의 숫자는 `analysis/field_contribution.csv`의 `badge_pct`다. 0%인 캠퍼스에는 배지를 달지 않는다.
 - 캠퍼스는 학생이 직접 고른다. 다른 캠퍼스 공고를 따로 묶어 보여 주는 데 쓴다.
 - 공고 데이터가 바뀌면 `python analysis/field_contribution.py`로 다시 계산하고 `index.html`의 배지·순서를 맞춘 뒤 `python analysis/ui_regression.py`로 확인한다 (Edge나 Chrome 필요. 데이터나 매칭 로직이 바뀌면 회귀 기준도 다시 저장해야 한다).
