@@ -42,14 +42,106 @@ function writeForm(input) {
   }
 }
 
-function validate(input) {
-  const scale = Number(input.gpa_scale || 4.5);
-  for (const [k, [lo, hi, label]] of Object.entries(LIMITS)) {
-    if (!input[k]) continue;
-    const v = Number(input[k]);
-    const max = k.startsWith("gpa_") ? scale : hi;
-    if (!Number.isFinite(v) || v < lo || v > max) return `${label}은(는) ${lo}~${max} 사이로 입력해 주세요.`;
+// 범위 표시와 범위 밖 경고. 숫자는 LIMITS(평점의 만점은 만점 기준 칸)와 칸의 step에서만 읽는다.
+const rangeHints = {};            // 칸 name → 범위 표시 <p> (거주 년수 두 칸은 하나를 같이 쓴다)
+for (const p of form.querySelectorAll("[data-range]")) {
+  for (const name of p.dataset.range.split(" ")) rangeHints[name] = p;
+}
+const problems = {};              // 경고가 있는 칸 name → "range"(범위 밖·숫자 아님) | "int"(정수가 아님)
+let rangeMsgShown = false;        // #form-msg에 "범위를 벗어난 칸이 N개" 가 떠 있는가
+
+function limitOf(name) {
+  const [lo, hi] = LIMITS[name];
+  return name.startsWith("gpa_") ? { lo, max: Number(form.elements.gpa_scale.value), gpa: true } : { lo, max: hi, gpa: false };
+}
+
+function rangeText(name) {
+  const { lo, max, gpa } = limitOf(name);
+  return gpa ? `${lo.toFixed(2)}~${max.toFixed(2)}` : `${lo}~${max}`;
+}
+
+// 칸 하나의 문제: "" (없음, 빈칸 포함) | "range" | "int"
+function problemOf(f) {
+  if (f.validity.badInput) return "range";            // 숫자가 아닌 값은 브라우저가 value를 ""로 준다
+  if (f.value.trim() === "") return "";
+  const v = Number(f.value);
+  const { lo, max } = limitOf(f.name);
+  if (!Number.isFinite(v) || v < lo || v > max) return "range";
+  if (f.getAttribute("step") === "1" && !Number.isInteger(v)) return "int";
+  return "";
+}
+
+function renderHint(name) {
+  const p = rangeHints[name];
+  if (!p) return;
+  const names = p.dataset.range.split(" ");
+  const bad = names.filter(n => problems[n]);
+  p.classList.toggle("bad", bad.length > 0);
+  if (!bad.length) {
+    const unit = p.dataset.unit || "";
+    p.textContent = p.dataset.label
+      ? `${p.dataset.label} ${rangeText(names[0])}${unit}, ${form.elements[names[0]].getAttribute("step")}${unit} 단위`
+      : rangeText(names[0]);
+  } else if (names.length > 1) {          // 한 줄을 같이 쓰는 칸들: 어느 칸인지 앞에 붙인다
+    const who = bad.map(n => form.elements[n].closest(".place").querySelector(".place-who").textContent).join("·");
+    p.textContent = `${who} ${p.dataset.label}는 ${rangeText(names[0])} 사이 값을 입력해 주세요`;
+  } else {
+    p.textContent = problems[name] === "int" ? "정수로 입력해 주세요" : `${rangeText(name)} 사이 값을 입력해 주세요`;
   }
+}
+
+function checkField(f) {
+  const kind = problemOf(f);
+  if (kind) problems[f.name] = kind; else delete problems[f.name];
+  if (kind) f.setAttribute("aria-invalid", "true"); else f.removeAttribute("aria-invalid");
+  renderHint(f.name);
+  return kind;
+}
+
+const rangeFields = () => [...form.elements].filter(f => f.name in LIMITS);   // 화면 순서
+
+function renderAllRanges() {
+  for (const name of Object.keys(LIMITS)) renderHint(name);
+}
+
+// 범위 밖인 칸들을 돌려준다 (화면 순서)
+function checkAll() {
+  return rangeFields().filter(checkField);
+}
+
+function showRangeMsg() {
+  const n = Object.keys(problems).length;
+  rangeMsgShown = n > 0;
+  msg.textContent = n ? `범위를 벗어난 칸이 ${n}개 있어요` : "";
+}
+
+function focusField(f) {
+  const more = f.closest("details");
+  if (more) more.open = true;              // 접힌 권장 정보 안의 칸이면 먼저 펼친다
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  f.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
+  f.focus({ preventScroll: true });
+}
+
+function onFieldLeave(ev) {
+  const t = ev.target;
+  if (t === form.elements.gpa_scale) {      // 만점 기준이 바뀌면 평점 두 칸을 다시 검사
+    for (const n of ["gpa_last", "gpa_total"]) checkField(form.elements[n]);
+  } else if (t.name in LIMITS) {
+    checkField(t);
+  } else {
+    return;
+  }
+  if (rangeMsgShown) showRangeMsg();        // 제출 때 띄운 안내는 고친 만큼 줄어든다
+}
+form.addEventListener("change", onFieldLeave);
+form.addEventListener("focusout", onFieldLeave);
+form.addEventListener("input", ev => {      // 경고가 떠 있는 칸은 고치는 즉시 다시 검사
+  if (ev.target.name in problems) onFieldLeave(ev);
+});
+renderAllRanges();
+
+function validate(input) {
   for (const [p, label] of [["self", "본인"], ["guard", "보호자"], ["hs", "출신 고교"]]) {
     if (input[`${p}_sigungu`] && !input[`${p}_sido`]) return `${label} 주소의 시·도를 골라 주세요.`;
   }
@@ -134,6 +226,13 @@ async function loadOpen() {
 
 form.addEventListener("submit", ev => {
   ev.preventDefault();
+  const bad = checkAll();
+  if (bad.length) {                         // 범위 밖 칸이 있으면 서버에 묻지 않고 첫 칸으로 간다
+    showRangeMsg();
+    focusField(bad[0]);
+    return;
+  }
+  rangeMsgShown = false;
   const input = readForm();
   const err = validate(input);
   msg.textContent = err;
@@ -149,6 +248,10 @@ form.addEventListener("submit", ev => {
 document.getElementById("reset-btn").addEventListener("click", () => {
   form.reset();
   msg.textContent = "";
+  rangeMsgShown = false;
+  for (const f of rangeFields()) f.removeAttribute("aria-invalid");
+  for (const n of Object.keys(problems)) delete problems[n];
+  renderAllRanges();
   clearInput();
   clearAnswers();                 // 공고 상세에서 질문에 한 답도 내 정보이므로 함께 지운다
   matchBox.innerHTML = EMPTY_MATCH;
@@ -158,6 +261,7 @@ document.getElementById("reset-btn").addEventListener("click", () => {
 const saved = loadInput();
 if (hasAnyValue(saved)) {
   writeForm(saved);
+  renderAllRanges();              // 저장된 만점 기준에 맞춰 평점 범위 표시를 바꾼다
   // 접어 둔 권장 정보·특수 사정에 저장된 값이 있으면 펼쳐서 보여 준다
   const more = document.getElementById("more-fields");
   if (more && [...more.querySelectorAll("input, select")].some(f => !DEFAULT_ONLY.has(f.name) && (f.type === "checkbox" ? f.checked : f.value)))
